@@ -33,6 +33,7 @@ hihogo.elderly_households,00000,2026-05,903908,世帯,https://www.mhlw.go.jp/tou
 hihogo.elderly_households,00000,2026-06,903532,世帯,https://www.mhlw.go.jp/toukei/saikin/hw/hihogosya/m2026/dl/06-01.pdf,2026-11-19
 hihogo.elderly_households,00000,2026-07,903116,世帯,https://www.mhlw.go.jp/toukei/saikin/hw/hihogosya/m2026/dl/07-01.pdf,2026-11-19
 hihogo.elderly_households,00000,2026-08,900635,世帯,https://www.mhlw.go.jp/toukei/saikin/hw/hihogosya/m2026/dl/08-01.pdf,2026-11-20
+hihogo.elderly_households,00000,2026-09,899609,世帯,https://www.mhlw.go.jp/toukei/saikin/hw/hihogosya/m2026/dl/09-01.pdf,2026-12-08
 hihogo.elderly_share,00000,2023-11,55.2,%,https://www.mhlw.go.jp/toukei/saikin/hw/hihogosya/m2023/dl/11-01.pdf,2026-11-19
 hihogo.elderly_share,00000,2023-12,55.1,%,https://www.mhlw.go.jp/toukei/saikin/hw/hihogosya/m2023/dl/12-01.pdf,2026-11-19
 hihogo.elderly_share,00000,2024-01,55.1,%,https://www.mhlw.go.jp/toukei/saikin/hw/hihogosya/m2024/dl/01-01.pdf,2026-11-19
@@ -67,6 +68,7 @@ hihogo.elderly_share,00000,2026-05,55.3,%,https://www.mhlw.go.jp/toukei/saikin/h
 hihogo.elderly_share,00000,2026-06,55.3,%,https://www.mhlw.go.jp/toukei/saikin/hw/hihogosya/m2026/dl/06-01.pdf,2026-11-19
 hihogo.elderly_share,00000,2026-07,55.2,%,https://www.mhlw.go.jp/toukei/saikin/hw/hihogosya/m2026/dl/07-01.pdf,2026-11-19
 hihogo.elderly_share,00000,2026-08,55.2,%,https://www.mhlw.go.jp/toukei/saikin/hw/hihogosya/m2026/dl/08-01.pdf,2026-11-20
+hihogo.elderly_share,00000,2026-09,55.1,%,https://www.mhlw.go.jp/toukei/saikin/hw/hihogosya/m2026/dl/09-01.pdf,2026-12-08
 hihogo.elderly_single_households,00000,2023-11,841705,世帯,https://www.mhlw.go.jp/toukei/saikin/hw/hihogosya/m2023/dl/11-01.pdf,2026-11-19
 hihogo.elderly_single_households,00000,2023-12,841307,世帯,https://www.mhlw.go.jp/toukei/saikin/hw/hihogosya/m2023/dl/12-01.pdf,2026-11-19
 hihogo.elderly_single_households,00000,2024-01,840269,世帯,https://www.mhlw.go.jp/toukei/saikin/hw/hihogosya/m2024/dl/01-01.pdf,2026-11-19
@@ -101,3 +103,4 @@ hihogo.elderly_single_households,00000,2026-05,844908,世帯,https://www.mhlw.go
 hihogo.elderly_single_households,00000,2026-06,844730,世帯,https://www.mhlw.go.jp/toukei/saikin/hw/hihogosya/m2026/dl/06-01.pdf,2026-11-19
 hihogo.elderly_single_households,00000,2026-07,844423,世帯,https://www.mhlw.go.jp/toukei/saikin/hw/hihogosya/m2026/dl/07-01.pdf,2026-11-19
 hihogo.elderly_single_households,00000,2026-08,842484,世帯,https://www.mhlw.go.jp/toukei/saikin/hw/hihogosya/m2026/dl/08-01.pdf,2026-11-20
+hihogo.elderly_single_households,00000,2026-09,841681,世帯,https://www.mhlw.go.jp/toukei/saikin/hw/hihogosya/m2026/dl/09-01.pdf,2026-12-08
