@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>年金の積立金は、どう使われているのか</title>
+<meta name="description" content="運用で大きく増えたという年金の積立金。それでも年金が足りないと言われるのはなぜか。お金の出入りと将来の見通しを公的資料で確かめます。">
+<link rel="stylesheet" href="../assets/base.css">
+<style>
+:root{--good:#3d7a4a;--bad:#b3261e}
+@media (prefers-color-scheme:dark){:root{--good:#7fbf8b;--bad:#f2a8a0}}
+main{gap:28px}
+.part{font-size:13px;font-weight:600;letter-spacing:.1em;color:var(--muted)}
+.answer{margin-top:16px;border-left:3px solid var(--c0);background:var(--panel);border-radius:0 8px 8px 0;padding:14px 18px;font-size:17px;line-height:1.75}
+section{display:flex;flex-direction:column;gap:10px}
+ol.flow,ul.do{margin:0;padding-left:1.3em;display:flex;flex-direction:column;gap:6px}
+.chart svg{width:100%;height:auto;display:block}
+.chart text{fill:var(--fg);font-size:12px}
+.chart text.sub{fill:var(--muted)}
+.chart .grid{stroke:var(--line)}
+.num{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+details summary{font-size:13px;color:var(--muted);cursor:pointer}
+details ul{margin:8px 0 0;padding-left:1.3em;display:flex;flex-direction:column;gap:6px}
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <nav class="muted"><a href="../">← 問いの一覧</a></nav>
+    <p class="part">問い</p>
+    <h1>年金の積立金は、どう使われているのか</h1>
+    <p class="lead">積立金は運用で大きな利益が出ていると聞きます。それなのに、なぜ年金は「足りない」と言われ、受け取る額が絞られていくのでしょうか。</p>
+    <div class="answer"><strong>積立金は約300兆円あり、運用で大きく増えたのは本当です。</strong>ただ年金の大半は、そのとき働く人の保険料と税金でまかなわれています。積立金が支えるのは、今後約100年の給付の1割前後です。</div>
+  </header>
+
+  <section>
+    <h2>説明の流れ</h2>
+    <ol class="flow">
+      <li>年金は、今働く人の保険料と税金で、今の高齢者を支える仕組みが基本です。積立金は将来に備えた貯金で、時間をかけて少しずつ使います。</li>
+      <li>2004年の改正で、保険料は厚生年金18.3%で打ち止めにし、入ってくるお金の範囲で給付を調整すると決めました。</li>
+      <li>支え手の現役は減り、受け手の高齢者は増えます。入るお金が伸びにくいので、年金の伸びを物価や賃金より低く抑えます。</li>
+      <li>積立金の運用益は、この抑え方を和らげる助けになります。ただ約100年かけて使う前提の「補助」で、今の給付をすぐ大きく増やせる大きさではありません。</li>
+    </ol>
+  </section>
+
+  <section>
+    <h2>1. 年金のお金は、どこから入りどこへ出ているのか</h2>
+    <p><b data-n="flow_fy">—</b>年度は、保険料と税金の合計(約 <b data-n="in_total">—</b>兆円)で、給付(約 <b data-n="benefit">—</b>兆円)をほぼまかなえています。</p>
+    <div class="scroll"><table>
+      <thead><tr><th>項目</th><th class="num">1年分</th></tr></thead>
+      <tbody id="flow"></tbody>
+    </table></div>
+    <p class="muted">出ていくお金は、ほぼすべてが年金の給付です。積立金を運用するGPIFがこの年度に年金の会計へ戻したお金は約 <b data-n="transfer">—</b>兆円で、元本はほとんど取り崩していません。積立金は給付の約 <b data-n="years">—</b>年分にあたります。</p>
+  </section>
+
+  <section>
+    <h2>2. 積立金は、運用でどれだけ増えたのか</h2>
+    <div class="chart" id="history" role="img"></div>
+    <ul class="do">
+      <li><strong>運用の仕組み:</strong> 国内株・外国株・国内債券・外国債券に25%ずつ分けるのが基本の配分です。</li>
+      <li><strong>前提との比較:</strong> 国の見通しは、賃金の伸びを1.7%上回る運用を前提にしています。<b data-n="since">—</b>年度以降の実績は年平均で <b data-n="real">—</b>%上回りました。</li>
+      <li><strong>年ごとのぶれ:</strong> 大きな利益の年もあれば、損失の年もあります。1年の利益を、そのまま給付に回せない理由の一つです。</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>3. 積立金は、給付のどれくらいを支えるのか</h2>
+    <p>今後約100年の給付のうち、積立金でまかなうのは8〜13%です。経済が伸びないほど、積立金に頼る割合が上がります。</p>
+    <div class="scroll"><table>
+      <thead><tr><th>見通し</th><th class="num">保険料</th><th class="num">税金</th><th class="num">積立金</th></tr></thead>
+      <tbody id="fin"></tbody>
+    </table></div>
+    <p class="muted">今後約100年の合計を、運用利回りで今の価値に直した額の割合です。</p>
+  </section>
+
+  <section>
+    <h2>4. 年金は減っているのか、支給年齢は上がるのか</h2>
+    <ul class="do">
+      <li><strong>受け取る額: 金額は増えていますが、実質では目減りしています。</strong>基礎年金の満額は <b data-n="kiso0y">—</b>年度の月 <b data-n="kiso0">—</b>円から、<b data-n="kiso1y">—</b>年度は月 <b data-n="kiso1">—</b>円です。2026年度の上げ幅は <b data-n="raise">—</b>%で、物価に合わせて改定される給付金の <b data-n="support">—</b>%を下回りました。</li>
+      <li><strong>これから: さらに絞られる見通しです。</strong>現役世代の手取りに対する年金の割合は、今の <b data-n="rep_now">—</b>%から、経済が伸びなければ <b data-n="rep_low">—</b>%に下がります。基礎年金の部分は約3割下がり、基礎年金だけで暮らす人ほど影響が大きくなります。</li>
+      <li><strong>支給年齢: 今の法律では65歳のままです。</strong>2025年の年金制度改正にも、引き上げは入っていません。</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>結論(詳細)</h2>
+    <p>年金のお金は、どこかへ消えているわけではありません。毎年の給付は、ほぼその年の保険料と税金でまかなわれ、積立金は将来のためにほぼ手つかずで増えています。</p>
+    <p>「足りない」と言われるのは、支え手が減り受け手が増える中で、保険料を上げ続けない代わりに、年金の伸びを抑える仕組みを選んだためです。運用の好成績はこの抑え方を和らげますが、主役ではありません。</p>
+  </section>
+
+  <section>
+    <h2>できること</h2>
+    <ul class="do">
+      <li>自分の年金の見込み額は、<a href="https://www.mhlw.go.jp/stf/kouteki_nenkin_simulator.html">公的年金シミュレーター</a>(厚生労働省)で確かめられます。IDもパスワードもいりません。</li>
+      <li>所得が少ない年金受給者は、<a href="https://www.nenkin.go.jp/service/jukyu/seido/sonota-kyufu/shienkyufukin/20190805.html">年金生活者支援給付金</a>を受け取れる場合があります。</li>
+      <li>受け取り方や手続きの相談は、<a href="https://www.nenkin.go.jp/section/soudan/index.html">年金事務所などの窓口</a>か<a href="https://www.nenkin.go.jp/section/tel/index.html">電話の相談窓口</a>へ。</li>
+      <li>年金で足りない分は、生活保護で補えます。くわしくは<a href="../hogo/">足りない人に、生活保護は届いているのか</a>へ。</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>参考: 積立金の今後の見通し</h2>
+    <p>国の見通しです。経済の前提によって大きく変わります。</p>
+    <div class="chart" id="outlook" role="img"></div>
+    <ul class="do">
+      <li><strong>過去30年投影:</strong> 経済がこれまでと同じ程度なら、積立金は2040年度ごろに最大となり、その後は給付に充てて減っていきます。</li>
+      <li><strong>1人当たりゼロ成長:</strong> 最も厳しい見通しでは、国民年金の積立金が2059年度に尽きます。その後は保険料と税金だけで払う形になり、払える水準は今の <b data-n="rep_now2">—</b>%から <b data-n="zero_after">—</b>%程度に下がるとされています。</li>
+    </ul>
+  </section>
+
+  <section>
+    <details>
+      <summary>数字の出どころと注意</summary>
+      <ul class="muted" id="sources"></ul>
+    </details>
+  </section>
+
+  <footer><a href="../">問いの一覧</a> ・ <a href="../kanri/">データの管理状況</a><span data-views="page" hidden> ・ 閲覧 <b></b>回</span></footer>
+</main>
+<script>
+const NS = 'http://www.w3.org/2000/svg';
+const el = (tag, attrs, text) => { const e = document.createElementNS(NS, tag); for (const k in attrs) e.setAttribute(k, attrs[k]); if (text != null) e.textContent = text; return e; };
+const cho = (oku) => (oku / 1e4).toFixed(1);
+fetch('../data/reserve.json').then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); }).then((d) => {
+  const f = d.flow, h = d.history.rows, last = h[h.length - 1];
+  const n = {
+    flow_fy: f.fy, in_total: cho(f.premium + f.tax), benefit: cho(f.benefit), transfer: cho(f.to_special_account),
+    years: (f.reserve / f.benefit).toFixed(1), since: h[0].fy, real: d.latest.real_pct_since2001,
+    kiso0y: d.kiso_full.rows[0].fy, kiso0: d.kiso_full.rows[0].yen.toLocaleString('ja-JP'),
+    kiso1y: d.kiso_full.rows.at(-1).fy, kiso1: d.kiso_full.rows.at(-1).yen.toLocaleString('ja-JP'),
+    raise: d.kiso_full.raise_2026_pct, support: d.kiso_full.support_raise_2026_pct,
+    rep_now: d.replacement.now, rep_now2: d.replacement.now, rep_low: d.replacement.cases.find((c) => c.id === 'low').rate, zero_after: d.replacement.zero_after
+  };
+  document.querySelectorAll('[data-n]').forEach((e) => { e.textContent = n[e.dataset.n]; });
+
+  document.getElementById('flow').replaceChildren(...[
+    ['入る: 保険料', f.premium], ['入る: 税金など(国庫・公経済負担)', f.tax], ['入る: 運用の損益', f.investment],
+    ['出る: 年金の給付', f.benefit], ['年度末の積立金(時価)', f.reserve]
+  ].map(([name, v]) => { const tr = document.createElement('tr'); tr.innerHTML = '<td></td><td class="num"></td>'; tr.cells[0].textContent = name; tr.cells[1].textContent = cho(v) + '兆円'; return tr; }));
+
+  document.getElementById('fin').replaceChildren(...d.financing.cases.map((c) => {
+    const tr = document.createElement('tr'); tr.innerHTML = '<td></td><td class="num"></td><td class="num"></td><td class="num"></td>';
+    tr.cells[0].textContent = c.name;
+    [c.premium, c.tax, c.reserve].forEach((v, i) => { tr.cells[i + 1].textContent = Math.round(v / c.total * 100) + '%'; });
+    return tr;
+  }));
+
+  // 積立金の推移と累積収益、年度ごとの収益
+  {
+    let cum = 0; const rows = h.map((r) => { cum += r.gain; return { fy: r.fy, asset: r.asset / 1e4, gain: r.gain / 1e4, cum: cum / 1e4 }; });
+    const W = 760, L = 48, R = 640, x = (i) => L + i * (R - L) / (rows.length - 1);
+    const maxA = Math.ceil(Math.max(...rows.map((r) => r.asset)) / 100) * 100;
+    const yT = (v) => 250 - v / maxA * 200, yB = (v) => 340 - v / 50 * 50;
+    const svg = el('svg', { viewBox: '0 0 ' + W + ' 400', 'aria-hidden': 'true' });
+    svg.append(el('text', { x: 0, y: 20, class: 'sub' }, '積立金(GPIFの運用資産、兆円、年度末)と、' + rows[0].fy + '年度からの累積収益'));
+    for (let v = 0; v <= maxA; v += 100) { svg.append(el('line', { x1: L, x2: R, y1: yT(v), y2: yT(v), class: 'grid' }), el('text', { x: L - 6, y: yT(v) + 4, 'text-anchor': 'end', class: 'sub' }, v)); }
+    const line = (key, color, w) => el('path', { d: rows.map((r, i) => (i ? 'L' : 'M') + x(i) + ' ' + yT(r[key])).join(' '), fill: 'none', stroke: color, 'stroke-width': w });
+    svg.append(line('asset', 'var(--muted)', 2), line('cum', 'var(--c0)', 2.5));
+    const e = rows[rows.length - 1];
+    svg.append(el('text', { x: x(rows.length - 1) + 6, y: yT(e.asset) + 4 }, '積立金 ' + e.asset.toFixed(1)), el('text', { x: x(rows.length - 1) + 6, y: yT(e.cum) + 4 }, '累積収益 ' + e.cum.toFixed(1)));
+    svg.append(el('text', { x: 0, y: 285, class: 'sub' }, '年度ごとの収益(兆円。上は利益、下は損失)'));
+    svg.append(el('line', { x1: L, x2: R, y1: yB(0), y2: yB(0), class: 'grid' }));
+    const bw = (R - L) / (rows.length - 1) * 0.6;
+    rows.forEach((r, i) => {
+      const rect = el('rect', { x: x(i) - bw / 2, y: Math.min(yB(r.gain), yB(0)), width: bw, height: Math.abs(yB(r.gain) - yB(0)), fill: r.gain >= 0 ? 'var(--good)' : 'var(--bad)', 'fill-opacity': 0.6 });
+      rect.append(el('title', {}, r.fy + '年度: ' + r.gain.toFixed(1) + '兆円'));
+      svg.append(rect);
+      if (r.gain >= 30 || r.gain <= -8) svg.append(el('text', { x: x(i), y: r.gain >= 0 ? yB(r.gain) - 4 : yB(r.gain) + 13, 'text-anchor': 'middle' }, (r.gain > 0 ? '+' : '') + r.gain.toFixed(1)));
+      if (r.fy === rows[0].fy || r.fy % 5 === 0) svg.append(el('text', { x: x(i), y: 392, 'text-anchor': 'middle', class: 'sub' }, r.fy));
+    });
+    const box = document.getElementById('history'); box.append(svg);
+    box.setAttribute('aria-label', e.fy + '年度末の積立金は' + e.asset.toFixed(1) + '兆円、' + rows[0].fy + '年度からの累積収益は' + e.cum.toFixed(1) + '兆円');
+  }
+
+  // 将来の見通し(厚生年金と国民年金の合計)
+  {
+    const cases = d.outlook.cases.map((c) => ({ ...c, pts: c.rows.map((r) => ({ fy: r.fy, v: r.kosei + r.kokumin })) }));
+    const all = cases.flatMap((c) => c.pts), x0 = Math.min(...all.map((p) => p.fy)), x1 = Math.max(...all.map((p) => p.fy));
+    const W = 760, L = 48, R = 600, x = (fy) => L + (fy - x0) / (x1 - x0) * (R - L), yv = (v) => 330 - v / 800 * 280;
+    const style = { high: ['var(--muted)', 2, 1], low: ['var(--c0)', 2.5, 0.5], zero: ['var(--c0)', 2.5, 1] };
+    const svg = el('svg', { viewBox: '0 0 ' + W + ' 370', 'aria-hidden': 'true' });
+    svg.append(el('text', { x: 0, y: 20, class: 'sub' }, '年金積立金の見通し(厚生年金と国民年金の合計、兆円、今の価値に換算)'));
+    for (let v = 0; v <= 800; v += 200) { svg.append(el('line', { x1: L, x2: R, y1: yv(v), y2: yv(v), class: 'grid' }), el('text', { x: L - 6, y: yv(v) + 4, 'text-anchor': 'end', class: 'sub' }, v)); }
+    cases.forEach((c) => {
+      const [color, w, op] = style[c.id] || ['var(--muted)', 2, 1];
+      svg.append(el('path', { d: c.pts.map((p, i) => (i ? 'L' : 'M') + x(p.fy) + ' ' + yv(p.v)).join(' '), fill: 'none', stroke: color, 'stroke-width': w, 'stroke-opacity': op }));
+      c.pts.forEach((p) => { const dot = el('circle', { cx: x(p.fy), cy: yv(p.v), r: 3, fill: color, 'fill-opacity': op }); dot.append(el('title', {}, c.name + ' ' + p.fy + '年度: ' + p.v.toFixed(1) + '兆円')); svg.append(dot); });
+      const e = c.pts[c.pts.length - 1];
+      const pos = c.id === 'high' ? { x: x(e.fy) - 4, y: yv(e.v) - 10, 'text-anchor': 'end' } : c.id === 'zero' ? { x: x(e.fy), y: yv(e.v) + 20, 'text-anchor': 'middle' } : { x: x(e.fy) + 6, y: yv(e.v) + 4 };
+      svg.append(el('text', pos, c.name + ' ' + e.v.toFixed(0) + (e.fy !== x1 ? '(' + e.fy + '年度)' : '')));
+    });
+    [x0, 2040, 2060, 2080, 2100, x1].forEach((fy) => svg.append(el('text', { x: x(fy), y: 352, 'text-anchor': 'middle', class: 'sub' }, fy)));
+    const box = document.getElementById('outlook'); box.append(svg);
+    box.setAttribute('aria-label', cases.map((c) => c.name + 'は' + c.pts.at(-1).fy + '年度に約' + c.pts.at(-1).v.toFixed(0) + '兆円').join('、'));
+  }
+
+  const src = [
+    [d.flow.source, f.fy + '年度の保険料、税金、運用損益、給付、積立金。公的年金制度全体の値です。'],
+    [d.flow.source_transfer, 'GPIFから年金の会計への納付と償還の額。'],
+    [d.history.source, d.history.period + 'の運用資産と収益額。' + d.history.note + '。'],
+    [d.latest.source, '最新年度の収益率と資産の配分。年金の会計が別に約' + d.latest.special_account_trillion + '兆円を持っています。'],
+    [d.financing.source, '今後約100年の財源の内訳。'],
+    [d.outlook.source, '将来の積立金(成長型、過去30年投影)。' + d.outlook.unit + '。'],
+    [d.outlook.source_zero, '将来の積立金(1人当たりゼロ成長)。給付の調整を機械的に続けた場合です。'],
+    [d.replacement.source, '現役世代の手取りに対する年金の割合(所得代替率)の見通し。'],
+    [d.kiso_full.source, '基礎年金の満額と支給開始年齢。'],
+    [d.kiso_full.source_raise, '2026年度の年金額と給付金の改定率。']
+  ];
+  document.getElementById('sources').replaceChildren(...src.map(([s, text]) => {
+    const li = document.createElement('li'), a = document.createElement('a');
+    a.href = s.url; a.textContent = s.name; li.append(a, ': ' + text); return li;
+  }), Object.assign(document.createElement('li'), { textContent: '将来の数字は国の推計で、実績ではありません。経済の前提によって大きく変わります。' }));
+}).catch((e) => { console.error(e); document.getElementById('history').textContent = 'データを読み込めませんでした。'; });
+</script>
+<script src="../assets/views.js"></script>
+<script data-goatcounter="https://tsuki-sola.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>

@@ -1,0 +1,407 @@
+{
+ "history": {
+  "unit": "億円",
+  "period": "2001〜2025年度",
+  "note": "GPIFの年度末運用資産額と年度ごとの収益額。2019年度以前は財投債を含む",
+  "source": {
+   "name": "GPIF 2025年度 業務概況書",
+   "url": "https://www.mhlw.go.jp/content/12501000/001728095.pdf",
+   "published": "2026年7月27日"
+  },
+  "cum_published": 1969306,
+  "income_cum_published": 613892,
+  "rows": [
+   {
+    "fy": 2001,
+    "asset": 386014,
+    "gain": -5874
+   },
+   {
+    "fy": 2002,
+    "asset": 502143,
+    "gain": -24531
+   },
+   {
+    "fy": 2003,
+    "asset": 703411,
+    "gain": 48916
+   },
+   {
+    "fy": 2004,
+    "asset": 872278,
+    "gain": 26127
+   },
+   {
+    "fy": 2005,
+    "asset": 1028714,
+    "gain": 89620
+   },
+   {
+    "fy": 2006,
+    "asset": 1145278,
+    "gain": 39445
+   },
+   {
+    "fy": 2007,
+    "asset": 1198868,
+    "gain": -55178
+   },
+   {
+    "fy": 2008,
+    "asset": 1176286,
+    "gain": -93482
+   },
+   {
+    "fy": 2009,
+    "asset": 1228425,
+    "gain": 91850
+   },
+   {
+    "fy": 2010,
+    "asset": 1163170,
+    "gain": -2999
+   },
+   {
+    "fy": 2011,
+    "asset": 1136112,
+    "gain": 26092
+   },
+   {
+    "fy": 2012,
+    "asset": 1204653,
+    "gain": 112223
+   },
+   {
+    "fy": 2013,
+    "asset": 1265771,
+    "gain": 102206
+   },
+   {
+    "fy": 2014,
+    "asset": 1374769,
+    "gain": 152923
+   },
+   {
+    "fy": 2015,
+    "asset": 1347475,
+    "gain": -53099
+   },
+   {
+    "fy": 2016,
+    "asset": 1449034,
+    "gain": 79364
+   },
+   {
+    "fy": 2017,
+    "asset": 1563832,
+    "gain": 100810
+   },
+   {
+    "fy": 2018,
+    "asset": 1592154,
+    "gain": 23795
+   },
+   {
+    "fy": 2019,
+    "asset": 1506332,
+    "gain": -82831
+   },
+   {
+    "fy": 2020,
+    "asset": 1861624,
+    "gain": 377986
+   },
+   {
+    "fy": 2021,
+    "asset": 1965926,
+    "gain": 100925
+   },
+   {
+    "fy": 2022,
+    "asset": 2001328,
+    "gain": 29536
+   },
+   {
+    "fy": 2023,
+    "asset": 2459815,
+    "gain": 454152
+   },
+   {
+    "fy": 2024,
+    "asset": 2497821,
+    "gain": 17335
+   },
+   {
+    "fy": 2025,
+    "asset": 2936437,
+    "gain": 413995
+   }
+  ]
+ },
+ "latest": {
+  "fy": 2025,
+  "asset_trillion": 293.6,
+  "special_account_trillion": 6.2,
+  "gain_trillion": 41.4,
+  "return_pct": 16.47,
+  "annual_pct_since2001": 4.67,
+  "real_pct_since2001": 4.33,
+  "assumed_real_pct": 1.7,
+  "source": {
+   "name": "GPIF 2025年度の運用状況",
+   "url": "https://www.gpif.go.jp/topics/73509681gpif/2025_kaiken_siryou_.pdf"
+  }
+ },
+ "flow": {
+  "fy": 2024,
+  "unit": "億円",
+  "premium": 431253,
+  "tax": 120987,
+  "investment": 20231,
+  "benefit": 553401,
+  "reserve": 3060257,
+  "to_special_account": 5402,
+  "source": {
+   "name": "公的年金の単年度収支状況(令和6年度)",
+   "url": "https://www.mhlw.go.jp/content/12500000/001720885.pdf"
+  },
+  "source_transfer": {
+   "name": "GPIF 令和6事業年度 決算報告書",
+   "url": "https://www.gpif.go.jp/info/r6_p06.pdf"
+  }
+ },
+ "financing": {
+  "unit": "兆円(運用利回りで2024年度価格に換算)",
+  "period": "今後おおむね100年",
+  "cases": [
+   {
+    "id": "high",
+    "name": "成長型経済移行・継続",
+    "premium": 1570,
+    "tax": 510,
+    "reserve": 170,
+    "total": 2260
+   },
+   {
+    "id": "low",
+    "name": "過去30年投影",
+    "premium": 1510,
+    "tax": 500,
+    "reserve": 300,
+    "total": 2300
+   }
+  ],
+  "source": {
+   "name": "令和6(2024)年財政検証関連資料",
+   "url": "https://www.mhlw.go.jp/content/001299208.pdf"
+  }
+ },
+ "outlook": {
+  "unit": "兆円(賃金上昇率で2024年度価格に換算)",
+  "kind": "推計",
+  "cases": [
+   {
+    "id": "high",
+    "name": "成長型経済移行・継続",
+    "rows": [
+     {
+      "fy": 2024,
+      "kosei": 292.5,
+      "kokumin": 14.1
+     },
+     {
+      "fy": 2030,
+      "kosei": 349.4,
+      "kokumin": 14.3
+     },
+     {
+      "fy": 2040,
+      "kosei": 439.4,
+      "kokumin": 14.1
+     },
+     {
+      "fy": 2050,
+      "kosei": 494.6,
+      "kokumin": 13.2
+     },
+     {
+      "fy": 2060,
+      "kosei": 535.9,
+      "kokumin": 12.0
+     },
+     {
+      "fy": 2070,
+      "kosei": 565.6,
+      "kokumin": 10.5
+     },
+     {
+      "fy": 2080,
+      "kosei": 583.4,
+      "kokumin": 8.8
+     },
+     {
+      "fy": 2090,
+      "kosei": 595.9,
+      "kokumin": 7.0
+     },
+     {
+      "fy": 2100,
+      "kosei": 620.1,
+      "kokumin": 5.2
+     },
+     {
+      "fy": 2120,
+      "kosei": 699.4,
+      "kokumin": 1.4
+     }
+    ]
+   },
+   {
+    "id": "low",
+    "name": "過去30年投影",
+    "rows": [
+     {
+      "fy": 2024,
+      "kosei": 290.7,
+      "kokumin": 14.0
+     },
+     {
+      "fy": 2030,
+      "kosei": 324.5,
+      "kokumin": 13.5
+     },
+     {
+      "fy": 2040,
+      "kosei": 362.5,
+      "kokumin": 12.2
+     },
+     {
+      "fy": 2050,
+      "kosei": 351.4,
+      "kokumin": 10.3
+     },
+     {
+      "fy": 2060,
+      "kosei": 330.3,
+      "kokumin": 9.0
+     },
+     {
+      "fy": 2070,
+      "kosei": 298.9,
+      "kokumin": 7.8
+     },
+     {
+      "fy": 2080,
+      "kosei": 253.6,
+      "kokumin": 6.6
+     },
+     {
+      "fy": 2090,
+      "kosei": 197.1,
+      "kokumin": 5.3
+     },
+     {
+      "fy": 2100,
+      "kosei": 141.5,
+      "kokumin": 4.0
+     },
+     {
+      "fy": 2120,
+      "kosei": 20.7,
+      "kokumin": 1.3
+     }
+    ]
+   },
+   {
+    "id": "zero",
+    "name": "1人当たりゼロ成長",
+    "note": "国民年金の積立金は2059年度に尽き、以降の見通しは示されていない",
+    "rows": [
+     {
+      "fy": 2024,
+      "kosei": 288.4,
+      "kokumin": 13.9
+     },
+     {
+      "fy": 2030,
+      "kosei": 304.5,
+      "kokumin": 12.6
+     },
+     {
+      "fy": 2040,
+      "kosei": 306.0,
+      "kokumin": 9.3
+     },
+     {
+      "fy": 2050,
+      "kosei": 264.8,
+      "kokumin": 4.4
+     },
+     {
+      "fy": 2059,
+      "kosei": 221.4,
+      "kokumin": 0.0
+     }
+    ]
+   }
+  ],
+  "source": {
+   "name": "令和6(2024)年財政検証結果レポート(詳細版)第1-2-22〜25表",
+   "url": "https://www.mhlw.go.jp/content/12500000/2024report.pdf"
+  },
+  "source_zero": {
+   "name": "財政の現況及び見通し(詳細結果)1人当たりゼロ成長ケース",
+   "url": "https://www.mhlw.go.jp/content/001270532.pdf"
+  }
+ },
+ "replacement": {
+  "now": 61.2,
+  "now_kiso": 36.2,
+  "cases": [
+   {
+    "id": "high",
+    "name": "成長型経済移行・継続",
+    "rate": 57.6,
+    "fy": 2037
+   },
+   {
+    "id": "low",
+    "name": "過去30年投影",
+    "rate": 50.4,
+    "fy": 2057,
+    "kiso": 25.5
+   }
+  ],
+  "zero_after": "37〜33",
+  "source": {
+   "name": "令和6(2024)年財政検証結果の概要",
+   "url": "https://www.mhlw.go.jp/content/001270476.pdf"
+  }
+ },
+ "kiso_full": {
+  "rows": [
+   {
+    "fy": 2024,
+    "yen": 68000
+   },
+   {
+    "fy": 2025,
+    "yen": 69308
+   },
+   {
+    "fy": 2026,
+    "yen": 70608
+   }
+  ],
+  "raise_2026_pct": 1.9,
+  "support_raise_2026_pct": 3.2,
+  "source": {
+   "name": "令和8年版 厚生労働白書 資料編",
+   "url": "https://www.mhlw.go.jp/wp/hakusyo/kousei/26-2/dl/11.pdf"
+  },
+  "source_raise": {
+   "name": "令和8年度の年金額の改定(日本年金機構)",
+   "url": "https://www.nenkin.go.jp/tokusetsu/nenkingakutou_kaitei.html"
+  }
+ }
+}

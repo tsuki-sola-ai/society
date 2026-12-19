@@ -162,6 +162,27 @@ if not errors:
         check(period == reach[rid].get("as_of") and value == reach[rid]["raw"],
               f"observations: {indicator} の最新値がページの数字と一致しない")
 
+# 年金の積立金: GPIFの年度別の数字が連続し、累積が公表値と一致すること。見通しは今の水準から始まること
+reserve = load("reserve.json")
+hist = reserve["history"]["rows"]
+check([r["fy"] for r in hist] == list(range(hist[0]["fy"], hist[0]["fy"] + len(hist))), "reserve: 運用実績の年度が連続していない")
+check(sum(r["gain"] for r in hist) == reserve["history"]["cum_published"], "reserve: 年度ごとの収益の合計が公表の累積収益と一致しない")
+check(all(100_000 < r["asset"] < 5_000_000 for r in hist), "reserve: 運用資産額が想定範囲外の年度がある")
+check(abs(hist[-1]["asset"] / 1e4 - reserve["latest"]["asset_trillion"]) < 0.1, "reserve: 最新年度の運用資産額が latest と一致しない")
+flow = reserve["flow"]
+check(abs(flow["premium"] + flow["tax"] - flow["benefit"]) / flow["benefit"] < 0.1, "reserve: 保険料と税金の合計が給付から離れすぎ")
+check(0 <= flow["to_special_account"] < flow["benefit"], "reserve: 年金の会計への納付額が想定範囲外")
+for c in reserve["financing"]["cases"]:
+    check(abs(c["premium"] + c["tax"] + c["reserve"] - c["total"]) <= 20, f"reserve: {c['name']} の財源の内訳が合計と合わない")
+for c in reserve["outlook"]["cases"]:
+    fys = [r["fy"] for r in c["rows"]]
+    check(fys == sorted(set(fys)) and fys[0] == 2024, f"reserve: {c['name']} の見通しの年度が昇順でないか2024年度から始まらない")
+    check(280 < c["rows"][0]["kosei"] + c["rows"][0]["kokumin"] < 330, f"reserve: {c['name']} の2024年度の積立金が想定範囲外")
+    check(all(r["kosei"] >= 0 and r["kokumin"] >= 0 for r in c["rows"]), f"reserve: {c['name']} にマイナスの積立金がある")
+check(reserve["outlook"].get("kind") == "推計", "reserve: 見通しに 推計 の区別がない")
+for key in ["history", "latest", "flow", "financing", "outlook", "replacement", "kiso_full"]:
+    check(bool(reserve[key].get("source", {}).get("url")), f"reserve: {key} に出典がない")
+
 # 問いの台帳: 一覧と管理ページの元になる。ページとデータファイルが実在すること
 ROOT = DATA.parent
 questions = load("questions.json")

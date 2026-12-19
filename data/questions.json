@@ -156,5 +156,54 @@
         "as_of": "2025年調査"
       }
     ]
+  },
+  {
+    "id": "tsumitate",
+    "title": "年金の積立金は、どう使われているのか",
+    "conclusion": "積立金は約300兆円あり、運用で大きく増えたのは本当です。ただ年金の大半は保険料と税金でまかなわれ、積立金が支えるのは今後約100年の給付の1割前後です。",
+    "summary": "運用で増えた積立金と年金のお金の出入りを比べ、なぜ足りないと言われるのか、受け取る額と支給年齢がどうなるのかを見ます。",
+    "url": "tsumitate/",
+    "sources": [
+      {
+        "name": "GPIF 業務概況書",
+        "publisher": "年金積立金管理運用独立行政法人(GPIF)",
+        "url": "https://www.mhlw.go.jp/content/12501000/001728095.pdf",
+        "frequency": "年1回(7月ごろ)",
+        "method": "手動",
+        "data": "年度末の運用資産額と年度ごとの収益額(2001年度以降)、累積収益",
+        "file": "data/reserve.json",
+        "as_of": "2025年度"
+      },
+      {
+        "name": "公的年金の単年度収支状況",
+        "publisher": "厚生労働省",
+        "url": "https://www.mhlw.go.jp/content/12500000/001720885.pdf",
+        "frequency": "年1回",
+        "method": "手動",
+        "data": "保険料、国庫・公経済負担、運用損益、給付費、年度末積立金",
+        "file": "data/reserve.json",
+        "as_of": "令和6年度"
+      },
+      {
+        "name": "財政検証(財政見通し)",
+        "publisher": "厚生労働省",
+        "url": "https://www.mhlw.go.jp/content/12500000/2024report.pdf",
+        "frequency": "5年に1回",
+        "method": "手動",
+        "data": "ケース別の積立金の見通し、今後約100年の財源の内訳、所得代替率の見通し",
+        "file": "data/reserve.json",
+        "as_of": "2024年財政検証"
+      },
+      {
+        "name": "厚生労働白書 資料編、年金額の改定",
+        "publisher": "厚生労働省、日本年金機構",
+        "url": "https://www.mhlw.go.jp/wp/hakusyo/kousei/26-2/dl/11.pdf",
+        "frequency": "年1回",
+        "method": "手動",
+        "data": "基礎年金の満額、年金額と年金生活者支援給付金の改定率",
+        "file": "data/reserve.json",
+        "as_of": "2026年度"
+      }
+    ]
   }
 ]
