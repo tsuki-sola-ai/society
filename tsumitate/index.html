@@ -15,6 +15,9 @@ main{gap:28px}
 section{display:flex;flex-direction:column;gap:10px}
 .step{display:flex;flex-direction:column;gap:6px;padding-left:14px;border-left:2px solid var(--line)}
 .step h3{font-size:17px;font-weight:600;margin:0;line-height:1.5}
+.gap{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:12px}
+.side{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:12px 16px;display:flex;flex-direction:column;gap:6px}
+.ask{font-size:19px;font-weight:600;margin-top:6px}
 .chart svg{width:100%;height:auto;display:block}
 .chart text{fill:var(--fg);font-size:12px}
 .chart text.sub{fill:var(--muted)}
@@ -35,21 +38,44 @@ details h3{font-size:15px;margin:0 0 6px}
     <nav class="muted"><a href="../">← 問いの一覧</a></nav>
     <p class="part">問い</p>
     <h1>年金の積立金は、どう使われているのか</h1>
-    <p class="lead">積立金は株で運用して大きく増え、約300兆円あると聞きます。それなのに、なぜ年金は「足りない」と言われ、しかも今はその積立金を使っていないのでしょうか。</p>
-    <div class="answer"><strong>お金は消えていません。</strong>今の年金は、ほぼその年の保険料と税金で払われています。積立金は、高齢者がいちばん多くなり支え手が減る、これからの時期のためにとってあります。</div>
+    <p class="lead">積立金は株で運用して大きく増え、約300兆円あると聞きます。一方で、年金だけでは暮らしが苦しいという声は多くあります。</p>
   </header>
 
   <section>
-    <h2>なぜ、たくさんあるのに足りないのか</h2>
+    <h2>制度は「足りている」、暮らしは足りていない</h2>
+    <div class="gap">
+      <div class="side">
+        <p class="part">制度から見ると</p>
+        <ul class="do">
+          <li>積立金は約 <b data-n="reserve">—</b>兆円あります。</li>
+          <li><b data-n="flow_fy">—</b>年度の給付は、保険料と税金でほぼまかなえ、積立金はほとんど使っていません。</li>
+          <li>国の見通しでは、100年先まで払い続けられる形になっています。</li>
+        </ul>
+      </div>
+      <div class="side">
+        <p class="part">暮らしから見ると</p>
+        <ul class="do">
+          <li>年金を受けている高齢者世帯の <b data-n="pension_only">—</b>%は、所得が年金だけです。</li>
+          <li>生活が「苦しい」と答えた高齢者世帯は <b data-n="hard">—</b>%です。</li>
+          <li>基礎年金だけの人の平均は月 <b data-n="kiso_avg">—</b>万円で、一人暮らしの高齢者の支出 月 <b data-n="spend">—</b>万円に届きません。</li>
+        </ul>
+      </div>
+    </div>
+    <p class="ask">お金はたくさんあるのに、なぜ使わないのでしょうか。</p>
+    <div class="answer"><strong>積立金は、今の暮らしの不足を埋めるお金ではなく、これからの年金が大きく落ちないようにするための予備です。</strong>制度が「足りている」と言えるのは、給付の方を抑えて帳尻を合わせているからで、暮らしに足りるかどうかは別の話です。</div>
+  </section>
+
+  <section>
+    <h2>順を追って見ると</h2>
 
     <div class="step">
-      <h3>1. 300兆円は、年金の約 <span data-n="years">—</span>年分にすぎない</h3>
-      <p>年金の給付は1年で約 <b data-n="benefit">—</b>兆円です。積立金 約 <b data-n="reserve">—</b>兆円は大きく見えますが、これだけで払えば <b data-n="years2">—</b>年ほどでなくなります。年金は今後100年続く前提なので、その財源全体から見ると、積立金がまかなうのは1割前後です。</p>
+      <h3>1. 300兆円は、年金の約 <span data-n="years">—</span>年分の予備</h3>
+      <p>年金の給付は1年で約 <b data-n="benefit">—</b>兆円です。積立金は大きく見えますが、これだけで払えば <b data-n="years2">—</b>年ほどでなくなります。年金は今後100年続く前提なので、その財源全体から見ると、積立金がまかなうのは1割前後です。</p>
     </div>
 
     <div class="step">
-      <h3>2. 今使わないのは、まだ要らないから</h3>
-      <p><b data-n="flow_fy">—</b>年度は、保険料と税金で約 <b data-n="in_total">—</b>兆円が入り、給付の約 <b data-n="benefit2">—</b>兆円をほぼまかなえました。足りない分が出てくるのは、高齢者がさらに増え、働く人が減るこれからです。それまで積立金は運用で増やしておきます。</p>
+      <h3>2. 今使わないのは、制度の上ではまだ要らないから</h3>
+      <p><b data-n="flow_fy3">—</b>年度は、保険料と税金で約 <b data-n="in_total">—</b>兆円が入り、給付の約 <b data-n="benefit2">—</b>兆円をほぼまかなえました。足りない分が出てくるのは、高齢者がさらに増え、働く人が減るこれからです。それまで積立金は運用で増やしておきます。</p>
     </div>
 
     <div class="step">
@@ -60,8 +86,8 @@ details h3{font-size:15px;margin:0 0 6px}
     </div>
 
     <div class="step">
-      <h3>4. それでも「足りない」と言われるのは、給付を抑える仕組みだから</h3>
-      <p>2004年の改正で、保険料は上限で止め、入ってくるお金の範囲で給付を調整すると決めました。支え手が減るので、年金の伸びは物価や賃金より低く抑えられ、実質では目減りしていきます。運用がうまくいくと抑え方は和らぎますが、積立金は財源の1割前後なので、給付を大きく増やすほどの力はありません。</p>
+      <h3>4. 制度の「足りている」は、給付を抑えた結果</h3>
+      <p>2004年の改正で、保険料は上限で止め、入ってくるお金の範囲で給付を調整すると決めました。支え手が減るので、年金の伸びは物価や賃金より低く抑えられ、実質では目減りしていきます。運用がうまくいくと抑え方は和らぎますが、積立金は財源の1割前後なので、給付を大きく増やすほどの力はありません。制度の帳尻と暮らしの実感のズレは、ここから生まれます。</p>
     </div>
   </section>
 
@@ -120,13 +146,17 @@ details h3{font-size:15px;margin:0 0 6px}
 const NS = 'http://www.w3.org/2000/svg';
 const el = (tag, attrs, text) => { const e = document.createElementNS(NS, tag); for (const k in attrs) e.setAttribute(k, attrs[k]); if (text != null) e.textContent = text; return e; };
 const cho = (oku) => (oku / 1e4).toFixed(1);
-const loadReserve = () => fetch('../data/reserve.json').then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); });
+const get = (name) => fetch('../data/' + name + '.json').then((r) => { if (!r.ok) throw new Error(name); return r.json(); });
+const loadReserve = () => Promise.all(['reserve', 'supports', 'kakei', 'pension_avg'].map(get)).then(([d, supports, kakei, avg]) => ({ ...d, supports, kakei, avg }));
 loadReserve().then((d) => {
   const f = d.flow, h = d.history.rows;
   const years = (f.reserve / f.benefit).toFixed(1);
+  const sup = (id) => d.supports.find((r) => r.id === id);
+  const spend = d.kakei.reduce((t, r) => t + r.amount, 0), kisoAvg = d.avg.find((r) => r.id === 'kiso').amount;
   const n = {
     years, years2: years, benefit: Math.round(f.benefit / 1e4), benefit2: cho(f.benefit), reserve: Math.round(f.reserve / 1e4),
-    flow_fy: f.fy, flow_fy2: f.fy, in_total: cho(f.premium + f.tax), transfer: cho(f.to_special_account),
+    flow_fy: f.fy, flow_fy2: f.fy, flow_fy3: f.fy,
+    pension_only: sup('pension_only').value, hard: sup('hard').value, kiso_avg: (kisoAvg / 1e4).toFixed(1), spend: (spend / 1e4).toFixed(1), in_total: cho(f.premium + f.tax), transfer: cho(f.to_special_account),
     since: h[0].fy, real: d.latest.real_pct_since2001,
     kiso0y: d.kiso_full.rows[0].fy, kiso0: d.kiso_full.rows[0].yen.toLocaleString('ja-JP'),
     kiso1y: d.kiso_full.rows.at(-1).fy, kiso1: d.kiso_full.rows.at(-1).yen.toLocaleString('ja-JP'),
@@ -201,6 +231,8 @@ loadReserve().then((d) => {
   }
 
   const src = [
+    [{ name: '厚生労働省「2025年 国民生活基礎調査の概況」', url: 'https://www.mhlw.go.jp/toukei/saikin/hw/k-tyosa/k-tyosa25/dl/03.pdf' }, '所得が年金だけの世帯の割合(' + sup('pension_only').period + ')、生活が苦しい世帯の割合(' + sup('hard').period + ')。'],
+    [{ name: '総務省「家計調査」と厚生労働省「厚生年金保険・国民年金事業の概況」', url: '../nenkin/' }, '一人暮らしの高齢者(65歳以上、無職)の支出は税金と保険料を含む月平均、基礎年金だけの人の平均は' + d.avg.find((r) => r.id === 'kiso').as_of + '。くわしくは「年金だけで暮らせるのか」のページ。'],
     [d.flow.source, f.fy + '年度の保険料、税金、運用損益、給付、積立金。公的年金制度全体の値です。'],
     [d.flow.source_transfer, 'GPIFから年金の会計への納付と償還の額。'],
     [d.history.source, d.history.period + 'の運用資産と収益額。' + d.history.note + '。'],
