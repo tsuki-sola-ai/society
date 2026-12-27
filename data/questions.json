@@ -205,5 +205,231 @@
         "as_of": "2026年度"
       }
     ]
+  },
+  {
+    "id": "seiken",
+    "title": "暮らしが苦しい人が多いのに、なぜ政権は変わらないのか",
+    "conclusion": "苦しさが、票と議席に変わるまでの途中で薄れていくからです。苦しい人ほど投票に行きにくく、野党は分かれ、1位の党が議席を大きく取ります。",
+    "summary": "生活が苦しい世帯の多さと選挙結果のズレが、どこで生まれるのかをたどり、改善までの道のりを実例で示します。",
+    "url": "seiken/",
+    "sources": [
+      {
+        "name": "衆議院議員総選挙 結果調",
+        "publisher": "総務省",
+        "url": "https://www.soumu.go.jp/main_content/001061492.pdf",
+        "frequency": "選挙のたび",
+        "method": "手動",
+        "data": "党派別の得票率と当選人数、投票率",
+        "file": "data/seiken.json",
+        "as_of": "2026年2月8日"
+      },
+      {
+        "name": "国政選挙の年代別投票率",
+        "publisher": "総務省",
+        "url": "https://www.soumu.go.jp/main_content/000255967.pdf",
+        "frequency": "選挙のたび",
+        "method": "手動",
+        "data": "年代別の投票率",
+        "file": "data/seiken.json",
+        "as_of": "第51回衆院選"
+      },
+      {
+        "name": "政党交付金の交付決定",
+        "publisher": "総務省",
+        "url": "https://www.soumu.go.jp/main_content/001067570.pdf",
+        "frequency": "年1回(4月ごろ)",
+        "method": "手動",
+        "data": "党ごとの交付額",
+        "file": "data/seiken.json",
+        "as_of": "2026年分"
+      }
+    ]
+  },
+  {
+    "id": "seiseki",
+    "title": "今の政治の成績は、良いのか悪いのか",
+    "conclusion": "生活レベル、国際的な指標、政策の成否は、どれも「分かれる」でした。暮らしでは、良くなったと言い切れる指標はなく、悪くなったと言い切れるのは税や保険料の負担でした。",
+    "summary": "国民の生活レベル、国際的な指標、政策の成否の3つで、事実を積み上げます。",
+    "url": "seiken/seiseki/",
+    "sources": [
+      {
+        "name": "賃金の国際比較",
+        "publisher": "内閣官房",
+        "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/kaigi/dai21/shiryou1.pdf",
+        "frequency": "不定期",
+        "method": "手動",
+        "data": "1991年からの実質賃金(主要7か国)",
+        "file": "data/seiseki.json",
+        "as_of": "2020年"
+      },
+      {
+        "name": "国民負担率の国際比較",
+        "publisher": "財務省",
+        "url": "https://www.mof.go.jp/tax_policy/summary/condition/016.pdf",
+        "frequency": "年1回(3月ごろ)",
+        "method": "手動",
+        "data": "税と社会保険料の負担の割合",
+        "file": "data/seiseki.json",
+        "as_of": "2023年"
+      },
+      {
+        "name": "日本の財政関係資料",
+        "publisher": "財務省",
+        "url": "https://www.mof.go.jp/policy/budget/fiscal_condition/related_data/202604_kanryaku.pdf",
+        "frequency": "年2回",
+        "method": "手動",
+        "data": "国の借金の国際比較",
+        "file": "data/seiseki.json",
+        "as_of": "2024年"
+      },
+      {
+        "name": "より良い暮らし指標(日本)",
+        "publisher": "OECD",
+        "url": "https://oecdbetterlifeindex.org/countries/japan",
+        "frequency": "不定期",
+        "method": "手動",
+        "data": "所得、仕事、学力、環境、生活満足などの日本とOECD平均",
+        "file": "data/seiseki.json",
+        "as_of": "項目ごとに異なる"
+      },
+      {
+        "name": "国民生活基礎調査",
+        "publisher": "厚生労働省",
+        "url": "https://www.mhlw.go.jp/toukei/saikin/hw/k-tyosa/k-tyosa25/dl/03.pdf",
+        "frequency": "年1回(7月ごろ)",
+        "method": "手動",
+        "data": "生活が苦しい世帯の割合、貧困率、子どもの貧困率",
+        "file": "data/seiseki.json",
+        "as_of": "2025年調査"
+      },
+      {
+        "name": "若年層の実質可処分所得の超長期推計",
+        "publisher": "大和総研",
+        "url": "https://www.dir.co.jp/report/research/law-research/tax/20251020_025358.pdf",
+        "frequency": "不定期",
+        "method": "手動",
+        "data": "20〜34歳の独身フルタイムの手取りの推移(本文で使用)",
+        "file": "data/seiseki.json",
+        "as_of": "2024年"
+      },
+      {
+        "name": "人口動態統計(確定数)",
+        "publisher": "厚生労働省",
+        "url": "https://www.mhlw.go.jp/toukei/saikin/hw/jinkou/kakutei25/dl/10_tfrR07.pdf",
+        "frequency": "年1回(9月ごろ)",
+        "method": "手動",
+        "data": "合計特殊出生率と出生数(本文で使用)",
+        "file": "data/seiseki.json",
+        "as_of": "2025年"
+      },
+      {
+        "name": "国民負担率の推移",
+        "publisher": "財務省",
+        "url": "https://www.mof.go.jp/policy/budget/topics/futanritsu/sy202603a.pdf",
+        "frequency": "年1回(3月ごろ)",
+        "method": "手動",
+        "data": "1980年からの税と社会保険料の負担",
+        "file": "data/seiseki.json",
+        "as_of": "2024年度"
+      },
+      {
+        "name": "労働力調査(長期の失業率)",
+        "publisher": "総務省",
+        "url": "https://www.jil.go.jp/kokunai/statistics/shuyo/0206.html",
+        "frequency": "年1回",
+        "method": "手動",
+        "data": "1980年からの完全失業率",
+        "file": "data/seiseki.json",
+        "as_of": "2025年"
+      }
+    ]
+  },
+  {
+    "id": "houritsu",
+    "title": "成立した法律は、目的どおりの結果になったのか",
+    "conclusion": "5つの例のうち、法律の成果と言いやすいのは1つでした。2つは数字が良くなっても別の理由が大きく、2つは目標や成果に届きませんでした。",
+    "summary": "貸金業法、子どもの貧困、地方創生、法人税、働き方の5つの法律を、同じ項目で見比べます。",
+    "url": "seiken/houritsu/",
+    "sources": [
+      {
+        "name": "本会議投票結果",
+        "publisher": "参議院",
+        "url": "https://www.sangiin.go.jp/japanese/touhyoulist/touhyoulist.html",
+        "frequency": "採決のたび",
+        "method": "手動",
+        "data": "法案ごとの賛成と反対",
+        "file": "data/houritsu.json",
+        "as_of": "2018年まで"
+      },
+      {
+        "name": "国民生活基礎調査、過労死等の概況ほか",
+        "publisher": "厚生労働省ほか",
+        "url": "https://www.mhlw.go.jp/toukei/saikin/hw/k-tyosa/k-tyosa25/dl/03.pdf",
+        "frequency": "年1回など",
+        "method": "手動",
+        "data": "法律の目的に対応する数字",
+        "file": "data/houritsu.json",
+        "as_of": "項目ごとに異なる"
+      }
+    ]
+  },
+  {
+    "id": "michinori",
+    "title": "暮らしの困りごとから、制度は変わるのか",
+    "conclusion": "変わった例はあります。ただ、国の制度が変わるまでに約2年から60年かかっています。",
+    "summary": "給食費、医療費、保育所など7つの実例で、かかった年数と、誰が何をしたかを見ます。",
+    "url": "seiken/michinori/",
+    "sources": [
+      {
+        "name": "学校給食費の抜本的な負担軽減",
+        "publisher": "文部科学省",
+        "url": "https://www.mext.go.jp/a_menu/sports/syokuiku/kyu-lighten.html",
+        "frequency": "制度改定時",
+        "method": "手動",
+        "data": "国の支援の対象と金額",
+        "file": "data/michinori.json",
+        "as_of": "2026年4月"
+      },
+      {
+        "name": "保育所等関連状況取りまとめ",
+        "publisher": "こども家庭庁",
+        "url": "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/b0a8057b-34bf-4c20-84fb-ae592708ca9b/c853cacb/20250828_policies_hoiku_torimatome_r7_01.pdf",
+        "frequency": "年1回(8月ごろ)",
+        "method": "手動",
+        "data": "待機児童数の推移",
+        "file": "data/michinori.json",
+        "as_of": "2025年4月"
+      },
+      {
+        "name": "高額療養費制度の見直し",
+        "publisher": "厚生労働省",
+        "url": "https://www.mhlw.go.jp/content/12401000/001621874.pdf",
+        "frequency": "制度改定時",
+        "method": "手動",
+        "data": "見直しの経緯と患者団体の参加",
+        "file": "data/michinori.json",
+        "as_of": "2025年12月"
+      },
+      {
+        "name": "実例の経緯(議会資料、報道)",
+        "publisher": "各出典",
+        "url": "seiken/michinori/",
+        "frequency": "新しい資料が出たとき",
+        "method": "手動",
+        "data": "陳情や署名の時期と結果",
+        "file": "data/michinori.json",
+        "as_of": "項目ごとに異なる"
+      },
+      {
+        "name": "給食費と給食の中身(報道)",
+        "publisher": "東海テレビほか",
+        "url": "https://www.tokai-tv.com/tokainews/feature/article_20260606_46607",
+        "frequency": "新しい資料が出たとき",
+        "method": "手動",
+        "data": "国の額を超える自治体の割合、献立の変化",
+        "file": "seiken/michinori/index.html",
+        "as_of": "2026年6月"
+      }
+    ]
   }
 ]

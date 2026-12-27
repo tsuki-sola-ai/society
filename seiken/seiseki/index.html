@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>今の政治の成績は、良いのか悪いのか</title>
+<meta name="description" content="国民の生活レベル、国際的な指標、政策の成否の3つで事実を積み上げ、今の政治の成績を確かめます。">
+<link rel="stylesheet" href="../../assets/base.css">
+<link rel="stylesheet" href="../../assets/lines.css">
+<style>
+main{gap:32px}
+.part{font-size:13px;font-weight:600;color:var(--muted)}
+.answer{margin-top:16px;border-left:3px solid var(--c0);background:var(--panel);border-radius:0 8px 8px 0;padding:14px 18px;font-size:18px;line-height:1.75}
+section{display:flex;flex-direction:column;gap:14px}
+h3{font-size:17px;line-height:1.5;margin:8px 0 0}
+ul.do,ol.path{margin:0;padding-left:1.3em;display:flex;flex-direction:column;gap:8px}
+.strips{display:flex;flex-direction:column;gap:22px;background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:16px 18px}
+.strip b{font-size:15px}
+.strip .when{display:block;font-size:13px;color:var(--muted);line-height:1.6}
+.line{position:relative;height:46px;margin:0 22px}
+.line::before{content:"";position:absolute;left:0;right:0;top:32px;border-top:2px solid var(--line)}
+.line i{position:absolute;top:27px;width:12px;height:12px;margin-left:-6px;border-radius:50%;background:var(--muted);opacity:.55}
+.line i.jp{top:23px;width:20px;height:20px;margin-left:-10px;background:var(--c0);opacity:1}
+.line span{position:absolute;top:0;transform:translateX(-50%);font-size:14px;font-weight:600;white-space:nowrap;line-height:1.5;color:var(--c0)}
+.ends{display:flex;justify-content:space-between;font-size:13px;color:var(--muted);line-height:1.6}
+.big{display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 18px;align-items:center;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:14px 0}
+.big>b{font-size:46px;line-height:1.1;color:var(--c0);font-variant-numeric:tabular-nums}
+@media (max-width:480px){.big{grid-template-columns:1fr}}
+#tedori{display:flex;flex-direction:column;gap:10px}
+.pay{display:flex;flex-wrap:wrap;justify-content:space-between;font-size:14px}
+.pay>div{display:flex;width:100%;height:34px;background:var(--panel);border-radius:3px;overflow:hidden}
+.pay i{font-style:normal;font-size:13px;line-height:34px;text-align:center;color:#fff;white-space:nowrap;border-right:2px solid var(--bg)}
+.pay b{text-align:right}
+.t0{background:#5b6b7a}.t1{background:#a94f31}.t2{background:#7a6420}
+.keys{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:13px}
+.keys i{display:inline-block;width:12px;height:12px;border-radius:2px;margin-right:5px;vertical-align:-1px}
+.pillars{list-style:none;margin:0;padding:0}
+.pillars li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 12px;align-items:center;padding:12px 0;border-top:1px solid var(--line)}
+.pillars li:last-child{border-bottom:1px solid var(--line)}
+.pillars a{font-size:17px;font-weight:600}
+.pillars p{grid-column:1/-1;font-size:14px;color:var(--muted);line-height:1.7}
+.mark{display:inline-block;font-family:"Hiragino Sans","Noto Sans JP",system-ui,sans-serif;font-size:14px;line-height:1.7;border-radius:4px;padding:0 10px;font-weight:600;white-space:nowrap;color:#fff}
+.bad{background:#a94f31}.mix{background:#7a6420}.good{background:#2f6b3f}.same{background:#5b6b7a}
+.judge{list-style:none;margin:0;padding:0}
+.judge li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 12px;align-items:center;padding:9px 0;border-top:1px solid var(--line);font-size:15px;line-height:1.6}
+.judge li:last-child{border-bottom:1px solid var(--line)}
+.judge small{display:block;font-size:13px;color:var(--muted)}
+.sedai{display:flex;flex-direction:column;gap:14px}
+.sedai article{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:14px 18px;display:flex;flex-direction:column;gap:8px}
+.sedai h3{margin:0}
+.next{display:block;background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:14px 18px;text-decoration:none}
+.next:hover{border-color:var(--c0)}
+.next b{display:block;text-decoration:underline;text-underline-offset:3px}
+details{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:12px 16px}
+details>summary{cursor:pointer;font-weight:600}
+details[open]>summary{margin-bottom:12px}
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <nav class="muted"><a href="../">← なぜ政権は変わらないのか</a></nav>
+    <p class="part">問い</p>
+    <h1>今の政治の成績は、良いのか悪いのか</h1>
+    <p class="lead">暮らし、国際的な指標、政策の成否の3つで、事実を積み上げます。</p>
+    <div class="answer"><strong>3つとも「分かれる」でした。暮らしでは、良くなったと言い切れる指標はなく、悪くなったと言い切れるのは税や保険料の負担でした。</strong></div>
+  </header>
+
+  <section id="kijun">
+    <h2>3つの柱と、判断の基準</h2>
+    <ul class="pillars">
+      <li><a href="#kurashi">1. 国民の生活レベル</a><span class="mark mix">分かれる</span><p>下の4つの問いで、「良くなった」「悪くなった」と言い切れるかを確かめます。</p></li>
+      <li><a href="#sekai">2. 国際的な指標</a><span class="mark mix">分かれる</span><p>OECDの平均と比べます。平均がないものは、比べられる国の真ん中と比べます。</p></li>
+      <li><a href="#seisaku">3. 政策の成否</a><span class="mark mix">分かれる</span><p>国が掲げた目的の数字が良い方に動いたか、目標の年があれば間に合ったかを見ます。数字で追えないときは、国や与党の公式の評価を使います。</p></li>
+    </ul>
+    <p>どの柱も、指標の3分の2以上が良ければ「良い」、3分の2以上が悪ければ「悪い」、それ以外は「分かれる」とします。</p>
+    <h3>生活レベルの4つの問い</h3>
+    <ol class="path">
+      <li><strong>比べる年:</strong> 1985年、1995年、2005年、2015年ごろの、どこから比べても同じことが言えるか。5%以内の変化は「ほぼ同じ」とします。</li>
+      <li><strong>中身:</strong> 物価や質まで見ても、同じことが言えるか。</li>
+      <li><strong>届いた人:</strong> 一部の人だけでなく、苦しい人にも当てはまるか。</li>
+      <li><strong>理由:</strong> 政治の結果と言えるか。</li>
+    </ol>
+    <p>1から3をすべて通ったものだけを「良くなった」「重くなった」と書きます。良い話にも悪い話にも、同じ問いを当てます。</p>
+    <p class="muted">基準は、数字を見たあとに2回決め直しました。はじめの案では生活レベルを「悪い」とし、次に約30年前と比べて「良い2つ、悪い3つ」としました。始まりの年を変えると結果が変わると分かったため、今の4つの問いにしています。</p>  </section>
+
+  <section id="kurashi">
+    <h2>1. 国民の生活レベル <span class="mark mix">分かれる</span></h2>
+    <p>6つの指標を確かめました。言い切れるのは、負担が重くなったことだけです。</p>
+    <div class="lc" id="g-hard"></div>
+    <div class="lc" id="g-good"></div>
+    <div class="lc" id="g-median"></div>
+    <p>真ん中の人の手取りは、1997年の330万円から2024年は277万円に減り、1985年とほぼ同じです。貧困の境目はこの半分の額なので、真ん中の額が下がると境目も下がります。そのため、苦しさが変わらなくても、貧困率は上がりにくくなります。</p>
+    <p class="muted">点線は、数字を確かめられなかった年です。2020年は「苦しい」の調査がありませんでした。貧困率と手取りは3年ごとの数字で、2018年に計算の基準が変わったので線を分けています。負担は国民所得に対する割合で、会社が払う分も入ります。手取りは、2024年の物価に直してこのサイトで計算しました。</p>
+    <h3>1つずつ確かめた結果</h3>
+    <p class="muted">○は通った、△は一部だけ、×は通らなかった、という印です。</p>
+    <div class="sedai" id="q4"></div>
+    <p class="muted">物価を差し引いた1人当たりの賃金は、始まりの年を変えて比べられる数字を確かめられなかったため、ここに入れていません。</p>
+    <h3>数字に表れないもの</h3>
+    <ul class="do">
+      <li><strong>食事の中身:</strong> 貧困率は収入だけの数字です。食料が買えなかった経験のある世帯は、2022年で11.1%、ひとり親世帯で20.8%でした。</li>
+      <li><strong>給食:</strong> 量や質が落ちたという報道があります。国の全国の数字は見つかっていません。<a href="../michinori/#nakami">給食の中身について分かったこと</a>にまとめました。</li>
+      <li><strong>仕事の中身:</strong> 失業率には、非正規の割合や賃金は表れません。</li>
+    </ul>
+    <h3>給料から出ていく税と保険料は、増えた</h3>
+    <div id="tedori"></div>
+    <p>2人以上で暮らす、働き手のいる世帯の平均です。税と社会保険料、消費税に回る割合は、25年で <b>19.0%から24.7%</b>に増えました。最も増えたのは社会保険料です。</p>
+    <ul class="do">
+      <li><strong>手取り:</strong> 物価を差し引くと、2023年は1988年より2.7%少なくなりました。その間に妻の収入は75%増えたので、共働きが増えても手取りは増えていません。</li>
+      <li><strong>収入の少ない世帯ほど重い税:</strong> 消費税などの負担は、収入が下から2割の世帯で7.8%、上から2割の世帯で4.4%です(2023年)。</li>
+      <li><strong>賃金:</strong> 物価を差し引いた1人当たりの賃金は、1991年からの29年で1.03倍でした。その後は、2025年まで4年続けて下がっています。</li>
+    </ul>
+    <h3>平均では見えない違い</h3>
+    <ul class="do">
+      <li><strong>母子世帯、子どものいる世帯:</strong> 「苦しい」は母子世帯で82.1%、子どものいる世帯で61.5%です。</li>
+      <li><strong>就職氷河期の世代:</strong> 大学を出た50代前半の給与は、2020年からの5年で1.3%下がりました。この間に物価は14%上がっています。</li>
+      <li><strong>20代、30代:</strong> 同じ5年で給与は10〜16%上がり、物価の上昇とほぼ同じでした。</li>
+      <li><strong>良くなった世帯もある:</strong> 夫婦と子ども2人の世帯の例で計算すると、物価を差し引いた手取りは、2012年から2025年に30代で13.8%増えました。正社員の共働きが増えたためです。40代は1.2%減り、50代はほぼ同じでした。</li>
+    </ul>
+    <p class="muted">ガソリン税や固定資産税は、上の図に入っていません。国全体で見た税と社会保険料の負担は、1989年度の37.9%から2024年度は46.7%に増えました。こちらにはすべての税が入りますが、会社が払う分も混ざっています。</p>
+  </section>
+
+  <section id="sedai">
+    <h2>世代ごとの実感は、データと合うのか</h2>
+    <p>この問いの出発点になった3つの実感を、数字と比べます。</p>
+    <div class="sedai">
+      <article><h3>お年寄り: 年金が、普通の生活に大きく足りない <span class="mark good">データが支える</span></h3>
+        <p>基礎年金だけの人は、平均で月5.4万円です。持ち家でも、月に約10万円足りません。厚生年金の平均の15.0万円でも、民間の賃貸なら約5万円足りません。持ち家なら不足は1万円より小さく、住まいで大きく変わります。</p>
+        <p><strong>政策との関係:</strong> 年金の額は国が決めています。経済が過去30年と同じ調子なら、基礎年金は現役の手取りの36.2%から25.5%まで下がる見通しです。</p>
+        <p class="muted"><a href="../../nenkin/">年金だけで暮らせるのか</a>で、計算の中身を見られます。</p></article>
+      <article><h3>若い世代: 賃金が伸びない <span class="mark mix">一部違う</span></h3>
+        <p>大学を出た20代、30代の給与は、2020年からの5年で10〜16%上がりました。ただ、物価も14%上がったので、使える力はほとんど増えていません。</p>
+        <p>長く見ると、30代前半の独身男性の手取りは、物価を差し引いて1996年より約7%少なくなりました(2024年)。一方、20代の男女と30代前半の女性は、2019年に1996年を上回りました。その後は物価高で、ほとんどが2019年より下がっています。</p>
+        <p><strong>政策との関係:</strong> 社会保険料の上昇は国の制度によるものです。賃金そのものは、会社や世界の経済の影響も受けます。</p></article>
+      <article><h3>子ども: 少子化が進んでいる <span class="mark good">データが支える</span></h3>
+        <p>1人の女性が産む子どもの数の目安(合計特殊出生率)は、1995年の1.42から2025年は1.14に下がり、過去最低です。生まれた子どもは約67万人でした。</p>
+        <p><strong>政策との関係:</strong> 国は2020年に、希望出生率1.8の実現を目標に掲げましたが、離れていっています。国の2026年の資料も、人口減少対策の「効果検証が十分に行われているとは言い難い」と書いています。</p>
+        <p><strong>言い切れない点:</strong> 出生率は多くの国で下がっています。2023年は韓国が0.72、イタリアが1.20で、フランスも2010年の2.02から1.64に下がりました。日本の政治だけが原因とは言えません。</p></article>
+    </div>
+    <p class="muted">この3つは、上の6つの指標の数には入れていません。基準を当てる前に決めた一覧ではなく、実感から選んだものだからです。</p>
+  </section>
+
+  <section id="sekai">
+    <h2>2. 国際的な指標 <span class="mark mix">分かれる</span></h2>
+    <p>ここで見るのは今の位置で、良くなったかどうかではありません。19の指標のうち、8つが平均や真ん中より良く、11が悪い位置です。仕事、学力、健康は良く、経済とお金の多くは悪い位置でした。</p>
+    <details><summary>19の指標をすべて見る</summary><ul class="judge" id="j-sekai"></ul></details>
+    <h3>経済とお金は、主要国の中でどこにいるか</h3>
+    <p>右ほど良い成績です。</p>
+    <div class="strips" id="strips"></div>
+    <p>賃金と国全体の経済の伸びは、7か国で下から2番目です。人口の影響を除いた働く世代1人当たりでも下から3番目ですが、差は小さくなります。税と社会保険料は、欧州の3か国より軽い位置です。</p>
+    <ul class="do">
+      <li><strong>良い: 仕事</strong> 失業率は2.5%で、OECD平均の4.9%の約半分です(2025年)。</li>
+      <li><strong>良い: 学力</strong> 15歳の学力は、3教科ともOECDで1位です(2025年)。</li>
+      <li><strong>良い: 健康</strong> 平均寿命は女性が世界1位、男性が7位です(2025年)。</li>
+      <li><strong>悪い: 暮らしの満足</strong> 生活への満足は10点満点で6.1で、OECD平均の6.7より低い位置です。</li>
+      <li><strong>悪い: 働いて生み出す価値</strong> 1時間当たりでは、OECDの38か国中28位です(2024年)。</li>
+    </ul>
+    <p class="muted">選び方: OECDの「より良い暮らし指標」の日本のページに、平均と並べて載っている主な項目と、経済や財政の数字です。「より良い暮らし指標」には数年前の値も含まれます。</p>
+  </section>
+
+  <section id="seisaku">
+    <h2>3. 政策の成否 <span class="mark mix">分かれる</span></h2>
+    <p>自民党が与党のときに成立した5つの法律で見ました。5つは例で、政策全体の代表ではありません。</p>
+    <ul class="do">
+      <li><strong>法律の成果と言いやすい(1つ):</strong> 多重債務者を減らす貸金業法。借りられる額を法律で直接制限しました。ただ、2018年からは少し増えています。</li>
+      <li><strong>数字は良くなったが、成果とは言い切れない(2つ):</strong> 子どもの貧困対策は母親の仕事が増えた影響が大きく、働き方改革は長時間労働が法律の前から減っていました。</li>
+      <li><strong>目標や成果に届かなかった(2つ):</strong> 東京圏への集中を止める地方創生と、投資と賃上げを促す法人税の引き下げ。</li>
+    </ul>
+    <a class="next" href="../houritsu/"><b>成立した法律は、目的どおりの結果になったのか</b>5つの法律で、目的、賛否、その後の数字を見ます。</a>
+  </section>
+
+  <section id="seiji">
+    <h2>ここまでの結果は、政治のせいと言えるのか</h2>
+    <p>一部は言えます。ただ、「何割が政治のせいか」を示した研究は、調べた範囲では見つかりませんでした。</p>
+    <ul class="do">
+      <li><strong>政治が直接決めたもの:</strong> 税と社会保険料、国の借金、法律の中身です。手取りを減らした社会保険料の上昇は、ここに入ります。</li>
+      <li><strong>政治だけでは説明できないもの:</strong> 賃金と経済です。人口の変化、生産性の伸び悩み、円高など多くの原因が挙げられています。首相や与党がたびたび変わったイタリアでも、賃金は下がりました。</li>
+      <li><strong>政権側が挙げる実績:</strong> 自民党は2017年に、5年間で働く人が185万人、経済の規模が50兆円増えたと訴えました。国会図書館の2020年のまとめは、雇用の改善を認めつつ、増えた人の多くは非正規で、賃金は伸び悩んだとしています。</li>
+      <li><strong>ほかの党の時期との比較:</strong> 2009年からの民主党政権は3年余りで、東日本大震災も重なりました。どちらが良かったかを数字だけで決めるのは難しい時期です。</li>
+    </ul>
+  </section>
+
+  <section id="hyoka">
+    <h2>基準に照らした評価</h2>
+    <p><strong>全体の成績は「分かれる」です。ただ、暮らしが良くなったと言い切れる指標はありませんでした。</strong>「分かれる」としたのは、3つの柱のどれも、良い指標も悪い指標も3分の2に届かなかったからです。</p>
+    <ul class="do">
+      <li><strong>負担は重くなった:</strong> 給料に対する税、社会保険料、消費税の割合は、25年で19%から25%に増えました。国が決める制度なので、政治の結果と言えます。高齢化の影響もあります。</li>
+      <li><strong>年金は足りない:</strong> 基礎年金だけの人は、持ち家でも月に約10万円足りません。年金の額は国が決めているので、これも政治の結果と言えます。</li>
+      <li><strong>少子化は目標に届いていない:</strong> 国は希望出生率1.8の実現を掲げましたが、出生率は1.14です。ただ、多くの国で下がっているので、政治だけが原因とは言えません。</li>
+      <li><strong>若い世代の賃金は、物価に追いついただけ:</strong> 大学を出た人だけの数字で、賃金は会社や世界の経済にも左右されます。政治の評価としては弱い根拠です。</li>
+      <li><strong>山から下がったものはある:</strong> 失業率、子どもの貧困率、長時間労働です。ただ、比べる年や中身、理由まで見ると、「政治で良くなった」とは言い切れません。</li>
+    </ul>
+    <p><strong>肌感覚とのズレ:</strong> 「失業率も貧困率も下がった」という説明は、山と比べた話です。1985年ごろと比べるとほぼ同じで、その間に負担は約4割増え、真ん中の人の手取りは増えていません。数字が良く見えても楽にならないと感じるのは、そのためだと考えられます。これは推測です。</p>    <a class="next" href="../#michi"><b>改善までの道のり</b>この問題を、誰がどう動かせるのかを見ます。</a>
+  </section>
+
+  <details>
+    <summary>数字の出どころと、まだ弱いところ</summary>
+    <ul class="muted do">
+      <li>賃金: <a href="https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/kaigi/dai21/shiryou1.pdf">内閣官房 基礎資料(2023年8月、OECDの統計)</a>、<a href="https://www.mhlw.go.jp/wp/hakusyo/roudou/26/dl/26-1-1-3.pdf">厚生労働省 労働経済の分析(2026年版)</a></li>
+      <li>経済の伸び: <a href="https://www.nber.org/system/files/working_papers/w31914/w31914.pdf">Fernández-Villaverde ほか「The Wealth of Working Nations」</a></li>
+      <li>税、社会保険料、消費税の割合: <a href="https://www.dlri.co.jp/report/ld/580714.html">第一ライフ資産運用経済研究所(家計調査から計算、消費税は推計)</a>。手取りと収入別の負担: <a href="https://www.dir.co.jp/report/research/law-research/tax/20250124_030156.pdf">大和総研(家計調査から計算、消費税などは推計)</a></li>
+      <li>苦しい世帯の推移: <a href="https://www.jil.go.jp/kokunai/blt/backnumber/2026/10/kokunai_04.html">労働政策研究・研修機構</a>、厚生労働省(<a href="https://www.mhlw.go.jp/www1/houdou/0807/0713-1.html">1995年</a>、<a href="https://www.mhlw.go.jp/toukei/saikin/hw/k-tyosa/k-tyosa14/dl/15.pdf">2014年</a>)</li>
+      <li>世代別: <a href="https://www.dlri.co.jp/report/macro/575457.html">第一ライフ資産運用経済研究所(賃金構造基本統計調査から)</a>、<a href="https://www.dir.co.jp/report/research/law-research/tax/20260615_025824.pdf">大和総研(2012〜2025年の推計)</a></li>
+      <li>貧困率と生活の苦しさ: 厚生労働省 国民生活基礎調査(<a href="https://www.mhlw.go.jp/toukei/saikin/hw/k-tyosa/k-tyosa25/dl/03.pdf">概況</a>、<a href="https://www.mhlw.go.jp/toukei/saikin/hw/k-tyosa/k-tyosa25/dl/13.pdf">発表資料</a>)。2018年に計算の基準が変わり、新しい基準では0.3ポイント高く出ます。そのため、2012年と2024年の差は実際にはもう少し大きいとみられます。</li>
+      <li>税と社会保険料: 財務省(<a href="https://www.mof.go.jp/policy/budget/topics/futanritsu/sy202603a.pdf">推移</a>、<a href="https://www.mof.go.jp/tax_policy/summary/condition/016.pdf">国際比較</a>)</li>
+      <li>国の借金: <a href="https://www.mof.go.jp/policy/budget/fiscal_condition/related_data/202604_kanryaku.pdf">財務省(2026年4月、IMFの数字)</a></li>
+      <li>仕事: <a href="https://www.stat.go.jp/data/roudou/sokuhou/nen/ft/pdf/gaiyou.pdf">総務省 労働力調査(2025年平均)</a>、<a href="https://www.oecd.org/en/data/insights/statistical-releases/2025/09/unemployment-rates-updated-september-2025.html">OECD(2025年7月)</a></li>
+      <li>学力: <a href="https://www.nippon.com/en/articles/-/54854">PISA 2025の結果</a>。寿命: <a href="https://www.satsuki-jutaku.mlit.go.jp/journal/article/p=3006">2025年の簡易生命表の紹介</a>。生産性: <a href="https://www.jpc-net.jp/research/detail/007846.html">日本生産性本部</a></li>
+      <li>OECDとの比較: <a href="https://oecdbetterlifeindex.org/countries/japan">OECD より良い暮らし指標(日本)</a>、貧困率の各国の値: <a href="https://www.jil.go.jp/kokunai/statistics/databook/2026/05/d2026_5T-16.pdf">労働政策研究・研修機構(2026年)</a></li>
+      <li>約30年前の値: 失業率 <a href="https://www5.cao.go.jp/keizai3/2018/0125nk/n18_7_data04.html">内閣府 長期経済統計</a>、貧困率と子どもの貧困率 <a href="https://www.pref.kagoshima.jp/ae32/documents/100896_20220901160644-1.pdf">国民生活基礎調査の年次推移(鹿児島県の資料)</a></li>
+      <li>年金: 金額と不足は<a href="../../nenkin/kuwashiku/">このサイトの年金のページ</a>の計算、将来の見通しは<a href="https://www.mhlw.go.jp/content/001270476.pdf">厚生労働省 令和6年財政検証</a></li>
+      <li>若い世代の手取り: <a href="https://www.dir.co.jp/report/research/law-research/tax/20251020_025358.pdf">大和総研(20〜34歳の独身のフルタイム、1980〜2024年の推計)</a></li>
+      <li>出生率: <a href="https://www.mhlw.go.jp/toukei/saikin/hw/jinkou/kakutei25/dl/10_tfrR07.pdf">厚生労働省 人口動態統計(2025年)</a>、各国: <a href="https://www.jil.go.jp/kokunai/statistics/databook/2026/02/d2026_2T-09.pdf">労働政策研究・研修機構(国連の推計)</a>。目標: <a href="https://www5.cao.go.jp/keizai-shimon/kaigi/minutes/2021/0426/shiryo_04.pdf">2020年の少子化社会対策大綱の説明</a>、検証: <a href="https://www.cas.go.jp/jp/seisaku/jinko_senryaku/contents/20261106/04_doc04-2.pdf">内閣官房の資料(2026年11月)</a></li>
+      <li>折れ線グラフ: 苦しい世帯と貧困率 <a href="https://www.mhlw.go.jp/toukei/saikin/hw/k-tyosa/k-tyosa25/dl/14.pdf">厚生労働省(2025年)</a>と各年の概況、<a href="https://data-seisaku.com/00450-mhlw-00450061-syotoku-hyo20-full-list/">1986年と1987年(e-Statの数字の転載)</a>。失業率 <a href="https://www5.cao.go.jp/keizai3/2020/0331nk/n20_7_data04.html">内閣府(2019年まで)</a>、<a href="https://www.jil.go.jp/kokunai/statistics/shuyo/0206.html">総務省の調査(2020年から)</a>。物価 <a href="https://www5.cao.go.jp/keizai3/2023/0213nk/n23_7_data05.html">内閣府</a>、<a href="https://www.jil.go.jp/kokunai/statistics/shuyo/0107.html">労働政策研究・研修機構</a></li>
+      <li>子どもの貧困率が下がった理由: <a href="https://www.murc.jp/wp-content/uploads/2026/10/seiken_261008_01.pdf">三菱UFJリサーチ&amp;コンサルティング(2026年10月)</a>。食料が買えなかった経験: <a href="https://www.mhlw.go.jp/content/12002000/001766057.pdf">生活と支え合いに関する調査(2022年)</a>。非正規の割合: <a href="https://www.jil.go.jp/kokunai/statistics/kako/2026/documents/useful2026_04_p40_48.pdf">労働政策研究・研修機構(農林業を除き、役員を含む)</a></li>
+      <li>停滞の原因: <a href="https://www.rieti.go.jp/jp/publications/nts/15e124.html">RIETI(2015年)</a></li>
+      <li>実績: <a href="https://www.jimin.jp/election/results/sen_shu48/political_promise/infographic/">自民党(2017年)</a>、<a href="https://dl.ndl.go.jp/view/download/digidepo_11569148_po_1123.pdf?contentNo=1">国立国会図書館(2020年)</a></li>
+      <li>賃金と成長の国際比較は2019年や2020年までの数字です。ここ数年の円安や物価高は入っていません。</li>
+      <li>手取りの数字は「2人以上で暮らす働き手のいる世帯」の平均で、一人暮らしの人や年金で暮らす人は入っていません。共働きや年齢の変化も混ざっています。</li>
+    </ul>
+  </details>
+
+  <footer>特定の党への投票をすすめるページではありません。<br><a href="../../">問いの一覧</a> ・ <a href="../../kanri/">データの管理状況</a><span data-views="page" hidden> ・ 閲覧 <b></b>回</span></footer>
+</main>
+<script src="../../assets/views.js"></script>
+<script src="../../assets/lines.js"></script>
+<script>
+{
+const load = () => fetch('../../data/seiseki.json').then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); });
+const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
+load().then((d) => {
+  const cls = { '良い': 'good', '悪い': 'bad', 'ほぼ同じ': 'same' };
+  for (const k of ['hard', 'good', 'median']) lineChart(document.getElementById('g-' + k), d.series[k]);
+  const names = ['比べる年', '中身', '届いた人', '理由'];
+  document.getElementById('q4').replaceChildren(...d.judge.kurashi.map((j) => {
+    const box = el('article'), h = el('h3', '', j.name + ' '), more = el('details'), ul = el('ul', 'do');
+    h.append(el('span', 'mark ' + j.mark[0], j.mark[1]));
+    ul.append(...j.q.map(([m, text], i) => { const li = el('li'); li.append(el('strong', '', m + ' ' + names[i] + ': '), text); return li; }));
+    more.append(el('summary', '', '4つの問いの結果: ' + j.q.map(([m]) => m).join(' ')), ul);
+    if (j.but) { const a = el('p'), b = el('p'); a.append(el('strong', '', '言われそうな反論: '), j.but); b.append(el('strong', '', '答え: '), j.ans); more.append(a, b); }
+    box.append(h, el('p', '', j.line), more); return box;
+  }));
+  for (const k of ['sekai']) document.getElementById('j-' + k).replaceChildren(...d.judge[k].map(([name, v, m]) => { const li = el('li'), box = el('div', '', name); box.append(el('small', '', v)); li.append(box, el('span', 'mark ' + cls[m], m)); return li; }));
+  const keys = el('div', 'keys');
+  d.pay.parts.forEach((p, i) => { const k = el('span'); k.append(el('i', 't' + i), p); keys.append(k); });
+  document.getElementById('tedori').replaceChildren(keys, ...d.pay.rows.map((r) => {
+    const row = el('div', 'pay'), bar = el('div');
+    r.v.forEach((v, i) => { const part = el('i', 't' + i, v.toFixed(1)); part.style.width = v / 26 * 100 + '%'; bar.append(part); });
+    row.append(el('span', '', r.year + '年'), el('b', '', '合計 ' + r.total.toFixed(1) + '%'), bar); return row;
+  }));
+  document.getElementById('strips').replaceChildren(...d.rows.map((r) => {
+    const list = Object.entries(r.v), vals = list.map(([, v]) => v), lo = Math.min(...vals), hi = Math.max(...vals);
+    const pos = (v) => (r.low_is_good ? hi - v : v - lo) / (hi - lo) * 100, show = (v) => v.toFixed(r.digits) + r.unit;
+    const order = list.slice().sort((a, b) => pos(a[1]) - pos(b[1])), worst = order[0], best = order[order.length - 1];
+    const box = el('div', 'strip'), line = el('div', 'line'), ends = el('div', 'ends');
+    list.forEach(([c, v]) => { const dot = el('i', c === '日本' ? 'jp' : ''); dot.style.left = pos(v) + '%'; dot.title = c + ' ' + show(v); line.append(dot); });
+    const jp = el('span', '', '日本 ' + show(r.v['日本'])); jp.style.left = Math.min(88, Math.max(12, pos(r.v['日本']))) + '%'; line.append(jp);
+    ends.append(el('span', '', worst[0] === '日本' ? '最も悪い' : worst[0] + ' ' + show(worst[1])), el('span', '', best[0] + ' ' + show(best[1])));
+    box.append(el('b', '', r.name), el('span', 'when', r.when), line, ends);
+    return box;
+  }));
+}).catch((e) => { console.error(e); document.getElementById('strips').textContent = 'データを読み込めませんでした。'; });
+}
+</script>
+<script data-goatcounter="https://tsuki-sola.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>

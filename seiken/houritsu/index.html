@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>成立した法律は、目的どおりの結果になったのか</title>
+<meta name="description" content="自民党が与党のときに成立した5つの法律について、目的、国会での賛否、その後の公的な数字を並べて見ます。">
+<link rel="stylesheet" href="../../assets/base.css">
+<style>
+main{gap:28px}
+.part{font-size:13px;font-weight:600;color:var(--muted)}
+.answer{margin-top:16px;border-left:3px solid var(--c0);background:var(--panel);border-radius:0 8px 8px 0;padding:14px 18px;font-size:18px;line-height:1.75}
+section{display:flex;flex-direction:column;gap:12px}
+ul.do{margin:0;padding-left:1.3em;display:flex;flex-direction:column;gap:8px}
+.law{border:1px solid var(--line);border-radius:8px;background:var(--panel);padding:16px 18px;display:flex;flex-direction:column;gap:10px}
+.mark{display:inline-block;font-family:"Hiragino Sans","Noto Sans JP",system-ui,sans-serif;font-size:13px;line-height:1.7;border-radius:4px;padding:0 9px;font-weight:600;color:#fff;vertical-align:3px}
+.good{background:#2f6b3d}.bad{background:#a94f31}.mix{background:#7a6420}
+.law h3{font-family:"Hiragino Mincho ProN","Noto Serif JP","Yu Mincho",serif;font-weight:400;font-size:21px;line-height:1.4;margin:0}
+.bar{display:grid;grid-template-columns:5.8em minmax(0,1fr) 5em;gap:8px;align-items:center;font-size:14px;line-height:1.9}
+.track{height:16px;background:var(--bg);border-radius:3px}
+.track i{display:block;height:100%;border-radius:3px;background:var(--muted)}
+.bar.last .track i{background:var(--c0)}
+.bar b{text-align:right;font-variant-numeric:tabular-nums}
+.law details{border-top:1px solid var(--line);padding-top:8px}
+.law summary{cursor:pointer;font-weight:600;font-size:14px}
+.law dl{margin:8px 0 0;font-size:15px;line-height:1.75}
+.law dt{font-weight:600;font-size:13px;color:var(--muted);margin-top:8px}
+.law dd{margin:0}
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <nav class="muted"><a href="../seiseki/">← 今の政治の成績は、良いのか悪いのか</a></nav>
+    <p class="part">問い</p>
+    <h1>成立した法律は、目的どおりの結果になったのか</h1>
+    <p class="lead">国会で決まった法律は、本当に暮らしの役に立っているのでしょうか。5つの例で、目的とその後の数字を並べます。</p>
+    <div class="answer"><strong>目的の数字がよくなった法律も、ならなかった法律もあります。</strong>5つのうち3つは目的の数字が改善しましたが、法律の成果と言いやすいのは1つです。1つは国の目標に届かず、1つは与党自身が「意図した成果を上げてこなかった」と書きました。</div>
+  </header>
+
+  <section>
+    <h2>5つの選び方</h2>
+    <p>次の3つに当てはまる法律から、結果がよく見えるものも、そうでないものも入るように選びました。</p>
+    <ul class="do">
+      <li>自民党が与党のときに成立し、5年以上たっている。</li>
+      <li>目的がはっきりしている。</li>
+      <li>目的に対応する数字が、公的な資料などで追える。</li>
+    </ul>
+    <p>印の基準は、国が掲げた目的の数字が良い方に動いたか、目標の年があれば間に合ったかです。目的の数字で追えない法律は、国や与党の公式の評価を使います。</p>
+    <p class="muted">安全保障のように、結果を1つの数字で確かめにくい法律は入っていません。5つは全体の代表ではないので、「法律の何割が成功」とは言えません。</p>
+  </section>
+
+  <section>
+    <h2>法律ごとに見る</h2>
+    <div id="laws" style="display:flex;flex-direction:column;gap:18px"></div>
+    <p class="muted">「得をした人」と「負担が増えた人」は、法律の中身から整理したもので、統計ではありません。数字の変化には、法律のほかの原因も含まれます。</p>
+  </section>
+
+  <section>
+    <h2>5つを並べて分かること</h2>
+    <ul class="do">
+      <li><strong>与党だけで決めた法律ばかりではない:</strong> 5つのうち2つは、衆議院で野党も含めた全会一致でした。当時の最大野党だった立憲民主党は、2023年の通常国会で政府の法案などの80%に賛成したと公表しています。</li>
+      <li><strong>数字がよくなっても、法律の手柄とは限らない:</strong> 長時間労働は法律の前から減っていました。子どもの貧困も、母親の就労が増えた影響が大きいと見られています。</li>
+      <li><strong>見直しの材料は公開されている:</strong> 国や与党が自ら「届かなかった」と書いた例もあります。</li>
+    </ul>
+    <p>印は、国が掲げた目的に対する結果です。「日本のためになったか」は、何を大切にするかで答えが変わります。</p>
+  </section>
+
+  <section>
+    <h2>自分で確かめるには</h2>
+    <ul class="do">
+      <li>どの議員が賛成、反対したかは、<a href="https://www.sangiin.go.jp/japanese/touhyoulist/touhyoulist.html">参議院の投票結果</a>で見られます。</li>
+      <li>これから決まる国のルールには、<a href="https://public-comment.e-gov.go.jp/pcm/list">パブリック・コメント</a>で意見を出せます。</li>
+    </ul>
+  </section>
+
+  <p class="muted">立憲民主党の賛成率の出どころ: <a href="https://cdp-japan.jp/news/20230622_6334">同党の発表(第211回国会、70本中)</a>。党自身の集計です。</p>
+  <footer><a href="../../">問いの一覧</a> ・ <a href="../../kanri/">データの管理状況</a><span data-views="page" hidden> ・ 閲覧 <b></b>回</span></footer>
+</main>
+<script src="../../assets/views.js"></script>
+<script>
+{
+const load = () => fetch('../../data/houritsu.json').then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); });
+const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
+load().then((laws) => {
+  document.getElementById('laws').replaceChildren(...laws.map((w) => {
+    const box = el('article', 'law'), aim = el('p'), chart = el('div'), more = el('details'), dl = el('dl');
+    aim.append(el('strong', '', '目的: '), w.aim);
+    chart.append(el('p', 'part', w.metric));
+    w.points.forEach(([t, v], i) => {
+      const row = el('div', 'bar' + (i === w.points.length - 1 ? ' last' : '')), track = el('span', 'track'), fill = el('i');
+      fill.style.width = v / w.max * 100 + '%'; track.append(fill);
+      row.append(el('span', '', t), track, el('b', '', v + w.unit)); chart.append(row);
+    });
+    const moved = el('p'); moved.append(el('strong', '', 'その後: '), w.moved);
+    const src = el('dd', 'muted');
+    w.src.forEach(([name, url], i) => { const a = el('a', '', name); a.href = url; if (i) src.append('、'); src.append(a); });
+    [['得をした人', w.gain], ['負担が増えた人', w.burden], ['法律のほかの原因', w.other], ['評価が分かれる点', w.debate]].forEach(([k, v]) => dl.append(el('dt', '', k), el('dd', '', v)));
+    dl.append(el('dt', '', '出どころ'), src);
+    more.append(el('summary', '', '得をした人、負担が増えた人、評価を見る'), dl);
+    const head = el('h3', '', w.name + ' '); head.append(el('span', 'mark ' + w.mark[0], w.mark[1]));
+    box.append(head, el('p', 'muted', w.passed + '成立。' + w.vote.label), aim, chart, moved, more);
+    return box;
+  }));
+}).catch((e) => { console.error(e); document.getElementById('laws').textContent = 'データを読み込めませんでした。'; });
+}
+</script>
+<script data-goatcounter="https://tsuki-sola.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>

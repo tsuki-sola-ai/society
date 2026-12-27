@@ -1,0 +1,63 @@
+{
+ "note": "衆議院議員総選挙の自民党の結果。議席は開票時の党派。1996〜2005年と2017年は総務省の2017年の結果調(過去の選挙の表を含む)で照合",
+ "elections": [
+  {"year": 1996, "seats": 239, "total": 500, "pr": 32.76, "turnout": 59.65, "after": "政権(連立)", "checked": true},
+  {"year": 2000, "seats": 233, "total": 480, "pr": 28.31, "turnout": 62.49, "after": "政権(連立)", "checked": true},
+  {"year": 2003, "seats": 237, "total": 480, "pr": 34.96, "turnout": 59.86, "after": "政権(連立)", "checked": true},
+  {"year": 2005, "seats": 296, "total": 480, "pr": 38.18, "turnout": 67.51, "after": "政権(連立)", "checked": true},
+  {"year": 2009, "seats": 119, "total": 480, "pr": 26.73, "turnout": 69.28, "after": "野党", "checked": true},
+  {"year": 2012, "seats": 294, "total": 480, "pr": 27.62, "turnout": 59.32, "after": "政権(連立)", "checked": true},
+  {"year": 2014, "seats": 290, "total": 475, "pr": 33.11, "turnout": 52.66, "after": "政権(連立)", "checked": true},
+  {"year": 2017, "seats": 281, "total": 465, "pr": 33.28, "turnout": 53.68, "after": "政権(連立)", "checked": true},
+  {"year": 2021, "seats": 259, "total": 465, "pr": 34.66, "turnout": 55.93, "after": "政権(連立)", "checked": true},
+  {"year": 2024, "seats": 191, "total": 465, "pr": 26.73, "turnout": 53.85, "after": "政権(少数与党)", "checked": true},
+  {"year": 2026, "seats": 315, "total": 465, "pr": 36.72, "turnout": 56.26, "after": "政権(連立)", "checked": true}
+ ],
+ "three": [
+  {
+   "year": 2009,
+   "result": "政権を失う",
+   "why": "民主党が比例で42.4%を集め、不満の受け皿が1つにまとまっていました。"
+  },
+  {
+   "year": 2012,
+   "result": "政権に戻る",
+   "why": "民主党は離党が相次いで16.0%に落ち、自民党以外の票が多くの党に分かれました。"
+  },
+  {
+   "year": 2024,
+   "result": "少数与党で続く",
+   "why": "野党の議席は合わせて過半数でしたが、首相を決める投票でまとまりませんでした(石破氏221票、野田氏160票、無効84票)。"
+  }
+ ],
+ "age_turnout_2026": [
+  [
+   "10代",
+   43.45
+  ],
+  [
+   "20代",
+   39.01
+  ],
+  [
+   "30代",
+   50.89
+  ],
+  [
+   "40代",
+   56.16
+  ],
+  [
+   "50代",
+   61.9
+  ],
+  [
+   "60代",
+   70.24
+  ],
+  [
+   "70代以上",
+   59.33
+  ]
+ ]
+}

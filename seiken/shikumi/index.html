@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>政権が続くしくみを、くわしく見る</title>
+<meta name="description" content="自民党を中心とする政権が長く続くしくみを、選挙結果、世論調査、政治資金の公開データと研究で順に確かめます。">
+<link rel="stylesheet" href="../../assets/base.css">
+<style>
+main{gap:32px}
+.part{font-size:13px;font-weight:600;color:var(--muted)}
+.answer{margin-top:16px;border-left:3px solid var(--c0);background:var(--panel);border-radius:0 8px 8px 0;padding:14px 18px;font-size:18px;line-height:1.75}
+section{display:flex;flex-direction:column;gap:12px}
+.gap{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:12px}
+.side{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:12px 16px;display:flex;flex-direction:column;gap:6px}
+.ask{font-size:19px;font-weight:600;margin-top:6px}
+ul.do{margin:0;padding-left:1.3em;display:flex;flex-direction:column;gap:8px}
+.key{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:13px;color:var(--muted)}
+.mark{display:inline-block;font-size:12px;line-height:1.6;border:1px solid currentColor;border-radius:4px;padding:0 7px;font-weight:600;white-space:nowrap}
+.m1{color:var(--ok)}.m2{color:var(--c0)}.m3{color:var(--warn)}.m4{color:var(--muted);border-style:dashed}
+.loop{list-style:none;margin:0;padding:0 34px 0 0;position:relative}
+.loop::after{content:"";position:absolute;right:8px;top:34px;bottom:26px;width:18px;border:2px dashed var(--muted);border-left:0;border-radius:0 14px 14px 0}
+.loop::before{content:"";position:absolute;right:24px;top:28px;border:7px solid transparent;border-right:9px solid var(--muted);border-left:0}
+.loop li{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:12px 16px;position:relative;margin-bottom:26px}
+.loop li:not(:last-child)::after{content:"";position:absolute;left:28px;bottom:-19px;border:8px solid transparent;border-top:11px solid var(--c0);border-bottom:0}
+.loop li:last-child{margin-bottom:0;background:none;border-style:dashed}
+.loop h3{font-size:17px;margin:0 0 4px;line-height:1.5;display:flex;flex-wrap:wrap;gap:4px 10px;align-items:center}
+.but{color:var(--muted);font-size:14px;line-height:1.7;margin-top:4px}
+.trio{display:flex;flex-direction:column;gap:18px}
+.trio h3{font-size:16px;margin:0 0 4px}
+.bar{display:grid;grid-template-columns:4.5em minmax(0,1fr) 3.6em;gap:8px;align-items:center;font-size:14px;line-height:1.9}
+.track{position:relative;height:16px;background:var(--panel);border-radius:3px}
+.track i{display:block;height:100%;border-radius:3px;background:var(--muted)}
+.track.seat i{background:var(--c0)}
+.track.seat::after{content:"";position:absolute;left:50%;top:-3px;bottom:-3px;border-left:2px solid var(--fg)}
+.bar b{text-align:right;font-variant-numeric:tabular-nums}
+.num{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+details{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:12px 16px}
+details>summary{cursor:pointer;font-weight:600}
+details[open]>summary{margin-bottom:12px}
+details .inner{display:flex;flex-direction:column;gap:22px}
+details h3{font-size:15px;margin:0 0 6px}
+@media (max-width:480px){th,td{padding:8px 6px}th{white-space:normal}}
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <nav class="muted"><a href="../">← なぜ政権は変わらないのか</a></nav>
+    <p class="part">問い</p>
+    <h1>政権が続くしくみを、くわしく見る</h1>
+    <p class="lead">生活が苦しいと答える世帯は、半分を超えています。それでも、自民党を中心とする政権は続いてきました。続くしくみを、公開データと研究で確かめます。</p>
+    <div class="answer"><strong>「ほかの党より任せられそう」という信頼の差と、野党の分裂。この2つを、1位の党が議席を大きく取る選挙制度が広げています。</strong>過去に政権が変わったのは、野党がまとまったときでした。</div>
+  </header>
+
+  <section>
+    <h2>苦しさは、なぜ票になりにくいのか</h2>
+    <p>印は、裏づけの強さです。</p>
+    <p class="key"><span><span class="mark m1">データで確認</span></span><span><span class="mark m2">研究で支持</span></span><span><span class="mark m3">見方が割れる</span></span><span><span class="mark m4">未確認</span></span></p>
+    <ul class="do">
+      <li><strong>苦しい人ほど、投票に行きにくい</strong> <span class="mark m2">研究で支持</span><br>2009年の衆院選についての40代までの調査では、所得が高い人ほど投票に行っていました。</li>
+      <li><strong>不満は野党ではなく、「支持なし」に向かう</strong> <span class="mark m2">研究で支持</span><br>2015年の調査では、社会の中での自分の位置を低いと感じる人ほど、自民党ではなく「支持する党がない」になりやすく、当時の民主党を支持する傾向は見られませんでした。</li>
+      <li><strong>自分の暮らしより、国全体の景気や内閣への期待で選ぶ</strong> <span class="mark m2">研究で支持</span><br>2007〜2010年の選挙の調査では、暮らし向きが投票先に与える影響は小さく、内閣への期待の影響が大きいという結果でした。</li>
+    </ul>
+    <p class="muted">2026年の選挙について、暮らし向き別の投票先を確かめられるデータは見つかりませんでした。</p>
+  </section>
+
+  <section>
+    <h2>政権が続くしくみ</h2>
+    <p>受け皿がないところに、5つの段が輪のようにつながっています。</p>
+    <ol class="loop">
+      <li><h3>1. 「任せられそう」で選ばれる <span class="mark m2">研究で支持</span></h3>
+        <p>約1万人への調査で、自民党の政策を最も好む人は <b>7%</b>でした。それでも <b>38%</b>が自民党に入れると答えています。研究者は、差を生む大きな要因を政党への信頼だと見ています。</p>
+        <p class="but">反論: 政策の好みも、投票先と関係しています。</p></li>
+      <li><h3>2. 野党は分かれて競う <span class="mark m1">データで確認</span></h3>
+        <p>2026年の小選挙区には、自民党のほか、中道202人、参政182人、共産158人、国民102人などが立ちました。最大野党だった中道は、選挙の7か月後に分裂しました。</p>
+        <p class="but">反論: 自民党は小選挙区で49%を得ました。野党が一本化しても、勝てたとは限りません。</p></li>
+      <li><h3>3. 1位の党が議席を大きく取る <span class="mark m1">データで確認</span></h3>
+        <p>自民党は小選挙区で <b>49%</b>の票を得て、<b>86%</b>の議席を取りました。1つの区で当選するのは1人だけだからです。</p>
+        <p class="but">反論: 自民党だけに有利な制度ではありません。2009年は民主党が47%の票で74%の議席を取りました。</p></li>
+      <li><h3>4. 政権の党に、お金が集まる <span class="mark m1">データで確認</span></h3>
+        <p>税金から出る政党交付金の <b>49%</b>(2026年)と、国会議員の党支部などへの企業・団体献金の <b>96%</b>(2025年)が自民党です。</p>
+        <p class="but">反論: お金がどれだけ勝敗を動かすかは確かめられていません。党員は3年続けて減り、2025年末は約100万人です。</p></li>
+      <li><h3>5. 予算の配り方で支持を固める <span class="mark m3">見方が割れる</span></h3>
+        <p>1980〜2000年の研究では、同じ選挙区の中で、自民党への支持が厚い市町村ほど国の補助金を多く受けていました。</p>
+        <p class="but">反論: 2017〜2024年の調査を使った研究では、地域への補助金と、自民党の名前がもたらす有利さに関係は見られませんでした。</p></li>
+      <li><h3>そして、1に戻る <span class="mark m4">未確認</span></h3>
+        <p>政権での経験と知名度が、また「任せられそう」につながると考えられます。ここは推測で、直接確かめたデータは見つかりませんでした。</p></li>
+    </ol>
+  </section>
+
+  <section>
+    <h2>同じ27%の票でも、結果は3通りだった</h2>
+    <p>自民党の比例の得票率は、次の3回でほぼ同じです。違ったのは相手でした。</p>
+    <div class="trio" id="trio"></div>
+    <p class="muted">縦の線は議席の半分です。得票率は比例代表、議席は小選挙区と比例の合計の割合です。</p>
+    <p>投票率が上がれば変わる、とも言い切れません。投票率が高かった2005年(68%)は自民党が、2009年(69%)は民主党が大勝しました。</p>
+  </section>
+
+  <section>
+    <h2>印象と違ったところ</h2>
+    <ul class="do">
+      <li><strong>ずっと同じではない:</strong> 自民党は1993年と2009年に政権を失いました。2025年には衆参両方で与党が過半数を割り、連立の相手も公明党から維新に変わりました。参院では、今も与党だけでは過半数に届きません。</li>
+      <li><strong>不満は減ることもある:</strong> 民主主義の働きに満足な人は、2025年の24%から2026年は44%に増えました。</li>
+    </ul>
+  </section>
+
+  <section id="kaware">
+    <h2>どこが変われば、結果が変わるのか</h2>
+    <ul class="do">
+      <li><strong>野党がまとまる:</strong> 1993年は、自民党を出た議員の党も含む8つの党や会派が連立し、2009年は民主党に票が集まり、政権が変わりました。</li>
+      <li><strong>与党への信頼が落ちる:</strong> 政治資金の問題のあとの2024年、自民党の名前がもたらす有利さは約3分の1に縮み、与党は過半数を割りました。ただ、野党がまとまらず政権は続きました。</li>
+      <li><strong>選挙のルールを変える:</strong> ニュージーランドは1993年の国民投票で、比例を重くした制度に変えました。1996年の最初の選挙では、どの党も過半数を取れず連立政権になりました。</li>
+    </ul>
+    <p>日本でも、衆院の比例を176から145議席に減らす法律が、2026年12月23日に成立しました。小選挙区の比重は上がりますが、比例の配り方は小さな党に有利な形に変わります。差し引きの影響は、まだ分かりません。</p>
+  </section>
+
+  <section id="dekiru">
+    <h2>変わるのを待たずに、できること</h2>
+    <p>上の3つは、個人では動かしにくいものです。暮らしの困りごとから制度が変わった例は、別のページにまとめています。</p>
+    <p><a href="../michinori/">改善までの道のりを、7つの実例で見る</a></p>
+  </section>
+
+  <details>
+    <summary>くわしい数字と、残る疑問を見る</summary>
+    <div class="inner">
+      <div>
+        <h3>自民党の得票と議席(衆院選)</h3>
+        <div class="scroll"><table>
+          <thead><tr><th>年</th><th class="num">比例の得票率</th><th class="num">議席の割合</th><th class="num">投票率</th><th>選挙の後</th></tr></thead>
+          <tbody id="elections"></tbody>
+        </table></div>
+        <p class="muted" id="enote"></p>
+      </div>
+      <div>
+        <h3>年代別の投票率(2026年2月の衆院選)</h3>
+        <div id="ages"></div>
+      </div>
+      <div>
+        <h3>「衰退させることが目的」という見方は確かめられるか</h3>
+        <p>そう意図したことを示す公的な記録や研究は、調べた範囲では見つかりませんでした。近いのは、政治学者の斉藤淳氏の研究(2010年)です。新幹線や高速道路が完成すると地元が党に頼る必要が減り、票が離れる。そのため、地盤の地域の発展を急ぐ動機が弱かったという主張です。</p>
+        <p>これは「誰に得があったか」の話で、わざと衰退させた証拠ではありません。長い停滞の原因には、生産性の伸び悩み、需要の不足、円高、人口の変化など多くの要因が挙げられています。</p>
+      </div>
+      <div>
+        <h3>世襲と一票の格差</h3>
+        <ul class="do">
+          <li><strong>世襲:</strong> 2014年は衆院議員の26%が世襲で、その78%が自民党でした。多くの民主主義の国では5〜10%ほどです。自民党の中の割合は、1994年の選挙制度改革のあと下がってきました。</li>
+          <li><strong>一票の格差:</strong> 最高裁は2026年11月、最大3.13倍だった2025年の参院選を「違憲状態」と判断しました。衆院については、格差が縮むと地域の補助金の差も縮んだという研究があります。</li>
+        </ul>
+      </div>
+      <div>
+        <h3>まだ弱いところ</h3>
+        <ul class="do">
+          <li>しくみの1は、主に1つの研究グループの調査によります。日本以外にも当てはまるかは分かっていません。</li>
+          <li>企業・団体献金の割合は報道の集計です。国が全国分を1つにまとめた表は見つからず、もとの報告書とは照らし合わせていません。</li>
+        </ul>
+      </div>
+      <div>
+        <h3>数字の出どころ</h3>
+        <ul class="muted do">
+          <li>選挙結果: 総務省 結果調 <a href="https://www.soumu.go.jp/main_content/000037492.pdf">2009年</a>、<a href="https://www.soumu.go.jp/main_content/000194205.pdf">2012年</a>、<a href="https://www.soumu.go.jp/main_content/000328960.pdf">2014年</a>、<a href="https://www.soumu.go.jp/main_content/000776985.pdf">2021年</a>、<a href="https://www.soumu.go.jp/main_content/000975594.pdf">2024年</a>、<a href="https://www.soumu.go.jp/main_content/001061492.pdf">2026年</a>。1996〜2005年と2017年は<a href="https://www.soumu.go.jp/main_content/000612972.pdf">2017年の結果調</a>。党員数: <a href="https://kumanichi.com/articles/2013588">共同通信の報道(2026年7月)</a></li>
+          <li>投票率: 総務省 <a href="https://www.soumu.go.jp/main_content/000938531.pdf">よくわかる投票率</a>、<a href="https://www.soumu.go.jp/main_content/000255967.pdf">年代別投票率</a></li>
+          <li>信頼と政策の研究、補助金との関係: <a href="https://www.nowpublishers.com/article/OpenAccessDownload/QJPS-24134">Kuriwaki、Horiuchi、Smith(2025)</a></li>
+          <li>補助金の研究: <a href="https://bpb-us-e1.wpmucdn.com/wp.nyu.edu/dist/1/4178/files/2022/09/Japan_tournament.pdf">Catalinac ほか(1980〜2000年)</a>、<a href="https://econpapers.repec.org/RePEc:wly:amposc:v:47:y:2003:i:4:p:669-682">Horiuchi、Saito(2003)</a>、斉藤淳『自民党長期政権の政治経済学』(<a href="https://www.jcer.or.jp/bunka/pdf/54serikawa.pdf">書評</a>と<a href="https://morningrain.hatenablog.com/entry/20101006/p1">紹介</a>で確認)</li>
+          <li>苦しさと投票: <a href="https://www.mhlw.go.jp/toukei/saikin/hw/k-tyosa/k-tyosa25/dl/13.pdf">厚生労働省 国民生活基礎調査(2025年)</a>、<a href="https://csrda.iss.u-tokyo.ac.jp/panel/dp/PanelDP_090Nagao.pdf">東京大学の追跡調査(2009年の選挙)</a>、<a href="https://www.l.u-tokyo.ac.jp/2015SSM-PJ/09_09.pdf">田辺俊介(2015年の調査)</a>、<a href="https://www.crs.or.jp/backno/No659/6591.htm">中央調査社(2007〜2010年の選挙)</a></li>
+          <li>賃金: <a href="https://www.mhlw.go.jp/wp/hakusyo/roudou/26/dl/26-1-1-3.pdf">厚生労働省 労働経済の分析(2026年版)</a></li>
+          <li>停滞の原因: <a href="https://www.rieti.go.jp/jp/publications/nts/15e124.html">RIETI(2015)</a></li>
+          <li>民主主義への満足: <a href="https://www.pewresearch.org/short-reads/2026/06/10/americans-are-more-dissatisfied-with-how-their-democracy-is-working-than-people-in-other-high-income-countries/">Pew Research Center(2026)</a>。支持する党: <a href="https://news.web.nhk/newsweb/na/nd-20261214de91077">NHK世論調査(2026年12月)</a></li>
+          <li>政党交付金: <a href="https://www.soumu.go.jp/main_content/001067570.pdf">総務省(2026年)</a>。企業・団体献金: <a href="https://www.daily.co.jp/society/main/2026/12/04/0021103504.shtml">報道の集計(2025年分)</a></li>
+          <li>参院の議席: <a href="https://www.sangiin.go.jp/japanese/joho1/kousei/giin/222/giinsu.htm">参議院(2026年12月21日)</a>。2025年の参院選: <a href="https://www.nippon.com/ja/japan-data/h02485/">nippon.com</a></li>
+          <li>1993年の連立: <a href="https://www.nippon.com/ja/articles/print/11601">nippon.com</a>。2024年の首相指名: <a href="https://www.newsweekjapan.jp/stories/world/2024/11/523736.php">ロイターの報道</a>。中道の分裂: <a href="https://www.kanaloco.jp/news/social/article-1302952.html">共同通信の報道(2026年9月)</a>。2012年の民主党の離党: <a href="https://escholarship.org/content/qt1211w4zb/qt1211w4zb_noSplash_6e8e9617b38e689ba98ce76a5b688e39.pdf?t=r23fgv">Hamzawi(2021)</a></li>
+          <li>ニュージーランド: <a href="https://teara.govt.nz/mi/graph/36960/results-of-the-1993-constitutional-referendum">国民投票</a>、<a href="https://elections.nz/democracy-in-nz/25-years-of-mmp/the-introduction-of-mmp/">選挙委員会</a>。衆院の定数: <a href="https://news.web.nhk/newsweb/na/nd-20261223de96066">NHK(2026年12月23日)</a>、<a href="https://novaist.jp/articles/japan-house-seat-cut-bill/">法案の中身</a></li>
+          <li>世襲: <a href="https://www.sup.org/books/politics/dynasties-and-democracy/excerpt/chapter-1">Smith『Dynasties and Democracy』</a>。一票の格差: <a href="https://www.nippon.com/ja/articles/-/57269">最高裁判決</a></li>
+        </ul>
+      </div>
+    </div>
+  </details>
+
+  <footer>特定の党への投票をすすめるページではありません。<br><a href="../../">問いの一覧</a> ・ <a href="../../kanri/">データの管理状況</a><span data-views="page" hidden> ・ 閲覧 <b></b>回</span></footer>
+</main>
+<script src="../../assets/views.js"></script>
+<script>
+{
+const load = () => fetch('../../data/seiken.json').then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); });
+const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
+const bar = (label, pct, seat) => { const row = el('div', 'bar'), track = el('span', 'track' + (seat ? ' seat' : '')), fill = el('i'); fill.style.width = pct + '%'; track.append(fill); row.append(el('span', '', label), track, el('b', '', Math.round(pct) + '%')); return row; };
+load().then((d) => {
+  const share = (r) => r.seats / r.total * 100;
+  document.getElementById('trio').replaceChildren(...d.three.map((t) => {
+    const r = d.elections.find((e) => e.year === t.year), box = el('div');
+    box.append(el('h3', '', t.year + '年: ' + t.result), bar('得票', r.pr), bar('議席', share(r), true), el('p', '', t.why));
+    return box;
+  }));
+  document.getElementById('elections').replaceChildren(...d.elections.map((r) => {
+    const tr = el('tr');
+    tr.append(el('td', '', r.year + (r.checked ? '' : ' ※')), el('td', 'num', r.pr.toFixed(1) + '%'), el('td', 'num', share(r).toFixed(1) + '%'), el('td', 'num', r.turnout.toFixed(1) + '%'), el('td', '', r.after));
+    return tr;
+  }));
+  document.getElementById('enote').textContent = '議席は開票時の党の数です。';
+  document.getElementById('ages').replaceChildren(...d.age_turnout_2026.map(([a, v]) => bar(a.replace('代以上', '代〜'), v)));
+}).catch((e) => { console.error(e); document.getElementById('trio').textContent = 'データを読み込めませんでした。'; });
+}
+</script>
+<script data-goatcounter="https://tsuki-sola.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>

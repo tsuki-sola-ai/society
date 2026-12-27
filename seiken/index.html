@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>暮らしが苦しい人が多いのに、なぜ政権は変わらないのか</title>
+<meta name="description" content="生活が苦しい世帯は半分を超えるのに、選挙では自民党が大勝する。このズレの理由を、公開データと研究で順にたどります。">
+<link rel="stylesheet" href="../assets/base.css">
+<link rel="stylesheet" href="../assets/lines.css">
+<style>
+main{gap:32px}
+.part{font-size:13px;font-weight:600;color:var(--muted)}
+.answer{border-left:3px solid var(--c0);background:var(--panel);border-radius:0 8px 8px 0;padding:14px 18px;font-size:18px;line-height:1.75}
+section{display:flex;flex-direction:column;gap:14px}
+ul.do{margin:0;padding-left:1.3em;display:flex;flex-direction:column;gap:8px}
+.zure{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.zure div{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:14px 16px}
+.zure b{display:block;font-size:clamp(34px,10vw,54px);line-height:1.15;font-variant-numeric:tabular-nums}
+.zure div:first-child b{color:var(--c0)}
+.zure p{font-size:15px;line-height:1.65}
+.ask{font-size:19px;font-weight:600}
+.flow{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:26px}
+.flow li{position:relative;display:grid;grid-template-columns:5.6em minmax(0,1fr);gap:4px 16px;align-items:center;background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:14px 16px}
+.flow li:not(:last-child)::after{content:"";position:absolute;left:calc(16px + 2.3em);bottom:-20px;border:9px solid transparent;border-top:12px solid var(--c0);border-bottom:0}
+.flow .n{font-size:22px;font-weight:600;line-height:1.3;font-variant-numeric:tabular-nums}
+.flow .n small{display:block;font-size:13px;font-weight:400;color:var(--muted);line-height:1.5}
+.flow li:first-child .n,.flow li:last-child .n{color:var(--c0)}
+.flow strong{display:block;line-height:1.6}
+.flow p{font-size:15px;line-height:1.7}
+.src{font-size:12px;line-height:1.6;border:1px solid currentColor;border-radius:4px;padding:0 7px;font-weight:600;white-space:nowrap}
+.m1{color:var(--ok)}.m2{color:var(--c0)}
+.pillars{list-style:none;margin:0;padding:0}
+.pillars li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 12px;align-items:center;padding:12px 0;border-top:1px solid var(--line)}
+.pillars li:last-child{border-bottom:1px solid var(--line)}
+.pillars strong{font-size:17px}
+.pillars p{grid-column:1/-1;font-size:15px;line-height:1.7}
+.mark{font-size:14px;line-height:1.7;border-radius:4px;padding:0 10px;font-weight:600;white-space:nowrap;color:#fff}
+.mix{background:#7a6420}
+.probs{display:flex;flex-direction:column;gap:12px}
+.probs article{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:14px 16px;display:flex;flex-direction:column;gap:4px}
+.probs h3,.road h3{font-size:17px;line-height:1.5;margin:0}
+.probs p,.road p{font-size:15px;line-height:1.7}
+.road{list-style:none;margin:0;padding:0 0 0 22px;border-left:3px solid var(--c0);display:flex;flex-direction:column;gap:26px}
+.road li{position:relative;display:flex;flex-direction:column;gap:5px}
+.road li::before{content:"";position:absolute;left:-32px;top:5px;width:17px;height:17px;border-radius:50%;background:var(--c0);border:3px solid var(--bg)}
+.road li.unknown::before{background:var(--bg);border-color:var(--muted)}
+.when{font-size:14px;font-weight:600;color:var(--c0)}
+.unknown .when{color:var(--muted)}
+.sign b{color:var(--ok)}.trip b{color:var(--warn)}
+.sign b,.trip b{font-size:13px;margin-right:6px}
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <nav class="muted"><a href="../">← 問いの一覧</a></nav>
+    <p class="part">問い</p>
+    <h1>暮らしが苦しい人が多いのに、なぜ政権は変わらないのか</h1>
+  </header>
+
+  <section>
+    <div class="zure">
+      <div><b>55%</b><p>生活が「苦しい」と答えた世帯(2025年)</p></div>
+      <div><b>68%</b><p>自民党が衆院選で得た議席の割合(2026年)</p></div>
+    </div>
+    <p class="ask">苦しい人が半分を超えるのに、選挙では大勝する。このズレは、どこで生まれるのでしょうか。</p>
+    <div class="answer"><strong>苦しさが、票と議席に変わるまでの途中で薄れていくからです。</strong>苦しい人ほど投票に行きにくく、不満は野党よりも「支持なし」に向かいます。野党は分かれ、1位の党が議席を大きく取ります。</div>
+  </section>
+
+  <section>
+    <h2>暮らしは、1980年からどう動いたか</h2>
+    <div class="lc" id="g-hard"></div>
+    <p>負担は1980年の30.5%から46.7%に増えました。苦しい世帯は1998年に半分を超え、2014年にいちばん多くなりました。</p>
+    <div class="lc" id="g-good"></div>
+    <p>失業率は2002年の5.4%から2.5%に、子どもの貧困率は2012年の16.3%から11.0%に下がりました。いちばん高いときで約6人に1人、今は約9人に1人です。ただ、どちらも1985年ごろと同じ水準に戻ったところです。</p>
+    <p class="muted">「苦しい」は1986年、貧困率は1985年からの調査です。点線は数字を確かめられなかった年、線の切れ目は計算の基準が変わった年です。負担には会社が払う分も入ります。</p>
+  </section>
+
+  <section>
+    <h2>「良くなった」と言えるのか</h2>
+    <p>比べる年、物価や中身、苦しい人に届いたか、政治の結果か。この4つを、良い話にも悪い話にも同じように当てました。</p>
+    <ul class="do">
+      <li><strong>言えるのは1つ:</strong> 税や保険料の負担は、1985年、1995年、2005年、2015年のどこから比べても重くなりました。</li>
+      <li><strong>「良くなった」とまでは言えない:</strong> 失業率と子どもの貧困率です。貧困の境目の額は、物価を差し引くと1997年より約16%低く、境目の少し上で苦しい家庭は数に入りません。</li>
+      <li><strong>比べる年で変わる:</strong> 苦しい世帯は、1995年より多く、2015年より少なくなりました。</li>
+    </ul>
+    <p><strong>「下がったのだから良くなったはず」という反論もあります。</strong>山から下がったのは事実です。ただ、子どもの貧困が減った主な理由は、母親の仕事と正社員が増えたことだとされています。ひとり親などの世帯は、今も44.7%が貧困です。</p>
+    <p><a href="seiseki/#kurashi">4つの問いで確かめた結果を見る</a></p>
+  </section>
+
+  <section>
+    <h2>政治の成績は、本当に悪いのか</h2>
+    <ul class="pillars">
+      <li><strong>国民の生活レベル</strong><span class="mark mix">分かれる</span><p>良くなったと言い切れる指標はなく、悪くなったと言い切れるのは負担だけでした。</p></li>
+      <li><strong>国際的な指標</strong><span class="mark mix">分かれる</span><p>賃金と経済の伸びは悪く、失業率、学力、寿命は良い位置です。</p></li>
+      <li><strong>政策の成否</strong><span class="mark mix">分かれる</span><p>5つの法律のうち、成果と言いやすいのは1つです。</p></li>
+    </ul>
+    <p><a href="seiseki/">判断の基準と、くわしい数字を見る</a></p>
+  </section>
+
+  <section>
+    <h2>ズレが生まれるまで</h2>
+    <ol class="flow">
+      <li><div class="n">55.4%<small>苦しい世帯</small></div><div><strong>1. 暮らしが苦しい世帯が多い</strong><p>1995年の42.0%より多く、1998年からは、確かめられた年がすべて半分を超えています。<br><span class="src m1">データで確認</span></p></div></li>
+      <li><div class="n">56.3%<small>投票率</small></div><div><strong>2. 苦しい人ほど、投票に行きにくい</strong><p>2009年の選挙についての40代までの調査では、所得の高い人ほど投票していました。<br><span class="src m2">研究で支持</span></p></div></li>
+      <li><div class="n">39.8%<small>支持する党なし</small></div><div><strong>3. 不満は「支持なし」に向かう</strong><p>自分の位置を低いと感じる人は、当時の最大野党の支持ではなく、「支持なし」になりやすいという2015年の調査があります。<br><span class="src m2">研究で支持</span></p></div></li>
+      <li><div class="n">36.7%<small>自民党の比例の得票</small></div><div><strong>4. 野党は分かれ、信頼の差で自民党が1位になる</strong><p>自民党の政策を最も好む人は7%でも、38%が自民党に入れると答えた調査があります。<br><span class="src m2">研究で支持</span></p></div></li>
+      <li><div class="n">67.7%<small>自民党の議席</small></div><div><strong>5. 1位の党が、議席を大きく取る</strong><p>1つの区で1人だけが当選する小選挙区では、49%の票で86%の議席になりました。<br><span class="src m1">データで確認</span></p></div></li>
+    </ol>
+    <p class="muted">2と3は以前の選挙や調査の結果です。2026年の選挙でも同じだったかは、確かめられるデータが見つかっていません。</p>
+    <p><a href="shikumi/">反対の見方、お金や補助金の影響を見る</a></p>
+  </section>
+
+  <section>
+    <h2>政治の結果と言える問題は、誰が動かせるのか</h2>
+    <p>全体の成績は「分かれる」ですが、国の制度と深く関わる問題が3つあります。</p>
+    <div class="probs">
+      <article><h3>税や保険料の負担が重い</h3>
+        <p><strong>なぜ:</strong> 高齢化で費用が増え、国が保険料や自己負担を上げてきたため。</p>
+        <p><strong>動かせる人:</strong> 国。国民健康保険料は自治体も。</p>
+        <p><strong>現実的な一手:</strong> 決まる前に、困る人の具体例を届ける。</p></article>
+      <article><h3>年金が足りない</h3>
+        <p><strong>なぜ:</strong> 基礎年金だけでは生活費に届かず、経済が過去30年並みなら、さらに下がる見通しのため。</p>
+        <p><strong>動かせる人:</strong> 国。次の節目は、年金の見通しを計算し直す2029年です。</p>
+        <p><strong>現実的な一手:</strong> 今は給付金や相談で補う。住民の声で年金額が上がった例は見つかりませんでした。</p></article>
+      <article><h3>子育ての負担が重く、少子化が進む</h3>
+        <p><strong>なぜ:</strong> 理想の数の子を持たない理由で最も多いのは、子育てや教育のお金です。</p>
+        <p><strong>動かせる人:</strong> 国と自治体。自治体は先に始められます。</p>
+        <p><strong>現実的な一手:</strong> 給食費など、身近な負担から自治体に求める。出生率が上がるかは確かめられていません。</p></article>
+    </div>
+    <p><a href="seiseki/#hyoka">評価の理由を、くわしく見る</a></p>
+  </section>
+
+  <section id="michi">
+    <h2>改善までの道のり</h2>
+    <p>政権が変わるのを待たなくても、困りごとから制度が変わった例があります。給食費の無償化をもとに、道のりを示します。</p>
+    <ol class="road">
+      <li><span class="when">今日から</span><h3>使える制度を、もれなく使う</h3>
+        <p>自治体の<a href="https://sumakoma.mhlw.go.jp/?p=4515">自立相談支援の窓口</a>で、使える制度を一緒に探せます。</p>
+        <p class="sign"><b>次へ進む目印</b> 同じことで困っている人が、ほかにもいると分かる。</p>
+        <p class="trip"><b>つまずきやすい所</b> 申請しないと受け取れない制度が多い。</p></li>
+      <li><span class="when">数か月</span><h3>困りごとを、数と具体例で議会に届ける</h3>
+        <p>奄美市では、給食費の無償化を求める2,803人分の署名と陳情を、市議会が1か月で採択しました。</p>
+        <p class="sign"><b>次へ進む目印</b> 議会が採択する。</p>
+        <p class="trip"><b>つまずきやすい所</b> 岐阜市では、同じ内容の請願が不採択でした。</p></li>
+      <li><span class="when">1〜2年</span><h3>自治体が予算をつけ、暮らしが変わる</h3>
+        <p>奄美市の給食費は、採択から1年9か月後の2026年4月に無償になりました。</p>
+        <p class="sign"><b>次へ進む目印</b> 予算に入り、始まる日が決まる。</p>
+        <p class="trip"><b>つまずきやすい所</b> 続けるには毎年のお金が要る。2023年までに、やめた自治体が13ありました。量や栄養が保たれているかは、確かめられていません。</p></li>
+      <li><span class="when">約10年</span><h3>ほかの自治体に広がり、国の制度になる</h3>
+        <p>給食費を無償にした自治体は、2017年度の76から2023年に547へ増え、2026年4月に国が小学校の分を支え始めました。</p>
+        <p class="sign"><b>次へ進む目印</b> 国の予算や法律に入る。</p>
+        <p class="trip"><b>つまずきやすい所</b> 国の支えだけでは足りない。東海3県では、約9割の自治体で給食費が国の額を超えています。</p></li>
+      <li class="unknown"><span class="when">その先</span><h3>苦しい世帯そのものが減る</h3>
+        <p>1つの困りごとが軽くなった例はありますが、積み重ねで苦しい世帯が減ったと確かめた例は、見つかりませんでした。</p></li>
+    </ol>
+    <p><strong>近道もあります。</strong>2025年の医療費の負担増は、患者や医師の団体の反対を受けて見合わせになりました。ただ、翌年に上げ幅を抑えて引き上げられました。</p>
+    <p>2027年4月11日と25日には、統一地方選挙があります。対象の自治体では、2つ目と3つ目のステップを進める議員や首長を選ぶ機会です。</p>
+    <p><a href="michinori/">7つの実例と、始め方を見る</a></p>
+  </section>
+
+  <footer>特定の党への投票をすすめるページではありません。数字の出どころは、<a href="seiseki/">成績</a>、<a href="shikumi/">しくみ</a>、<a href="michinori/">道のり</a>の各ページにあります。<br><a href="../">問いの一覧</a> ・ <a href="../kanri/">データの管理状況</a><span data-views="page" hidden> ・ 閲覧 <b></b>回</span></footer>
+</main>
+<script src="../assets/views.js"></script>
+<script src="../assets/lines.js"></script>
+<script>
+{
+const load = () => fetch('../data/seiseki.json').then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); });
+load().then((d) => { for (const k of ['hard', 'good']) lineChart(document.getElementById('g-' + k), d.series[k]); })
+  .catch((e) => { console.error(e); document.getElementById('g-hard').textContent = 'データを読み込めませんでした。'; });
+}
+</script>
+<script data-goatcounter="https://tsuki-sola.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
