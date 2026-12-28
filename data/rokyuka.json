@@ -1,0 +1,1271 @@
+{
+ "note": "老朽化のページで使う数字。出典と時点は各ページの下。率と1人当たりの値はページ側で計算する",
+ "ken": [
+  {
+   "name": "北海道",
+   "short": "北海道",
+   "at": [
+    11,
+    0
+   ],
+   "pop": 4980272,
+   "change": -4.7,
+   "bridges": 25995,
+   "bad": 2773,
+   "need": 3245,
+   "started": 2079,
+   "done": 1370,
+   "pipe_old": 27.5,
+   "pipe_renew": 0.6
+  },
+  {
+   "name": "青森県",
+   "short": "青森",
+   "at": [
+    11,
+    1
+   ],
+   "pop": 1139461,
+   "change": -8.0,
+   "bridges": 6450,
+   "bad": 696,
+   "need": 682,
+   "started": 392,
+   "done": 219,
+   "pipe_old": 28.3,
+   "pipe_renew": 0.6
+  },
+  {
+   "name": "岩手県",
+   "short": "岩手",
+   "at": [
+    11,
+    2
+   ],
+   "pop": 1124652,
+   "change": -7.1,
+   "bridges": 12407,
+   "bad": 997,
+   "need": 1042,
+   "started": 702,
+   "done": 415,
+   "pipe_old": 20.0,
+   "pipe_renew": 0.6
+  },
+  {
+   "name": "宮城県",
+   "short": "宮城",
+   "at": [
+    11,
+    3
+   ],
+   "pop": 2225414,
+   "change": -3.3,
+   "bridges": 10736,
+   "bad": 893,
+   "need": 1056,
+   "started": 767,
+   "done": 415,
+   "pipe_old": 28.3,
+   "pipe_renew": 0.6
+  },
+  {
+   "name": "秋田県",
+   "short": "秋田",
+   "at": [
+    10,
+    2
+   ],
+   "pop": 881470,
+   "change": -8.1,
+   "bridges": 10711,
+   "bad": 1014,
+   "need": 1173,
+   "started": 509,
+   "done": 280,
+   "pipe_old": 17.8,
+   "pipe_renew": 0.5
+  },
+  {
+   "name": "山形県",
+   "short": "山形",
+   "at": [
+    10,
+    3
+   ],
+   "pop": 992297,
+   "change": -7.1,
+   "bridges": 8176,
+   "bad": 957,
+   "need": 1049,
+   "started": 789,
+   "done": 529,
+   "pipe_old": 20.5,
+   "pipe_renew": 0.6
+  },
+  {
+   "name": "福島県",
+   "short": "福島",
+   "at": [
+    10,
+    4
+   ],
+   "pop": 1710242,
+   "change": -6.7,
+   "bridges": 16838,
+   "bad": 1985,
+   "need": 2233,
+   "started": 1380,
+   "done": 867,
+   "pipe_old": 21.0,
+   "pipe_renew": 0.6
+  },
+  {
+   "name": "茨城県",
+   "short": "茨城",
+   "at": [
+    11,
+    5
+   ],
+   "pop": 2789856,
+   "change": -2.7,
+   "bridges": 13959,
+   "bad": 683,
+   "need": 736,
+   "started": 411,
+   "done": 225,
+   "pipe_old": 20.2,
+   "pipe_renew": 0.4
+  },
+  {
+   "name": "栃木県",
+   "short": "栃木",
+   "at": [
+    10,
+    5
+   ],
+   "pop": 1863329,
+   "change": -3.6,
+   "bridges": 12073,
+   "bad": 569,
+   "need": 540,
+   "started": 385,
+   "done": 252,
+   "pipe_old": 16.7,
+   "pipe_renew": 0.4
+  },
+  {
+   "name": "群馬県",
+   "short": "群馬",
+   "at": [
+    9,
+    5
+   ],
+   "pop": 1865934,
+   "change": -3.8,
+   "bridges": 14491,
+   "bad": 858,
+   "need": 924,
+   "started": 681,
+   "done": 469,
+   "pipe_old": 21.5,
+   "pipe_renew": 0.6
+  },
+  {
+   "name": "埼玉県",
+   "short": "埼玉",
+   "at": [
+    9,
+    6
+   ],
+   "pop": 7287325,
+   "change": -0.8,
+   "bridges": 19060,
+   "bad": 759,
+   "need": 766,
+   "started": 420,
+   "done": 307,
+   "pipe_old": 22.6,
+   "pipe_renew": 0.7
+  },
+  {
+   "name": "千葉県",
+   "short": "千葉",
+   "at": [
+    11,
+    6
+   ],
+   "pop": 6257225,
+   "change": -0.4,
+   "bridges": 10681,
+   "bad": 878,
+   "need": 908,
+   "started": 713,
+   "done": 442,
+   "pipe_old": 31.4,
+   "pipe_renew": 0.6
+  },
+  {
+   "name": "東京都",
+   "short": "東京",
+   "at": [
+    10,
+    6
+   ],
+   "pop": 14236627,
+   "change": 1.3,
+   "bridges": 5363,
+   "bad": 276,
+   "need": 263,
+   "started": 174,
+   "done": 110,
+   "pipe_old": 22.0,
+   "pipe_renew": 1.1
+  },
+  {
+   "name": "神奈川県",
+   "short": "神奈川",
+   "at": [
+    9,
+    7
+   ],
+   "pop": 9193922,
+   "change": -0.5,
+   "bridges": 8284,
+   "bad": 419,
+   "need": 470,
+   "started": 355,
+   "done": 227,
+   "pipe_old": 31.3,
+   "pipe_renew": 1.1
+  },
+  {
+   "name": "新潟県",
+   "short": "新潟",
+   "at": [
+    9,
+    4
+   ],
+   "pop": 2067144,
+   "change": -6.1,
+   "bridges": 20342,
+   "bad": 2481,
+   "need": 3058,
+   "started": 1963,
+   "done": 1432,
+   "pipe_old": 22.6,
+   "pipe_renew": 0.4
+  },
+  {
+   "name": "富山県",
+   "short": "富山",
+   "at": [
+    8,
+    4
+   ],
+   "pop": 982147,
+   "change": -5.1,
+   "bridges": 11677,
+   "bad": 1120,
+   "need": 1155,
+   "started": 756,
+   "done": 380,
+   "pipe_old": 28.7,
+   "pipe_renew": 0.4
+  },
+  {
+   "name": "石川県",
+   "short": "石川",
+   "at": [
+    7,
+    4
+   ],
+   "pop": 1086596,
+   "change": -4.1,
+   "bridges": 8324,
+   "bad": 491,
+   "need": 453,
+   "started": 271,
+   "done": 195,
+   "pipe_old": 26.1,
+   "pipe_renew": 0.5
+  },
+  {
+   "name": "福井県",
+   "short": "福井",
+   "at": [
+    6,
+    5
+   ],
+   "pop": 728588,
+   "change": -5.0,
+   "bridges": 9125,
+   "bad": 568,
+   "need": 575,
+   "started": 450,
+   "done": 308,
+   "pipe_old": 30.0,
+   "pipe_renew": 0.4
+  },
+  {
+   "name": "山梨県",
+   "short": "山梨",
+   "at": [
+    8,
+    6
+   ],
+   "pop": 779276,
+   "change": -3.8,
+   "bridges": 7824,
+   "bad": 260,
+   "need": 269,
+   "started": 226,
+   "done": 131,
+   "pipe_old": 20.1,
+   "pipe_renew": 0.6
+  },
+  {
+   "name": "長野県",
+   "short": "長野",
+   "at": [
+    8,
+    5
+   ],
+   "pop": 1953866,
+   "change": -4.6,
+   "bridges": 20587,
+   "bad": 2881,
+   "need": 2891,
+   "started": 1916,
+   "done": 1181,
+   "pipe_old": 20.0,
+   "pipe_renew": 0.3
+  },
+  {
+   "name": "岐阜県",
+   "short": "岐阜",
+   "at": [
+    7,
+    5
+   ],
+   "pop": 1889576,
+   "change": -4.5,
+   "bridges": 25173,
+   "bad": 1043,
+   "need": 1033,
+   "started": 565,
+   "done": 431,
+   "pipe_old": 19.4,
+   "pipe_renew": 0.6
+  },
+  {
+   "name": "静岡県",
+   "short": "静岡",
+   "at": [
+    8,
+    7
+   ],
+   "pop": 3465667,
+   "change": -4.6,
+   "bridges": 28537,
+   "bad": 1463,
+   "need": 1627,
+   "started": 1144,
+   "done": 856,
+   "pipe_old": 26.9,
+   "pipe_renew": 0.6
+  },
+  {
+   "name": "愛知県",
+   "short": "愛知",
+   "at": [
+    7,
+    6
+   ],
+   "pop": 7448043,
+   "change": -1.3,
+   "bridges": 23343,
+   "bad": 834,
+   "need": 910,
+   "started": 719,
+   "done": 504,
+   "pipe_old": 27.6,
+   "pipe_renew": 0.8
+  },
+  {
+   "name": "三重県",
+   "short": "三重",
+   "at": [
+    6,
+    7
+   ],
+   "pop": 1693225,
+   "change": -4.4,
+   "bridges": 18014,
+   "bad": 602,
+   "need": 617,
+   "started": 515,
+   "done": 352,
+   "pipe_old": 31.0,
+   "pipe_renew": 0.6
+  },
+  {
+   "name": "滋賀県",
+   "short": "滋賀",
+   "at": [
+    6,
+    6
+   ],
+   "pop": 1392008,
+   "change": -1.5,
+   "bridges": 10898,
+   "bad": 256,
+   "need": 318,
+   "started": 219,
+   "done": 186,
+   "pipe_old": 16.4,
+   "pipe_renew": 0.4
+  },
+  {
+   "name": "京都府",
+   "short": "京都",
+   "at": [
+    5,
+    6
+   ],
+   "pop": 2500173,
+   "change": -3.0,
+   "bridges": 11835,
+   "bad": 610,
+   "need": 629,
+   "started": 461,
+   "done": 245,
+   "pipe_old": 28.0,
+   "pipe_renew": 0.7
+  },
+  {
+   "name": "大阪府",
+   "short": "大阪",
+   "at": [
+    4,
+    7
+   ],
+   "pop": 8759312,
+   "change": -0.9,
+   "bridges": 10161,
+   "bad": 331,
+   "need": 364,
+   "started": 268,
+   "done": 196,
+   "pipe_old": 36.3,
+   "pipe_renew": 0.8
+  },
+  {
+   "name": "兵庫県",
+   "short": "兵庫",
+   "at": [
+    4,
+    6
+   ],
+   "pop": 5317792,
+   "change": -2.7,
+   "bridges": 27517,
+   "bad": 889,
+   "need": 1018,
+   "started": 888,
+   "done": 754,
+   "pipe_old": 27.6,
+   "pipe_renew": 0.5
+  },
+  {
+   "name": "奈良県",
+   "short": "奈良",
+   "at": [
+    5,
+    7
+   ],
+   "pop": 1268181,
+   "change": -4.3,
+   "bridges": 9311,
+   "bad": 718,
+   "need": 831,
+   "started": 616,
+   "done": 434,
+   "pipe_old": 31.6,
+   "pipe_renew": 0.6
+  },
+  {
+   "name": "和歌山県",
+   "short": "和歌山",
+   "at": [
+    5,
+    8
+   ],
+   "pop": 863757,
+   "change": -6.4,
+   "bridges": 11189,
+   "bad": 630,
+   "need": 662,
+   "started": 422,
+   "done": 325,
+   "pipe_old": 24.5,
+   "pipe_renew": 0.5
+  },
+  {
+   "name": "鳥取県",
+   "short": "鳥取",
+   "at": [
+    3,
+    6
+   ],
+   "pop": 523073,
+   "change": -5.5,
+   "bridges": 6977,
+   "bad": 786,
+   "need": 906,
+   "started": 609,
+   "done": 404,
+   "pipe_old": 18.7,
+   "pipe_renew": 0.6
+  },
+  {
+   "name": "島根県",
+   "short": "島根",
+   "at": [
+    2,
+    6
+   ],
+   "pop": 628887,
+   "change": -6.3,
+   "bridges": 13609,
+   "bad": 893,
+   "need": 901,
+   "started": 538,
+   "done": 376,
+   "pipe_old": 23.9,
+   "pipe_renew": 0.5
+  },
+  {
+   "name": "岡山県",
+   "short": "岡山",
+   "at": [
+    3,
+    7
+   ],
+   "pop": 1807160,
+   "change": -4.3,
+   "bridges": 31561,
+   "bad": 1865,
+   "need": 1798,
+   "started": 1250,
+   "done": 872,
+   "pipe_old": 23.5,
+   "pipe_renew": 0.5
+  },
+  {
+   "name": "広島県",
+   "short": "広島",
+   "at": [
+    2,
+    7
+   ],
+   "pop": 2682786,
+   "change": -4.2,
+   "bridges": 21615,
+   "bad": 1749,
+   "need": 1997,
+   "started": 1306,
+   "done": 839,
+   "pipe_old": 28.5,
+   "pipe_renew": 0.6
+  },
+  {
+   "name": "山口県",
+   "short": "山口",
+   "at": [
+    1,
+    6
+   ],
+   "pop": 1262770,
+   "change": -5.9,
+   "bridges": 14091,
+   "bad": 1613,
+   "need": 1720,
+   "started": 997,
+   "done": 507,
+   "pipe_old": 30.3,
+   "pipe_renew": 0.6
+  },
+  {
+   "name": "徳島県",
+   "short": "徳島",
+   "at": [
+    4,
+    9
+   ],
+   "pop": 674790,
+   "change": -6.2,
+   "bridges": 12240,
+   "bad": 1007,
+   "need": 1158,
+   "started": 909,
+   "done": 507,
+   "pipe_old": 30.9,
+   "pipe_renew": 0.4
+  },
+  {
+   "name": "香川県",
+   "short": "香川",
+   "at": [
+    4,
+    8
+   ],
+   "pop": 906828,
+   "change": -4.6,
+   "bridges": 7347,
+   "bad": 379,
+   "need": 456,
+   "started": 402,
+   "done": 298,
+   "pipe_old": 31.6,
+   "pipe_renew": 0.6
+  },
+  {
+   "name": "愛媛県",
+   "short": "愛媛",
+   "at": [
+    3,
+    8
+   ],
+   "pop": 1259907,
+   "change": -5.6,
+   "bridges": 11596,
+   "bad": 1107,
+   "need": 1120,
+   "started": 845,
+   "done": 528,
+   "pipe_old": 23.9,
+   "pipe_renew": 0.6
+  },
+  {
+   "name": "高知県",
+   "short": "高知",
+   "at": [
+    3,
+    9
+   ],
+   "pop": 642836,
+   "change": -7.0,
+   "bridges": 12712,
+   "bad": 1127,
+   "need": 1209,
+   "started": 896,
+   "done": 604,
+   "pipe_old": 27.2,
+   "pipe_renew": 0.4
+  },
+  {
+   "name": "福岡県",
+   "short": "福岡",
+   "at": [
+    1,
+    7
+   ],
+   "pop": 5077785,
+   "change": -1.1,
+   "bridges": 28177,
+   "bad": 1066,
+   "need": 1257,
+   "started": 1098,
+   "done": 735,
+   "pipe_old": 26.0,
+   "pipe_renew": 0.7
+  },
+  {
+   "name": "佐賀県",
+   "short": "佐賀",
+   "at": [
+    0,
+    7
+   ],
+   "pop": 780675,
+   "change": -3.8,
+   "bridges": 12248,
+   "bad": 424,
+   "need": 470,
+   "started": 383,
+   "done": 266,
+   "pipe_old": 19.5,
+   "pipe_renew": 0.6
+  },
+  {
+   "name": "長崎県",
+   "short": "長崎",
+   "at": [
+    0,
+    8
+   ],
+   "pop": 1232040,
+   "change": -6.1,
+   "bridges": 9668,
+   "bad": 341,
+   "need": 427,
+   "started": 378,
+   "done": 269,
+   "pipe_old": 24.1,
+   "pipe_renew": 0.6
+  },
+  {
+   "name": "熊本県",
+   "short": "熊本",
+   "at": [
+    0,
+    9
+   ],
+   "pop": 1677302,
+   "change": -3.5,
+   "bridges": 19141,
+   "bad": 1080,
+   "need": 1133,
+   "started": 831,
+   "done": 492,
+   "pipe_old": 20.0,
+   "pipe_renew": 0.5
+  },
+  {
+   "name": "大分県",
+   "short": "大分",
+   "at": [
+    1,
+    8
+   ],
+   "pop": 1076353,
+   "change": -4.2,
+   "bridges": 10564,
+   "bad": 1131,
+   "need": 1197,
+   "started": 962,
+   "done": 523,
+   "pipe_old": 22.6,
+   "pipe_renew": 0.7
+  },
+  {
+   "name": "宮崎県",
+   "short": "宮崎",
+   "at": [
+    1,
+    9
+   ],
+   "pop": 1017628,
+   "change": -4.9,
+   "bridges": 8886,
+   "bad": 198,
+   "need": 227,
+   "started": 173,
+   "done": 134,
+   "pipe_old": 28.7,
+   "pipe_renew": 0.6
+  },
+  {
+   "name": "鹿児島県",
+   "short": "鹿児島",
+   "at": [
+    1,
+    10
+   ],
+   "pop": 1511783,
+   "change": -4.8,
+   "bridges": 10127,
+   "bad": 762,
+   "need": 828,
+   "started": 682,
+   "done": 387,
+   "pipe_old": 26.5,
+   "pipe_renew": 0.6
+  },
+  {
+   "name": "沖縄県",
+   "short": "沖縄",
+   "at": [
+    0,
+    10
+   ],
+   "pop": 1466548,
+   "change": -0.1,
+   "bridges": 2291,
+   "bad": 207,
+   "need": 193,
+   "started": 126,
+   "done": 55,
+   "pipe_old": 20.1,
+   "pipe_renew": 0.5
+  }
+ ],
+ "size": [
+  {
+   "name": "5千人未満",
+   "bridges": 32.2,
+   "roads": 72.1,
+   "eng": 1.4,
+   "budget": 0.4,
+   "done": 66,
+   "slow": 14.9,
+   "fast": 4.8,
+   "n": 188
+  },
+  {
+   "name": "5千〜1万人",
+   "bridges": 16.3,
+   "roads": 35.5,
+   "eng": 2.2,
+   "budget": 0.5,
+   "done": 72,
+   "slow": 12.9,
+   "fast": 10.2,
+   "n": 147
+  },
+  {
+   "name": "1〜3万人",
+   "bridges": 12.1,
+   "roads": 23.0,
+   "eng": 5.5,
+   "budget": 0.8,
+   "done": 67,
+   "slow": 13.2,
+   "fast": 8.7,
+   "n": 310
+  },
+  {
+   "name": "3〜5万人",
+   "bridges": 8.8,
+   "roads": 16.3,
+   "eng": 12.1,
+   "budget": 1.1,
+   "done": 68,
+   "slow": 13.6,
+   "fast": 13.6,
+   "n": 176
+  },
+  {
+   "name": "5〜10万人",
+   "bridges": 5.6,
+   "roads": 11.6,
+   "eng": 25.4,
+   "budget": 1.6,
+   "done": 66,
+   "slow": 18.9,
+   "fast": 13.4,
+   "n": 164
+  },
+  {
+   "name": "10〜30万人",
+   "bridges": 3.4,
+   "roads": 6.9,
+   "eng": 73.2,
+   "budget": 3.1,
+   "done": 66,
+   "slow": 8.8,
+   "fast": 12.2,
+   "n": 147
+  },
+  {
+   "name": "30万人以上",
+   "bridges": 2.2,
+   "roads": 4.1,
+   "eng": 298.0,
+   "budget": 14.1,
+   "done": 73,
+   "slow": 5.7,
+   "fast": 22.9,
+   "n": 70
+  }
+ ],
+ "owner": [
+  {
+   "name": "国土交通省",
+   "need": 3684,
+   "start": 91,
+   "done": 52,
+   "by": [
+    100,
+    100,
+    95,
+    85,
+    75
+   ]
+  },
+  {
+   "name": "都道府県・政令市など",
+   "need": 16907,
+   "start": 81,
+   "done": 49,
+   "by": [
+    92,
+    89,
+    81,
+    75,
+    65
+   ]
+  },
+  {
+   "name": "市区町村",
+   "need": 31587,
+   "start": 63,
+   "done": 43,
+   "by": [
+    78,
+    74,
+    63,
+    51,
+    44
+   ]
+  }
+ ],
+ "water": [
+  {
+   "name": "5千人未満",
+   "old": 23.12,
+   "renew": 0.41,
+   "cost": 290.03
+  },
+  {
+   "name": "5千〜1万人",
+   "old": 23.36,
+   "renew": 0.54,
+   "cost": 240.31
+  },
+  {
+   "name": "1〜1.5万人",
+   "old": 26.86,
+   "renew": 0.39,
+   "cost": 202.75
+  },
+  {
+   "name": "1.5〜3万人",
+   "old": 24.31,
+   "renew": 0.41,
+   "cost": 196.75
+  },
+  {
+   "name": "3〜5万人",
+   "old": 24.16,
+   "renew": 0.46,
+   "cost": 184.25
+  },
+  {
+   "name": "5〜10万人",
+   "old": 24.61,
+   "renew": 0.54,
+   "cost": 178.92
+  },
+  {
+   "name": "10〜15万人",
+   "old": 25.85,
+   "renew": 0.57,
+   "cost": 169.31
+  },
+  {
+   "name": "15〜30万人",
+   "old": 28.4,
+   "renew": 0.58,
+   "cost": 173.56
+  },
+  {
+   "name": "30万人以上",
+   "old": 29.7,
+   "renew": 0.69,
+   "cost": 169.99
+  },
+  {
+   "name": "政令市など",
+   "old": 29.51,
+   "renew": 0.86,
+   "cost": 189.6
+  }
+ ],
+ "pit": [
+  [
+   "1万人未満",
+   0.2
+  ],
+  [
+   "1〜5万人",
+   0.6
+  ],
+  [
+   "5〜10万人",
+   1.8
+  ],
+  [
+   "10〜30万人",
+   3.1
+  ],
+  [
+   "30万人以上",
+   6.3
+  ],
+  [
+   "政令市と東京23区",
+   13.5
+  ]
+ ],
+ "lines": {
+  "cost": {
+   "title": "1年にかかる維持と更新の費用(国の推計、兆円)",
+   "unit": "兆",
+   "digits": 1,
+   "max": 14,
+   "step": 2,
+   "from": 2018,
+   "to": 2048,
+   "series": [
+    {
+     "name": "こわれてから直す",
+     "cls": "s0",
+     "every": 20,
+     "dots": true,
+     "parts": [
+      [
+       [
+        2018,
+        5.2
+       ],
+       [
+        2023,
+        8.5
+       ],
+       [
+        2028,
+        8.4
+       ],
+       [
+        2038,
+        9.8
+       ],
+       [
+        2048,
+        12.3
+       ]
+      ]
+     ]
+    },
+    {
+     "name": "こわれる前に直す",
+     "cls": "s1",
+     "every": 20,
+     "dots": true,
+     "parts": [
+      [
+       [
+        2018,
+        5.2
+       ],
+       [
+        2023,
+        6.0
+       ],
+       [
+        2028,
+        6.4
+       ],
+       [
+        2038,
+        6.6
+       ],
+       [
+        2048,
+        6.5
+       ]
+      ]
+     ]
+    }
+   ]
+  },
+  "pipe": {
+   "title": "40年を超えた水道管の割合",
+   "unit": "%",
+   "digits": 1,
+   "max": 30,
+   "step": 10,
+   "from": 2007,
+   "to": 2023,
+   "series": [
+    {
+     "name": "40年を超えた水道管",
+     "cls": "s0",
+     "mark": [
+      [
+       2007,
+       false
+      ]
+     ],
+     "parts": [
+      [
+       [
+        2007,
+        6.3
+       ],
+       [
+        2008,
+        7.0
+       ],
+       [
+        2009,
+        7.1
+       ],
+       [
+        2010,
+        7.8
+       ],
+       [
+        2011,
+        8.5
+       ],
+       [
+        2012,
+        9.5
+       ],
+       [
+        2013,
+        10.5
+       ],
+       [
+        2014,
+        12.1
+       ],
+       [
+        2015,
+        13.6
+       ],
+       [
+        2016,
+        14.8
+       ],
+       [
+        2017,
+        16.3
+       ],
+       [
+        2018,
+        17.6
+       ],
+       [
+        2019,
+        19.1
+       ],
+       [
+        2020,
+        20.6
+       ],
+       [
+        2021,
+        22.1
+       ],
+       [
+        2022,
+        23.6
+       ],
+       [
+        2023,
+        25.3
+       ]
+      ]
+     ]
+    }
+   ]
+  },
+  "renew": {
+   "title": "1年に取り替えた水道管の割合",
+   "unit": "%",
+   "digits": 2,
+   "max": 1,
+   "step": 0.5,
+   "from": 2007,
+   "to": 2023,
+   "series": [
+    {
+     "name": "1年に取り替えた割合",
+     "cls": "s1",
+     "mark": [
+      [
+       2007,
+       false
+      ]
+     ],
+     "parts": [
+      [
+       [
+        2007,
+        0.94
+       ],
+       [
+        2008,
+        0.88
+       ],
+       [
+        2009,
+        0.87
+       ],
+       [
+        2010,
+        0.79
+       ],
+       [
+        2011,
+        0.77
+       ],
+       [
+        2012,
+        0.77
+       ],
+       [
+        2013,
+        0.79
+       ],
+       [
+        2014,
+        0.76
+       ],
+       [
+        2015,
+        0.74
+       ],
+       [
+        2016,
+        0.75
+       ],
+       [
+        2017,
+        0.7
+       ],
+       [
+        2018,
+        0.68
+       ],
+       [
+        2019,
+        0.67
+       ],
+       [
+        2020,
+        0.65
+       ],
+       [
+        2021,
+        0.64
+       ],
+       [
+        2022,
+        0.64
+       ],
+       [
+        2023,
+        0.61
+       ]
+      ]
+     ]
+    }
+   ]
+  }
+ }
+}

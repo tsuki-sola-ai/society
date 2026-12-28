@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>橋と水道の老朽化 くわしい数字</title>
+<meta name="description" content="町の大きさ別、都道府県別の橋と水道の数字、費用の推計、分からなかったことをまとめます。">
+<link rel="stylesheet" href="../../assets/base.css">
+<link rel="stylesheet" href="../../assets/lines.css">
+<link rel="stylesheet" href="../../assets/rokyuka.css">
+</head>
+<body>
+<main>
+  <header>
+    <nav class="muted"><a href="../">← 人が減る町の橋や水道は、放置されているのか</a></nav>
+    <p class="part">くわしい数字</p>
+    <h1>橋と水道の老朽化を、数字で確かめる</h1>
+  </header>
+
+  <section id="towa">
+    <h2>4つの問いで確かめる</h2>
+    <p>比べる年、中身、どこの町か、理由。この4つを、悪い話にも良い話にも同じように当てました。</p>
+    <div class="judge">
+<article><header><h3>小さな町ほど、1人当たりの負担が重い</h3><span class="mark bad">言える</span></header><dl><dt>比べる年</dt><dd>水道の費用は、2020年度から2024年度まで、5千人未満の町が30万人以上の市を毎年上回ります。橋と道路の量は、2023年度の1時点です。</dd><dt>中身</dt><dd>橋の数、道路の長さ、水道の費用の3つとも同じ向きです。</dd><dt>どこの町か</dt><dd>人口の7つの区分で、小さくなるほど順に重くなります。</dd><dt>理由</dt><dd>人が減っても、橋や管の長さが変わらないためです。</dd></dl></article>
+<article><header><h3>小さな町ほど、傷んだ橋を直していない</h3><span class="mark mix">言い切れない</span></header><dl><dt>比べる年</dt><dd>2014〜2018年度の点検分では、町の大きさによる傾向はありません。2019〜2023年度の点検分は、町の大きさ別の数字を確かめられませんでした。</dd><dt>中身</dt><dd>通行止めにしただけの橋や、見守るだけの橋は「直した」に入りません。</dd><dt>どこの町か</dt><dd>平均は66〜73%でそろっています。ただ、20%に届かない所は、10万人未満で13〜19%、10万人以上で6〜9%です。いちばん多いのは5〜10万人の19%で、最も小さな町ではありません。</dd><dt>理由</dt><dd>国は、橋の数、傷み具合、予算など、いくつもの事情で差が出るとしています。</dd></dl></article>
+<article><header><h3>市区町村の修繕は、国や県より遅い</h3><span class="mark bad">言える</span></header><dl><dt>比べる年</dt><dd>2019〜2023年度のどの年度の点検分でも、市区町村がいちばん低い割合です。</dd><dt>中身</dt><dd>着手でも完了でも同じ順です。</dd><dt>どこの町か</dt><dd>市区町村のうち、政令市は都道府県の側に入っています。残りの市区町村の中のばらつきは見えません。</dd><dt>理由</dt><dd>橋の数に対して、技術者と予算が少ないことが考えられます。どれが主な理由かは確かめられていません。</dd></dl></article>
+<article><header><h3>傷んだ橋は減っている</h3><span class="mark good">数は減った</span></header><dl><dt>比べる年</dt><dd>2018年度末 69,051、2023年度末 56,463、2025年度末 51,046と、続けて減りました。</dd><dt>中身</dt><dd>同じ間に、建設から50年を過ぎた橋は約13万から約24万に増えました。これから傷む橋は多くなります。</dd><dt>どこの町か</dt><dd>全国の合計です。町の大きさ別の増減は確かめていません。</dd><dt>理由</dt><dd>修繕のほかに、撤去や、点検のたびの判定の変化も入ります。修繕だけで減ったとは言えません。</dd></dl></article>
+    </div>
+  </section>
+
+  <section id="hashi">
+    <h2>橋: 人口の減り方と、修繕の進み方</h2>
+    <div id="z-scatter"></div>
+    <p>点の1つが1つの都道府県です。右上がりにわずかに寄りますが、ばらつきが大きく、関係は弱いものです(相関係数は0.2)。人口の減り方だけでは、修繕の遅れは説明できません。</p>
+    <h3>管理者ごとの、修繕に着手した割合</h3>
+    <div id="z-owner"></div>
+    <p class="muted">2025年度末の状況です。国は、点検から5年以内に着手することを目安にしています。2019年度と2020年度の点検分は、100%になっている時期です。</p>
+  </section>
+
+  <section id="kibo">
+    <h2>町の大きさ別の、抱える量と人手</h2>
+    <div id="z-sizes"></div>
+    <p class="muted">橋の数と修繕は2023年度、道路は2023年度、職員は2024年、維持補修費は2022年度の数字です。修繕は、2014〜2018年度の点検で早めに直すべきとされた橋について、次の点検が一回りした時点の割合です。割合は町ごとの値の平均です。該当する橋がない町は入っていません。</p>
+  </section>
+
+  <section id="suido">
+    <h2>水道: 古い管は増え、取り替えは遅くなった</h2>
+    <div class="lc" id="z-pipe"></div>
+    <div class="lc" id="z-renew"></div>
+    <p>1年に0.6%の速さでは、すべてを取り替えるのに160年ほどかかる計算です。</p>
+    <h3>町の大きさ別</h3>
+    <div id="z-water"></div>
+    <p>古い管の割合は、小さな町より大きな市のほうがやや高めです。一方、取り替えの速さと、水1m³にかかる費用では、小さな町が不利です。</p>
+    <p class="muted">2024年度の数字で、同じ規模の水道の平均です。40年は会計上の耐用年数で、40年を超えたらすぐこわれるという意味ではありません。</p>
+    <h3>下水道が原因の陥没は、大都市に多い</h3>
+    <div id="z-pit"></div>
+    <p class="muted">2022年度の数字です。2025年1月に大きな陥没が起きた埼玉県八潮市も、人口が減っている町ではありません。古い下水道が都市に多いためと考えられます。</p>
+  </section>
+
+  <section id="hiyou">
+    <h2>費用: こわれる前と、こわれてから</h2>
+    <div class="lc" id="z-cost"></div>
+    <p>国の推計には幅があり、グラフは大きいほうの額です。2048年度は、こわれる前に直すと5.9兆〜6.5兆円、こわれてから直すと10.9兆〜12.3兆円です。</p>
+    <ul class="do">
+      <li><strong>入っているもの:</strong> 道路、河川、下水道、港湾、公園、公営住宅など12分野。国、都道府県、市町村が管理するもの。</li>
+      <li><strong>入っていないもの:</strong> 水道、学校や役場、鉄道、高速道路会社の道路(別に約19.4兆円)、災害からの復旧。</li>
+      <li><strong>弱いところ:</strong> 2018年の推計で、その後の物価の上がりは反映されていません。こわれてから直す場合の額は、比べるための試算です。</li>
+    </ul>
+    <p>町ごとの将来の費用は、総務省が全国分の表を公開しています。この案では中身を確かめられなかったため、町ごとの金額は載せていません。</p>
+  </section>
+
+  <section id="ken47">
+    <h2>47都道府県の表</h2>
+    <p class="muted">人口の減り方が大きい順です。橋は都道府県と市区町村が管理するもので、2019〜2023年度の点検で早めに直すべきとされた分、2025年度末の状況です。水道は2023年度です。</p>
+    <div id="z-kens"></div>
+  </section>
+
+  <section>
+    <h2>分からなかったこと、数字の弱いところ</h2>
+    <ul class="do">
+      <li><strong>市町村ごとの重なり:</strong> 人口の減り方と修繕の遅れは、都道府県の単位でしか重ねていません。県の中の差は見えません。</li>
+      <li><strong>通行止めの橋の数:</strong> 直さずに通行止めにした橋がどれだけあるかは、全国の数字を見つけられませんでした。「放置」がここに隠れている可能性があります。</li>
+      <li><strong>秋田県が低い理由:</strong> 着手の割合が43%にとどまる理由は、確かめていません。</li>
+      <li><strong>小さな町に古い水道管が少なめな理由:</strong> 水道ができた時期が遅いことが考えられますが、確かめた資料は見つかっていません。</li>
+      <li><strong>学校や役場など建物の古さ:</strong> この案では扱っていません。</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>出典</h2>
+    <ul class="do">
+      <li>橋の点検と修繕: 国土交通省 <a href="https://www.mlit.go.jp/road/sisaku/yobohozen/yobohozen_maint_r07.html">道路メンテナンス年報(2025年度)</a>と、同じページの都道府県別の表</li>
+      <li>町の大きさ別: 国土交通省 <a href="https://www.mlit.go.jp/sogoseisaku/maintenance/_pdf/gunmane_kentou_keikaku07_03.pdf">全国自治体のインフラメンテナンス見える化について</a></li>
+      <li>人口: 総務省統計局 <a href="https://www.stat.go.jp/data/kokusei/2025/kekka/pdf/outline_01.pdf">2025年国勢調査 人口等基本集計</a></li>
+      <li>水道(都道府県別): 総務省 <a href="https://www.soumu.go.jp/main_content/001022598.pdf">水道事業の現状等(2025年7月)</a></li>
+      <li>水道(推移): 総務省の資料 <a href="https://lfb.mof.go.jp/hokuriku/content/010/2026120701.pdf">スライド8</a>(元は日本水道協会「水道統計」)</li>
+      <li>水道(規模別): 各団体の経営比較分析表(2024年度決算)にのる、同じ規模の平均。例 <a href="https://www.pref.wakayama.lg.jp/prefg/010600/03_zaisei/keieihikaku/R6/d00221796_d/fil/2024_304069_46_010_001.pdf">5千人未満</a>、<a href="https://www.pref.saitama.lg.jp/documents/279693/07.pdf">30万人以上</a></li>
+      <li>水道の必要な費用: 国土交通省の <a href="https://www.meti.go.jp/shingikai/sankoshin/chiiki_keizai/kogyoyo_suido/pdf/016_06_00.pdf">2024年6月の資料</a>(2021〜2050年度の平均、2020年の価格)</li>
+      <li>陥没: 国土技術政策総合研究所 <a href="https://www.nilim.go.jp/lab/ebg/pdf/R4d_kanrienchou_kanbotsu.pdf">2022年度の件数</a></li>
+      <li>費用: 国土交通省 <a href="https://www.mlit.go.jp/sogoseisaku/maintenance/_pdf/research01_02_pdf02.pdf">将来の維持管理・更新費の推計(2018年11月)</a></li>
+    </ul>
+    <p class="muted">1人当たり、1万人当たり、割合、「約15倍」「約160年」は、これらの数字からの計算です。</p>
+  </section>
+
+  <footer><a href="../">要約に戻る</a> ・ <a href="../jitsurei/">実例</a> ・ <a href="../../kanri/">データの管理状況</a><span data-views="page" hidden> ・ 閲覧 <b></b>回</span></footer>
+</main>
+<script src="../../assets/views.js"></script>
+<script src="../../assets/lines.js"></script>
+<script src="../../assets/rokyuka.js"></script>
+<script>
+fetch('../../data/rokyuka.json').then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); }).then((d) => rokyuka(document, d))
+  .catch((e) => { console.error(e); document.querySelectorAll('[id^="z-"]').forEach((b) => { if (!b.childNodes.length) b.textContent = 'データを読み込めませんでした。'; }); });
+</script>
+<script data-goatcounter="https://tsuki-sola.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>

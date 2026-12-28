@@ -183,6 +183,16 @@ check(reserve["outlook"].get("kind") == "推計", "reserve: 見通しに 推計 
 for key in ["history", "latest", "flow", "financing", "outlook", "replacement", "kiso_full"]:
     check(bool(reserve[key].get("source", {}).get("url")), f"reserve: {key} に出典がない")
 
+# 老朽化: 47都道府県の合計が、国の公表値(道路メンテナンス年報 2025年度)と一致すること
+rokyuka = load("rokyuka.json")
+ken = rokyuka["ken"]
+check(len(ken) == 47 and len({tuple(k["at"]) for k in ken}) == 47, "rokyuka: 都道府県が47でないか、地図の位置が重なっている")
+for key, total in {"need": 48494, "started": 33541, "done": 21833, "bad": 44669, "bridges": 661931, "pop": 122972528}.items():
+    check(sum(k[key] for k in ken) == total, f"rokyuka: {key} の合計が公表値と合わない")
+check(all(k["done"] <= k["started"] <= k["need"] for k in ken), "rokyuka: 完了、着手、必要の大小が合わない")
+for s in rokyuka["size"]:
+    check(s["slow"] + s["fast"] <= 100 and 0 < s["done"] <= 100, f"rokyuka: {s['name']} の割合が範囲外")
+
 # 問いの台帳: 一覧と管理ページの元になる。ページとデータファイルが実在すること
 ROOT = DATA.parent
 questions = load("questions.json")

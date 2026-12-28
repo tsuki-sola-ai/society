@@ -431,5 +431,83 @@
         "as_of": "2026年6月"
       }
     ]
+  },
+  {
+    "id": "rokyuka",
+    "title": "人が減る町の橋や水道は、放置されているのか",
+    "conclusion": "放置というより、少ない人数で抱える量が多すぎます。1人当たりの橋の数は、大きな市の約15倍です。",
+    "summary": "橋と水道の古さ、直す費用、人口の減り方を、都道府県と町の大きさで重ねて見ます。",
+    "url": "rokyuka/",
+    "sources": [
+      {
+        "name": "道路メンテナンス年報",
+        "publisher": "国土交通省",
+        "url": "https://www.mlit.go.jp/road/sisaku/yobohozen/yobohozen_maint_r07.html",
+        "frequency": "年1回(8月ごろ)",
+        "method": "手動",
+        "data": "都道府県別の橋の判定と修繕の状況",
+        "file": "data/rokyuka.json",
+        "as_of": "2025年度末"
+      },
+      {
+        "name": "全国自治体のインフラメンテナンス見える化について",
+        "publisher": "国土交通省",
+        "url": "https://www.mlit.go.jp/sogoseisaku/maintenance/_pdf/gunmane_kentou_keikaku07_03.pdf",
+        "frequency": "新しい資料が出たとき",
+        "method": "手動",
+        "data": "人口規模別の橋、道路、職員、修繕の完了率",
+        "file": "data/rokyuka.json",
+        "as_of": "2022〜2024年度"
+      },
+      {
+        "name": "国勢調査 人口等基本集計",
+        "publisher": "総務省統計局",
+        "url": "https://www.stat.go.jp/data/kokusei/2025/kekka/pdf/outline_01.pdf",
+        "frequency": "5年に1回",
+        "method": "手動",
+        "data": "都道府県別の人口と増減率",
+        "file": "data/rokyuka.json",
+        "as_of": "2025年10月"
+      },
+      {
+        "name": "水道事業の現状等",
+        "publisher": "総務省",
+        "url": "https://www.soumu.go.jp/main_content/001022598.pdf",
+        "frequency": "年1回",
+        "method": "手動",
+        "data": "都道府県別の古い水道管と取り替えの割合",
+        "file": "data/rokyuka.json",
+        "as_of": "2023年度"
+      },
+      {
+        "name": "将来の維持管理・更新費の推計",
+        "publisher": "国土交通省",
+        "url": "https://www.mlit.go.jp/sogoseisaku/maintenance/_pdf/research01_02_pdf02.pdf",
+        "frequency": "新しい推計が出たとき",
+        "method": "手動",
+        "data": "12分野の30年間の費用",
+        "file": "data/rokyuka.json",
+        "as_of": "2018年11月"
+      }
+    ]
+  },
+  {
+    "id": "rokyuka-jitsurei",
+    "title": "古い橋や水道を、町はどうしているのか",
+    "conclusion": "手入れや統合には結果の出た例があります。町全体の費用を下げ続けた例は、見つかりませんでした。",
+    "summary": "住民の手入れ、水道の統合、橋の撤去など9つの実例を、結果と副作用の両方から見ます。",
+    "url": "rokyuka/jitsurei/",
+    "sources": [
+      {
+        "name": "実例の経緯(自治体の資料、報道)",
+        "publisher": "各出典",
+        "url": "rokyuka/jitsurei/",
+        "frequency": "新しい資料が出たとき",
+        "method": "手動",
+        "data": "取り組みの時期、結果、費用",
+        "file": "rokyuka/jitsurei/index.html",
+        "as_of": "項目ごとに異なる"
+      }
+    ]
   }
 ]
