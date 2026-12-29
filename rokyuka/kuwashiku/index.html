@@ -7,7 +7,7 @@
 <meta name="description" content="町の大きさ別、都道府県別の橋と水道の数字、費用の推計、分からなかったことをまとめます。">
 <link rel="stylesheet" href="../../assets/base.css">
 <link rel="stylesheet" href="../../assets/lines.css">
-<link rel="stylesheet" href="../../assets/rokyuka.css?v=3">
+<link rel="stylesheet" href="../../assets/rokyuka.css?v=4">
 </head>
 <body>
 <main>
@@ -191,7 +191,7 @@
 </main>
 <script src="../../assets/views.js"></script>
 <script src="../../assets/lines.js"></script>
-<script src="../../assets/rokyuka.js?v=3"></script>
+<script src="../../assets/rokyuka.js?v=4"></script>
 <script>
 fetch('../../data/rokyuka.json').then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); }).then((d) => rokyuka(document, d))
   .catch((e) => { console.error(e); document.querySelectorAll('[id^="z-"]').forEach((b) => { if (!b.childNodes.length) b.textContent = 'データを読み込めませんでした。'; }); });

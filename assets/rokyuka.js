@@ -67,12 +67,12 @@ const prefMap = (box, d, o) => {
     view = v; const m = modes[v];
     choices.querySelectorAll('button').forEach((b) => b.setAttribute('aria-pressed', b.dataset.v === v));
     d.ken.forEach((k) => { shape[k.name].style.fill = shade(m.cut.filter((c) => m.of(k) >= c).length, m.hue); });
-    how.textContent = m.how + HOW; key.replaceChildren(...swatches(m)); note.textContent = m.note || ''; note.hidden = !m.note; pick(now);
+    how.textContent = m.how + HOW; key.replaceChildren(el('b', '', `「${m.name}」の色分け(区切りは、${o.levels ? '段階' : '選んだもの'}ごとに違います)`), ...swatches(m)); note.textContent = m.note || ''; note.hidden = !m.note; pick(now);
   };
   for (const v in modes) { const b = el('button', o.levels ? 'level' : '', ...(o.levels ? o.levels(modes[v]) : [modes[v].name])); b.type = 'button'; b.dataset.v = v; b.addEventListener('click', () => show(v)); choices.append(b); }
   sel.addEventListener('change', () => pick(sel.value)); lab.append(sel); stage.append(svg, tip);
   box.style.cssText = 'display:flex;flex-direction:column;gap:12px';
-  box.append(choices, how, stage, key, note, el('div', 'pick', lab), read); show(o.first); onResize(stage, () => pick(now));
+  box.append(choices, how, key, stage, note, el('div', 'pick', lab), read); show(o.first); onResize(stage, () => pick(now));
 };
 const rankList = (title, rows, cls) => { const top = rows[0][1]; return el('div', 'rank ' + cls, el('h3', '', title), ...rows.map(([n, v, t]) => el('div', 'r', el('span', '', n), el('span', 'b', width(v, top)), el('b', '', t)))); };
 
