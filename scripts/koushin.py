@@ -326,4 +326,5 @@ if __name__ == "__main__":
     elif args[0] == "--url":
         run.program(run.sources[args[1]], {"main": args[2]})
         run.save()
-    print("\n".join(run.report) or "新しい版はなかった")
+    if not run.report:
+        print("新しい版はなかった")
