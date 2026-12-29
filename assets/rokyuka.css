@@ -93,6 +93,7 @@ button.level:focus-visible{outline:2px solid var(--c1);outline-offset:2px}
 .japan .edge{fill:none;stroke:var(--fg);stroke-width:2;pointer-events:none}
 .japan .inset{fill:none;stroke:var(--line);stroke-width:1.5;pointer-events:none}
 .keyrow{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:13px;line-height:1.6}
+.keyrow b{flex-basis:100%;font-weight:600}
 .keyrow span{display:flex;align-items:center;gap:6px}
 .keyrow i{width:14px;height:14px;border-radius:3px;flex:none}
 /* 起きた事故 */
