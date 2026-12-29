@@ -126,7 +126,7 @@ def find(src, web):
         return None
     url = best[1]
     if "hop" in look:
-        url = next((u for u, t in links(web.html(url), url) if re.search(look["hop"], t)), None)
+        url = next((u for u, t in links(web.html(url), url) if re.search(look["hop"], t + " " + u)), None)
         if url is None:
             raise ValueError("公表ページの先に、資料のリンクが見つからない")
     return {"main": url}
