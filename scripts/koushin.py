@@ -290,9 +290,17 @@ class Run:
         for path in sorted((folder or D / "inbox").glob("*.json")):
             x = json.loads(path.read_text(encoding="utf-8"))
             src = self.sources[x["source"]]
+            path.unlink()
+            if x.get("none"):                       # 読んだが、新しい版はまだなかった
+                self.none([src["id"]], save=False)
+                continue
+            if "look" in x:                         # 公表の場所か名前が変わっていた。直した見つけ方で、プログラムがもう一度読む
+                src.update(page=x.get("page", src["page"]), look=x["look"])
+                self.todo["claude"].pop(src["id"], None)
+                self.program(src) if src["who"] == "program" else self.claude(src)
+                continue
             ed = dict(period=x["period"], as_of=x["as_of"], sums=x.get("sums", []), values=[dict(dict(prev=None, area=JAPAN, table="", period=x["period"]), **v) for v in x["values"]])
             self.take(src, ed, x["url"], x.get("by", "Claude"))
-            path.unlink()
         self.save()
 
     def release(self, ids):
@@ -301,13 +309,14 @@ class Run:
             self.take(self.sources[i], x, x["url"], x["by"], release=True)
         self.save()
 
-    def none(self, ids):
+    def none(self, ids, save=True):
         for i in ids:
             src = self.sources[i]
             self.todo["claude"].pop(i, None)
             src.update(checked=self.today.isoformat(), next=next_due(src, self.today))
             self.say(src, f"新しい版なし。次は {src['next'] or '公表ページが変わったとき'}")
-        self.save()
+        if save:
+            self.save()
 
 
 if __name__ == "__main__":

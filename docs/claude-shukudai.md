@@ -12,8 +12,8 @@
 `why`(理由)、`url`(資料)、`find`(読む数字)を見て、資料を開く。前の値と、数え方の説明(注)も読む。
 
 - **読めたとき**: `data/inbox/<id>.json` を作る。形は下のとおり。`prev` には、同じ資料に載っている1つ前の時点の値を書く。載っていなければ null にする
-- **新しい版がまだないとき**: `python scripts/koushin.py --none <id>`
-- **公表の場所や名前が変わっていたとき**: `data/sources.json` の `page` と `look` を直す案を、持ち主への確認として出す
+- **新しい版がまだないとき**: `data/inbox/<id>.json` に `{"source": "<id>", "none": true}` と書く
+- **公表の場所や名前が変わっていたとき**: `data/inbox/<id>.json` に、直した見つけ方を `{"source": "<id>", "page": "新しい公表ページ", "look": {…}}` と書く。`look` の書き方は `scripts/look.py` の先頭にある。公表している役所の同じサイトの中だけにする
 
 ```json
 {"source": "houjin", "period": "FY2025", "as_of": "2025年度", "url": "https://www.mof.go.jp/pri/reference/ssc/results/r7.pdf",

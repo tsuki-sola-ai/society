@@ -5,6 +5,7 @@
 """
 import copy
 import datetime
+import json
 import re
 import shutil
 import sys
@@ -123,6 +124,16 @@ def flow():
         assert any("向きが変わる" in w for w in r.todo["sola"]["taiki"]["why"]), "向きの変化を止めていない"
         was = copy.deepcopy(r.sources["taiki"])
         assert was["period"] == "2025" and "hold" in was, "止めたのに台帳が進んだ"
+        # Claude の返事: 新しい版なし、見つけ方の直し
+        box = tmp / "data/inbox"
+        box.mkdir(exist_ok=True)
+        for answer, want in ({"none": True}, lambda q: "taiki" not in q.todo["claude"] and q.sources["taiki"]["period"] == "2025"), ({"look": {"next": ["https://x/moved/r{r}"]}}, lambda q: "taiki" in q.todo["sola"]):
+            q = koushin.Run(day, Fake({"moved/r8": taiki}))
+            q.obs, q.sources = put("2025", 2254)
+            q.todo = {"claude": {"taiki": {}}, "sola": {}}
+            (box / "taiki.json").write_text(json.dumps(dict(source="taiki", **answer)), encoding="utf-8")
+            q.inbox()
+            assert want(q) and not list(box.iterdir()), f"Claude の返事を受け取れない: {answer}"
         # 改定: 前の値が少しだけ直されていたら、新しい方を使い、前の値を記録に残す
         src = r.sources["taiki"]
         ed = readers.taiki(lambda _: taiki)
@@ -145,7 +156,7 @@ def flow():
             else:
                 k.__defaults__ = v
         shutil.rmtree(tmp)
-    print("流れ: 変化なし、形の変化、合わない値、大きな動き、向きの変化、過去の直し、結論の7つを確かめた")
+    print("流れ: 変化なし、形の変化、合わない値、大きな動き、向きの変化、過去の直し、結論、Claudeの返事の8つを確かめた")
 
 
 def history():
