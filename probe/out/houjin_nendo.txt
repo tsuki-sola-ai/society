@@ -14,12 +14,12 @@
 <meta property="og:determiner" content="政府統計の総合窓口（ｅ－Ｓｔａｔ）は各府省等が公表する統計データを一つにまとめ、統計データを検索したり、地図上に表示できるなど、統計を利用する上で、たくさんの便利な機能を備えた政府統計のポータルサイトです。" />
 <meta property="og:site_name" content="政府統計の総合窓口" />
 <meta property="og:type" content="website" />
-<meta property="og:title" content="法人企業統計調査 | ファイル | 統計データを探す | 政府統計の総合窓口" />
+<meta property="og:title" content="法人企業統計調査 時系列データ | ファイル | 統計データを探す | 政府統計の総合窓口" />
 <meta property="og:image" content="https://www.e-stat.go.jp/themes/custom/estat/images/estat-ogp-for-fb.jpg" />
 <meta property="og:image:url" content="https://www.e-stat.go.jp/themes/custom/estat/images/estat-ogp-for-fb.jpg" />
 <meta property="fb:app_id" content="2208803312680129" />
 <meta name="twitter:card" content="summary" />
-<meta name="twitter:title" content="法人企業統計調査 | ファイル | 統計データを探す | 政府統計の総合窓口" />
+<meta name="twitter:title" content="法人企業統計調査 時系列データ | ファイル | 統計データを探す | 政府統計の総合窓口" />
 <meta name="twitter:image" content="https://www.e-stat.go.jp/themes/custom/estat/images/estat-ogp-for-twitter.jpg" />
 <meta name="twitter:image:alt" content="e-Stat" />
 <meta name="msapplication-config" content="/browserconfig.xml" />
@@ -36,7 +36,7 @@
 　本調査には、全ての営利法人等を調査対象としてその年度における確定決算の計数を調査する「年次別調査」と、資本金、出資金又は基金1,000万円以上の営利法人等を調査対象として四半期ごとに仮決算計数を調査する「四半期別調査」があります。
 　調査の結果は、「年次別調査」は9月に、「四半期別調査」は3月、6月、9月、12月に発表しています。" />
 
-    <title>法人企業統計調査 | ファイル | 統計データを探す | 政府統計の総合窓口</title>
+    <title>法人企業統計調査 時系列データ | ファイル | 統計データを探す | 政府統計の総合窓口</title>
     <link rel="stylesheet" media="all" href="/core/modules/system/css/components/align.module.css?tqjxts" />
 <link rel="stylesheet" media="all" href="/core/modules/system/css/components/container-inline.module.css?tqjxts" />
 <link rel="stylesheet" media="all" href="/core/modules/system/css/components/clearfix.module.css?tqjxts" />
@@ -89,7 +89,7 @@
   
     
 
-      <ul class="links"><li data-drupal-language="en" data-drupal-link-query="{&quot;layout&quot;:&quot;datalist&quot;,&quot;page&quot;:&quot;1&quot;,&quot;toukei&quot;:&quot;00350600&quot;,&quot;tstat&quot;:&quot;000001047744&quot;}" data-drupal-link-system-path="stat-search/files" class="en"><a href="/en/stat-search/files?layout=datalist&amp;page=1&amp;toukei=00350600&amp;tstat=000001047744" class="language-link" hreflang="en" data-drupal-link-query="{&quot;layout&quot;:&quot;datalist&quot;,&quot;page&quot;:&quot;1&quot;,&quot;toukei&quot;:&quot;00350600&quot;,&quot;tstat&quot;:&quot;000001047744&quot;}" data-drupal-link-system-path="stat-search/files">English</a></li><li data-drupal-language="ja" data-drupal-link-query="{&quot;layout&quot;:&quot;datalist&quot;,&quot;page&quot;:&quot;1&quot;,&quot;toukei&quot;:&quot;00350600&quot;,&quot;tstat&quot;:&quot;000001047744&quot;}" data-drupal-link-system-path="stat-search/files" class="ja is-active" aria-current="page"><a href="/stat-search/files?layout=datalist&amp;page=1&amp;toukei=00350600&amp;tstat=000001047744" class="language-link is-active" hreflang="ja" data-drupal-link-query="{&quot;layout&quot;:&quot;datalist&quot;,&quot;page&quot;:&quot;1&quot;,&quot;toukei&quot;:&quot;00350600&quot;,&quot;tstat&quot;:&quot;000001047744&quot;}" data-drupal-link-system-path="stat-search/files" aria-current="page">Japanese</a></li></ul>
+      <ul class="links"><li data-drupal-language="en" data-drupal-link-query="{&quot;cycle&quot;:&quot;8&quot;,&quot;layout&quot;:&quot;datalist&quot;,&quot;page&quot;:&quot;1&quot;,&quot;tclass1&quot;:&quot;000001049372&quot;,&quot;tclass2val&quot;:&quot;0&quot;,&quot;toukei&quot;:&quot;00350600&quot;,&quot;tstat&quot;:&quot;000001047744&quot;}" data-drupal-link-system-path="stat-search/files" class="en"><a href="/en/stat-search/files?cycle=8&amp;layout=datalist&amp;page=1&amp;tclass1=000001049372&amp;tclass2val=0&amp;toukei=00350600&amp;tstat=000001047744" class="language-link" hreflang="en" data-drupal-link-query="{&quot;cycle&quot;:&quot;8&quot;,&quot;layout&quot;:&quot;datalist&quot;,&quot;page&quot;:&quot;1&quot;,&quot;tclass1&quot;:&quot;000001049372&quot;,&quot;tclass2val&quot;:&quot;0&quot;,&quot;toukei&quot;:&quot;00350600&quot;,&quot;tstat&quot;:&quot;000001047744&quot;}" data-drupal-link-system-path="stat-search/files">English</a></li><li data-drupal-language="ja" data-drupal-link-query="{&quot;cycle&quot;:&quot;8&quot;,&quot;layout&quot;:&quot;datalist&quot;,&quot;page&quot;:&quot;1&quot;,&quot;tclass1&quot;:&quot;000001049372&quot;,&quot;tclass2val&quot;:&quot;0&quot;,&quot;toukei&quot;:&quot;00350600&quot;,&quot;tstat&quot;:&quot;000001047744&quot;}" data-drupal-link-system-path="stat-search/files" class="ja is-active" aria-current="page"><a href="/stat-search/files?cycle=8&amp;layout=datalist&amp;page=1&amp;tclass1=000001049372&amp;tclass2val=0&amp;toukei=00350600&amp;tstat=000001047744" class="language-link is-active" hreflang="ja" data-drupal-link-query="{&quot;cycle&quot;:&quot;8&quot;,&quot;layout&quot;:&quot;datalist&quot;,&quot;page&quot;:&quot;1&quot;,&quot;tclass1&quot;:&quot;000001049372&quot;,&quot;tclass2val&quot;:&quot;0&quot;,&quot;toukei&quot;:&quot;00350600&quot;,&quot;tstat&quot;:&quot;000001047744&quot;}" data-drupal-link-system-path="stat-search/files" aria-current="page">Japanese</a></li></ul>
   </section>
 
 <section id="block-hetsutayoushangnahikeshiyon" class="block block-block-content block-block-content629e3678-b163-406c-9fa2-ffcc11eb4a7d header_nav clearfix">
@@ -1111,8 +1111,26 @@
 </div>
 
 
+<div class="stat-filter-list-group">
+<span class="stat-filter-list-item">
+年度次
+<span class="stat-target-list-item-btn js-facet-target" data-key="cycle" data-value="8" tabindex="8">
+<i class="fa fa-times" aria-hidden="true"></i>
+</span>
+</span>
+</div>
 
 
+
+
+<div class="stat-filter-list-group">
+<span class="stat-filter-list-item">
+時系列データ
+<span class="stat-target-list-item-btn js-facet-target" data-key="tclass1" data-value="000001049372" tabindex="8">
+<i class="fa fa-times" aria-hidden="true"></i>
+</span>
+</span>
+</div>
 
 
 
@@ -1140,111 +1158,9 @@
                 </div>
             </div>
 
-            <div class="stat-facet-area js-facet-area " style="position: relative; float:left;">
+            <div class="stat-facet-area js-facet-area " style="position: relative; float:left;display: none;">
                                 <nav class="stat-targets js-targets">
                                         
-<div class="stat-hit">
-<span class="stat-hit-number js-total_resource">2,302</span>件のデータ
-<div class=""></div>
-</div>
-
-<div class="stat-datatype">
-<div class="stat-datatype-title" tabindex="10">
-<div class="stat-datatype-title-text">データ種別</div>
-<div class="stat-datatype-title-btn js-facet-target" data-key="data_kind">
-<i class="fa fa-times"></i>
-</div>
-</div>
-<div class="stat-datatype-list">
-<a href="/stat-search/database?layout=datalist&amp;toukei=00350600&amp;tstat=000001047744" class="stat-datatype-list-item fix" tabindex="10">
-<span>
-<svg height="26.4" width="23.4" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 17.8 20.1"><g>
-<path d="M14.5,14.2V1.3C14.5.6,11.3,0,7.3,0S0,.6,0,1.3v15H0v.2c0,.7,3.3,1.2,7.3,1.2a25.5,25.5,0,0,0,5.2-.4,1.7,1.7,0,0,0,1.2.5A1.8,1.8,0,0,0,15.6,16,1.9,1.9,0,0,0,14.5,14.2Z" style="fill: #fff"/>
-<path d="M7.3,3.5C3.3,3.5,0,2.9,0,2.2v4c0,.7,3.3,1.3,7.3,1.3s7.2-.6,7.2-1.3v-4C14.5,2.9,11.3,3.5,7.3,3.5Z" style="fill: #084ba2"/>
-<path d="M7.3,8.5C3.3,8.5,0,8,0,7.3v4.1c0,.7,3.3,1.2,7.3,1.2s7.2-.5,7.2-1.2V7.3C14.5,8,11.3,8.5,7.3,8.5Z" style="fill: #084ba2"/>
-<ellipse cx="7.3" cy="1.3" rx="7.3" ry="1.3" style="fill: #084ba2"/>
-<path d="M10.6,13.8q0-.2.3-.3H7.3c-4,0-7.3-.5-7.3-1.2v4.1c0,.7,3.3,1.2,7.3,1.2h3A3.7,3.7,0,0,1,10.6,13.8Z" style="fill: #084ba2"/>
-<path d="M11.9,15.9a1.8,1.8,0,0,1,1.8-1.8A1.8,1.8,0,0,1,15.6,16a1.8,1.8,0,0,1-1.9,1.8,1.8,1.8,0,0,1-1.8-1.9M17.6,19l-1.3-1.3a3.1,3.1,0,0,0-.9-4.3A3.1,3.1,0,0,0,12,18.5a2.6,2.6,0,0,0,1.7.5,2.6,2.6,0,0,0,1.7-.5l1.3,1.4a.7.7,0,0,0,.9,0h0a.8.8,0,0,0,0-.9" style="fill: #084ba2"/>
-</g></svg>
-</span>
-<span class = "stat-datatype-list-item-title">データベース</span>
-<span class="stat-datatype-list-item-total">19</span>
-</a>
-<span class="stat-datatype-list-item fix __active">
-<span>
-<svg height="26.4" width="23.1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 17.6 20.1"><g>
-<path d="M13.6,14.1H13l.3-.5V1.2H6.2v5h-5v11H11.3l.5-.7a1.7,1.7,0,0,0,1.8,1.3A1.8,1.8,0,0,0,15.4,16,1.8,1.8,0,0,0,13.6,14.1Z" style="fill: #fff"/>
-<path d="M1.2,17.2V6.2h5v-5h7.1v11h.3l.9.2V0H5.2L0,5.2V18.5H10.8a7.5,7.5,0,0,1-.7-1.2H1.2Z" style="fill: #000"/>
-<path d="M3.7,8.6h7.1v.9H3.7Zm0,2.5h7.1v1H3.7Zm7,2.6h-7v.9h6.4a4.7,4.7,0,0,1,.6-.9Z" style="fill: #000"/>
-<polygon points="5.1 1.8 5.1 5.2 1.8 5.2 5.1 1.8" style="fill: #fff"/>
-<path d="M11.7,15.9a1.9,1.9,0,0,1,3.7.1,1.8,1.8,0,0,1-1.8,1.8,1.8,1.8,0,0,1-1.9-1.9M17.4,19l-1.3-1.3a3.1,3.1,0,0,0-.8-4.3,3.2,3.2,0,0,0-4.3.9,3,3,0,0,0,.8,4.2,2.9,2.9,0,0,0,3.4.1l1.4,1.3a.6.6,0,0,0,.8,0h0a.6.6,0,0,0,0-.9" style="fill: #000"/>
-</g></svg>
-</span>
-<span class = "stat-datatype-list-item-title">ファイル</span>
-<span class="stat-datatype-list-item-total">2,302</span>
-</span>
-</div>
-</div>
-
-<ul class="stat-targets-list js-targets-list">
-
-
-
-
-
-<li class="stat-facet js-facet">
-<div class="stat-target-title fix">
-<span class="stat-facet-title-text">政府統計名で絞込み</span>
-<span class="stat-facet-title-btn js-facet-target" data-key="toukei" tabindex="11">
-<i class="fa fa-times" aria-hidden="true"></i>
-</span>
-</div>
-<ul class="stat-target-list js-facet-list">
-<li title="法人企業統計調査" class="stat-target-list-item">
-<span class="stat-target-list-item-title">法人企業統計調査</span>
-<span class="stat-target-list-item-total" data-key="toukei">2,302</span>
-<span class="stat-target-list-item-btn js-minus-target-value" data-key="toukei" data-value="00350600" tabindex="11">
-<i class="fa fa-times" aria-hidden="true"></i>
-</span>
-</li>
-</ul>
-</li>
-
-
-<li class="stat-facet js-facet">
-<div class="stat-target-title fix">
-<span class="stat-facet-title-text">提供統計名で絞込み</span>
-<span class="stat-facet-title-btn js-facet-target" data-key="tstat" tabindex="11">
-<i class="fa fa-times" aria-hidden="true"></i>
-</span>
-</div>
-<ul class="stat-target-list js-facet-list">
-<li title="法人企業統計調査" class="stat-target-list-item">
-<span class="stat-target-list-item-title">法人企業統計調査</span>
-<span class="stat-target-list-item-total" data-key="tstat">2,302</span>
-<span class="stat-target-list-item-btn js-minus-target-value" data-key="tstat" data-value="000001047744" tabindex="11">
-<i class="fa fa-times" aria-hidden="true"></i>
-</span>
-</li>
-</ul>
-</li>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-</ul>
-
                 </nav>
                 
                                 <div class="stat-targets-button js-targets-button" style="position: absolute;top: 25px;right:-2rem;" tabindex="13">
@@ -1252,7 +1168,7 @@
                 </div>
                 
             </div>
-                        <section class="js-display stat-display ">
+                        <section class="js-display stat-display  __center">
                 <div class="stat-layout_setting-errors js-layout_setting-errors"></div>
                 <div class="stat-suggest js-search">
                     <div class="stat-search_word ">
@@ -1300,439 +1216,170 @@
                                                 <section class="stat-search_result">
 
                                         <div class="js-items">
-                    <div style="display: flex;margin-bottom: 2px;align-items: center;">
-<h3 class="js-list_header">
-    <div class="stat-search_result-sub">法人企業統計調査
-        <a href="/statistics/00350600" style="text-decoration: none;color: #fff;display: inline-flex; vertical-align: bottom;" class="" tabindex="22" target="_blank">
-                        <span class="stat-detail_icon">詳細</span>
-        </a>
-    </div>
-</h3>
-<a href="/stat-search/files?page=1&amp;layout=dataset&amp;toukei=00350600&amp;tstat=000001047744" data-tooltip_title="一覧形式で表示" data-tooltip_text="一覧の形式で表示します。&lt;br&gt;「一括ダウンロード」機能が使用できます。 " class="sg-btn_lg_cancel js-send_dataset sg-btn_sm2 js-tooltip" style="display: inline;margin: 0;margin-left: auto;min-height: auto;" tabindex="21">一覧形式で表示</a>
+                    <h3 class="js-list_header fix">
+                調査年度を選択
+            </h3>
+
+<div style="display: flex;margin-bottom: 2px;align-items: flex-end;">
+
+<a href="/stat-search/files?page=1&amp;toukei=00350600&amp;tstat=000001047744" class="stat-search_result-title-back js-back_second2" tabindex="21">
+    <i class="fa fa-chevron-left" aria-hidden="true"></i> 戻る
+</a>
+
+
+<a href="/stat-search/files?page=1&amp;layout=dataset&amp;cycle=8&amp;toukei=00350600&amp;tstat=000001047744&amp;tclass1=000001049372&amp;tclass2val=0" data-tooltip_title="一覧形式で表示" data-tooltip_text="一覧の形式で表示します。&lt;br&gt;「一括ダウンロード」機能が使用できます。 " class="sg-btn_lg_cancel js-send_dataset sg-btn_sm2 js-tooltip" style="display: inline;margin: 0;margin-left: auto;min-height: auto;" tabindex="21">一覧形式で表示</a>
 </div>
 
-<div class="stat-search_result-description">　法人企業統計調査は、わが国における営利法人等の企業活動の実態を把握するため、標本調査として実施されている統計法に基づく基幹統計調査です。<BR>　本調査には、全ての営利法人等を調査対象としてその年度における確定決算の計数を調査する「年次別調査」と、資本金、出資金又は基金1,000万円以上の営利法人等を調査対象として四半期ごとに仮決算計数を調査する「四半期別調査」があります。<BR>　調査の結果は、「年次別調査」は9月に、「四半期別調査」は3月、6月、9月、12月に発表しています。</div>
-<div class="stat-paginate js-paginate fix">
-	</div>
-<div class="stat-search_result-header">
-    <span class="stat-title" style="display: flex;">
-    	    	 法人企業統計調査
-            </span>
-    <span class="stat-sort">
-        公開（更新）日
-    </span>
+<table class="stat-dataset_sheet" style="margin-bottom: 20px;">
+    <tbody>
+        <tr>
+            <th class="c1 stat-dataset_item">政府統計名</th>
+            <td class="stat-dataset_item">
+                <a href="/stat-search/files?toukei=00350600" target="_blank" tabindex="22">
+                    法人企業統計調査
+                </a>
+            </td>
+            <td class="stat-dataset_item stat-dataset_exp-item">
+                <a href="/statistics/00350600" style="text-decoration: none;color: #fff;display: inline-flex;" class="" tabindex="22" target="_blank">
+                                        <span class="stat-detail_icon">詳細</span>
+                </a>
+            </td>
+        </tr>
+        <tr>
+            <th class="stat-dataset_item">提供統計名</th>
+            <td class="stat-dataset_item">
+                <a href="/stat-search/files?toukei=00350600&amp;tstat=000001047744" target="_blank" tabindex="22">
+                    法人企業統計調査
+                </a>
+            </td>
+            <td class="stat-dataset_item stat-dataset_exp-item">
+                            </td>
+        </tr>
+                <tr>
+            <th class="stat-dataset_item">提供分類1</th>
+            <td class="stat-dataset_item">
+                <a href="/stat-search/files?toukei=00350600&amp;tstat=000001047744&amp;tclass1=000001049372" target="_blank" tabindex="22">
+                    時系列データ
+                </a>
+            </td>
+            <td class="stat-dataset_item stat-dataset_exp-item">
+                            </td>
+        </tr>
+                                                        <tr>
+            <th class="stat-dataset_item">提供周期</th>
+            <td class="stat-dataset_item">年度次</td>
+            <td class="stat-dataset_item stat-dataset_exp-item"></td>
+        </tr>
+                
+    </tbody>
+</table>
+
+<div class="stat-cycle_sheet">
+    <ul class="stat-cycle_ul_year">
+                    <li class="stat-cycle_item">
+        <div style="width: 150px">
+                        <a tabindex="22" href="/stat-search/files?page=1&amp;layout=datalist&amp;cycle=8&amp;toukei=00350600&amp;tstat=000001047744&amp;tclass1=000001049372&amp;tclass2val=0&amp;year=20251&amp;month=0&amp;result_back=1" class="stat-item_child">2025年度
+            </a>
+        </div>
+        </li>
+                            <li class="stat-cycle_item">
+        <div style="width: 150px">
+                        <a tabindex="22" href="/stat-search/files?page=1&amp;layout=datalist&amp;cycle=8&amp;toukei=00350600&amp;tstat=000001047744&amp;tclass1=000001049372&amp;tclass2val=0&amp;year=20241&amp;month=0&amp;result_back=1" class="stat-item_child">2024年度
+            </a>
+        </div>
+        </li>
+                            <li class="stat-cycle_item">
+        <div style="width: 150px">
+                        <a tabindex="22" href="/stat-search/files?page=1&amp;layout=datalist&amp;cycle=8&amp;toukei=00350600&amp;tstat=000001047744&amp;tclass1=000001049372&amp;tclass2val=0&amp;year=20231&amp;month=0&amp;result_back=1" class="stat-item_child">2023年度
+            </a>
+        </div>
+        </li>
+                            <li class="stat-cycle_item">
+        <div style="width: 150px">
+                        <a tabindex="22" href="/stat-search/files?page=1&amp;layout=datalist&amp;cycle=8&amp;toukei=00350600&amp;tstat=000001047744&amp;tclass1=000001049372&amp;tclass2val=0&amp;year=20221&amp;month=0&amp;result_back=1" class="stat-item_child">2022年度
+            </a>
+        </div>
+        </li>
+                            <li class="stat-cycle_item">
+        <div style="width: 150px">
+                        <a tabindex="22" href="/stat-search/files?page=1&amp;layout=datalist&amp;cycle=8&amp;toukei=00350600&amp;tstat=000001047744&amp;tclass1=000001049372&amp;tclass2val=0&amp;year=20211&amp;month=0&amp;result_back=1" class="stat-item_child">2021年度
+            </a>
+        </div>
+        </li>
+                </ul><ul class="stat-cycle_ul_year">
+                            <li class="stat-cycle_item">
+        <div style="width: 150px">
+                        <a tabindex="22" href="/stat-search/files?page=1&amp;layout=datalist&amp;cycle=8&amp;toukei=00350600&amp;tstat=000001047744&amp;tclass1=000001049372&amp;tclass2val=0&amp;year=20201&amp;month=0&amp;result_back=1" class="stat-item_child">2020年度
+            </a>
+        </div>
+        </li>
+                            <li class="stat-cycle_item">
+        <div style="width: 150px">
+                        <a tabindex="22" href="/stat-search/files?page=1&amp;layout=datalist&amp;cycle=8&amp;toukei=00350600&amp;tstat=000001047744&amp;tclass1=000001049372&amp;tclass2val=0&amp;year=20191&amp;month=0&amp;result_back=1" class="stat-item_child">2019年度
+            </a>
+        </div>
+        </li>
+                            <li class="stat-cycle_item">
+        <div style="width: 150px">
+                        <a tabindex="22" href="/stat-search/files?page=1&amp;layout=datalist&amp;cycle=8&amp;toukei=00350600&amp;tstat=000001047744&amp;tclass1=000001049372&amp;tclass2val=0&amp;year=20181&amp;month=0&amp;result_back=1" class="stat-item_child">2018年度
+            </a>
+        </div>
+        </li>
+                            <li class="stat-cycle_item">
+        <div style="width: 150px">
+                        <a tabindex="22" href="/stat-search/files?page=1&amp;layout=datalist&amp;cycle=8&amp;toukei=00350600&amp;tstat=000001047744&amp;tclass1=000001049372&amp;tclass2val=0&amp;year=20171&amp;month=0&amp;result_back=1" class="stat-item_child">2017年度
+            </a>
+        </div>
+        </li>
+                            <li class="stat-cycle_item">
+        <div style="width: 150px">
+                        <a tabindex="22" href="/stat-search/files?page=1&amp;layout=datalist&amp;cycle=8&amp;toukei=00350600&amp;tstat=000001047744&amp;tclass1=000001049372&amp;tclass2val=0&amp;year=20161&amp;month=0&amp;result_back=1" class="stat-item_child">2016年度
+            </a>
+        </div>
+        </li>
+                </ul><ul class="stat-cycle_ul_year">
+                            <li class="stat-cycle_item">
+        <div style="width: 150px">
+                        <a tabindex="22" href="/stat-search/files?page=1&amp;layout=datalist&amp;cycle=8&amp;toukei=00350600&amp;tstat=000001047744&amp;tclass1=000001049372&amp;tclass2val=0&amp;year=20151&amp;month=0&amp;result_back=1" class="stat-item_child">2015年度
+            </a>
+        </div>
+        </li>
+                            <li class="stat-cycle_item">
+        <div style="width: 150px">
+                        <a tabindex="22" href="/stat-search/files?page=1&amp;layout=datalist&amp;cycle=8&amp;toukei=00350600&amp;tstat=000001047744&amp;tclass1=000001049372&amp;tclass2val=0&amp;year=20141&amp;month=0&amp;result_back=1" class="stat-item_child">2014年度
+            </a>
+        </div>
+        </li>
+                            <li class="stat-cycle_item">
+        <div style="width: 150px">
+                        <a tabindex="22" href="/stat-search/files?page=1&amp;layout=datalist&amp;cycle=8&amp;toukei=00350600&amp;tstat=000001047744&amp;tclass1=000001049372&amp;tclass2val=0&amp;year=20131&amp;month=0&amp;result_back=1" class="stat-item_child">2013年度
+            </a>
+        </div>
+        </li>
+                            <li class="stat-cycle_item">
+        <div style="width: 150px">
+                        <a tabindex="22" href="/stat-search/files?page=1&amp;layout=datalist&amp;cycle=8&amp;toukei=00350600&amp;tstat=000001047744&amp;tclass1=000001049372&amp;tclass2val=0&amp;year=20121&amp;month=0&amp;result_back=1" class="stat-item_child">2012年度
+            </a>
+        </div>
+        </li>
+                            <li class="stat-cycle_item">
+        <div style="width: 150px">
+                        <a tabindex="22" href="/stat-search/files?page=1&amp;layout=datalist&amp;cycle=8&amp;toukei=00350600&amp;tstat=000001047744&amp;tclass1=000001049372&amp;tclass2val=0&amp;year=20111&amp;month=0&amp;result_back=1" class="stat-item_child">2011年度
+            </a>
+        </div>
+        </li>
+                </ul><ul class="stat-cycle_ul_year">
+                            <li class="stat-cycle_item">
+        <div style="width: 150px">
+                        <a tabindex="22" href="/stat-search/files?page=1&amp;layout=datalist&amp;cycle=8&amp;toukei=00350600&amp;tstat=000001047744&amp;tclass1=000001049372&amp;tclass2val=0&amp;year=20101&amp;month=0&amp;result_back=1" class="stat-item_child">2010年度
+            </a>
+        </div>
+        </li>
+                </ul>
 </div>
-
-<div class="stat-search_main">
-<div class="stat-matter_line1"></div>
-<div class="stat-matter_line2"></div>
-<div class="stat-matter_line3"></div>
-<div class="stat-matter_line4"></div>
-<div class="stat-matter_line5"></div>
-
-<div class="stat-search_result-list js-items stat-auxiliary_line">
-                            
-                                                                                                                                <ul class="stat-matter1">
-        <li>
-
-                    <div class="stat-search_result-item2-sub fix js-item2_parent stat-item2_parent js-item_child js-has-child stat-has-child"
-                        data-matter="1"
-                data-key="tstat"
-                data-value="000001047744"
-                data-key1="tclass1"
-                data-value1="000001047745">
-            
-            <span class="stat-newinfo-icon">
-                            <span class="stat-common-top-page-newslist"></span>
-                        </span>
-                                <span class="stat-title-has-child" style="margin-left: 0em;">
-                    <span>
-                                    ■四半期別調査
-                     <span class="stat-pc">[1,391件]</span>                </span>
-                            </span>
-            <span class="stat-date">
-                 <span class="stat-sp">1,391件</span>                
-                            </span>
-                    </div>
-                
-        
-        
-        
-                
-                                                                        
-            <ul class="stat-matter6">
-            <li><a tabindex="22" href="/stat-search/files?page=1&amp;layout=datalist&amp;toukei=00350600&amp;tstat=000001047744&amp;cycle=2&amp;tclass1=000001047745&amp;tclass2val=0" class="stat-search_result-item2-sub stat-link_text fix js-item2_parent stat-item2_parent js-item_child"
-                    data-key="tstat"
-                    data-matter="6"
-                    data-value="000001047744"
-                    data-key1="tclass1"
-                    data-value1="000001047745"
-                    data-key2="tclass2"
-                    data-value2=""
-                    data-key3="tclass3"
-                    data-value3=""
-                    data-key4="tclass4"
-                    data-value4=""
-                    data-key5="tclass5"
-                    data-value5=""
-                    data-key6="cycle"
-                    data-value6="2">
-            
-            <span class="stat-newinfo-icon">
-                            <span class="stat-common-top-page-newslist"></span>
-                        </span>
-            <span class="stat-title" style="margin-left: 1.5em;">
-                <span data-key="tstat"
-                        data-matter="6"
-                        data-value="000001047744"
-                        data-key1="tclass1"
-                        data-value1="000001047745"
-                        data-key2="tclass2"
-                        data-value2=""
-                        data-key3="tclass3"
-                        data-value3=""
-                        data-key4="tclass4"
-                        data-value4=""
-                        data-key5="tclass5"
-                        data-value5=""
-                        data-key6="cycle"
-                        data-value6="2">
-                    四半期 <span class="stat-pc">[1,391件]</span>
-                </span>
-            </span>
-            <span class="stat-date">
-                <span class="stat-sp">1,391件</span>
-                <span class="stat-sp">&nbsp;&nbsp;公開（更新）日&nbsp;</span>2026-12-01
-            </span>
-            </a></li>
-            </ul>
-        
-                
-                
-                
-                
-                    </li>
-            </ul>
-                
-                
-                                                                                                                                                                                        <ul class="stat-matter1">
-        <li>
-
-                    <div class="stat-search_result-item2-sub fix js-item2_parent stat-item2_parent js-item_child js-has-child stat-has-child"
-                        data-matter="1"
-                data-key="tstat"
-                data-value="000001047744"
-                data-key1="tclass1"
-                data-value1="000001047749">
-            
-            <span class="stat-newinfo-icon">
-                            <span class="stat-common-top-page-newslist"></span>
-                        </span>
-                                <span class="stat-title-has-child" style="margin-left: 0em;">
-                    <span>
-                                    ■年次別調査
-                     <span class="stat-pc">[156件]</span>                </span>
-                            </span>
-            <span class="stat-date">
-                 <span class="stat-sp">156件</span>                
-                            </span>
-                    </div>
-                
-        
-        
-        
-                
-                                                                        
-            <ul class="stat-matter6">
-            <li><a tabindex="22" href="/stat-search/files?page=1&amp;layout=datalist&amp;toukei=00350600&amp;tstat=000001047744&amp;cycle=8&amp;tclass1=000001047749&amp;tclass2val=0" class="stat-search_result-item2-sub stat-link_text fix js-item2_parent stat-item2_parent js-item_child"
-                    data-key="tstat"
-                    data-matter="6"
-                    data-value="000001047744"
-                    data-key1="tclass1"
-                    data-value1="000001047749"
-                    data-key2="tclass2"
-                    data-value2=""
-                    data-key3="tclass3"
-                    data-value3=""
-                    data-key4="tclass4"
-                    data-value4=""
-                    data-key5="tclass5"
-                    data-value5=""
-                    data-key6="cycle"
-                    data-value6="8">
-            
-            <span class="stat-newinfo-icon">
-                            <span class="stat-common-top-page-newslist"></span>
-                        </span>
-            <span class="stat-title" style="margin-left: 1.5em;">
-                <span data-key="tstat"
-                        data-matter="6"
-                        data-value="000001047744"
-                        data-key1="tclass1"
-                        data-value1="000001047749"
-                        data-key2="tclass2"
-                        data-value2=""
-                        data-key3="tclass3"
-                        data-value3=""
-                        data-key4="tclass4"
-                        data-value4=""
-                        data-key5="tclass5"
-                        data-value5=""
-                        data-key6="cycle"
-                        data-value6="8">
-                    年度次 <span class="stat-pc">[156件]</span>
-                </span>
-            </span>
-            <span class="stat-date">
-                <span class="stat-sp">156件</span>
-                <span class="stat-sp">&nbsp;&nbsp;公開（更新）日&nbsp;</span>2026-09-01
-            </span>
-            </a></li>
-            </ul>
-        
-                
-                
-                
-                
-                    </li>
-            </ul>
-                
-                
-                                                                                                                                                                                        <ul class="stat-matter1">
-        <li>
-
-                    <div class="stat-search_result-item2-sub fix js-item2_parent stat-item2_parent js-item_child js-has-child stat-has-child"
-                        data-matter="1"
-                data-key="tstat"
-                data-value="000001047744"
-                data-key1="tclass1"
-                data-value1="000001049372">
-            
-            <span class="stat-newinfo-icon">
-                            <span class="stat-common-top-page-newslist"></span>
-                        </span>
-                                <span class="stat-title-has-child" style="margin-left: 0em;">
-                    <span>
-                                    ■時系列データ
-                     <span class="stat-pc">[754件]</span>                </span>
-                            </span>
-            <span class="stat-date">
-                 <span class="stat-sp">754件</span>                
-                            </span>
-                    </div>
-                
-        
-        
-        
-                
-                                                                        
-            <ul class="stat-matter6">
-            <li><a tabindex="22" href="/stat-search/files?page=1&amp;layout=datalist&amp;toukei=00350600&amp;tstat=000001047744&amp;cycle=2&amp;tclass1=000001049372&amp;tclass2val=0" class="stat-search_result-item2-sub stat-link_text fix js-item2_parent stat-item2_parent js-item_child"
-                    data-key="tstat"
-                    data-matter="6"
-                    data-value="000001047744"
-                    data-key1="tclass1"
-                    data-value1="000001049372"
-                    data-key2="tclass2"
-                    data-value2=""
-                    data-key3="tclass3"
-                    data-value3=""
-                    data-key4="tclass4"
-                    data-value4=""
-                    data-key5="tclass5"
-                    data-value5=""
-                    data-key6="cycle"
-                    data-value6="2">
-            
-            <span class="stat-newinfo-icon">
-                            <span class="stat-common-top-page-newslist"></span>
-                        </span>
-            <span class="stat-title" style="margin-left: 1.5em;">
-                <span data-key="tstat"
-                        data-matter="6"
-                        data-value="000001047744"
-                        data-key1="tclass1"
-                        data-value1="000001049372"
-                        data-key2="tclass2"
-                        data-value2=""
-                        data-key3="tclass3"
-                        data-value3=""
-                        data-key4="tclass4"
-                        data-value4=""
-                        data-key5="tclass5"
-                        data-value5=""
-                        data-key6="cycle"
-                        data-value6="2">
-                    四半期 <span class="stat-pc">[610件]</span>
-                </span>
-            </span>
-            <span class="stat-date">
-                <span class="stat-sp">610件</span>
-                <span class="stat-sp">&nbsp;&nbsp;公開（更新）日&nbsp;</span>2026-12-01
-            </span>
-            </a></li>
-            </ul>
-        
-                
-                
-                
-                
-                
-                
-                                                                    
-        
-        
-        
-                
-                                                                        
-            <ul class="stat-matter6">
-            <li><a tabindex="22" href="/stat-search/files?page=1&amp;layout=datalist&amp;toukei=00350600&amp;tstat=000001047744&amp;cycle=8&amp;tclass1=000001049372&amp;tclass2val=0" class="stat-search_result-item2-sub stat-link_text fix js-item2_parent stat-item2_parent js-item_child"
-                    data-key="tstat"
-                    data-matter="6"
-                    data-value="000001047744"
-                    data-key1="tclass1"
-                    data-value1="000001049372"
-                    data-key2="tclass2"
-                    data-value2=""
-                    data-key3="tclass3"
-                    data-value3=""
-                    data-key4="tclass4"
-                    data-value4=""
-                    data-key5="tclass5"
-                    data-value5=""
-                    data-key6="cycle"
-                    data-value6="8">
-            
-            <span class="stat-newinfo-icon">
-                            <span class="stat-common-top-page-newslist"></span>
-                        </span>
-            <span class="stat-title" style="margin-left: 1.5em;">
-                <span data-key="tstat"
-                        data-matter="6"
-                        data-value="000001047744"
-                        data-key1="tclass1"
-                        data-value1="000001049372"
-                        data-key2="tclass2"
-                        data-value2=""
-                        data-key3="tclass3"
-                        data-value3=""
-                        data-key4="tclass4"
-                        data-value4=""
-                        data-key5="tclass5"
-                        data-value5=""
-                        data-key6="cycle"
-                        data-value6="8">
-                    年度次 <span class="stat-pc">[144件]</span>
-                </span>
-            </span>
-            <span class="stat-date">
-                <span class="stat-sp">144件</span>
-                <span class="stat-sp">&nbsp;&nbsp;公開（更新）日&nbsp;</span>2026-09-01
-            </span>
-            </a></li>
-            </ul>
-        
-                
-                
-                
-                
-                    </li>
-            </ul>
-                
-                
-                                                                                                                                                                                        <ul class="stat-matter1">
-        <li>
-
-                    <div class="stat-search_result-item2-sub fix js-item2_parent stat-item2_parent js-item_child js-has-child stat-has-child"
-                        data-matter="1"
-                data-key="tstat"
-                data-value="000001047744"
-                data-key1="tclass1"
-                data-value1="000001050627">
-            
-            <span class="stat-newinfo-icon">
-                            <span class="stat-common-top-page-newslist"></span>
-                        </span>
-                                <span class="stat-title-has-child" style="margin-left: 0em;">
-                    <span>
-                                    ■法人企業統計調査附帯調査(「リース取引に関する会計基準」の適用について)
-                     <span class="stat-pc">[1件]</span>                </span>
-                            </span>
-            <span class="stat-date">
-                 <span class="stat-sp">1件</span>                
-                            </span>
-                    </div>
-                
-        
-        
-        
-                
-                                                                        
-            <ul class="stat-matter6">
-            <li><a tabindex="22" href="/stat-search/files?page=1&amp;layout=datalist&amp;toukei=00350600&amp;tstat=000001047744&amp;cycle=2&amp;tclass1=000001050627&amp;tclass2val=0" class="stat-search_result-item2-sub stat-link_text fix js-item2_parent stat-item2_parent js-item_child"
-                    data-key="tstat"
-                    data-matter="6"
-                    data-value="000001047744"
-                    data-key1="tclass1"
-                    data-value1="000001050627"
-                    data-key2="tclass2"
-                    data-value2=""
-                    data-key3="tclass3"
-                    data-value3=""
-                    data-key4="tclass4"
-                    data-value4=""
-                    data-key5="tclass5"
-                    data-value5=""
-                    data-key6="cycle"
-                    data-value6="2">
-            
-            <span class="stat-newinfo-icon">
-                            <span class="stat-common-top-page-newslist"></span>
-                        </span>
-            <span class="stat-title" style="margin-left: 1.5em;">
-                <span data-key="tstat"
-                        data-matter="6"
-                        data-value="000001047744"
-                        data-key1="tclass1"
-                        data-value1="000001050627"
-                        data-key2="tclass2"
-                        data-value2=""
-                        data-key3="tclass3"
-                        data-value3=""
-                        data-key4="tclass4"
-                        data-value4=""
-                        data-key5="tclass5"
-                        data-value5=""
-                        data-key6="cycle"
-                        data-value6="2">
-                    四半期 <span class="stat-pc">[1件]</span>
-                </span>
-            </span>
-            <span class="stat-date">
-                <span class="stat-sp">1件</span>
-                <span class="stat-sp">&nbsp;&nbsp;公開（更新）日&nbsp;</span>2012-06-01
-            </span>
-            </a></li>
-            </ul>
-        
-                
-                
-                
-                
-                    </li>
-            </ul>
-                
-                
-                                                            </div>
-
-</div>
-
-
 <div style="display: none">
     <span id="functionId">disp_toukeih</span>
 </div>
-<div class="stat-paginate js-paginate fix">
-	</div>
 
                     </div>
                     
@@ -1742,622 +1389,7 @@
             
             <div class="stat-facet-area js-facet-area stat-facet-bottom " style="position: relative; float:left;clear: left;">
                                 <nav class="stat-facets js-facets">
-                                        <div class="stat-datatype-title">
-<div class="stat-datatype-title-text">検索結果をさらに絞込み</div>
-<div class="stat-datatype-title-btn"></div>
-</div>
-<ul class="">
-
-<li class="stat-facet js-facet js-facet-bunya_l">
-<div class="stat-facet-title fix js-facet-title" tabindex="12" data-target="統計分野（大分類）">
-<span class="stat-facet-title-text">統計分野（大分類）で絞込み</span>
-<span class="stat-facet-title-btn">
-<i class="stat-check fa fa-check"></i>
-<i class="stat-open_close fa fa-chevron-down"></i>
-</span>
-</div>
-<ul class="stat-facet-list js-facet-list">
-<li class="stat-facet-list-item js-facet-list-item fix" data-key="bunya_l" data-value="07"  tabindex="12">
-<span class="stat-facet-list-item-title">企業・家計・経済</span>
-<span class="stat-facet-list-item-total">2,302</span>
-</li>
-<li class="stat-facet-show js-facet-list-show" data-key="bunya_l" data-facet_name="" tabindex="12">
-<span class="stat-facet-text js-facet-list-show-text">すべて見る </span>
-<span class="stat-facet-icon js-facet-list-show-icon"><i class="fa fa-chevron-down"></i></span>
-</li>
-</ul>
-</li>
-
-
-<li class="stat-facet js-facet js-facet-kikan">
-<div class="stat-facet-title fix js-facet-title" tabindex="12" data-target="組織">
-<span class="stat-facet-title-text">組織で絞込み</span>
-<span class="stat-facet-title-btn">
-<i class="stat-check fa fa-check"></i>
-<i class="stat-open_close fa fa-chevron-down"></i>
-</span>
-</div>
-<ul class="stat-facet-list js-facet-list">
-<li class="stat-facet-list-item js-facet-list-item fix" data-key="kikan" data-value="00350"  tabindex="12">
-<span class="stat-facet-list-item-title">財務省</span>
-<span class="stat-facet-list-item-total">2,302</span>
-</li>
-<li class="stat-facet-show js-facet-list-show" data-key="kikan" data-facet_name="" tabindex="12">
-<span class="stat-facet-text js-facet-list-show-text">すべて見る </span>
-<span class="stat-facet-icon js-facet-list-show-icon"><i class="fa fa-chevron-down"></i></span>
-</li>
-</ul>
-</li>
-
-
-<li class="stat-facet js-facet js-facet-toukei">
-<div class="stat-facet-title fix js-facet-title" tabindex="12" data-target="政府統計名">
-<span class="stat-facet-title-text">政府統計名で絞込み</span>
-<span class="stat-facet-title-btn">
-<i class="stat-check fa fa-check"></i>
-<i class="stat-open_close fa fa-chevron-down"></i>
-</span>
-</div>
-<ul class="stat-facet-list js-facet-list">
-<li class="stat-facet-list-item js-facet-list-item fix" data-key="toukei" data-value="00350600"  tabindex="12">
-<span class="stat-facet-list-item-title">法人企業統計調査</span>
-<span class="stat-facet-list-item-total">2,302</span>
-</li>
-<li class="stat-facet-show js-facet-list-show" data-key="toukei" data-facet_name="" tabindex="12">
-<span class="stat-facet-text js-facet-list-show-text">すべて見る </span>
-<span class="stat-facet-icon js-facet-list-show-icon"><i class="fa fa-chevron-down"></i></span>
-</li>
-</ul>
-</li>
-
-<li class="stat-facet js-facet js-facet-tstat">
-<div class="stat-facet-title fix js-facet-title" tabindex="12" data-target="提供統計名">
-<span class="stat-facet-title-text">提供統計名で絞込み</span>
-<span class="stat-facet-title-btn">
-<i class="stat-check fa fa-check"></i>
-<i class="stat-open_close fa fa-chevron-down"></i>
-</span>
-</div>
-<ul class="stat-facet-list js-facet-list">
-<li class="stat-facet-list-item js-facet-list-item fix" data-key="tstat" data-value="000001047744"  tabindex="12">
-<span class="stat-facet-list-item-title">法人企業統計調査</span>
-<span class="stat-facet-list-item-total">2,302</span>
-</li>
-<li class="stat-facet-show js-facet-list-show" data-key="tstat" data-facet_name="" tabindex="12">
-<span class="stat-facet-text js-facet-list-show-text">すべて見る </span>
-<span class="stat-facet-icon js-facet-list-show-icon"><i class="fa fa-chevron-down"></i></span>
-</li>
-</ul>
-</li>
-
-<li class="stat-facet js-facet js-facet-cycle">
-<div class="stat-facet-title fix js-facet-title" tabindex="12" data-target="提供周期">
-<span class="stat-facet-title-text">提供周期で絞込み</span>
-<span class="stat-facet-title-btn">
-<i class="stat-check fa fa-check"></i>
-<i class="stat-open_close fa fa-chevron-down"></i>
-</span>
-</div>
-<ul class="stat-facet-list js-facet-list">
-<li class="stat-facet-list-item js-facet-list-item fix" data-key="cycle" data-value="2"  tabindex="12">
-<span class="stat-facet-list-item-title">四半期</span>
-<span class="stat-facet-list-item-total">2,002</span>
-</li>
-<li class="stat-facet-list-item js-facet-list-item fix" data-key="cycle" data-value="8"  tabindex="12">
-<span class="stat-facet-list-item-title">年度次</span>
-<span class="stat-facet-list-item-total">300</span>
-</li>
-<li class="stat-facet-show js-facet-list-show" data-key="cycle" data-facet_name="" tabindex="12">
-<span class="stat-facet-text js-facet-list-show-text">すべて見る </span>
-<span class="stat-facet-icon js-facet-list-show-icon"><i class="fa fa-chevron-down"></i></span>
-</li>
-</ul>
-</li>
-
-<li class="stat-facet js-facet js-facet-year">
-<div class="stat-facet-title fix js-facet-title" tabindex="12" data-target="調査年">
-<span class="stat-facet-title-text">調査年で絞込み</span>
-<span class="stat-facet-title-btn">
-<i class="stat-check fa fa-check"></i>
-<i class="stat-open_close fa fa-chevron-down"></i>
-</span>
-</div>
-<ul class="stat-facet-list js-facet-list">
-<li class="stat-facet-list-item js-facet-list-item fix" data-key="year" data-value="20261"  tabindex="12">
-<span class="stat-facet-list-item-title">2026年度</span>
-<span class="stat-facet-list-item-total">62</span>
-</li>
-<li class="stat-facet-list-item js-facet-list-item fix" data-key="year" data-value="20251"  tabindex="12">
-<span class="stat-facet-list-item-title">2025年度</span>
-<span class="stat-facet-list-item-total">134</span>
-</li>
-<li class="stat-facet-list-item js-facet-list-item fix" data-key="year" data-value="20241"  tabindex="12">
-<span class="stat-facet-list-item-title">2024年度</span>
-<span class="stat-facet-list-item-total">134</span>
-</li>
-<li class="stat-facet-list-item js-facet-list-item fix" data-key="year" data-value="20231"  tabindex="12">
-<span class="stat-facet-list-item-title">2023年度</span>
-<span class="stat-facet-list-item-total">134</span>
-</li>
-<li class="stat-facet-list-item js-facet-list-item fix" data-key="year" data-value="20221"  tabindex="12">
-<span class="stat-facet-list-item-title">2022年度</span>
-<span class="stat-facet-list-item-total">142</span>
-</li>
-<li class="stat-facet-list-item js-facet-list-item fix" data-key="year" data-value="20211"  tabindex="12">
-<span class="stat-facet-list-item-title">2021年度</span>
-<span class="stat-facet-list-item-total">142</span>
-</li>
-<li class="stat-facet-list-item js-facet-list-item fix" data-key="year" data-value="20201"  tabindex="12">
-<span class="stat-facet-list-item-title">2020年度</span>
-<span class="stat-facet-list-item-total">144</span>
-</li>
-<li class="stat-facet-list-item js-facet-list-item fix" data-key="year" data-value="20191"  tabindex="12">
-<span class="stat-facet-list-item-title">2019年度</span>
-<span class="stat-facet-list-item-total">150</span>
-</li>
-<li class="stat-facet-list-item js-facet-list-item fix" data-key="year" data-value="20181"  tabindex="12">
-<span class="stat-facet-list-item-title">2018年度</span>
-<span class="stat-facet-list-item-total">146</span>
-</li>
-<li class="stat-facet-list-item js-facet-list-item fix" data-key="year" data-value="20171"  tabindex="12">
-<span class="stat-facet-list-item-title">2017年度</span>
-<span class="stat-facet-list-item-total">146</span>
-</li>
-<li class="stat-facet-list-item js-facet-list-item fix" data-key="year" data-value="20161"  tabindex="12">
-<span class="stat-facet-list-item-title">2016年度</span>
-<span class="stat-facet-list-item-total">146</span>
-</li>
-<li class="stat-facet-list-item js-facet-list-item fix" data-key="year" data-value="20151"  tabindex="12">
-<span class="stat-facet-list-item-title">2015年度</span>
-<span class="stat-facet-list-item-total">144</span>
-</li>
-<li class="stat-facet-list-item js-facet-list-item fix" data-key="year" data-value="20141"  tabindex="12">
-<span class="stat-facet-list-item-title">2014年度</span>
-<span class="stat-facet-list-item-total">142</span>
-</li>
-<li class="stat-facet-list-item js-facet-list-item fix" data-key="year" data-value="20131"  tabindex="12">
-<span class="stat-facet-list-item-title">2013年度</span>
-<span class="stat-facet-list-item-total">142</span>
-</li>
-<li class="stat-facet-list-item js-facet-list-item fix" data-key="year" data-value="20121"  tabindex="12">
-<span class="stat-facet-list-item-title">2012年度</span>
-<span class="stat-facet-list-item-total">142</span>
-</li>
-<li class="stat-facet-list-item js-facet-list-item fix" data-key="year" data-value="20111"  tabindex="12">
-<span class="stat-facet-list-item-title">2011年度</span>
-<span class="stat-facet-list-item-total">133</span>
-</li>
-<li class="stat-facet-list-item js-facet-list-item fix" data-key="year" data-value="20101"  tabindex="12">
-<span class="stat-facet-list-item-title">2010年度</span>
-<span class="stat-facet-list-item-total">83</span>
-</li>
-<li class="stat-facet-list-item js-facet-list-item fix" data-key="year" data-value="20091"  tabindex="12">
-<span class="stat-facet-list-item-title">2009年度</span>
-<span class="stat-facet-list-item-total">9</span>
-</li>
-<li class="stat-facet-list-item js-facet-list-item fix" data-key="year" data-value="20081"  tabindex="12">
-<span class="stat-facet-list-item-title">2008年度</span>
-<span class="stat-facet-list-item-total">9</span>
-</li>
-<li class="stat-facet-list-item js-facet-list-item fix" data-key="year" data-value="20071"  tabindex="12">
-<span class="stat-facet-list-item-title">2007年度</span>
-<span class="stat-facet-list-item-total">9</span>
-</li>
-<li class="stat-facet-list-item js-facet-list-item fix" data-key="year" data-value="20061"  tabindex="12">
-<span class="stat-facet-list-item-title">2006年度</span>
-<span class="stat-facet-list-item-total">9</span>
-</li>
-<li class="stat-facet-show js-facet-list-show" data-key="year" data-facet_name="" tabindex="12">
-<span class="stat-facet-text js-facet-list-show-text">すべて見る </span>
-<span class="stat-facet-icon js-facet-list-show-icon"><i class="fa fa-chevron-down"></i></span>
-</li>
-</ul>
-</li>
-
-<li class="stat-facet js-facet js-facet-month">
-<div class="stat-facet-title fix js-facet-title" tabindex="12" data-target="調査月">
-<span class="stat-facet-title-text">調査月で絞込み</span>
-<span class="stat-facet-title-btn">
-<i class="stat-check fa fa-check"></i>
-<i class="stat-open_close fa fa-chevron-down"></i>
-</span>
-</div>
-<ul class="stat-facet-list js-facet-list">
-<li class="stat-facet-list-item js-facet-list-item fix" data-key="month" data-value="0"  tabindex="12">
-<span class="stat-facet-list-item-title">-</span>
-<span class="stat-facet-list-item-total">300</span>
-</li>
-<li class="stat-facet-list-item js-facet-list-item fix" data-key="month" data-value="11010300"  tabindex="12">
-<span class="stat-facet-list-item-title">1～3月期</span>
-<span class="stat-facet-list-item-total">507</span>
-</li>
-<li class="stat-facet-list-item js-facet-list-item fix" data-key="month" data-value="12040600"  tabindex="12">
-<span class="stat-facet-list-item-title">4～6月期</span>
-<span class="stat-facet-list-item-total">502</span>
-</li>
-<li class="stat-facet-list-item js-facet-list-item fix" data-key="month" data-value="23070900"  tabindex="12">
-<span class="stat-facet-list-item-title">7～9月期</span>
-<span class="stat-facet-list-item-total">512</span>
-</li>
-<li class="stat-facet-list-item js-facet-list-item fix" data-key="month" data-value="24101200"  tabindex="12">
-<span class="stat-facet-list-item-title">10～12月期</span>
-<span class="stat-facet-list-item-total">481</span>
-</li>
-<li class="stat-facet-show js-facet-list-show" data-key="month" data-facet_name="" tabindex="12">
-<span class="stat-facet-text js-facet-list-show-text">すべて見る </span>
-<span class="stat-facet-icon js-facet-list-show-icon"><i class="fa fa-chevron-down"></i></span>
-</li>
-</ul>
-</li>
-
-<li class="stat-facet js-facet js-facet-tclass1">
-<div class="stat-facet-title fix js-facet-title" tabindex="12" data-target="提供分類１">
-<span class="stat-facet-title-text">提供分類１で絞込み</span>
-<span class="stat-facet-title-btn">
-<i class="stat-check fa fa-check"></i>
-<i class="stat-open_close fa fa-chevron-down"></i>
-</span>
-</div>
-<ul class="stat-facet-list js-facet-list">
-<li class="stat-facet-list-item js-facet-list-item fix" data-key="tclass1" data-value="000001047745"  tabindex="12">
-<span class="stat-facet-list-item-title">四半期別調査</span>
-<span class="stat-facet-list-item-total">1,391</span>
-</li>
-<li class="stat-facet-list-item js-facet-list-item fix" data-key="tclass1" data-value="000001047749"  tabindex="12">
-<span class="stat-facet-list-item-title">年次別調査</span>
-<span class="stat-facet-list-item-total">156</span>
-</li>
-<li class="stat-facet-list-item js-facet-list-item fix" data-key="tclass1" data-value="000001049372"  tabindex="12">
-<span class="stat-facet-list-item-title">時系列データ</span>
-<span class="stat-facet-list-item-total">754</span>
-</li>
-<li class="stat-facet-list-item js-facet-list-item fix" data-key="tclass1" data-value="000001050627"  tabindex="12">
-<span class="stat-facet-list-item-title">法人企業統計調査附帯調査(「リース取引に関する会計基準」の適用について)</span>
-<span class="stat-facet-list-item-total">1</span>
-</li>
-<li class="stat-facet-show js-facet-list-show" data-key="tclass1" data-facet_name="" tabindex="12">
-<span class="stat-facet-text js-facet-list-show-text">すべて見る </span>
-<span class="stat-facet-icon js-facet-list-show-icon"><i class="fa fa-chevron-down"></i></span>
-</li>
-</ul>
-</li>
-
-
-
-
-
-
-
-<li class="stat-facet js-facet js-facet-open_date">
-<div class="stat-facet-title fix js-facet-title" tabindex="12" data-target="公開年月">
-<span class="stat-facet-title-text">公開年月で絞込み</span>
-<span class="stat-facet-title-btn">
-<i class="stat-check fa fa-check"></i>
-<i class="stat-open_close fa fa-chevron-down"></i>
-</span>
-</div>
-<ul class="stat-facet-list js-facet-list">
-<li class="stat-facet-list-item js-facet-list-item fix" data-key="open_date" data-value="202612"  tabindex="12">
-<span class="stat-facet-list-item-title">2026-12</span>
-<span class="stat-facet-list-item-total">31</span>
-</li>
-<li class="stat-facet-list-item js-facet-list-item fix" data-key="open_date" data-value="202609"  tabindex="12">
-<span class="stat-facet-list-item-title">2026-09</span>
-<span class="stat-facet-list-item-total">41</span>
-</li>
-<li class="stat-facet-list-item js-facet-list-item fix" data-key="open_date" data-value="202606"  tabindex="12">
-<span class="stat-facet-list-item-title">2026-06</span>
-<span class="stat-facet-list-item-total">31</span>
-</li>
-<li class="stat-facet-list-item js-facet-list-item fix" data-key="open_date" data-value="202603"  tabindex="12">
-<span class="stat-facet-list-item-title">2026-03</span>
-<span class="stat-facet-list-item-total">31</span>
-</li>
-<li class="stat-facet-list-item js-facet-list-item fix" data-key="open_date" data-value="202512"  tabindex="12">
-<span class="stat-facet-list-item-title">2025-12</span>
-<span class="stat-facet-list-item-total">31</span>
-</li>
-<li class="stat-facet-list-item js-facet-list-item fix" data-key="open_date" data-value="202509"  tabindex="12">
-<span class="stat-facet-list-item-title">2025-09</span>
-<span class="stat-facet-list-item-total">41</span>
-</li>
-<li class="stat-facet-list-item js-facet-list-item fix" data-key="open_date" data-value="202506"  tabindex="12">
-<span class="stat-facet-list-item-title">2025-06</span>
-<span class="stat-facet-list-item-total">31</span>
-</li>
-<li class="stat-facet-list-item js-facet-list-item fix" data-key="open_date" data-value="202503"  tabindex="12">
-<span class="stat-facet-list-item-title">2025-03</span>
-<span class="stat-facet-list-item-total">31</span>
-</li>
-<li class="stat-facet-list-item js-facet-list-item fix" data-key="open_date" data-value="202412"  tabindex="12">
-<span class="stat-facet-list-item-title">2024-12</span>
-<span class="stat-facet-list-item-total">31</span>
-</li>
-<li class="stat-facet-list-item js-facet-list-item fix" data-key="open_date" data-value="202409"  tabindex="12">
-<span class="stat-facet-list-item-title">2024-09</span>
-<span class="stat-facet-list-item-total">41</span>
-</li>
-<li class="stat-facet-list-item js-facet-list-item fix" data-key="open_date" data-value="202406"  tabindex="12">
-<span class="stat-facet-list-item-title">2024-06</span>
-<span class="stat-facet-list-item-total">31</span>
-</li>
-<li class="stat-facet-list-item js-facet-list-item fix" data-key="open_date" data-value="202403"  tabindex="12">
-<span class="stat-facet-list-item-title">2024-03</span>
-<span class="stat-facet-list-item-total">31</span>
-</li>
-<li class="stat-facet-list-item js-facet-list-item fix" data-key="open_date" data-value="202312"  tabindex="12">
-<span class="stat-facet-list-item-title">2023-12</span>
-<span class="stat-facet-list-item-total">31</span>
-</li>
-<li class="stat-facet-list-item js-facet-list-item fix" data-key="open_date" data-value="202309"  tabindex="12">
-<span class="stat-facet-list-item-title">2023-09</span>
-<span class="stat-facet-list-item-total">49</span>
-</li>
-<li class="stat-facet-list-item js-facet-list-item fix" data-key="open_date" data-value="202306"  tabindex="12">
-<span class="stat-facet-list-item-title">2023-06</span>
-<span class="stat-facet-list-item-total">31</span>
-</li>
-<li class="stat-facet-list-item js-facet-list-item fix" data-key="open_date" data-value="202303"  tabindex="12">
-<span class="stat-facet-list-item-title">2023-03</span>
-<span class="stat-facet-list-item-total">31</span>
-</li>
-<li class="stat-facet-list-item js-facet-list-item fix" data-key="open_date" data-value="202212"  tabindex="12">
-<span class="stat-facet-list-item-title">2022-12</span>
-<span class="stat-facet-list-item-total">31</span>
-</li>
-<li class="stat-facet-list-item js-facet-list-item fix" data-key="open_date" data-value="202209"  tabindex="12">
-<span class="stat-facet-list-item-title">2022-09</span>
-<span class="stat-facet-list-item-total">49</span>
-</li>
-<li class="stat-facet-list-item js-facet-list-item fix" data-key="open_date" data-value="202206"  tabindex="12">
-<span class="stat-facet-list-item-title">2022-06</span>
-<span class="stat-facet-list-item-total">31</span>
-</li>
-<li class="stat-facet-list-item js-facet-list-item fix" data-key="open_date" data-value="202203"  tabindex="12">
-<span class="stat-facet-list-item-title">2022-03</span>
-<span class="stat-facet-list-item-total">31</span>
-</li>
-<li class="stat-facet-list-item js-facet-list-item fix" data-key="open_date" data-value="202112"  tabindex="12">
-<span class="stat-facet-list-item-title">2021-12</span>
-<span class="stat-facet-list-item-total">31</span>
-</li>
-<li class="stat-facet-list-item js-facet-list-item fix" data-key="open_date" data-value="202109"  tabindex="12">
-<span class="stat-facet-list-item-title">2021-09</span>
-<span class="stat-facet-list-item-total">49</span>
-</li>
-<li class="stat-facet-list-item js-facet-list-item fix" data-key="open_date" data-value="202106"  tabindex="12">
-<span class="stat-facet-list-item-title">2021-06</span>
-<span class="stat-facet-list-item-total">31</span>
-</li>
-<li class="stat-facet-list-item js-facet-list-item fix" data-key="open_date" data-value="202103"  tabindex="12">
-<span class="stat-facet-list-item-title">2021-03</span>
-<span class="stat-facet-list-item-total">31</span>
-</li>
-<li class="stat-facet-list-item js-facet-list-item fix" data-key="open_date" data-value="202012"  tabindex="12">
-<span class="stat-facet-list-item-title">2020-12</span>
-<span class="stat-facet-list-item-total">32</span>
-</li>
-<li class="stat-facet-list-item js-facet-list-item fix" data-key="open_date" data-value="202010"  tabindex="12">
-<span class="stat-facet-list-item-title">2020-10</span>
-<span class="stat-facet-list-item-total">18</span>
-</li>
-<li class="stat-facet-list-item js-facet-list-item fix" data-key="open_date" data-value="202009"  tabindex="12">
-<span class="stat-facet-list-item-title">2020-09</span>
-<span class="stat-facet-list-item-total">32</span>
-</li>
-<li class="stat-facet-list-item js-facet-list-item fix" data-key="open_date" data-value="202007"  tabindex="12">
-<span class="stat-facet-list-item-title">2020-07</span>
-<span class="stat-facet-list-item-total">22</span>
-</li>
-<li class="stat-facet-list-item js-facet-list-item fix" data-key="open_date" data-value="202006"  tabindex="12">
-<span class="stat-facet-list-item-title">2020-06</span>
-<span class="stat-facet-list-item-total">14</span>
-</li>
-<li class="stat-facet-list-item js-facet-list-item fix" data-key="open_date" data-value="202003"  tabindex="12">
-<span class="stat-facet-list-item-title">2020-03</span>
-<span class="stat-facet-list-item-total">32</span>
-</li>
-<li class="stat-facet-list-item js-facet-list-item fix" data-key="open_date" data-value="201912"  tabindex="12">
-<span class="stat-facet-list-item-title">2019-12</span>
-<span class="stat-facet-list-item-total">32</span>
-</li>
-<li class="stat-facet-list-item js-facet-list-item fix" data-key="open_date" data-value="201909"  tabindex="12">
-<span class="stat-facet-list-item-title">2019-09</span>
-<span class="stat-facet-list-item-total">50</span>
-</li>
-<li class="stat-facet-list-item js-facet-list-item fix" data-key="open_date" data-value="201906"  tabindex="12">
-<span class="stat-facet-list-item-title">2019-06</span>
-<span class="stat-facet-list-item-total">40</span>
-</li>
-<li class="stat-facet-list-item js-facet-list-item fix" data-key="open_date" data-value="201903"  tabindex="12">
-<span class="stat-facet-list-item-title">2019-03</span>
-<span class="stat-facet-list-item-total">32</span>
-</li>
-<li class="stat-facet-list-item js-facet-list-item fix" data-key="open_date" data-value="201901"  tabindex="12">
-<span class="stat-facet-list-item-title">2019-01</span>
-<span class="stat-facet-list-item-total">1</span>
-</li>
-<li class="stat-facet-list-item js-facet-list-item fix" data-key="open_date" data-value="201812"  tabindex="12">
-<span class="stat-facet-list-item-title">2018-12</span>
-<span class="stat-facet-list-item-total">32</span>
-</li>
-<li class="stat-facet-list-item js-facet-list-item fix" data-key="open_date" data-value="201809"  tabindex="12">
-<span class="stat-facet-list-item-title">2018-09</span>
-<span class="stat-facet-list-item-total">41</span>
-</li>
-<li class="stat-facet-list-item js-facet-list-item fix" data-key="open_date" data-value="201806"  tabindex="12">
-<span class="stat-facet-list-item-title">2018-06</span>
-<span class="stat-facet-list-item-total">32</span>
-</li>
-<li class="stat-facet-list-item js-facet-list-item fix" data-key="open_date" data-value="201803"  tabindex="12">
-<span class="stat-facet-list-item-title">2018-03</span>
-<span class="stat-facet-list-item-total">32</span>
-</li>
-<li class="stat-facet-list-item js-facet-list-item fix" data-key="open_date" data-value="201712"  tabindex="12">
-<span class="stat-facet-list-item-title">2017-12</span>
-<span class="stat-facet-list-item-total">32</span>
-</li>
-<li class="stat-facet-list-item js-facet-list-item fix" data-key="open_date" data-value="201709"  tabindex="12">
-<span class="stat-facet-list-item-title">2017-09</span>
-<span class="stat-facet-list-item-total">50</span>
-</li>
-<li class="stat-facet-list-item js-facet-list-item fix" data-key="open_date" data-value="201706"  tabindex="12">
-<span class="stat-facet-list-item-title">2017-06</span>
-<span class="stat-facet-list-item-total">32</span>
-</li>
-<li class="stat-facet-list-item js-facet-list-item fix" data-key="open_date" data-value="201703"  tabindex="12">
-<span class="stat-facet-list-item-title">2017-03</span>
-<span class="stat-facet-list-item-total">32</span>
-</li>
-<li class="stat-facet-list-item js-facet-list-item fix" data-key="open_date" data-value="201612"  tabindex="12">
-<span class="stat-facet-list-item-title">2016-12</span>
-<span class="stat-facet-list-item-total">32</span>
-</li>
-<li class="stat-facet-list-item js-facet-list-item fix" data-key="open_date" data-value="201609"  tabindex="12">
-<span class="stat-facet-list-item-title">2016-09</span>
-<span class="stat-facet-list-item-total">50</span>
-</li>
-<li class="stat-facet-list-item js-facet-list-item fix" data-key="open_date" data-value="201606"  tabindex="12">
-<span class="stat-facet-list-item-title">2016-06</span>
-<span class="stat-facet-list-item-total">32</span>
-</li>
-<li class="stat-facet-list-item js-facet-list-item fix" data-key="open_date" data-value="201603"  tabindex="12">
-<span class="stat-facet-list-item-title">2016-03</span>
-<span class="stat-facet-list-item-total">32</span>
-</li>
-<li class="stat-facet-list-item js-facet-list-item fix" data-key="open_date" data-value="201512"  tabindex="12">
-<span class="stat-facet-list-item-title">2015-12</span>
-<span class="stat-facet-list-item-total">31</span>
-</li>
-<li class="stat-facet-list-item js-facet-list-item fix" data-key="open_date" data-value="201509"  tabindex="12">
-<span class="stat-facet-list-item-title">2015-09</span>
-<span class="stat-facet-list-item-total">49</span>
-</li>
-<li class="stat-facet-list-item js-facet-list-item fix" data-key="open_date" data-value="201506"  tabindex="12">
-<span class="stat-facet-list-item-title">2015-06</span>
-<span class="stat-facet-list-item-total">31</span>
-</li>
-<li class="stat-facet-list-item js-facet-list-item fix" data-key="open_date" data-value="201503"  tabindex="12">
-<span class="stat-facet-list-item-title">2015-03</span>
-<span class="stat-facet-list-item-total">31</span>
-</li>
-<li class="stat-facet-list-item js-facet-list-item fix" data-key="open_date" data-value="201412"  tabindex="12">
-<span class="stat-facet-list-item-title">2014-12</span>
-<span class="stat-facet-list-item-total">31</span>
-</li>
-<li class="stat-facet-list-item js-facet-list-item fix" data-key="open_date" data-value="201409"  tabindex="12">
-<span class="stat-facet-list-item-title">2014-09</span>
-<span class="stat-facet-list-item-total">49</span>
-</li>
-<li class="stat-facet-list-item js-facet-list-item fix" data-key="open_date" data-value="201406"  tabindex="12">
-<span class="stat-facet-list-item-title">2014-06</span>
-<span class="stat-facet-list-item-total">31</span>
-</li>
-<li class="stat-facet-list-item js-facet-list-item fix" data-key="open_date" data-value="201403"  tabindex="12">
-<span class="stat-facet-list-item-title">2014-03</span>
-<span class="stat-facet-list-item-total">31</span>
-</li>
-<li class="stat-facet-list-item js-facet-list-item fix" data-key="open_date" data-value="201312"  tabindex="12">
-<span class="stat-facet-list-item-title">2013-12</span>
-<span class="stat-facet-list-item-total">31</span>
-</li>
-<li class="stat-facet-list-item js-facet-list-item fix" data-key="open_date" data-value="201309"  tabindex="12">
-<span class="stat-facet-list-item-title">2013-09</span>
-<span class="stat-facet-list-item-total">49</span>
-</li>
-<li class="stat-facet-list-item js-facet-list-item fix" data-key="open_date" data-value="201306"  tabindex="12">
-<span class="stat-facet-list-item-title">2013-06</span>
-<span class="stat-facet-list-item-total">31</span>
-</li>
-<li class="stat-facet-list-item js-facet-list-item fix" data-key="open_date" data-value="201303"  tabindex="12">
-<span class="stat-facet-list-item-title">2013-03</span>
-<span class="stat-facet-list-item-total">31</span>
-</li>
-<li class="stat-facet-list-item js-facet-list-item fix" data-key="open_date" data-value="201212"  tabindex="12">
-<span class="stat-facet-list-item-title">2012-12</span>
-<span class="stat-facet-list-item-total">31</span>
-</li>
-<li class="stat-facet-list-item js-facet-list-item fix" data-key="open_date" data-value="201209"  tabindex="12">
-<span class="stat-facet-list-item-title">2012-09</span>
-<span class="stat-facet-list-item-total">49</span>
-</li>
-<li class="stat-facet-list-item js-facet-list-item fix" data-key="open_date" data-value="201206"  tabindex="12">
-<span class="stat-facet-list-item-title">2012-06</span>
-<span class="stat-facet-list-item-total">32</span>
-</li>
-<li class="stat-facet-list-item js-facet-list-item fix" data-key="open_date" data-value="201205"  tabindex="12">
-<span class="stat-facet-list-item-title">2012-05</span>
-<span class="stat-facet-list-item-total">21</span>
-</li>
-<li class="stat-facet-list-item js-facet-list-item fix" data-key="open_date" data-value="201203"  tabindex="12">
-<span class="stat-facet-list-item-title">2012-03</span>
-<span class="stat-facet-list-item-total">38</span>
-</li>
-<li class="stat-facet-list-item js-facet-list-item fix" data-key="open_date" data-value="201202"  tabindex="12">
-<span class="stat-facet-list-item-title">2012-02</span>
-<span class="stat-facet-list-item-total">21</span>
-</li>
-<li class="stat-facet-list-item js-facet-list-item fix" data-key="open_date" data-value="201201"  tabindex="12">
-<span class="stat-facet-list-item-title">2012-01</span>
-<span class="stat-facet-list-item-total">122</span>
-</li>
-<li class="stat-facet-show js-facet-list-show" data-key="open_date" data-facet_name="" tabindex="12">
-<span class="stat-facet-text js-facet-list-show-text">すべて見る </span>
-<span class="stat-facet-icon js-facet-list-show-icon"><i class="fa fa-chevron-down"></i></span>
-</li>
-</ul>
-</li>
-
-
-<li class="stat-facet js-facet js-facet-file_type">
-<div class="stat-facet-title fix js-facet-title" tabindex="12" data-target="統計表フォーマット">
-<span class="stat-facet-title-text">統計表フォーマットで絞込み</span>
-<span class="stat-facet-title-btn">
-<i class="stat-check fa fa-check"></i>
-<i class="stat-open_close fa fa-chevron-down"></i>
-</span>
-</div>
-<ul class="stat-facet-list js-facet-list">
-<li class="stat-facet-list-item js-facet-list-item fix" data-key="file_type" data-value="0"  tabindex="12">
-<span class="stat-facet-list-item-title">EXCEL</span>
-<span class="stat-facet-list-item-total">1,436</span>
-</li>
-<li class="stat-facet-list-item js-facet-list-item fix" data-key="file_type" data-value="2"  tabindex="12">
-<span class="stat-facet-list-item-title">PDF</span>
-<span class="stat-facet-list-item-total">866</span>
-</li>
-<li class="stat-facet-list-item js-facet-list-item fix" data-key="file_type" data-value="10"  tabindex="12">
-<span class="stat-facet-list-item-title">DB</span>
-<span class="stat-facet-list-item-total">751</span>
-</li>
-<li class="stat-facet-show js-facet-list-show" data-key="file_type" data-facet_name="" tabindex="12">
-<span class="stat-facet-text js-facet-list-show-text">すべて見る </span>
-<span class="stat-facet-icon js-facet-list-show-icon"><i class="fa fa-chevron-down"></i></span>
-</li>
-</ul>
-</li>
-
-<li class="stat-facet js-facet js-facet-collect_area">
-<div class="stat-facet-title fix js-facet-title" tabindex="12" data-target="集計地域区分">
-<span class="stat-facet-title-text">集計地域区分で絞込み</span>
-<span class="stat-facet-title-btn">
-<i class="stat-check fa fa-check"></i>
-<i class="stat-open_close fa fa-chevron-down"></i>
-</span>
-</div>
-<ul class="stat-facet-list js-facet-list">
-<li class="stat-facet-list-item js-facet-list-item fix" data-key="collect_area" data-value="000"  tabindex="12">
-<span class="stat-facet-list-item-title">全国</span>
-<span class="stat-facet-list-item-total">1,171</span>
-</li>
-<li class="stat-facet-show js-facet-list-show" data-key="collect_area" data-facet_name="" tabindex="12">
-<span class="stat-facet-text js-facet-list-show-text">すべて見る </span>
-<span class="stat-facet-icon js-facet-list-show-icon"><i class="fa fa-chevron-down"></i></span>
-</li>
-</ul>
-</li>
-</ul>
-
+                                        
                 </nav>
                             </div>
 
