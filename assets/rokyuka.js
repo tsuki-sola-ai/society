@@ -35,11 +35,54 @@ const drawMap = (box, m, ken, pick) => {
 
 const urgency = {
   now: { of: () => 0, dots: true, note: '点の大きさは、すぐに手を打つべき橋の数です。点は市役所や町村役場の位置で、橋の位置ではありません。' },
-  soon: { of: (k) => k.soon / k.bridges * 100, cut: [4, 6, 8, 10], dots: true, key: ['4%未満', '4〜6%', '6〜8%', '8〜10%', '10%以上'], note: '色は「5年以内」の橋の割合、黒い点は「すぐ」の橋です。点は市役所や町村役場の位置で、橋の位置ではありません。' },
-  later: { of: (k) => k.later / k.bridges * 100, cut: [40, 50, 60, 70], dots: false, key: ['40%未満', '40〜50%', '50〜60%', '60〜70%', '70%以上'], note: '色は「傷み始め」の橋の割合です。' },
+  soon: { of: (k) => k.soon, cut: [300, 700, 1200, 2000], dots: true, key: ['300橋未満', '300〜700橋', '700〜1,200橋', '1,200〜2,000橋', '2,000橋以上'], note: '色は「5年以内」の橋の数、黒い点は「すぐ」の橋です。点は市役所や町村役場の位置で、橋の位置ではありません。' },
+  later: { of: (k) => k.later, cut: [3000, 6000, 9000, 12000], dots: false, key: ['3千橋未満', '3千〜6千橋', '6千〜9千橋', '9千〜1万2千橋', '1万2千橋以上'], note: '色は「傷み始め」の橋の数です。' },
 };
 
+// 県の形の地図。色で見る数字を、押して切り替える
+const per = (v, k, n) => v / k.pop * n;
+const prefMap = (box, d, id, modes, first, start, label) => {
+  if (!d.map) return;
+  const [W, H] = d.map.size, tabs = el('div', 'tabs'), key = el('div', 'keyrow'), note = el('p', 'muted'), read = el('p', 'read'), sel = el('select'), lab = el('label', '', '都道府県を選ぶ ');
+  read.setAttribute('aria-live', 'polite'); lab.htmlFor = sel.id = id;
+  const svg = svgEl('svg', { viewBox: `0 0 ${W} ${H}`, class: 'japan', role: 'img', 'aria-label': label + '県ごとの数字は、下の選択で読めます。' }), shape = {};
+  let now = start, view = first;
+  const pick = (n) => { now = n; sel.value = n; edge.setAttribute('d', d.map.shapes[n]); const k = d.ken.find((x) => x.name === n), m = modes[view], order = [...d.ken].sort((a, b) => m.of(b) - m.of(a)); read.replaceChildren(el('strong', '', n), `: ${m.text(k)} 多いほうから${order.indexOf(k) + 1}番目です。`); };
+  d.ken.forEach((k) => { const s = svgEl('path', { d: d.map.shapes[k.name] }); s.addEventListener('click', () => pick(k.name)); s.addEventListener('pointerenter', (e) => { if (e.pointerType === 'mouse') pick(k.name); }); shape[k.name] = s; svg.append(s); const o = el('option', '', k.name); o.value = k.name; sel.append(o); });
+  const edge = svgEl('path', { class: 'edge' }); svg.append(edge, svgEl('path', { d: `M4 ${d.map.inset[1]}H${d.map.inset[0]}V6`, class: 'inset' }));
+  const show = (v) => { view = v; const m = modes[v]; tabs.querySelectorAll('button').forEach((b) => b.setAttribute('aria-pressed', b.dataset.v === v)); d.ken.forEach((k) => { shape[k.name].style.fill = `color-mix(in oklab, var(--c0) ${tint[m.cut.filter((c) => m.of(k) >= c).length]}%, var(--bg))`; }); key.replaceChildren(...m.key.map((t, i) => { const s = el('i'); paint(s, i); return el('span', '', s, t); })); note.textContent = m.note; pick(now); };
+  for (const v in modes) { const b = el('button', '', modes[v].name); b.type = 'button'; b.dataset.v = v; b.addEventListener('click', () => show(v)); tabs.append(b); }
+  sel.addEventListener('change', () => pick(sel.value)); lab.append(sel);
+  box.style.cssText = 'display:flex;flex-direction:column;gap:12px';
+  box.append(tabs, svg, key, note, el('div', 'pick', lab), read); show(first);
+};
+const rankList = (title, rows, cls) => { const top = rows[0][1]; return el('div', 'rank ' + cls, el('h3', '', title), ...rows.map(([n, v, t]) => el('div', 'r', el('span', '', n), el('span', 'b', width(v, top)), el('b', '', t)))); };
+
 const parts = {
+  danger(box, d) {
+    const top = Math.max(...d.danger.map((k) => (k.early + k.urgent) / k.of)), num = (n) => n.toLocaleString();
+    box.className = 'danger';
+    d.danger.forEach((k) => { const s = (k.early + k.urgent) / k.of; box.append(el('div', 'dg', el('p', '', el('b', '', k.name), ` ${num(k.of)}のうち`), el('div', 'bar', width(s, top)), el('p', '', el('strong', '', num(k.early + k.urgent)), ` (${(s * 100).toFixed(0)}%)。このうち緊急は${num(k.urgent)}`))); });
+  },
+  future(box, d) { lineChart(box, d.lines.future); },
+  per(box, d) {
+    prefMap(box, d, 'ken-per', {
+      all: { name: '橋の数', of: (k) => per(k.bridges, k, 1e3), cut: [3, 6, 9, 13], key: ['3橋未満', '3〜6橋', '6〜9橋', '9〜13橋', '13橋以上'], note: '人口千人当たりの橋の数です。', text: (k) => `人口千人当たり${per(k.bridges, k, 1e3).toFixed(1)}橋。` },
+      soon: { name: '5年以内に直す橋', of: (k) => per(k.soon, k, 1e4), cut: [2, 4, 7, 11], key: ['2橋未満', '2〜4橋', '4〜7橋', '7〜11橋', '11橋以上'], note: '人口1万人当たりの「5年以内」の橋の数です。', text: (k) => `人口1万人当たり${per(k.soon, k, 1e4).toFixed(1)}橋。` },
+    }, 'all', '島根県', '日本地図。1人当たりの橋の数は、中国、四国、九州の北部、東北などで多く、東京、神奈川、大阪で少ない。');
+  },
+  rank(box, d) {
+    const top = (f, s) => [...d.ken].sort((a, b) => f(b) - f(a)).slice(0, 7).map((k) => [k.short, f(k), s(f(k))]);
+    box.className = 'ranks';
+    box.append(rankList('数が多い県', top((k) => k.soon, (v) => v.toLocaleString() + '橋'), ''), rankList('1万人当たりで多い県', top((k) => per(k.soon, k, 1e4), (v) => v.toFixed(1) + '橋'), 's1'));
+  },
+  pipes(box, d) {
+    prefMap(box, d, 'ken-pipes', {
+      each: { name: '1人当たりの水道管', of: (k) => per(k.pipe_km, k, 1e3), cut: [4, 6, 8, 10], key: ['4m未満', '4〜6m', '6〜8m', '8〜10m', '10m以上'], note: '水道管の長さを人口で割りました。', text: (k) => `水道管は1人当たり${per(k.pipe_km, k, 1e3).toFixed(1)}m。` },
+      old: { name: '古い水道管の長さ', of: (k) => k.pipe_km * k.pipe_old / 100, cut: [2000, 3000, 4500, 7000], key: ['2千km未満', '2千〜3千km', '3千〜4千5百km', '4千5百〜7千km', '7千km以上'], note: '40年を超えた水道管の長さです。管の長さに、古い管の割合をかけて計算しました。', text: (k) => `40年を超えた水道管は約${(Math.round(k.pipe_km * k.pipe_old / 1e4) * 100).toLocaleString()}km(${k.pipe_old.toFixed(1)}%)。` },
+      sewer: { name: '古い下水道管の割合', of: (k) => k.sewer_old, cut: [2, 4, 7, 10], key: ['2%未満', '2〜4%', '4〜7%', '7〜10%', '10%以上'], note: '50年を超えた下水道管の割合です。県ごとの長さは、公表された資料で確かめられませんでした。', text: (k) => `50年を超えた下水道管は${k.sewer_old < .1 && k.sewer_old > 0 ? '0.1%未満' : k.sewer_old.toFixed(1) + '%'}。` },
+    }, 'each', '島根県', '日本地図。1人当たりの水道管は、島根、岩手、鹿児島、秋田、長野などで長く、東京、大阪、神奈川で短い。古い下水道管の割合は、大阪と東京で高い。');
+  },
   japan(box, d) {
     if (!d.map) return;
     const M = d.map, [W, H] = M.size, sum = (f) => d.ken.reduce((t, k) => t + f(k), 0), total = sum((k) => k.bridges);
@@ -53,7 +96,7 @@ const parts = {
     ];
     const list = el('div', 'levels'), key = el('div', 'keyrow'), note = el('p', 'muted'), read = el('p', 'read'), sel = el('select'), lab = el('label', '', '都道府県を選ぶ ');
     read.setAttribute('aria-live', 'polite'); lab.htmlFor = sel.id = 'ken-japan';
-    const svg = svgEl('svg', { viewBox: `0 0 ${W} ${H}`, class: 'japan', role: 'img', 'aria-label': '日本地図。直すべき橋は全国にあり、東北、北陸、長野、北海道などで割合が高い。県ごとの数字は、下の選択で読めます。' });
+    const svg = svgEl('svg', { viewBox: `0 0 ${W} ${H}`, class: 'japan', role: 'img', 'aria-label': '日本地図。直すべき橋は全国にあり、長野、北海道、新潟、福島、岡山などで数が多い。県ごとの数字は、下の選択で読めます。' });
     const shape = {}; let now = '長野県', view = 'soon';
     d.ken.forEach((k) => { const p = svgEl('path', { d: M.shapes[k.name] }); p.addEventListener('click', () => pick(k.name)); p.addEventListener('pointerenter', (e) => { if (e.pointerType === 'mouse') pick(k.name); }); shape[k.name] = p; svg.append(p); });
     const edge = svgEl('path', { class: 'edge' }), dots = svgEl('g', { class: 'dots' }); svg.append(edge, svgEl('path', { d: `M4 ${M.inset[1]}H${M.inset[0]}V6`, class: 'inset' }), dots);
@@ -85,7 +128,7 @@ const parts = {
   },
   kinds(box, d) {
     box.className = 'two';
-    box.append(el('span', 'hd', '施設'), el('span', 'hd', '2023年'), el('span', 'hd', '2040年'));
+    box.append(el('span', 'hd', '施設'), el('span', 'hd', '2025年'), el('span', 'hd', '2040年'));
     d.kinds.forEach((k) => box.append(el('span', '', k.name),
       el('div', 'c s1', el('span', '', width(k.now, 100)), el('b', '', k.now + '%')),
       el('div', 'c', el('span', '', width(k.y2040, 100)), el('b', '', k.y2040 + '%'))));
@@ -168,5 +211,5 @@ const table = (head, rows) => {
   const tr = (cells, tag) => el('tr', '', ...cells.map((c, i) => el(tag, i ? 'num' : 'nowrap', c)));
   return el('div', 'scroll', el('table', '', el('thead', '', tr(head, 'th')), el('tbody', '', ...rows.map((r) => tr(r, 'td')))));
 };
-window.rokyuka = (root, d) => { for (const k in parts) { const box = root.querySelector('#z-' + k); if (box && !box.childNodes.length) parts[k](box, d); } };
+window.rokyuka = (root, d) => { root.querySelectorAll('[data-f]').forEach((e) => { if (e.dataset.f in d.facts) e.textContent = d.facts[e.dataset.f]; }); for (const k in parts) { const box = root.querySelector('#z-' + k); if (box && !box.childNodes.length) parts[k](box, d); } };
 }

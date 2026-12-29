@@ -434,9 +434,9 @@
   },
   {
     "id": "rokyuka",
-    "title": "人が減る町の橋や水道、学校は、放置されているのか",
-    "conclusion": "放置というより、少ない人数で抱える量が多すぎます。1人当たりの橋の数は、大きな市の約15倍です。",
-    "summary": "橋、水道、学校などの古さ、起きた事故、直す費用、人口の減り方を重ね、現実的な直し方を考えます。",
+    "title": "古くなる橋やトンネルを、減っていく人口で支えきれるのか",
+    "conclusion": "今の量のままでは、小さな町ほど無理があります。人口千人当たりの橋は、大きな市の約15倍です。海外では、残す量とお金を先に決めた町に成功例があります。",
+    "summary": "早く直すべき橋やトンネルの数、これからの見込み、1人で支える量、海外の人口が減った町の成功と失敗をまとめます。",
     "url": "rokyuka/",
     "sources": [
       {
@@ -445,7 +445,7 @@
         "url": "https://www.mlit.go.jp/road/sisaku/yobohozen/yobohozen_maint_r07.html",
         "frequency": "年1回(8月ごろ)",
         "method": "手動",
-        "data": "都道府県別の橋の判定と修繕の状況",
+        "data": "早く直すべき橋、トンネルなどの数と、都道府県別の橋の判定と修繕の状況",
         "file": "data/rokyuka.json",
         "as_of": "2025年度末"
       },
@@ -485,7 +485,17 @@
         "url": "https://www.soumu.go.jp/main_content/001022598.pdf",
         "frequency": "年1回",
         "method": "手動",
-        "data": "都道府県別の古い水道管と取り替えの割合",
+        "data": "都道府県別の水道管の長さ、古い水道管、取り替えの割合",
+        "file": "data/rokyuka.json",
+        "as_of": "2023年度"
+      },
+      {
+        "name": "下水道事業の老朽化対策等",
+        "publisher": "総務省",
+        "url": "https://www.soumu.go.jp/main_content/001033500.pdf",
+        "frequency": "新しい資料が出たとき",
+        "method": "手動",
+        "data": "都道府県別の古い下水道管の割合",
         "file": "data/rokyuka.json",
         "as_of": "2023年度"
       },
@@ -502,12 +512,12 @@
       {
         "name": "社会資本の老朽化の現状と将来",
         "publisher": "国土交通省",
-        "url": "https://www.mlit.go.jp/sogoseisaku/maintenance/02research/02_01.html",
+        "url": "https://www.mlit.go.jp/sogoseisaku/maintenance/_pdf/50year_percentage.pdf",
         "frequency": "新しい資料が出たとき",
         "method": "手動",
-        "data": "施設ごとの、50年以上たつ割合",
+        "data": "施設ごとの、50年以上たつ割合と見込み",
         "file": "data/rokyuka.json",
-        "as_of": "2023年3月"
+        "as_of": "2025年3月"
       },
       {
         "name": "財政状況資料集(施設類型別ストック情報)",
@@ -528,6 +538,16 @@
         "data": "建て替えと改修の計画の進み具合",
         "file": "data/rokyuka.json",
         "as_of": "2025年8月公表"
+      },
+      {
+        "name": "水道の民間委託と、海外の町の例(各団体の資料、報道)",
+        "publisher": "各出典",
+        "url": "rokyuka/hoka/",
+        "frequency": "新しい資料が出たとき",
+        "method": "手動",
+        "data": "更新の費用の分担、結果、費用",
+        "file": "rokyuka/hoka/index.html",
+        "as_of": "項目ごとに異なる"
       }
     ]
   },
@@ -535,7 +555,7 @@
     "id": "rokyuka-jitsurei",
     "title": "古い橋や水道、学校を、町はどうしているのか",
     "conclusion": "手入れや統合には結果の出た例があります。町全体の費用を下げ続けた例は、見つかりませんでした。",
-    "summary": "住民の手入れ、水道の統合、学校の建て替え、橋の撤去など12の実例を、結果と副作用の両方から見ます。",
+    "summary": "住民の手入れ、水道の統合、学校の建て替え、橋の撤去など日本の12例と、海外の7例を、結果と副作用の両方から見ます。",
     "url": "rokyuka/jitsurei/",
     "sources": [
       {

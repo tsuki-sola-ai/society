@@ -19,7 +19,9 @@
    "started": 2079,
    "done": 1370,
    "pipe_old": 27.5,
-   "pipe_renew": 0.6
+   "pipe_renew": 0.6,
+   "pipe_km": 43200,
+   "sewer_old": 11.3
   },
   {
    "name": "青森県",
@@ -39,7 +41,9 @@
    "started": 392,
    "done": 219,
    "pipe_old": 28.3,
-   "pipe_renew": 0.6
+   "pipe_renew": 0.6,
+   "pipe_km": 10200,
+   "sewer_old": 5.7
   },
   {
    "name": "岩手県",
@@ -59,7 +63,9 @@
    "started": 702,
    "done": 415,
    "pipe_old": 20.0,
-   "pipe_renew": 0.6
+   "pipe_renew": 0.6,
+   "pipe_km": 15000,
+   "sewer_old": 2.1
   },
   {
    "name": "宮城県",
@@ -79,7 +85,9 @@
    "started": 767,
    "done": 415,
    "pipe_old": 28.3,
-   "pipe_renew": 0.6
+   "pipe_renew": 0.6,
+   "pipe_km": 17600,
+   "sewer_old": 7.0
   },
   {
    "name": "秋田県",
@@ -99,7 +107,9 @@
    "started": 509,
    "done": 280,
    "pipe_old": 17.8,
-   "pipe_renew": 0.5
+   "pipe_renew": 0.5,
+   "pipe_km": 10400,
+   "sewer_old": 3.7
   },
   {
    "name": "山形県",
@@ -119,7 +129,9 @@
    "started": 789,
    "done": 529,
    "pipe_old": 20.5,
-   "pipe_renew": 0.6
+   "pipe_renew": 0.6,
+   "pipe_km": 10100,
+   "sewer_old": 1.2
   },
   {
    "name": "福島県",
@@ -139,7 +151,9 @@
    "started": 1380,
    "done": 867,
    "pipe_old": 21.0,
-   "pipe_renew": 0.6
+   "pipe_renew": 0.6,
+   "pipe_km": 15400,
+   "sewer_old": 4.2
   },
   {
    "name": "茨城県",
@@ -159,7 +173,9 @@
    "started": 411,
    "done": 225,
    "pipe_old": 20.2,
-   "pipe_renew": 0.4
+   "pipe_renew": 0.4,
+   "pipe_km": 26100,
+   "sewer_old": 1.2
   },
   {
    "name": "栃木県",
@@ -179,7 +195,9 @@
    "started": 385,
    "done": 252,
    "pipe_old": 16.7,
-   "pipe_renew": 0.4
+   "pipe_renew": 0.4,
+   "pipe_km": 17400,
+   "sewer_old": 3.5
   },
   {
    "name": "群馬県",
@@ -199,7 +217,9 @@
    "started": 681,
    "done": 469,
    "pipe_old": 21.5,
-   "pipe_renew": 0.6
+   "pipe_renew": 0.6,
+   "pipe_km": 16000,
+   "sewer_old": 4.9
   },
   {
    "name": "埼玉県",
@@ -219,7 +239,9 @@
    "started": 420,
    "done": 307,
    "pipe_old": 22.6,
-   "pipe_renew": 0.7
+   "pipe_renew": 0.7,
+   "pipe_km": 29900,
+   "sewer_old": 8.0
   },
   {
    "name": "千葉県",
@@ -239,7 +261,9 @@
    "started": 713,
    "done": 442,
    "pipe_old": 31.4,
-   "pipe_renew": 0.6
+   "pipe_renew": 0.6,
+   "pipe_km": 29700,
+   "sewer_old": 6.5
   },
   {
    "name": "東京都",
@@ -259,7 +283,9 @@
    "started": 174,
    "done": 110,
    "pipe_old": 22.0,
-   "pipe_renew": 1.1
+   "pipe_renew": 1.1,
+   "pipe_km": 29600,
+   "sewer_old": 16.3
   },
   {
    "name": "神奈川県",
@@ -279,7 +305,9 @@
    "started": 355,
    "done": 227,
    "pipe_old": 31.3,
-   "pipe_renew": 1.1
+   "pipe_renew": 1.1,
+   "pipe_km": 26600,
+   "sewer_old": 9.1
   },
   {
    "name": "新潟県",
@@ -299,7 +327,9 @@
    "started": 1963,
    "done": 1432,
    "pipe_old": 22.6,
-   "pipe_renew": 0.4
+   "pipe_renew": 0.4,
+   "pipe_km": 20900,
+   "sewer_old": 2.2
   },
   {
    "name": "富山県",
@@ -319,7 +349,9 @@
    "started": 756,
    "done": 380,
    "pipe_old": 28.7,
-   "pipe_renew": 0.4
+   "pipe_renew": 0.4,
+   "pipe_km": 9000,
+   "sewer_old": 4.1
   },
   {
    "name": "石川県",
@@ -339,7 +371,9 @@
    "started": 271,
    "done": 195,
    "pipe_old": 26.1,
-   "pipe_renew": 0.5
+   "pipe_renew": 0.5,
+   "pipe_km": 10100,
+   "sewer_old": 1.7
   },
   {
    "name": "福井県",
@@ -359,7 +393,9 @@
    "started": 450,
    "done": 308,
    "pipe_old": 30.0,
-   "pipe_renew": 0.4
+   "pipe_renew": 0.4,
+   "pipe_km": 7400,
+   "sewer_old": 4.1
   },
   {
    "name": "山梨県",
@@ -379,7 +415,9 @@
    "started": 226,
    "done": 131,
    "pipe_old": 20.1,
-   "pipe_renew": 0.6
+   "pipe_renew": 0.6,
+   "pipe_km": 7700,
+   "sewer_old": 2.4
   },
   {
    "name": "長野県",
@@ -399,7 +437,9 @@
    "started": 1916,
    "done": 1181,
    "pipe_old": 20.0,
-   "pipe_renew": 0.3
+   "pipe_renew": 0.3,
+   "pipe_km": 22000,
+   "sewer_old": 1.2
   },
   {
    "name": "岐阜県",
@@ -419,7 +459,9 @@
    "started": 565,
    "done": 431,
    "pipe_old": 19.4,
-   "pipe_renew": 0.6
+   "pipe_renew": 0.6,
+   "pipe_km": 19100,
+   "sewer_old": 4.3
   },
   {
    "name": "静岡県",
@@ -439,7 +481,9 @@
    "started": 1144,
    "done": 856,
    "pipe_old": 26.9,
-   "pipe_renew": 0.6
+   "pipe_renew": 0.6,
+   "pipe_km": 24200,
+   "sewer_old": 3.7
   },
   {
    "name": "愛知県",
@@ -459,7 +503,9 @@
    "started": 719,
    "done": 504,
    "pipe_old": 27.6,
-   "pipe_renew": 0.8
+   "pipe_renew": 0.8,
+   "pipe_km": 43100,
+   "sewer_old": 9.8
   },
   {
    "name": "三重県",
@@ -479,7 +525,9 @@
    "started": 515,
    "done": 352,
    "pipe_old": 31.0,
-   "pipe_renew": 0.6
+   "pipe_renew": 0.6,
+   "pipe_km": 17500,
+   "sewer_old": 4.9
   },
   {
    "name": "滋賀県",
@@ -499,7 +547,9 @@
    "started": 219,
    "done": 186,
    "pipe_old": 16.4,
-   "pipe_renew": 0.4
+   "pipe_renew": 0.4,
+   "pipe_km": 10600,
+   "sewer_old": 0.8
   },
   {
    "name": "京都府",
@@ -519,7 +569,9 @@
    "started": 461,
    "done": 245,
    "pipe_old": 28.0,
-   "pipe_renew": 0.7
+   "pipe_renew": 0.7,
+   "pipe_km": 12800,
+   "sewer_old": 10.0
   },
   {
    "name": "大阪府",
@@ -539,7 +591,9 @@
    "started": 268,
    "done": 196,
    "pipe_old": 36.3,
-   "pipe_renew": 0.8
+   "pipe_renew": 0.8,
+   "pipe_km": 24900,
+   "sewer_old": 20.2
   },
   {
    "name": "兵庫県",
@@ -559,7 +613,9 @@
    "started": 888,
    "done": 754,
    "pipe_old": 27.6,
-   "pipe_renew": 0.5
+   "pipe_renew": 0.5,
+   "pipe_km": 28700,
+   "sewer_old": 10.1
   },
   {
    "name": "奈良県",
@@ -579,7 +635,9 @@
    "started": 616,
    "done": 434,
    "pipe_old": 31.6,
-   "pipe_renew": 0.6
+   "pipe_renew": 0.6,
+   "pipe_km": 9300,
+   "sewer_old": 3.7
   },
   {
    "name": "和歌山県",
@@ -599,7 +657,9 @@
    "started": 422,
    "done": 325,
    "pipe_old": 24.5,
-   "pipe_renew": 0.5
+   "pipe_renew": 0.5,
+   "pipe_km": 8300,
+   "sewer_old": 3.7
   },
   {
    "name": "鳥取県",
@@ -619,7 +679,9 @@
    "started": 609,
    "done": 404,
    "pipe_old": 18.7,
-   "pipe_renew": 0.6
+   "pipe_renew": 0.6,
+   "pipe_km": 5100,
+   "sewer_old": 2.8
   },
   {
    "name": "島根県",
@@ -639,7 +701,9 @@
    "started": 538,
    "done": 376,
    "pipe_old": 23.9,
-   "pipe_renew": 0.5
+   "pipe_renew": 0.5,
+   "pipe_km": 10200,
+   "sewer_old": 0.0
   },
   {
    "name": "岡山県",
@@ -659,7 +723,9 @@
    "started": 1250,
    "done": 872,
    "pipe_old": 23.5,
-   "pipe_renew": 0.5
+   "pipe_renew": 0.5,
+   "pipe_km": 19600,
+   "sewer_old": 2.3
   },
   {
    "name": "広島県",
@@ -679,7 +745,9 @@
    "started": 1306,
    "done": 839,
    "pipe_old": 28.5,
-   "pipe_renew": 0.6
+   "pipe_renew": 0.6,
+   "pipe_km": 18200,
+   "sewer_old": 7.3
   },
   {
    "name": "山口県",
@@ -699,7 +767,9 @@
    "started": 997,
    "done": 507,
    "pipe_old": 30.3,
-   "pipe_renew": 0.6
+   "pipe_renew": 0.6,
+   "pipe_km": 10600,
+   "sewer_old": 5.4
   },
   {
    "name": "徳島県",
@@ -719,7 +789,9 @@
    "started": 909,
    "done": 507,
    "pipe_old": 30.9,
-   "pipe_renew": 0.4
+   "pipe_renew": 0.4,
+   "pipe_km": 6300,
+   "sewer_old": 10.3
   },
   {
    "name": "香川県",
@@ -739,7 +811,9 @@
    "started": 402,
    "done": 298,
    "pipe_old": 31.6,
-   "pipe_renew": 0.6
+   "pipe_renew": 0.6,
+   "pipe_km": 8800,
+   "sewer_old": 13.8
   },
   {
    "name": "愛媛県",
@@ -759,7 +833,9 @@
    "started": 845,
    "done": 528,
    "pipe_old": 23.9,
-   "pipe_renew": 0.6
+   "pipe_renew": 0.6,
+   "pipe_km": 11800,
+   "sewer_old": 3.6
   },
   {
    "name": "高知県",
@@ -779,7 +855,9 @@
    "started": 896,
    "done": 604,
    "pipe_old": 27.2,
-   "pipe_renew": 0.4
+   "pipe_renew": 0.4,
+   "pipe_km": 6400,
+   "sewer_old": 8.1
   },
   {
    "name": "福岡県",
@@ -799,7 +877,9 @@
    "started": 1098,
    "done": 735,
    "pipe_old": 26.0,
-   "pipe_renew": 0.7
+   "pipe_renew": 0.7,
+   "pipe_km": 24800,
+   "sewer_old": 7.8
   },
   {
    "name": "佐賀県",
@@ -819,7 +899,9 @@
    "started": 383,
    "done": 266,
    "pipe_old": 19.5,
-   "pipe_renew": 0.6
+   "pipe_renew": 0.6,
+   "pipe_km": 7000,
+   "sewer_old": 0.05
   },
   {
    "name": "長崎県",
@@ -839,7 +921,9 @@
    "started": 378,
    "done": 269,
    "pipe_old": 24.1,
-   "pipe_renew": 0.6
+   "pipe_renew": 0.6,
+   "pipe_km": 13800,
+   "sewer_old": 4.6
   },
   {
    "name": "熊本県",
@@ -859,7 +943,9 @@
    "started": 831,
    "done": 492,
    "pipe_old": 20.0,
-   "pipe_renew": 0.5
+   "pipe_renew": 0.5,
+   "pipe_km": 12200,
+   "sewer_old": 3.3
   },
   {
    "name": "大分県",
@@ -879,7 +965,9 @@
    "started": 962,
    "done": 523,
    "pipe_old": 22.6,
-   "pipe_renew": 0.7
+   "pipe_renew": 0.7,
+   "pipe_km": 9000,
+   "sewer_old": 2.8
   },
   {
    "name": "宮崎県",
@@ -899,7 +987,9 @@
    "started": 173,
    "done": 134,
    "pipe_old": 28.7,
-   "pipe_renew": 0.6
+   "pipe_renew": 0.6,
+   "pipe_km": 10100,
+   "sewer_old": 4.1
   },
   {
    "name": "鹿児島県",
@@ -919,7 +1009,9 @@
    "started": 682,
    "done": 387,
    "pipe_old": 26.5,
-   "pipe_renew": 0.6
+   "pipe_renew": 0.6,
+   "pipe_km": 18400,
+   "sewer_old": 7.7
   },
   {
    "name": "沖縄県",
@@ -939,9 +1031,49 @@
    "started": 126,
    "done": 55,
    "pipe_old": 20.1,
-   "pipe_renew": 0.5
+   "pipe_renew": 0.5,
+   "pipe_km": 8700,
+   "sewer_old": 6.1
   }
  ],
+ "danger": [
+  {
+   "name": "道路の橋",
+   "of": 725525,
+   "early": 50434,
+   "urgent": 612
+  },
+  {
+   "name": "トンネル",
+   "of": 11353,
+   "early": 2990,
+   "urgent": 26
+  },
+  {
+   "name": "歩道橋、標識など",
+   "of": 41914,
+   "early": 4771,
+   "urgent": 19
+  }
+ ],
+ "facts": {
+  "danger_at": "2026年3月末",
+  "future_at": "2025年3月",
+  "bridge_share": "14",
+  "tunnel_share": "4",
+  "urgent_left": "480",
+  "now50": "42",
+  "y2040": "75",
+  "top_ken": "長野県",
+  "top_n": "2,817",
+  "second_ken": "北海道",
+  "second_n": "2,720",
+  "max_per": "21.6",
+  "min_per": "0.4",
+  "ken_at": "2026年3月末",
+  "pop_at": "2025年10月",
+  "size_at": "2022〜2024年度"
+ },
  "size": [
   {
    "name": "5千人未満",
@@ -1153,38 +1285,38 @@
  "kinds": [
   {
    "name": "道路の橋",
-   "now": 37,
+   "now": 42,
    "y2030": 54,
    "y2040": 75
   },
   {
    "name": "港の施設",
-   "now": 27,
-   "y2030": 44,
-   "y2040": 68
+   "now": 29,
+   "y2030": 40,
+   "y2040": 64
   },
   {
    "name": "トンネル",
-   "now": 25,
+   "now": 28,
    "y2030": 35,
    "y2040": 52
   },
   {
    "name": "川の施設",
-   "now": 22,
-   "y2030": 42,
-   "y2040": 65
+   "now": 26,
+   "y2030": 41,
+   "y2040": 64
   },
   {
    "name": "水道管",
-   "now": 9,
-   "y2030": 21,
-   "y2040": 41
+   "now": 10,
+   "y2030": 20,
+   "y2040": 40
   },
   {
    "name": "下水道管",
    "now": 7,
-   "y2030": 16,
+   "y2030": 15,
    "y2040": 34
   }
  ],
@@ -1288,6 +1420,143 @@
   }
  ],
  "lines": {
+  "future": {
+   "title": "建ててから50年以上たつ施設の割合(国の集計と見込み)",
+   "unit": "%",
+   "digits": 0,
+   "max": 80,
+   "step": 20,
+   "height": 310,
+   "right": 104,
+   "split": [
+    2025,
+    "ここから見込み"
+   ],
+   "from": 2020,
+   "to": 2040,
+   "series": [
+    {
+     "name": "橋",
+     "cls": "s0",
+     "every": 3,
+     "dots": true,
+     "tail": "橋",
+     "parts": [
+      [
+       [
+        2020,
+        30
+       ],
+       [
+        2023,
+        37
+       ],
+       [
+        2025,
+        42
+       ],
+       [
+        2030,
+        54
+       ],
+       [
+        2040,
+        75
+       ]
+      ]
+     ]
+    },
+    {
+     "name": "トンネル",
+     "cls": "s1",
+     "every": 3,
+     "dots": true,
+     "tail": "トンネル",
+     "parts": [
+      [
+       [
+        2020,
+        22
+       ],
+       [
+        2023,
+        25
+       ],
+       [
+        2025,
+        28
+       ],
+       [
+        2030,
+        35
+       ],
+       [
+        2040,
+        52
+       ]
+      ]
+     ]
+    },
+    {
+     "name": "水道管",
+     "cls": "s2",
+     "every": 3,
+     "dots": true,
+     "tail": "水道管",
+     "parts": [
+      [
+       [
+        2023,
+        9
+       ],
+       [
+        2024,
+        10
+       ],
+       [
+        2030,
+        20
+       ],
+       [
+        2040,
+        40
+       ]
+      ]
+     ]
+    },
+    {
+     "name": "下水道管",
+     "cls": "s3",
+     "every": 3,
+     "dots": true,
+     "tail": "下水道管",
+     "parts": [
+      [
+       [
+        2020,
+        5
+       ],
+       [
+        2023,
+        7
+       ],
+       [
+        2024,
+        7
+       ],
+       [
+        2030,
+        15
+       ],
+       [
+        2040,
+        34
+       ]
+      ]
+     ]
+    }
+   ]
+  },
   "cost": {
    "title": "1年にかかる維持と更新の費用(国の推計、兆円)",
    "unit": "兆",
