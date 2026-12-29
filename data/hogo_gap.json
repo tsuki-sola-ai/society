@@ -1,16 +1,16 @@
 {
-"income_year": 2023,
-"survey_year": 2024,
+"income_year": 2024,
+"survey_year": 2025,
 "elderly_income_dist": [
- {"label": "50万円未満", "lo": 0, "hi": 50, "pct": 1.1},
- {"label": "50〜100万円未満", "lo": 50, "hi": 100, "pct": 10.4},
- {"label": "100〜150万円未満", "lo": 100, "hi": 150, "pct": 12.9},
- {"label": "150〜200万円未満", "lo": 150, "hi": 200, "pct": 12.6},
- {"label": "200〜250万円未満", "lo": 200, "hi": 250, "pct": 11.9},
- {"label": "250〜300万円未満", "lo": 250, "hi": 300, "pct": 11.2}
+ {"label": "50万円未満", "lo": 0, "hi": 50, "pct": 0.9},
+ {"label": "50〜100万円未満", "lo": 50, "hi": 100, "pct": 9.6},
+ {"label": "100〜150万円未満", "lo": 100, "hi": 150, "pct": 10.6},
+ {"label": "150〜200万円未満", "lo": 150, "hi": 200, "pct": 12.2},
+ {"label": "200〜250万円未満", "lo": 200, "hi": 250, "pct": 11.5},
+ {"label": "250〜300万円未満", "lo": 250, "hi": 300, "pct": 10.5}
 ],
-"elderly_median_man": 253,
-"elderly_mean_man": 314.8,
+"elderly_median_man": 273.0,
+"elderly_mean_man": 336.1,
 "poverty": [
  {"year": 2012, "rate": 16.1, "line_man": 122},
  {"year": 2015, "rate": 15.7, "line_man": 122},

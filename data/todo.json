@@ -1,37 +1,4 @@
 {
- "claude": {
-  "taiki": {
-   "name": "保育所等関連状況取りまとめ",
-   "why": [
-    "増えたか減ったかの向きが変わる: 「減った」→「増えた」"
-   ],
-   "since": "2026-12-29",
-   "page": "https://www.cfa.go.jp/policies/hoiku/torimatome",
-   "as_of": "2026年4月",
-   "url": "https://www.cfa.go.jp/policies/hoiku/torimatome/r8",
-   "check": true,
-   "find": "元の資料を開いて数字を確かめ、ページの文章を直す"
-  },
-  "k_tyosa_shotoku": {
-   "name": "国民生活基礎調査(所得の分布 第21表)",
-   "why": [
-    "公表ページに新しいものが出た: 令和7年国民生活基礎調査"
-   ],
-   "since": "2026-12-29",
-   "page": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00450061",
-   "url": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00450061",
-   "find": "e-Stat の「所得・貯蓄」の一覧にある第21表の CSV(登録なしで取れる)から、高齢者世帯の所得金額階級別の割合(50万円刻みで300万円まで)、中央値、平均を読む"
-  },
-  "houjin": {
-   "name": "法人企業統計調査(年次別)",
-   "why": [
-    "公表ページに新しいものが出た: 令和7年度(PDF:6866KB) https://www.mof.go.jp/pri/reference/ssc/results/r7.pdf"
-   ],
-   "since": "2026-12-29",
-   "page": "https://www.mof.go.jp/pri/reference/ssc/results/data.htm",
-   "url": "https://www.mof.go.jp/pri/reference/ssc/results/data.htm",
-   "find": "画像だけの PDF。第6表の利益剰余金(金融業、保険業を除く全産業)を億円で読み、兆円に直す"
-  }
- },
+ "claude": {},
  "sola": {}
 }

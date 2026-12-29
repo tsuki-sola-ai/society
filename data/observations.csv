@@ -1,6 +1,7 @@
 indicator,area,period,value,unit,source,fetched_at,source_id,table,by
 cfa.taiki,00000,2017,26081,人,https://www.cfa.go.jp/policies/hoiku/torimatome/r7,2026-12-29,taiki,,取り込み
 cfa.taiki,00000,2025,2254,人,https://www.cfa.go.jp/policies/hoiku/torimatome/r7,2026-12-29,taiki,,プログラム
+cfa.taiki,00000,2026,2435,人,https://www.cfa.go.jp/policies/hoiku/torimatome/r8,2026-12-29,taiki,,プログラム
 gpif.annual_pct_since2001,00000,FY2025,4.67,%,https://www.gpif.go.jp/operation/73509681gpif/gpif2025_4Q_0703_jp.pdf,2026-12-29,gpif,,プログラム
 gpif.asset,00000,FY2001,386014,億円,https://www.gpif.go.jp/operation/73509681gpif/gpif2025_4Q_0703_jp.pdf,2026-12-29,gpif,,取り込み
 gpif.asset,00000,FY2002,502143,億円,https://www.gpif.go.jp/operation/73509681gpif/gpif2025_4Q_0703_jp.pdf,2026-12-29,gpif,,取り込み
@@ -177,6 +178,7 @@ hogo.kijun.rural.rent,00000,2026-10,30000,円,https://www.mhlw.go.jp/content/001
 hogo.kijun.tokyo.living,00000,2026-10,77980,円,https://www.mhlw.go.jp/content/001152601.pdf,2026-12-29,hogo_kijun,,プログラム
 hogo.kijun.tokyo.rent,00000,2026-10,53700,円,https://www.mhlw.go.jp/content/001152601.pdf,2026-12-29,hogo_kijun,,プログラム
 houjin.retained,00000,FY2024,637.5,兆円,https://www.mof.go.jp/pri/reference/ssc/results/r6.pdf,2026-12-29,houjin,,取り込み
+houjin.retained,00000,FY2025,654.8,兆円,https://www.mof.go.jp/pri/reference/ssc/results/r7.pdf,2026-12-29,houjin,第6表 利益剰余金,Claude
 idou.tokyo_ken,00000,2015,11.9,万人,https://www.stat.go.jp/data/idou/2025np/jissu/pdf/2025all.pdf,2026-12-29,jumin_ido,,プログラム
 idou.tokyo_ken,00000,2016,11.8,万人,https://www.stat.go.jp/data/idou/2025np/jissu/pdf/2025all.pdf,2026-12-29,jumin_ido,,プログラム
 idou.tokyo_ken,00000,2017,12.0,万人,https://www.stat.go.jp/data/idou/2025np/jissu/pdf/2025all.pdf,2026-12-29,jumin_ido,,プログラム
@@ -518,13 +520,21 @@ ktyosa.child_poverty.old,00000,2015,13.9,%,https://www.mhlw.go.jp/toukei/saikin/
 ktyosa.child_poverty.old,00000,2018,13.5,%,https://www.mhlw.go.jp/toukei/saikin/hw/k-tyosa/k-tyosa25/dl/03.pdf,2026-12-29,k_tyosa,,プログラム
 ktyosa.elderly.hard,00000,2025,52.1,%,https://www.mhlw.go.jp/toukei/saikin/hw/k-tyosa/k-tyosa25/dl/03.pdf,2026-12-29,k_tyosa,,プログラム
 ktyosa.elderly.income.000,00000,2024,1.1,%,https://www.e-stat.go.jp/dbview?sid=0002137132,2026-12-29,k_tyosa_shotoku,,取り込み
+ktyosa.elderly.income.000,00000,2025,0.9,%,https://www.e-stat.go.jp/stat-search/files?page=1&layout=datalist&cycle=7&toukei=00450061&tstat=000001244376&tclass1=000001244380&tclass2val=0&stat_infid=000040473380,2026-12-29,k_tyosa_shotoku,第21表 高齢者世帯,Claude
 ktyosa.elderly.income.050,00000,2024,10.4,%,https://www.e-stat.go.jp/dbview?sid=0002137132,2026-12-29,k_tyosa_shotoku,,取り込み
+ktyosa.elderly.income.050,00000,2025,9.6,%,https://www.e-stat.go.jp/stat-search/files?page=1&layout=datalist&cycle=7&toukei=00450061&tstat=000001244376&tclass1=000001244380&tclass2val=0&stat_infid=000040473380,2026-12-29,k_tyosa_shotoku,第21表 高齢者世帯,Claude
 ktyosa.elderly.income.100,00000,2024,12.9,%,https://www.e-stat.go.jp/dbview?sid=0002137132,2026-12-29,k_tyosa_shotoku,,取り込み
+ktyosa.elderly.income.100,00000,2025,10.6,%,https://www.e-stat.go.jp/stat-search/files?page=1&layout=datalist&cycle=7&toukei=00450061&tstat=000001244376&tclass1=000001244380&tclass2val=0&stat_infid=000040473380,2026-12-29,k_tyosa_shotoku,第21表 高齢者世帯,Claude
 ktyosa.elderly.income.150,00000,2024,12.6,%,https://www.e-stat.go.jp/dbview?sid=0002137132,2026-12-29,k_tyosa_shotoku,,取り込み
+ktyosa.elderly.income.150,00000,2025,12.2,%,https://www.e-stat.go.jp/stat-search/files?page=1&layout=datalist&cycle=7&toukei=00450061&tstat=000001244376&tclass1=000001244380&tclass2val=0&stat_infid=000040473380,2026-12-29,k_tyosa_shotoku,第21表 高齢者世帯,Claude
 ktyosa.elderly.income.200,00000,2024,11.9,%,https://www.e-stat.go.jp/dbview?sid=0002137132,2026-12-29,k_tyosa_shotoku,,取り込み
+ktyosa.elderly.income.200,00000,2025,11.5,%,https://www.e-stat.go.jp/stat-search/files?page=1&layout=datalist&cycle=7&toukei=00450061&tstat=000001244376&tclass1=000001244380&tclass2val=0&stat_infid=000040473380,2026-12-29,k_tyosa_shotoku,第21表 高齢者世帯,Claude
 ktyosa.elderly.income.250,00000,2024,11.2,%,https://www.e-stat.go.jp/dbview?sid=0002137132,2026-12-29,k_tyosa_shotoku,,取り込み
+ktyosa.elderly.income.250,00000,2025,10.5,%,https://www.e-stat.go.jp/stat-search/files?page=1&layout=datalist&cycle=7&toukei=00450061&tstat=000001244376&tclass1=000001244380&tclass2val=0&stat_infid=000040473380,2026-12-29,k_tyosa_shotoku,第21表 高齢者世帯,Claude
 ktyosa.elderly.income.mean,00000,2024,314.8,万円,https://www.e-stat.go.jp/dbview?sid=0002137132,2026-12-29,k_tyosa_shotoku,,取り込み
+ktyosa.elderly.income.mean,00000,2025,336.1,万円,https://www.e-stat.go.jp/stat-search/files?page=1&layout=datalist&cycle=7&toukei=00450061&tstat=000001244376&tclass1=000001244380&tclass2val=0&stat_infid=000040473380,2026-12-29,k_tyosa_shotoku,第21表 高齢者世帯,Claude
 ktyosa.elderly.income.median,00000,2024,253,万円,https://www.e-stat.go.jp/dbview?sid=0002137132,2026-12-29,k_tyosa_shotoku,,取り込み
+ktyosa.elderly.income.median,00000,2025,273.0,万円,https://www.e-stat.go.jp/stat-search/files?page=1&layout=datalist&cycle=7&toukei=00450061&tstat=000001244376&tclass1=000001244380&tclass2val=0&stat_infid=000040473380,2026-12-29,k_tyosa_shotoku,第21表 高齢者世帯,Claude
 ktyosa.elderly.pension_only,00000,2025,41.3,%,https://www.mhlw.go.jp/toukei/saikin/hw/k-tyosa/k-tyosa25/dl/03.pdf,2026-12-29,k_tyosa,,プログラム
 ktyosa.elderly.savings_avg,00000,2025,1647.6,万円,https://www.mhlw.go.jp/toukei/saikin/hw/k-tyosa/k-tyosa25/dl/03.pdf,2026-12-29,k_tyosa,,プログラム
 ktyosa.elderly.savings_have,00000,2025,81.2,%,https://www.mhlw.go.jp/toukei/saikin/hw/k-tyosa/k-tyosa25/dl/03.pdf,2026-12-29,k_tyosa,,プログラム
