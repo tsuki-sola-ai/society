@@ -662,6 +662,17 @@
         "file": "rokyuka/index.html",
         "as_of": "2024年度",
         "source_id": "yosan_shikko"
+      },
+      {
+        "name": "社会資本の長寿命化計画における維持管理・更新について",
+        "publisher": "会計検査院",
+        "url": "https://report.jbaudit.go.jp/org/h25/2013-h25-1100-0.htm",
+        "frequency": "不定期",
+        "method": "手動",
+        "data": "直す計画の進み具合と、進まない理由",
+        "file": "rokyuka/index.html",
+        "as_of": "2013年度末",
+        "source_id": "kaikei_choju"
       }
     ]
   },
@@ -669,7 +680,7 @@
     "id": "rokyuka-jitsurei",
     "title": "古い橋や水道、学校を、町はどうしているのか",
     "conclusion": "手入れや統合には結果の出た例があります。町全体の費用を下げ続けた例は、見つかりませんでした。",
-    "summary": "住民の手入れ、水道の統合、学校の建て替え、橋の撤去など日本の12例と、海外の7例を、結果と副作用の両方から見ます。",
+    "summary": "住民の手入れ、水道の統合、学校の建て替え、橋の撤去など日本の13例と、海外の例を、結果と副作用の両方から見ます。",
     "url": "rokyuka/jitsurei/",
     "sources": [
       {
@@ -682,6 +693,50 @@
         "file": "rokyuka/jitsurei/index.html",
         "as_of": "項目ごとに異なる",
         "source_id": "rokyuka_jirei"
+      },
+      {
+        "name": "国道の状態の報告書(Netzzustandsbericht)",
+        "publisher": "スイス連邦道路局",
+        "url": "https://www.astra.admin.ch/dam/de/sd-web/-JTStdE-FKWq/Netzzustandsbericht%202025.pdf",
+        "frequency": "年1回",
+        "method": "手動",
+        "data": "国道の橋などの状態と維持費",
+        "file": "rokyuka/jitsurei/index.html",
+        "as_of": "2025年末",
+        "source_id": "swiss_kokudo"
+      },
+      {
+        "name": "Statewide Results",
+        "publisher": "ペンシルベニア州交通局",
+        "url": "https://www.pa.gov/agencies/penndot/about-penndot/results-data/statewide-results",
+        "frequency": "不定期(ページの更新時)",
+        "method": "手動",
+        "data": "状態の悪い州の橋の数",
+        "file": "rokyuka/jitsurei/index.html",
+        "as_of": "2026年11月更新",
+        "source_id": "penn_hashi"
+      },
+      {
+        "name": "地方自治体の長期計画と更新費の監査",
+        "publisher": "ニュージーランドの監査機関",
+        "url": "https://ao.parliament.nz/2022/ltps/part3.htm",
+        "frequency": "長期計画ごと(3年に1回)",
+        "method": "手動",
+        "data": "30年計画のお金の書き方と、取り替えの費用",
+        "file": "rokyuka/jitsurei/index.html",
+        "as_of": "2022年度まで",
+        "source_id": "nz_kansa"
+      },
+      {
+        "name": "インフラの維持費の不足",
+        "publisher": "オランダ会計検査院",
+        "url": "https://www.rekenkamer.nl/actueel/nieuws/2025/05/21/tekort-rijkswaterstaat-voor-instandhouding-groter-dan-gedacht",
+        "frequency": "年1回(5月)",
+        "method": "手動",
+        "data": "国の道路の維持費の不足額",
+        "file": "rokyuka/jitsurei/index.html",
+        "as_of": "2025年5月",
+        "source_id": "nl_kaikei"
       }
     ]
   }

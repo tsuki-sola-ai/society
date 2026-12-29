@@ -7,7 +7,7 @@
 <meta name="description" content="水道、下水道、学校、電気、ガスの古さと、水道の民営化で何が変わるかを、分かっている数字だけでまとめます。">
 <link rel="stylesheet" href="../../assets/base.css">
 <link rel="stylesheet" href="../../assets/lines.css">
-<link rel="stylesheet" href="../../assets/rokyuka.css">
+<link rel="stylesheet" href="../../assets/rokyuka.css?v=3">
 </head>
 <body>
 <main>
@@ -125,7 +125,7 @@
 </main>
 <script src="../../assets/views.js"></script>
 <script src="../../assets/lines.js"></script>
-<script src="../../assets/rokyuka.js"></script>
+<script src="../../assets/rokyuka.js?v=3"></script>
 <script>
 fetch('../../data/rokyuka.json').then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); }).then((d) => rokyuka(document, d))
   .catch((e) => { console.error(e); document.querySelectorAll('[id^="z-"]').forEach((b) => { if (!b.childNodes.length) b.textContent = 'データを読み込めませんでした。'; }); });

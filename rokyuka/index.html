@@ -7,7 +7,7 @@
 <meta name="description" content="早く直すべき橋やトンネルの数、これからの見込み、1人で支える量、海外の人口が減った町の成功と失敗を、公開データで確かめます。">
 <link rel="stylesheet" href="../assets/base.css">
 <link rel="stylesheet" href="../assets/lines.css">
-<link rel="stylesheet" href="../assets/rokyuka.css">
+<link rel="stylesheet" href="../assets/rokyuka.css?v=3">
 </head>
 <body>
 <main>
@@ -16,6 +16,11 @@
     <p class="part">問い</p>
     <h1>古くなる橋やトンネルを、減っていく人口で支えきれるのか</h1>
   </header>
+  <div class="kabe">
+    <div><span>残す場合の課題は</span><b>お金</b><p>直す計画があっても、予算が足りない</p></div>
+    <div><span>減らす場合の課題は</span><b>合意</b><p>なくす話が、まとまりにくい</p></div>
+  </div>
+  <p class="muted">2つは別の場面の問題です。<a href="#futatsu">なぜそう言えるか</a></p>
 
   <section id="donyu">
     <h2>橋の<span data-f="bridge_share">14</span>に1つ、トンネルの<span data-f="tunnel_share">4</span>に1つに、早く直すべき傷みがある</h2>
@@ -44,8 +49,9 @@
 
   <section id="kensu">
     <h2>傷んだ橋は、どの県に多いか</h2>
-    <p>全国には約73万の橋があります。このうち都道府県と市区町村が管理する約66万橋を、点検で分かった傷みで4段階に分けました。段階を押すと、地図が変わります。</p>
+    <p>全国には約73万の橋があります。このうち都道府県と市区町村が管理する約66万橋を、点検で分かった傷みで4段階に分けました。4つの段階のどれかを押すと、地図の色が、その段階の橋の数に変わります。</p>
     <div id="z-japan"></div>
+    <p class="muted">橋そのものが多い県は、どの段階でも数が多くなります。危なさの順番ではありません。</p>
     <p>「5年以内」の橋がいちばん多いのは<span data-f="top_ken">長野県</span>の<span data-f="top_n">2,817</span>橋、次が<span data-f="second_ken">北海道</span>の<span data-f="second_n">2,720</span>橋です。上位の10道県に、全国の43%が集まっています。</p>
     <p class="asof"><span data-f="ken_at">2026年3月末</span>時点。</p>
     <p class="muted">県ごとの地図は、橋だけに絞りました。橋は5年に1回の点検の結果が、県ごとに毎年公表されているためです。50年以上たつ橋の県ごとの数は、公表された表が見つからなかったため、古さではなく傷みで分けています。<a href="hoka/">ほかの施設は、参考のページ</a>にまとめました。</p>
@@ -88,6 +94,25 @@
     <p><a href="kuwashiku/#hiyou">費用の推移を見る</a> ・ <a href="kuwashiku/#towa">「放置されている」と言えるかを、4つの問いで確かめる</a></p>
   </section>
 
+  <section id="futatsu">
+    <h2>残すにはお金が、減らすには合意が足りない</h2>
+    <p>全部を残すのも、減らすのも、すんなりとは進みません。止まる理由が、それぞれ違います。</p>
+    <div class="judge">
+      <article><header><h3>残す場合: 計画はあっても、お金が足りない</h3></header>
+        <p>橋の点検は、5年に1度と義務づけられています。直す計画を作ることも、国が自治体に求めています。けれど、<strong>計画どおりのお金を用意する約束までは、ついていません。</strong></p>
+        <p>会計検査院の調べでは、<strong>調べた自治体の約3分の1が、計画した施設の半分も手をつけられていませんでした。</strong>理由の大半は、用意できた予算が計画の額より少なかったことです。</p>
+        <p>使い道の問題もあります。直すべき橋の中に、まだ手をつけていないものがある自治体は818です。そのうち38%は、道路を直すより、新しく造るほうに多くのお金を使っていました。</p>
+        <p class="asof">計画の進み具合は2013年度末、橋の数は2024年度、お金の使い道は2022年度の状況です。</p></article>
+      <article><header><h3>減らす場合: 「ここをなくす」が、まとまらない</h3></header>
+        <p>橋をまとめたり撤去したりする検討をしても進んでいない自治体は、995あります。<strong>その54%が、理由に「関係者の合意が難しい」を挙げました。</strong></p>
+        <p class="asof">2024年度の状況についての調査です。</p>
+        <p class="muted">撤去にもお金はかかります。和歌山県御坊市の橋では、約6億円の見込みです。</p></article>
+    </div>
+    <div class="answer"><strong>何を残すかの合意と、残したものを直し続けるお金。両方がそろわないと、進みません。</strong></div>
+    <p class="muted">お金の話には、10年以上前の調査が入っています。人手も足りないので、理由はお金だけではありません。いまの全国で、お金がいちばんの理由だと言い切れる数字は、見つけられませんでした。</p>
+    <p><a href="kuwashiku/#shutten">出典を見る</a> ・ <a href="#giron">合意の難しさを、くわしく見る</a></p>
+  </section>
+
   <section id="kaigai">
     <h2>人口が減った海外の町は、どうしたか</h2>
     <p>人が減り、施設が余った町は海外にもあります。うまくいった例と、いかなかった例です。</p>
@@ -116,6 +141,16 @@
     </ul>
     <p class="muted">例の数は少なく、資料で結果を追えたものだけです。町が自分で出した数字も入っています。「使えそう」「難しそう」は、これらの例からの考えです。</p>
     <p><a href="jitsurei/#kaigairei">海外の例の数字と出典を見る</a></p>
+    <h3>橋を計画的に直している国は、何が違うか</h3>
+    <ul class="do">
+      <li><strong>スイスの国道は、よい状態を保っている:</strong> 燃料の税などを、国民投票で決めた道路の基金に入れています。橋などの約9割が、5段階のうち上の2つの状態です。人手不足と物価高が心配されています。</li>
+      <li><strong>アメリカのペンシルベニア州は、改善の途中:</strong> 燃料の税を増やして道路や橋に回し、状態の悪い州の橋を、2008年の6,034から1,963に減らしました。それでも毎年、約250の橋が新しく悪くなります。</li>
+      <li><strong>ニュージーランドは、計画が義務でもお金が足りない:</strong> 自治体は30年先までの計画を作ると、法律で決まっています。それでも直すお金は、古くなって減る価値の7〜9割ほどです。</li>
+      <li><strong>オランダも、計画はあるがお金が大きく足りない:</strong> 国の主な道路だけで、2038年までに205億ユーロ足りない見込みです。</li>
+    </ul>
+    <div class="answer"><strong>計画だけでは、直りません。</strong>結果が出ている2つは、直すお金の出どころまで決めていました。日本の「残す場合」に足りないのも、ここです。</div>
+    <p><strong>点検を外から確かめる仕組みも違います。</strong>日本では、国や市町村が、自分の橋を点検します。アメリカも点検するのは州などですが、国が毎年そのやり方を審査し、直さない州には、補助金の一部を改善に使わせます。日本に同じ仕組みがあるかは、調べた範囲では見つかりませんでした。</p>
+    <p><a href="jitsurei/#keikaku">4つの例と点検の仕組みを、くわしく見る</a></p>
     <h3>民間に任せれば解決するか</h3>
     <p>よく出る案ですが、<strong>任せても、お金と人口が足りない問題は消えません。</strong>宮城県の水道は2022年から民間が運営していますが、地下の管の更新は県に残っています。パリやベルリンは、一度民間に任せたあと、公営に戻しました。</p>
     <p><a href="hoka/#minkan">続いた例と戻した例の、理由を見る</a></p>
@@ -225,7 +260,7 @@
 </main>
 <script src="../assets/views.js"></script>
 <script src="../assets/lines.js"></script>
-<script src="../assets/rokyuka.js"></script>
+<script src="../assets/rokyuka.js?v=3"></script>
 <script>
 Promise.all(['rokyuka', 'rokyuka_map'].map((f) => fetch(`../data/${f}.json`).then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); }))).then(([d, map]) => rokyuka(document, { ...d, map }))
   .catch((e) => { console.error(e); document.querySelectorAll('[id^="z-"]').forEach((b) => { if (!b.childNodes.length) b.textContent = 'データを読み込めませんでした。'; }); });
