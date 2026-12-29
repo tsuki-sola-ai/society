@@ -191,7 +191,7 @@ def flow():
         q.today = datetime.date(2027, 5, 3); q.same(src); assert src["next"] == "2028-04" and not q.todo["claude"]
         assert koushin.next_due({"months": list(range(1, 13))}, datetime.date(2026, 12, 8)) == "2027-01"
         assert look.busy("<html><body><h1>ただいまメンテナンス中です</h1></body></html>") and not look.busy("<p>道路メンテナンス年報を公表しました</p>")
-        assert all(set(s["months"]) <= {2, 3, 6, 7, 8, 9, 12} for s in db.load_sources(HERE).values() if s["who"] == "claude"), "Claude が動かない月に、Claude の資料がある"
+        assert all(set(s["months"]) <= {2, 3, 6, 7, 9, 12} for s in db.load_sources(HERE).values() if s["who"] == "claude" and s["id"] != "road"), "Claude が動かない月に、Claude の資料がある"   # 道路メンテナンス年報は8月25日ごろに出るので、9月の回で読む
         # 改定: 前の値が少しだけ直されていたら、新しい方を使い、前の値を記録に残す
         src = r.sources["taiki"]
         ed = readers.taiki(lambda _: taiki)
