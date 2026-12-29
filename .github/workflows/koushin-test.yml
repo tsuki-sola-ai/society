@@ -11,20 +11,10 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: |
-          cd trial
-          get() { curl -sSL --max-time 60 -A "Mozilla/5.0" -o "$2" "$1" & }
-          get "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040473380&fileKind=1" t21.csv
-          get "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040473372&fileKind=1" t13.csv
-          get https://www.mof.go.jp/pri/reference/ssc/results/r7.pdf r7.pdf
-          get https://www.cfa.go.jp/policies/hoiku/torimatome/r8 r8.html
-          wait; ls -l
-          iconv -f cp932 -t utf-8 t21.csv > t21.txt || cp t21.csv t21.txt
-          iconv -f cp932 -t utf-8 t13.csv > t13.txt || cp t13.csv t13.txt
-          grep -o '待機児童数は[^<]*' r8.html > r8.txt || true
-          grep -o 'href="[^"]*pdf"' r8.html >> r8.txt || true
+          cd trial; rm -f p-*.png
+          curl -sSL --max-time 60 -A "Mozilla/5.0" -o r7.pdf https://www.mof.go.jp/pri/reference/ssc/results/r7.pdf
           sudo apt-get install -y -q poppler-utils > /dev/null
-          pdfinfo r7.pdf | grep Pages; pdftoppm -r 45 -gray -png r7.pdf p
-          rm -f t21.csv t13.csv r7.pdf r8.html
+          pdftoppm -r 170 -gray -png -f 8 -l 8 r7.pdf p; rm r7.pdf
       - run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
