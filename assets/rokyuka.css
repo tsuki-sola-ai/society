@@ -125,3 +125,13 @@ div.level .bar i{background:var(--muted)}
 .dg .bar{height:18px}
 .dg i{display:block;height:100%;border-radius:0 4px 4px 0;background:var(--c0)}
 .asof{font-size:13px;color:var(--muted)}
+/* 文章の多い表は、スマホの幅では1件ずつ縦に並べる */
+@media (max-width:640px){
+.stack thead{display:none}
+.stack,.stack tbody,.stack tr,.stack td{display:block}
+.stack tr{padding:12px 0;border-bottom:1px solid var(--line)}
+.stack td{padding:3px 0;border:0;font-size:15px;line-height:1.7}
+.stack td:first-child{font-weight:600}
+.stack td:not(:first-child)::before{content:attr(data-l);display:block;font-size:13px;font-weight:600;color:var(--muted)}
+}
+@media (max-width:420px){.zure b{font-size:24px}.zure div{padding:12px}}
