@@ -45,7 +45,7 @@
 読んだ数字は `data/hold/<id>.json` に止めてある。
 
 1. 元の資料を開き、その数字と、前の時点からの向きを、自分の目で確かめる。数え方が変わっていないかも読む
-2. その数字に触れているページを全部読む。結論、見出し、図の説明、`data/` の中の文章(`houritsu.json`、`michinori.json`、`seiken.json` など)が新しい数字と合うように直す。自動で替わる文は `data/claims.json` にある
+2. その数字に触れているページを全部読む。結論、見出し、図の説明、`data/` の中の文章(`houritsu.json`、`michinori.json`、`seiken.json` など)が新しい数字と合うように直す。出典の名前に入っている年も合わせる。自動で替わる文は `data/claims.json` にある
 3. 結論が変わったら、`scripts/conclusions.py` の `RULES` の条件も、新しい結論に合わせる。直さないと公開されない
 4. `data/inbox/<id>.json` に、資料のどこに何と書いてあったかを書く: `{"source": "<id>", "seen": "2ページ「待機児童数は…人で、対前年…人増加」"}`
 
