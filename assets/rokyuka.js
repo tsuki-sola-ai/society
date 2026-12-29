@@ -33,7 +33,56 @@ const drawMap = (box, m, ken, pick) => {
   box.replaceChildren(el('h3', '', m.name), grid);
 };
 
+const urgency = {
+  now: { of: () => 0, dots: true, note: '点の大きさは、すぐに手を打つべき橋の数です。点は市役所や町村役場の位置で、橋の位置ではありません。' },
+  soon: { of: (k) => k.soon / k.bridges * 100, cut: [4, 6, 8, 10], dots: true, key: ['4%未満', '4〜6%', '6〜8%', '8〜10%', '10%以上'], note: '色は「5年以内」の橋の割合、黒い点は「すぐ」の橋です。点は市役所や町村役場の位置で、橋の位置ではありません。' },
+  later: { of: (k) => k.later / k.bridges * 100, cut: [40, 50, 60, 70], dots: false, key: ['40%未満', '40〜50%', '50〜60%', '60〜70%', '70%以上'], note: '色は「傷み始め」の橋の割合です。' },
+};
+
 const parts = {
+  japan(box, d) {
+    if (!d.map) return;
+    const M = d.map, [W, H] = M.size, sum = (f) => d.ken.reduce((t, k) => t + f(k), 0), total = sum((k) => k.bridges);
+    const urgentIn = (n) => M.urgent.filter((u) => u[0] === n).reduce((t, u) => t + u[2], 0) + (M.urgent_pref[n] || 0);
+    const count = (n) => n < 10000 ? n.toLocaleString() + '橋' : '約' + (Math.round(n / 1000) / 10).toFixed(1).replace('.0', '') + '万橋';
+    const levels = [
+      ['now', 'すぐ', '危険、または使えない。多くは通行止め', M.urgent.reduce((t, u) => t + u[2], 0) + Object.values(M.urgent_pref).reduce((a, b) => a + b, 0)],
+      ['soon', '5年以内', '次の点検までに直す目安', sum((k) => k.soon)],
+      ['later', '傷み始め', '今は使える。早めに手入れしたい', sum((k) => k.later)],
+      ['', '問題なし', '今のところ、傷みは支障なし', sum((k) => k.fine)],
+    ];
+    const list = el('div', 'levels'), key = el('div', 'keyrow'), note = el('p', 'muted'), read = el('p', 'read'), sel = el('select'), lab = el('label', '', '都道府県を選ぶ ');
+    read.setAttribute('aria-live', 'polite'); lab.htmlFor = sel.id = 'ken-japan';
+    const svg = svgEl('svg', { viewBox: `0 0 ${W} ${H}`, class: 'japan', role: 'img', 'aria-label': '日本地図。直すべき橋は全国にあり、東北、北陸、長野、北海道などで割合が高い。県ごとの数字は、下の選択で読めます。' });
+    const shape = {}; let now = '長野県', view = 'soon';
+    d.ken.forEach((k) => { const p = svgEl('path', { d: M.shapes[k.name] }); p.addEventListener('click', () => pick(k.name)); p.addEventListener('pointerenter', (e) => { if (e.pointerType === 'mouse') pick(k.name); }); shape[k.name] = p; svg.append(p); });
+    const edge = svgEl('path', { class: 'edge' }), dots = svgEl('g', { class: 'dots' }); svg.append(edge, svgEl('path', { d: `M4 ${M.inset[1]}H${M.inset[0]}V6`, class: 'inset' }), dots);
+    [...M.urgent].sort((a, b) => b[2] - a[2]).forEach(([p, n, c, x, y]) => dots.append(svgEl('circle', { cx: x, cy: y, r: (2.3 * Math.sqrt(c)).toFixed(1) })));
+    const pick = (n) => {
+      now = n; sel.value = n; edge.setAttribute('d', M.shapes[n]);
+      const k = d.ken.find((x) => x.name === n), u = M.urgent.filter((x) => x[0] === n).sort((a, b) => b[2] - a[2]), c = urgentIn(n);
+      const where = u.slice(0, 5).map((x) => x[1] + x[2]).join('、') + (u.length > 5 ? 'など' : '');
+      read.replaceChildren(el('strong', '', n), `: すぐ ${c}橋、5年以内 ${k.soon.toLocaleString()}橋(${(k.soon / k.bridges * 100).toFixed(1)}%)、傷み始め ${k.later.toLocaleString()}橋(${(k.later / k.bridges * 100).toFixed(0)}%)。${where ? '「すぐ」の橋がある所: ' + where + '。' : ''}`);
+    };
+    const show = (v) => {
+      view = v; const m = urgency[v];
+      list.querySelectorAll('button').forEach((b) => b.setAttribute('aria-pressed', b.dataset.v === v));
+      d.ken.forEach((k) => { const s = m.cut ? tint[m.cut.filter((c) => m.of(k) >= c).length] : 0; shape[k.name].style.fill = m.cut ? `color-mix(in oklab, var(--c0) ${s}%, var(--bg))` : 'var(--line)'; });
+      dots.style.display = m.dots ? '' : 'none'; dots.classList.toggle('hot', v === 'now');
+      key.replaceChildren(...(m.key || []).map((t, i) => { const s = el('i'); paint(s, i); return el('span', '', s, t); }), ...(m.dots ? [el('span', '', el('i', 'pt' + (v === 'now' ? ' hot' : '')), '「すぐ」の橋')] : []));
+      note.textContent = m.note; pick(now);
+    };
+    levels.forEach(([v, name, text, n]) => {
+      const b = el(v ? 'button' : 'div', 'level', el('b', '', name), el('span', 'n', count(n)), el('span', 'bar', width(n, total)), el('span', 'tx', text));
+      if (v) { b.type = 'button'; b.dataset.v = v; b.addEventListener('click', () => show(v)); }
+      list.append(b);
+    });
+    d.ken.forEach((k) => { const o = el('option', '', k.name); o.value = k.name; sel.append(o); });
+    sel.addEventListener('change', () => pick(sel.value)); lab.append(sel);
+    box.style.cssText = 'display:flex;flex-direction:column;gap:12px';
+    box.append(list, svg, key, note, el('div', 'pick', lab), read);
+    show(view);
+  },
   size(box, d) {
     const top = Math.max(...d.size.map((s) => s.bridges));
     box.className = 'two';

@@ -193,6 +193,11 @@ check(all(k["done"] <= k["started"] <= k["need"] for k in ken), "rokyuka: 完了
 for s in rokyuka["size"]:
     check(s["slow"] + s["fast"] <= 100 and 0 < s["done"] <= 100, f"rokyuka: {s['name']} の割合が範囲外")
 
+rmap = load("rokyuka_map.json")
+check(set(rmap["shapes"]) == {k["name"] for k in ken}, "rokyuka_map: 地図の都道府県が合わない")
+check(sum(u[2] for u in rmap["urgent"]) + sum(rmap["urgent_pref"].values()) == 480, "rokyuka_map: 緊急の橋の合計が公表値(14+466)と合わない")
+check(sum(k["soon"] for k in ken) == 44072 and sum(k["later"] for k in ken) == 325708 and sum(k["fine"] for k in ken) == 291554, "rokyuka: 段階ごとの橋の合計が公表値と合わない")
+
 # 問いの台帳: 一覧と管理ページの元になる。ページとデータファイルが実在すること
 ROOT = DATA.parent
 questions = load("questions.json")

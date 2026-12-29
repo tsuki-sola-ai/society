@@ -28,6 +28,17 @@
     </div>
   </section>
 
+  <section id="kinkyu">
+    <h2>緊急度の分け方</h2>
+    <ul class="do">
+      <li><strong>すぐ:</strong> 国の「緊急措置段階」。支障が出ているか、出る可能性が著しく高い橋です。まだ直し終えていない480を数えました。</li>
+      <li><strong>5年以内:</strong> 国の「早期措置段階」。44,072橋です。5年は、次の点検までに直すという目安で、期限ではありません。点検のあとに直し終えた橋も、次の点検までは入ったままです。</li>
+      <li><strong>傷み始め:</strong> 国の「予防保全段階」。325,708橋です。支障はないものの、手入れが望ましい橋です。</li>
+    </ul>
+    <p><strong>「10年以内」に当たる区分は、国の点検にありません。</strong>近い数字として、「傷み始め」と「問題なし」の橋を直さずにいると、5年で約3%が「5年以内」か「すぐ」に進みました。建ててから50年を過ぎた橋では約6%です。</p>
+    <p class="muted">「すぐ」のうち、地図に点で示したのは473です。県が管理する7は、市町村が分からないため、県の数にだけ入れました。緊急と判定された橋の全体は597で、直し終えた橋も入ります。</p>
+  </section>
+
   <section id="hashi">
     <h2>橋: 人口の減り方と、修繕の進み方</h2>
     <div id="z-scatter"></div>
@@ -79,7 +90,7 @@
     <h2>分からなかったこと、数字の弱いところ</h2>
     <ul class="do">
       <li><strong>市町村ごとの重なり:</strong> 人口の減り方と修繕の遅れは、都道府県の単位でしか重ねていません。県の中の差は見えません。</li>
-      <li><strong>通行止めの橋の数:</strong> 直さずに通行止めにした橋がどれだけあるかは、全国の数字を見つけられませんでした。「放置」がここに隠れている可能性があります。</li>
+      <li><strong>通行止めの橋の数:</strong> 「すぐ」の橋は、国の一覧で多くが通行止めだと分かりました。「5年以内」の橋で通行止めになっている数は、見つけられませんでした。</li>
       <li><strong>秋田県が低い理由:</strong> 着手の割合が43%にとどまる理由は、確かめていません。</li>
       <li><strong>小さな町に古い水道管が少なめな理由:</strong> 水道ができた時期が遅いことが考えられますが、確かめた資料は見つかっていません。</li>
       <li><strong>学校や役場など建物の古さ:</strong> この案では扱っていません。</li>
@@ -90,6 +101,8 @@
     <h2>出典</h2>
     <ul class="do">
       <li>橋の点検と修繕: 国土交通省 <a href="https://www.mlit.go.jp/road/sisaku/yobohozen/yobohozen_maint_r07.html">道路メンテナンス年報(2025年度)</a>と、同じページの都道府県別の表</li>
+      <li>「すぐ」の橋の一覧: 同じ<a href="https://www.mlit.go.jp/road/sisaku/yobohozen/pdf/r07/r07_08maint.pdf">年報の本文</a>116〜141ページ(5年後の変化は14ページ)</li>
+      <li>地図の形: 国土地理院「地球地図日本」を<a href="https://github.com/dataofjapan/land">変換したデータ</a>を簡略化。市役所と町村役場の位置: <a href="https://github.com/code4fukui/localgovjp">localgovjp</a></li>
       <li>町の大きさ別: 国土交通省 <a href="https://www.mlit.go.jp/sogoseisaku/maintenance/_pdf/gunmane_kentou_keikaku07_03.pdf">全国自治体のインフラメンテナンス見える化について</a></li>
       <li>人口: 総務省統計局 <a href="https://www.stat.go.jp/data/kokusei/2025/kekka/pdf/outline_01.pdf">2025年国勢調査 人口等基本集計</a></li>
       <li>水道(都道府県別): 総務省 <a href="https://www.soumu.go.jp/main_content/001022598.pdf">水道事業の現状等(2025年7月)</a></li>

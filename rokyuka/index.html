@@ -18,6 +18,14 @@
   </header>
 
   <section>
+    <h2>傷んだ橋は、全国のどこにでもある</h2>
+    <p>国は5年ごとの点検で、橋の傷みを4段階に分けています。急ぐ順に並べると、こうなります。段階を押すと、地図が変わります。</p>
+    <div id="z-japan"></div>
+    <p>「すぐ」の橋のうち104は、直すか、なくすかも決まっていません。「5年以内」の橋は、すべての都道府県にあります。割合は、宮崎県の2%から長野県の14%まで開きがあります。</p>
+    <p class="muted">古さではなく、点検で分かった傷みで分けています。50年を過ぎても傷みの少ない橋はあります。都道府県と市区町村が管理する約66万橋の、2025年度末の状況です。</p>
+  </section>
+
+  <section>
     <div class="zure">
       <div><b>約15倍</b><p>人口5千人未満の町が、1人当たりで抱える橋の数(30万人以上の市と比べて)</p></div>
       <div><b>66%<small> と </small>73%</b><p>傷んだ橋の修繕を終えた割合(5千人未満の町と、30万人以上の市)</p></div>
@@ -32,7 +40,7 @@
       <li><strong>橋:</strong> 建設から50年を過ぎた橋は44%です。10年後には67%になります。</li>
       <li><strong>水道管:</strong> 40年を超えた管は、2007年度の6%から2023年度の25%に増えました。1年に取り替えているのは0.6%です。</li>
     </ul>
-    <p>一方で、早めに直すべきとされた橋は、2018年度末の約6万9千から2025年度末の約5万1千に減りました。古い橋は増え、傷んだ橋は減っています。</p>
+    <p>一方で、「すぐ」と「5年以内」の橋は、国の管理なども合わせて、2018年度末の約6万9千から2025年度末の約5万1千に減りました。古い橋は増え、傷んだ橋は減っています。</p>
   </section>
 
   <section>
@@ -109,7 +117,7 @@
 <script src="../assets/lines.js"></script>
 <script src="../assets/rokyuka.js"></script>
 <script>
-fetch('../data/rokyuka.json').then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); }).then((d) => rokyuka(document, d))
+Promise.all(['rokyuka', 'rokyuka_map'].map((f) => fetch(`../data/${f}.json`).then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); }))).then(([d, map]) => rokyuka(document, { ...d, map }))
   .catch((e) => { console.error(e); document.querySelectorAll('[id^="z-"]').forEach((b) => { if (!b.childNodes.length) b.textContent = 'データを読み込めませんでした。'; }); });
 </script>
 <script data-goatcounter="https://tsuki-sola.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>

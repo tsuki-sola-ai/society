@@ -450,6 +450,16 @@
         "as_of": "2025年度末"
       },
       {
+        "name": "道路メンテナンス年報 判定区分Ⅳの施設リスト",
+        "publisher": "国土交通省",
+        "url": "https://www.mlit.go.jp/road/sisaku/yobohozen/pdf/r07/r07_08maint.pdf",
+        "frequency": "年1回(8月ごろ)",
+        "method": "手動",
+        "data": "緊急の判定でまだ直し終えていない橋と、管理する市町村",
+        "file": "data/rokyuka_map.json",
+        "as_of": "2026年3月末"
+      },
+      {
         "name": "全国自治体のインフラメンテナンス見える化について",
         "publisher": "国土交通省",
         "url": "https://www.mlit.go.jp/sogoseisaku/maintenance/_pdf/gunmane_kentou_keikaku07_03.pdf",
