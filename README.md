@@ -58,7 +58,7 @@
 1. 台帳 `data/sources.json` を見て、新しい版が出る月のものだけ、出たかを確かめる(`scripts/look.py`)
 2. 出ていれば `scripts/readers.py` が読む。増えた時点だけを `data/observations.csv` に足す
 3. 検算する。前の値、合計、内訳が合わなければ、読み違いとして入れない
-4. 門番が見る。数字が大きく動いたとき(`scripts/conclusions.py` の `LIMITS`)と、結論が成り立たなくなるとき(同じく `RULES`)は、公開せずに確認の Issue を出す
+4. 門番が見る。数字が大きく動いたとき(`scripts/conclusions.py` の `LIMITS`)と、結論が成り立たなくなるとき(同じく `RULES`)は、いったん止める。Claude が元の資料で確かめ、文章も数字に合わせてから出す。Claude にも確かめられないときだけ、持ち主に Issue で聞く
 5. `scripts/build.py` が、ページの読む JSON と、文章の中の数字(`data/claims.json`)を書き直す
 
 読めなかったものだけが `data/todo.json` に残り、月1回 Claude が読みます(`docs/claude-shukudai.md`)。

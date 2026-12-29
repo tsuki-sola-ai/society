@@ -3,7 +3,7 @@
 
   python scripts/koushin.py                      # 新しい版を探し、あれば取り込んでページに反映する
   python scripts/koushin.py --inbox              # Claude が読んだ数字(data/inbox/*.json)を、同じ検算と門番に通して取り込む
-  python scripts/koushin.py --release taiki      # 止めておいた数字を、人の OK をもらって反映する
+  python scripts/koushin.py --release taiki      # 持ち主に聞いた数字を、返事をもらって反映する
   python scripts/koushin.py --none houjin        # Claude が見たが、新しい版はまだなかった
   python scripts/koushin.py --url taiki https://…  # 住所だけ教えて、読むのはプログラムに任せる
 
@@ -11,7 +11,8 @@
   新しい版がない        → 何もしない
   あって、読めた        → 検算して、増えた時点だけ足す。過去の値が直されていたら新しい方を使い、前の値は data/changes.csv に残す
   読めない・検算が合わない → data/todo.json の claude に入れる(Claude が読み直し、読み取り役も直す)
-  大きく動いた・結論が変わる → ページには出さず data/hold/ に置き、data/todo.json の sola に入れる
+  大きく動いた・結論が変わる → ページには出さず data/hold/ に置く。Claude が元の資料で確かめ、文章も数字に合わせてから出す。人の承認は待たない
+  Claude にも確かめられない → data/todo.json の sola に入れる。持ち主に聞くのはこのときだけ
 """
 import copy
 import csv
@@ -124,7 +125,7 @@ def merge(ed, src, obs, url, today, by):
 # ---------- 門番 ----------
 
 def gate(changes, was, now, obs):
-    """人に見てもらう理由の一覧。空なら、そのまま公開してよい。"""
+    """Claude に元の資料と文章を見直してもらう理由の一覧。空なら、そのまま公開してよい。"""
     out = []
     a, b = conclusions.judge(was), conclusions.judge(now)
     for (page, text), ok in b.items():
@@ -163,9 +164,9 @@ class Run:
     def ask(self, who, src, why, **more):
         old = self.todo[who].get(src["id"], {})
         self.todo[who][src["id"]] = dict(name=src["name"], why=why, since=old.get("since", self.today.isoformat()), page=src["page"], **more)
-        self.say(src, ("Claude が読む: " if who == "claude" else "確認待ち: ") + " / ".join(why))
+        self.say(src, ("持ち主に聞く: " if who == "sola" else "Claude が確かめる: " if more.get("check") else "Claude が読む: ") + " / ".join(why))
 
-    def take(self, src, ed, url, by, release=False):
+    def take(self, src, ed, url, by, release=False, seen=""):
         """1つの版を、検算 → 門番 → 反映 の順に通す。"""
         bad = problems(ed, src, self.obs)
         if bad:
@@ -183,11 +184,17 @@ class Run:
         if "compute" not in src.get("look", {}):
             s["url"] = url
         was, now = figures.compute(self.obs, self.sources), figures.compute(obs, sources)
-        why = [] if release else gate(changes, was, now, obs)
+        why = gate(changes, was, now, obs)
+        if release and why:                          # 確かめ終わった数字。文章が古い結論のままなら、まだ出さない
+            broken = [text for (_, text), ok in conclusions.judge(now).items() if not ok]
+            if broken:
+                return self.ask("claude", src, ["ページの文章と結論の条件(scripts/conclusions.py)を、新しい数字に合わせて直していない: " + "、".join(broken)], url=url, check=True, as_of=ed["as_of"])
+            self.checked(src, ed, why, seen)
+            why = []
         if why:
             write_json(D / "hold" / f"{src['id']}.json", dict(ed, source=src["id"], url=url, by=by))
             src["hold"] = ed["as_of"]
-            return self.ask("sola", src, why, as_of=ed["as_of"])
+            return self.ask("claude", src, why, as_of=ed["as_of"], url=url, check=True, find="元の資料を開いて数字を確かめ、ページの文章を直す")
         keep = {p: p.read_text(encoding="utf-8") for p in [*D.glob("*.json"), D / "observations.csv", *ROOT.glob("**/*.html")]}
         try:
             save_obs(obs)
@@ -208,6 +215,16 @@ class Run:
         self.log(changes, src)
         n, m = sum(c[0] == "追加" for c in changes), sum(c[0] == "改定" for c in changes)
         self.say(src, f"{ed['as_of']} を反映(増えた {n}、直された {m})" + "".join(f"\n    {t}" for t in texts if "「" in t))
+
+    def checked(self, src, ed, why, seen):
+        """大きな動きを、だれが何を見て確かめたかの記録。"""
+        path = D / "kakunin.csv"
+        new = not path.exists()
+        with path.open("a", encoding="utf-8", newline="") as f:
+            w = csv.writer(f, lineterminator="\n")
+            if new:
+                w.writerow(["date", "source_id", "as_of", "why", "seen"])
+            w.writerow([self.today.isoformat(), src["id"], ed["as_of"], " / ".join(why), seen])
 
     def log(self, changes, src):
         path = D / "changes.csv"
@@ -299,14 +316,26 @@ class Run:
                 self.todo["claude"].pop(src["id"], None)
                 self.program(src) if src["who"] == "program" else self.claude(src)
                 continue
+            if x.get("unsure"):                     # 元の資料を見ても確かめられなかった。持ち主に聞く
+                was = self.todo["claude"].pop(src["id"], {})
+                self.ask("sola", src, [x["unsure"]], as_of=was.get("as_of", ""))
+                continue
+            seen = x.get("seen", "").strip()        # 資料のどこに、何と書いてあったか。これがあれば、大きな動きでも出す
+            held = D / "hold" / f"{src['id']}.json"
+            if "values" not in x:                   # 止めてあった数字を確かめた
+                if not seen or not held.exists():
+                    raise SystemExit(f"{src['id']}: 確かめた印(seen)か、止めてある数字がない")
+                x = dict(json.loads(held.read_text(encoding="utf-8")), seen=seen)
             ed = dict(period=x["period"], as_of=x["as_of"], sums=x.get("sums", []), values=[dict(dict(prev=None, area=JAPAN, table="", period=x["period"]), **v) for v in x["values"]])
-            self.take(src, ed, x["url"], x.get("by", "Claude"))
+            self.take(src, ed, x["url"], x.get("by", "Claude"), release=bool(seen), seen=seen)
+            if seen and src["id"] in self.todo["claude"]:   # 文章だけが先に変わらないよう、ここで失敗にして何も出さない
+                raise SystemExit(f"{src['id']}: 確かめた数字を反映できなかった")
         self.save()
 
     def release(self, ids):
         for i in ids or list(self.todo["sola"]):
             x = json.loads((D / "hold" / f"{i}.json").read_text(encoding="utf-8"))
-            self.take(self.sources[i], x, x["url"], x["by"], release=True)
+            self.take(self.sources[i], x, x["url"], x["by"], release=True, seen="持ち主の返事")
         self.save()
 
     def none(self, ids, save=True):

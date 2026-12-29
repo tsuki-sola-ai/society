@@ -45,7 +45,7 @@ const parseCsv = (text) => {
 };
 const get = (path) => fetch('../' + path).then((r) => { if (!r.ok) throw new Error(path); return r; });
 
-Promise.all([get('data/questions.json').then((r) => r.json()), get('data/observations.csv').then((r) => r.text()).then(parseCsv), get('data/sources.json').then((r) => r.json()), get('data/todo.json').then((r) => r.json()).catch(() => ({ sola: {} }))]).then(([questions, obs, ledger, todo]) => {
+Promise.all([get('data/questions.json').then((r) => r.json()), get('data/observations.csv').then((r) => r.text()).then(parseCsv), get('data/sources.json').then((r) => r.json()), get('data/todo.json').then((r) => r.json()).catch(() => ({ sola: {}, claude: {} }))]).then(([questions, obs, ledger, todo]) => {
   const latest = (indicator) => {
     const rows = obs.filter((r) => r.indicator === indicator).sort((a, b) => (a.period < b.period ? -1 : a.period > b.period ? 1 : 0));
     return rows.length ? rows[rows.length - 1] : null;
@@ -67,7 +67,7 @@ Promise.all([get('data/questions.json').then((r) => r.json()), get('data/observa
       const ids = [].concat(s.source_id || []), who = ids.map((i) => (ledger.find((x) => x.id === i) || {}).who);
       const kinds = [['program', 'プログラム', 'auto'], ['claude', 'Claudeが点検', 'manual'], ['fixed', '変わらない記録', '']].filter((k) => who.includes(k[0]));
       kinds.forEach((k, j) => { if (j) how.append(el('br')); how.append(el('span', k[1], 'tag ' + k[2])); });
-      ids.filter((i) => todo.sola[i]).forEach((i) => how.append(el('div', '新しい版を確認中', 'muted')));
+      ids.filter((i) => todo.sola[i] || todo.claude[i]).forEach((i) => how.append(el('div', '新しい版を確認中', 'muted')));
       const now = el('td', null, 'nowrap');
       const row = s.indicator ? latest(s.indicator) : null;
       if (row) now.append(el('div', jp(row.period)), el('div', row.fetched_at + ' に取得', 'muted'));

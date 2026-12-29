@@ -42,7 +42,7 @@ jobs:
         run: |
           # 決めた置き場所のほかを変えていたら、受け取らずに失敗で終わる
           git diff --name-only "origin/main...origin/$BRANCH" > /tmp/files
-          if grep -vE '^(data/inbox/[a-z0-9_-]+\.json|scripts/readers\.py|scripts/test_koushin\.py|tests/fixtures/[A-Za-z0-9_.-]+\.txt)$' /tmp/files; then
+          if grep -vE '^(data/inbox/[a-z0-9_-]+\.json|data/(claims|houritsu|michinori|seiken|thresholds|reserve)\.json|scripts/[a-z_]+\.py|tests/fixtures/[A-Za-z0-9_.-]+\.txt|([a-z]+/)*index\.html)$' /tmp/files; then
             echo "上のファイルは受け取れない"; exit 1
           fi
           xargs -d '\n' git checkout "origin/$BRANCH" -- < /tmp/files
@@ -74,9 +74,11 @@ jobs:
         run: git push origin --delete "$BRANCH"
       - name: 残った仕事を知らせる
         run: python scripts/notify.py
-      - name: 失敗を知らせる
+      - name: 40日続けて失敗したときだけ知らせる # ふだんの失敗は、月1回の Claude が直す
         if: failure()
         run: |
+          last=$(git log -1 --format=%ct origin/main -- data/sources.json)
+          [ $(( $(date +%s) - last )) -gt 3456000 ] || exit 0
           gh api "repos/$GITHUB_REPOSITORY/issues?state=open&labels=shippai" --jq length | grep -qx 0 || exit 0
-          gh api "repos/$GITHUB_REPOSITORY/issues" -f title="データ更新が失敗しました" -f "labels[]=shippai" -f "assignees[]=$GITHUB_REPOSITORY_OWNER" \
+          gh api "repos/$GITHUB_REPOSITORY/issues" -f title="データ更新が40日止まっています" -f "labels[]=shippai" -f "assignees[]=$GITHUB_REPOSITORY_OWNER" \
             -f body="サイトには前の数字が残っています。記録: $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"

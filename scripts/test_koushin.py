@@ -119,21 +119,34 @@ def flow():
         r = run(taiki.replace("181人", "2,000人"))
         assert "taiki" in r.todo["claude"], "前の値が合わないのに通した"
         r = run(taiki.replace("2,435人", "9,435人").replace("181人", "7,181人"))
-        assert any("大きく動いた" in w for w in r.todo["sola"]["taiki"]["why"]) and (tmp / "data/hold/taiki.json").exists(), "大きな動きを止めていない"
+        assert any("大きく動いた" in w for w in r.todo["claude"]["taiki"]["why"]) and not r.todo["sola"] and (tmp / "data/hold/taiki.json").exists(), "大きな動きを止めていない"
         r = run(taiki)
-        assert any("向きが変わる" in w for w in r.todo["sola"]["taiki"]["why"]), "向きの変化を止めていない"
+        assert any("向きが変わる" in w for w in r.todo["claude"]["taiki"]["why"]), "向きの変化を止めていない"
         was = copy.deepcopy(r.sources["taiki"])
         assert was["period"] == "2025" and "hold" in was, "止めたのに台帳が進んだ"
         # Claude の返事: 新しい版なし、見つけ方の直し
         box = tmp / "data/inbox"
         box.mkdir(exist_ok=True)
-        for answer, want in ({"none": True}, lambda q: "taiki" not in q.todo["claude"] and q.sources["taiki"]["period"] == "2025"), ({"look": {"next": ["https://x/moved/r{r}"]}}, lambda q: "taiki" in q.todo["sola"]):
+        for answer, want in ({"none": True}, lambda q: "taiki" not in q.todo["claude"] and q.sources["taiki"]["period"] == "2025"), ({"look": {"next": ["https://x/moved/r{r}"]}}, lambda q: q.todo["claude"]["taiki"].get("check")), ({"unsure": "表がない"}, lambda q: "taiki" in q.todo["sola"] and "taiki" not in q.todo["claude"]):
             q = koushin.Run(day, Fake({"moved/r8": taiki}))
             q.obs, q.sources = put("2025", 2254)
             q.todo = {"claude": {"taiki": {}}, "sola": {}}
             (box / "taiki.json").write_text(json.dumps(dict(source="taiki", **answer)), encoding="utf-8")
             q.inbox()
             assert want(q) and not list(box.iterdir()), f"Claude の返事を受け取れない: {answer}"
+        # 確かめた印があれば、大きな動きも出す。結論が崩れたのに文章を直していなければ、何も出さずに失敗する
+        for number, ok in ((2435, True), (9435, False)):
+            q = koushin.Run(day, Fake({}))
+            q.obs, q.sources = put("2025", 2254)
+            db.save_obs(q.obs)
+            db.save_sources(q.sources)
+            q.todo = {"claude": {}, "sola": {}}
+            (box / "taiki.json").write_text(json.dumps(dict(source="taiki", period="2026", as_of="2026年4月", url="https://x", seen="待機児童数は", values=[dict(indicator="cfa.taiki", value=number, prev=2254)])), encoding="utf-8")
+            try:
+                q.inbox()
+                assert ok and db.last(q.obs, "cfa.taiki") == ("2026", 2435) and (tmp / "data/kakunin.csv").exists(), "確かめた数字が出ない"
+            except SystemExit:
+                assert not ok and db.last(db.load_obs(), "cfa.taiki") == ("2025", 2254), "文章を直していないのに出した"
         # 改定: 前の値が少しだけ直されていたら、新しい方を使い、前の値を記録に残す
         src = r.sources["taiki"]
         ed = readers.taiki(lambda _: taiki)
@@ -156,7 +169,7 @@ def flow():
             else:
                 k.__defaults__ = v
         shutil.rmtree(tmp)
-    print("流れ: 変化なし、形の変化、合わない値、大きな動き、向きの変化、過去の直し、結論、Claudeの返事の8つを確かめた")
+    print("流れ: 変化なし、形の変化、合わない値、大きな動き、向きの変化、過去の直し、結論、Claudeの返事、確かめた後の公開の9つを確かめた")
 
 
 def history():

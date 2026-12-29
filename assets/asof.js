@@ -8,7 +8,8 @@
   const month = (ym) => ym.slice(0, 4) + '年' + Number(ym.slice(5)) + '月';
   const now = new Date().toISOString().slice(0, 7);
   const next = (s) => s.who === 'fixed' ? '変わらない記録' : s.months.length === 12 ? '毎週確かめる' : !s.next ? '新しい版が出たとき' : s.next <= now ? '新しい版を確認中' : month(s.next) + 'ごろ';
-  Promise.all([get('questions.json'), get('sources.json'), get('todo.json', { sola: {} })]).then(([questions, sources, todo]) => {
+  Promise.all([get('questions.json'), get('sources.json'), get('todo.json', { sola: {}, claude: {} })]).then(([questions, sources, todo]) => {
+    const held = (i) => [todo.sola[i], todo.claude[i]].find((x) => x && x.as_of); // 新しい版は出たが、確かめている途中のもの
     const q = questions.filter((x) => page.startsWith(new URL(x.url, root).href)).sort((a, b) => b.url.length - a.url.length)[0];
     if (!q) return;
     const ids = [...new Set(q.sources.flatMap((s) => s.source_id || []))], list = ids.map((id) => sources.find((s) => s.id === id)).filter(Boolean);
@@ -17,7 +18,7 @@
     const box = el('section', null, 'itsu'), more = el('details'), wrap = el('div', null, 'scroll'), table = el('table'), head = el('tr'), body = el('tbody');
     box.style.cssText = 'display:flex;flex-direction:column;gap:8px';
     box.append(el('h2', 'いつの数字か'), el('p', '新しい版が出たかを毎週確かめ、出た分だけ入れ替えています。' + (checked ? '最後に確かめた日は' + checked.replace(/(\d+)-0?(\d+)-0?(\d+)/, '$1年$2月$3日') + 'です。' : ''), 'muted'));
-    list.filter((s) => todo.sola[s.id]).forEach((s) => box.append(el('p', '「' + s.name + '」は新しい版(' + seireki(todo.sola[s.id].as_of) + ')が出ています。数字が大きく動いたか、結論に関わるため、内容を確かめています。今は' + seireki(s.as_of) + 'の数字です。', 'muted')));
+    list.filter((s) => held(s.id)).forEach((s) => box.append(el('p', '「' + s.name + '」は新しい版(' + seireki(held(s.id).as_of) + ')が出ています。数字が大きく動いたか、結論に関わるため、内容を確かめています。今は' + seireki(s.as_of) + 'の数字です。', 'muted')));
     ['資料', 'いつの数字', '次に確かめる'].forEach((t) => head.append(el('th', t)));
     list.forEach((s) => {
       const tr = el('tr'), name = el('td'), a = el('a', s.name);
