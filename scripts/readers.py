@@ -213,8 +213,6 @@ def k_tyosa(get):
         cells = re.findall(r"\d{1,2} \d{3}|\d+\.\d+|\d+", m[3])
         if len(cells) == 11 and " " in cells[7] and yy >= 2007:   # 世帯数の表。割合の表は小数なので除く
             hh.setdefault(yy, n(cells[7]))
-        elif re.match(r"[\d ]+ \(\d", m[3]) and yy >= 2007:
-            hh.setdefault(yy, n(m[3].split(" (")[0]))
     if y not in hh:
         raise ValueError("その年の高齢者世帯数がない")
     out += [V("ktyosa.elderly_households_k", v, period=str(yy), table="02") for yy, v in hh.items()]
