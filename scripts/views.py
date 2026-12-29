@@ -26,8 +26,8 @@ def paths(root=ROOT):
 
 
 class Counter:
-    """1本の接続を使い回して読む。GoatCounter は接続のし始めに切れることがあるので、間を空けてつなぎ直す"""
-    WAITS = (5, 10, 20, 30, 60, 60, None)
+    """1本の接続を使い回して読む。GoatCounter はGitHub からの接続を、し始めに切ることが多い(2026年12月の試しでは20回に3回ほどつながった)。30秒おきにつなぎ直す"""
+    WAITS = (30,) * 24 + (None,)
 
     def __init__(self):
         self.conn, self.age = None, 0
