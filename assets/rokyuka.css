@@ -96,6 +96,14 @@ button.level:focus-visible{outline:2px solid var(--c1);outline-offset:2px}
 .keyrow b{flex-basis:100%;font-weight:600}
 .keyrow span{display:flex;align-items:center;gap:6px}
 .keyrow i{width:14px;height:14px;border-radius:3px;flex:none}
+.spots,.spotkey svg{pointer-events:none}
+.spots circle,.spotkey circle{fill:var(--fg);fill-opacity:.8;stroke:var(--bg);stroke-width:1}
+.spotkey{display:flex;flex-wrap:wrap;align-items:center;gap:4px 14px;font-size:13px;line-height:1.6}
+.spotkey[hidden]{display:none}
+.spotkey b,.spotkey p{flex-basis:100%;margin:0}
+.spotkey b{font-weight:600}
+.spotkey span{display:flex;align-items:center;gap:6px}
+.spotkey svg{flex:none}
 /* 起きた事故 */
 .acc{list-style:none;margin:0;padding:0;display:flex;flex-direction:column}
 .acc li{display:grid;grid-template-columns:6.4em minmax(0,1fr);gap:4px 14px;padding:12px 0;border-top:1px solid var(--line)}

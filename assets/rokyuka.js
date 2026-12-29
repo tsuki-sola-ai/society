@@ -63,16 +63,24 @@ const prefMap = (box, d, o) => {
   };
   d.ken.forEach((k) => { const s = svgEl('path', { d: d.map.shapes[k.name] }); s.addEventListener('click', () => pick(k.name)); s.addEventListener('pointerenter', (e) => { if (e.pointerType === 'mouse') pick(k.name); }); shape[k.name] = s; svg.append(s); const p = el('option', '', k.name); p.value = k.name; sel.append(p); });
   const edge = svgEl('path', { class: 'edge' }); svg.append(edge, svgEl('path', { d: `M4 ${d.map.inset[1]}H${d.map.inset[0]}V6`, class: 'inset' }));
+  // 数の多い所から描き、小さい丸が大きい丸に隠れないようにする
+  const spots = svgEl('g', { class: 'spots' }), spotKey = el('div', 'spotkey'), R = (c) => 3 + 1.6 * Math.sqrt(c);
+  if (o.dots) {
+    [...o.dots.at].sort((a, b) => b[2] - a[2]).forEach(([, , c, x, y]) => spots.append(svgEl('circle', { cx: x, cy: y, r: R(c) })));
+    svg.append(spots);
+    spotKey.append(el('b', '', o.dots.title), ...o.dots.sizes.map((c) => { const q = R(c) + 1, g = svgEl('svg', { viewBox: `${-q} ${-q} ${2 * q} ${2 * q}`, 'aria-hidden': 'true' }); g.append(svgEl('circle', { r: R(c) })); g.dataset.w = 2 * q / W; return el('span', '', g, c + '橋'); }), el('p', '', o.dots.note));
+  }
+  const spotFit = () => { const w = stage.clientWidth || 640; spotKey.querySelectorAll('svg').forEach((g) => { g.style.width = g.style.height = g.dataset.w * w + 'px'; }); };
   const show = (v) => {
     view = v; const m = modes[v];
     choices.querySelectorAll('button').forEach((b) => b.setAttribute('aria-pressed', b.dataset.v === v));
     d.ken.forEach((k) => { shape[k.name].style.fill = shade(m.cut.filter((c) => m.of(k) >= c).length, m.hue); });
-    how.textContent = m.how + HOW; key.replaceChildren(el('b', '', `「${m.name}」の色分け(区切りは、${o.levels ? '段階' : '選んだもの'}ごとに違います)`), ...swatches(m)); note.textContent = m.note || ''; note.hidden = !m.note; pick(now);
+    how.textContent = m.how + HOW; key.replaceChildren(el('b', '', `「${m.name}」の色分け(区切りは、${o.levels ? '段階' : '選んだもの'}ごとに違います)`), ...swatches(m)); note.textContent = m.note || ''; note.hidden = !m.note; spots.style.display = m.dots ? '' : 'none'; spotKey.hidden = !m.dots; pick(now);
   };
   for (const v in modes) { const b = el('button', o.levels ? 'level' : '', ...(o.levels ? o.levels(modes[v]) : [modes[v].name])); b.type = 'button'; b.dataset.v = v; b.addEventListener('click', () => show(v)); choices.append(b); }
   sel.addEventListener('change', () => pick(sel.value)); lab.append(sel); stage.append(svg, tip);
   box.style.cssText = 'display:flex;flex-direction:column;gap:12px';
-  box.append(choices, how, key, stage, note, el('div', 'pick', lab), read); show(o.first); onResize(stage, () => pick(now));
+  box.append(choices, how, key, spotKey, stage, note, el('div', 'pick', lab), read); show(o.first); spotFit(); onResize(stage, () => { spotFit(); pick(now); });
 };
 const rankList = (title, rows, cls) => { const top = rows[0][1]; return el('div', 'rank ' + cls, el('h3', '', title), ...rows.map(([n, v, t]) => el('div', 'r', el('span', '', n), el('span', 'b', width(v, top)), el('b', '', t)))); };
 
@@ -113,9 +121,12 @@ const parts = {
       later: stage('傷み始め', '今は使える。早めに手入れしたい', (k) => k.later, [3000, 6000, 9000, 12000], ['3千橋未満', '3千〜6千橋', '6千〜9千橋', '9千〜1万2千橋', '1万2千橋以上']),
       fine: stage('問題なし', '今のところ、傷みは支障なし', (k) => k.fine, [2500, 4500, 7000, 10000], ['2千5百橋未満', '2千5百〜4千5百橋', '4千5百〜7千橋', '7千〜1万橋', '1万橋以上'], 'c1'),
     };
+    modes.now.dots = true;
+    modes.now.note = '「なし」は、緊急と判定されてまだ直し終えていない橋が、国の一覧にないという意味です。危ない橋がないという意味ではありません。県の数には、県内の市町村が受け持つ橋も入っています。';
     modes.fine.note = 'この段階だけは、直さなくてよい橋です。取り違えないように、青で示しています。';
     prefMap(box, d, {
       id: 'ken-japan', first: 'soon', start: '長野県', modes, label: '日本地図。直すべき橋は全国にあり、長野、北海道、新潟、福島、岡山などで数が多い。',
+      dots: { at: M.urgent, sizes: [1, 5, 10], title: '丸の大きさは、「すぐ」の橋の数です', note: `丸は、市役所や町村役場の位置です。橋の場所ではありません。県などが受け持つ${Object.values(M.urgent_pref).reduce((a, b) => a + b, 0)}橋は、丸に入れていません。` },
       levels: (m) => { const n = sum(m.of), bar = el('span', 'bar', width(n, total)); if (m.hue) bar.firstChild.style.background = `var(--${m.hue})`; return [el('b', '', m.name), el('span', 'n', count(n)), bar, el('span', 'tx', m.text)]; },
       text: (k) => {
         const u = M.urgent.filter((x) => x[0] === k.name).sort((a, b) => b[2] - a[2]), pc = (n, i) => `(${(n / k.bridges * 100).toFixed(i)}%)`;
