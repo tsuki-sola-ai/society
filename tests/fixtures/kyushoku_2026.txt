@@ -1,0 +1,217 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="ja" lang="ja">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+<meta http-equiv="Content-Style-Type" content="text/css" />
+<meta http-equiv="Content-Script-Type" content="text/javascript" />
+<meta name="viewport" content="width=device-width" />
+<meta name="description" content="" />
+<meta name="keywords" content="" />
+<meta property="og:title" content="学校給食費の抜本的な負担軽減：文部科学省" />
+<meta property="og:type" content="article" />
+<meta property="og:url" content="https://www.mext.go.jp/a_menu/sports/syokuiku/kyu-lighten.html" />
+<meta property="og:image" content="https://www.mext.go.jp/common/img/mext_ogp_img.png" />
+<meta property="og:site_name" content="文部科学省ホームページ" />
+<meta property="og:description" content="" />
+<meta name="twitter:card" content="summary_large_image" />
+<title>学校給食費の抜本的な負担軽減：文部科学省</title>
+<link rel="icon" href="/favicon.ico">
+<link href="/common/css/editor.css" rel="stylesheet" type="text/css" media="all" />
+<link href="/common/css/import_wysiwyg_sp.css" rel="stylesheet" type="text/css" media="all" />
+<link href="/common/css/smp.css" rel="stylesheet" type="text/css" media="all" />
+
+
+
+</head>
+<body>
+<a name="top" id="top"></a>
+<div id="wrapper">
+<div id="wrapperInner">
+<!-- ========== noJS message ========== -->
+<noscript>
+<div id="messageArea">
+<div id="messageAreaInner">
+<p>当サイトではJavaScriptを使用しております。ご利用のブラウザ環境によっては、機能が一部限定される場合があります。<br />ブラウザの設定でJavaScriptを有効にしていただくことにより、より快適にご利用いただけます。</p>
+</div>
+</div>
+</noscript>
+<!-- ========== /noJS message ========== -->
+<dl id="breadCrumbs">
+<dt>現在位置</dt>
+<dd><a href="/index.htm">トップ</a>&nbsp;&gt;&nbsp;<a href="/a_menu/a002.htm">教育</a>&nbsp;&gt;&nbsp;<a href="/a_menu/01_k.htm">学校保健、学校給食、食育</a>&nbsp;&gt;&nbsp;学校給食費の抜本的な負担軽減</dd>
+</dl><!--/breadCrumbs-->
+<div id="contents" class="baseColumn1">
+<a name="contentsStart" id="contentsStart"></a>
+<div id="contentsInner">
+<div id="contentsMain">
+<div id="contentsTitle">
+<h1 class="title">学校給食費の抜本的な負担軽減</h1>
+</div><!--/#contentsTitle-->
+<h2 class="subtitle">小学生の保護者の皆さんへ</h2>
+<p><span class="aly_tx_xl"><strong>令和8年（2026年）4月から</strong></span><strong style="font-size: 1.44em;">「学校給食費の抜本的な負担軽減」がスタートします</strong></p>
+
+<p>※これまで使われていた「いわゆる給食費無償化」との表現については、制度趣旨をより的確に表現できるよう「学校給食費の抜本的な負担軽減」となりました。</p>
+
+<p><img alt="令和8年4月から「学校給食費の抜本的な負担軽減」がスタートします" src="/content/20260306-mxt_ope01-000047878_1.png" /></p>
+
+<p class="borderBox">※地方自治体の関係者の皆さんは、こちらのページ内「学校給食費の抜本的な負担軽減」を御覧ください。<br />
+	<a href="/a_menu/01_k.htm">学校保健、学校給食、食育：文部科学省</a></p>
+
+<h2 class="subtitle">どんな取組？</h2>
+<p><span class="aly_tx_l"><strong>子育て支援を目的として、公立小学校※の児童の学校給食に必要な食材費について、国が地方自治体を支援する取組です。</strong></span></p>
+
+<p>※　義務教育学校前期課程及び特別支援学校小学部を含みます。</p>
+
+<p>学校給食について詳しく知りたい方はこちら<br />
+	<a href="/content/20230920-mxt_kenshoku-000008678_1.pdf">日本の学校給食と食育 (PDF:1,109KB) <img alt="PDF" class="ico" height="16" src="/common/img/images_contents_plugin_01_s.gif" width="16" /></a></p>
+
+<h2 class="subtitle">どのくらい負担が軽くなるの？</h2>
+<p>学校給食の実施状況に応じて、児童一人・一月当たり次の額を基準として支援します※ 。<br />
+	※　年間では、11か月分の支援となります。</p>
+
+<table class="borderStyle" summary="児童一人・一月当たりの額">
+	<tbody>
+		<tr>
+			<th>基準額</th>
+			<th>小学校・<br />
+				義務教育学校前期課程</th>
+			<th>特別支援学校<br />
+				小学部</th>
+		</tr>
+		<tr>
+			<th>完全給食<br />
+				（パン又は米飯等＋ミルク＋おかず）</th>
+			<td class="aly_tx_center">5,200円</td>
+			<td class="aly_tx_center">6,200円</td>
+		</tr>
+		<tr>
+			<th>補食給食<br />
+				（ミルク＋おかず）</th>
+			<td class="aly_tx_center">4,800円</td>
+			<td class="aly_tx_center">5,800円</td>
+		</tr>
+		<tr>
+			<th>ミルク給食<br />
+				（ミルクのみ）</th>
+			<td class="aly_tx_center">1,200円</td>
+			<td class="aly_tx_center">1,200円</td>
+		</tr>
+	</tbody>
+</table>
+
+<p>なお、地方自治体によって学校給食の内容・回数などが異なり、学校給食に必要な食材費が基準額を超える場合があります。基準額を超える部分については、学校給食法に基づき、引き続き保護者から学校給食費を徴収することが可能です。<br />
+	そのため、地方自治体によっては、保護者負担が生じる場合があります。</p>
+
+<p><img alt="" src="/content/20260306-mxt_ope01-000047878_3.jpg" /></p>
+
+<h2 class="subtitle">いつからはじまるの？</h2>
+<p>令和8年（2026年）4月から開始します。<br />
+	<span class="aly_tx_s">※既に地方自治体独自の事業として学校給食費の負担軽減を行っている場合があります。</span></p>
+
+<h2 class="subtitle">皆さんの疑問にお答えします</h2>
+<!--QAセット--><!--Q-->
+<h3>質問①<br />
+	支援を受けるための手続は？</h3>
+<!--/Q--><!--A-->
+
+<dl>
+	<dt><span class="aly_tx_l"><strong>回答:保護者の方は、手続は不要です。</strong></span></dt>
+	<dd>
+		<p>今回の取組は、個人に対して学校給食費を給付するものではなく、地方自治体が学校給食のための食材を購入するための経費を支援する仕組みです。そのため、保護者の皆様に行っていただく手続は原則ありません。</p>
+
+		<p>※重度のアレルギーなど、学校給食を食べられない児童への支援を行う地方自治体があり、その支援を受ける場合は個別の手続が必要となります。</p>
+	</dd>
+</dl>
+<!--/A--><!--/QAセット--><!--QAセット--><!--Q-->
+
+<h3>質問②<br />
+	無償ではないの？</h3>
+<!--/Q--><!--A-->
+
+<dl>
+	<dt><span class="aly_tx_l"><strong>回答:地方自治体によります。</strong></span></dt>
+	<dd>
+		<p>学校給食の食材費が基準額を上回る場合には、保護者から徴収することは可能となっています。このため、地方自治体によっては、引き続き、学校給食費として一定の金額を徴収することはあります。</p>
+
+		<p>なお、「給食無償化」との表現が完全無償のイメージにつながることで、独自に学校給食の質を向上させたい地方自治体の財政負担の増加を招いたり、逆に財政負担を抑えたい地方自治体で学校給食の質の低下を招いたりすることが懸念されることから、今回の取組の趣旨が明確になるよう、「学校給食費の抜本的な負担軽減」と表記しています。</p>
+	</dd>
+</dl>
+<!--/A--><!--/QAセット-->
+<h2 class="subtitle">広報ツール</h2>
+<p><a href="/content/20260306-mxt_ope01-000047878_1.pdf">デジタルチラシ「令和8年4月から「学校給食費の抜本的な負担軽減」がスタートします」（PDF）<img alt="PDF" class="ico" height="16" src="/common/img/images_contents_plugin_01_s.gif" width="16" /></a><br />
+	<a href="/content/20260306-mxt_ope01-000047878_1.pdf"><img alt="" src="/content/20260306-mxt_ope01-000047878_4.jpg" /></a></p>
+
+<p><a href="https://youtube.com/shorts/E6LIOdtG1hE" target="_blank">ショート動画「令和8年4月から給食費の負担が軽くなります」（YouTube）<img alt="別ウィンドウで開きます" class="ico" src="/common/img/icon_blank.png" /></a><br />
+	<a href="https://youtube.com/shorts/E6LIOdtG1hE" target="_blank"><img alt="" src="/content/20260306-mxt_ope01-000047878_5.jpg" /></a></p>
+
+<p>&nbsp;</p>
+
+<h2 class="subtitle">本取組ができるまでの経緯</h2>
+<table class="borderStyle" summary="本取組の経緯">
+	<tbody>
+		<tr>
+			<th>時期</th>
+			<th>事項</th>
+		</tr>
+		<tr>
+			<td class="aly_tx_right">令和5年12月22日</td>
+			<td><a href="https://www.cas.go.jp/jp/seisaku/kodomo_mirai/pdf/kakugikettei_20231222.pdf" target="_blank">「こども未来戦略」（令和5年12月22日閣議決定）<img alt="別ウィンドウで開きます" class="ico" src="/common/img/icon_blank.png" /></a></td>
+		</tr>
+		<tr>
+			<td class="aly_tx_right">令和6年6月12日</td>
+			<td><a href="/b_menu/toukei/chousa05/kyuushoku/mext_02772.html">学校給食に関する実態調査</a>　結果公表（文部科学省）</td>
+		</tr>
+		<tr>
+			<td class="aly_tx_right">12月27日</td>
+			<td><a href="/a_menu/sports/syokuiku/mext_00001.html">「給食無償化」に関する課題の整理について</a>　公表（文部科学省）</td>
+		</tr>
+		<tr>
+			<td class="aly_tx_right">令和7年2月25日</td>
+			<td><a href="/content/20251219-mxt_soseisk01-000046461_08.pdf">自由民主党、公明党、日本維新の会　合意 (PDF:288KB) <img alt="PDF" class="ico" height="16" src="/common/img/images_contents_plugin_01_s.gif" width="16" /></a></td>
+		</tr>
+		<tr>
+			<td class="aly_tx_right">6月13日</td>
+			<td><a href="https://www5.cao.go.jp/keizai-shimon/kaigi/cabinet/honebuto/2025/decision0613.html" target="_blank">「経済財政運営と改革の基本方針2025」（令和7年6月13日閣議決定）<img alt="別ウィンドウで開きます" class="ico" src="/common/img/icon_blank.png" /></a></td>
+		</tr>
+		<tr>
+			<td class="aly_tx_right">12月18日</td>
+			<td><a href="/content/20251219-mxt_soseisk01-000046461_12.pdf">「学校給食費の抜本的な負担軽減（いわゆる給食無償化）について」　自民党・公明党・日本維新の会　合意 (PDF:944KB) <img alt="PDF" class="ico" height="16" src="/common/img/images_contents_plugin_01_s.gif" width="16" /></a></td>
+		</tr>
+		<tr>
+			<td class="aly_tx_right">12月19日</td>
+			<td><a href="/content/20251224-mxt_soseisk01-000046460_1.pdf">「三党合意に基づくいわゆる教育無償化に向けた対応について」 (PDF:808KB) <img alt="PDF" class="ico" height="16" src="/common/img/images_contents_plugin_01_s.gif" width="16" /></a>（文部科学省、総務省、財務省）</td>
+		</tr>
+		<tr>
+			<td class="aly_tx_right">令和8年4月7日</td>
+			<td><a href="/content/20260407-ope_dev02-000044426_1.pdf">令和8年度 文部科学省当初予算 (PDF:8.6MB) <img alt="PDF" class="ico" height="16" src="/common/img/images_contents_plugin_01_s.gif" width="16" /></a><br />
+				「給食費負担軽減交付金」の創設による学校給食費の抜本的な負担軽減に必要な経費を計上（P53参照）</td>
+		</tr>
+	</tbody>
+</table>
+
+<p>詳しくは通学先の学校を設置する市町村（都道府県立学校の場合は、その学校を設置する都道府県）から提供される情報を御確認ください。</p>
+
+<div class="plugin">
+<p class="img"><a href="http://www.adobe.com/jp/products/acrobat/readstep2.html" target="_blank"><img src="/common/img/images_contents_plugin_01.gif" width="158" height="39" alt="Get ADOBE READER" /></a></p>
+<p><span>PDF形式のファイルを御覧いただく場合には、Adobe Acrobat Readerが必要な場合があります。<br />Adobe Acrobat Readerは開発元のWebページにて、無償でダウンロード可能です。</span></p>
+</div>
+</div><!--/contentsMain-->
+</div><!--/contentsInner-->
+</div><!--/contents-->
+<div id="footerGuidance">
+<p class="author">（総合教育政策局健康教育・食育課）</p>
+<ul>
+<li class="pageTop"><a href="#top">ページの先頭に戻る</a></li>
+<li class="pageHome"><a href="/index.htm">文部科学省ホームページトップへ</a></li>
+</ul>
+</div><!--/footerGuidance-->
+<div id="area_footer" class="area_footer">
+<div id="footer" class="footer"></div>
+</div>
+</div>
+</div>
+<!-- User Insight PCDF Code Start :  -->
+
+<!-- User Insight PCDF Code End :  -->
+</body>
+</html>

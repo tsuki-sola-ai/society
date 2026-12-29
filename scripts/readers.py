@@ -129,7 +129,10 @@ def nenkin_kaitei(get):
     y = reiwa(one(r"令和(\d+)年4月分からの年金額等について", text, "改定の年度")[1])
     full = one(r"老齢基礎年金\(満額\)\)(?:※\d)? ([\d,]+)円 ([\d,]+)円", text, "基礎年金の満額")
     sup = one(r"\n老齢年金生活者支援給付金\n([\d,]+)円(?:※\d)?\n([\d,]+)円", text, "給付金の基準額")
-    return edition(f"FY{y}", f"令和{y - 2018}年度", [V("nenkin.kiso.full", n(full[1]), n(full[2])), V("nenkin.support", n(sup[1]), n(sup[2]))])
+    up = one(r"国民年金\(基礎年金\)が([\d.]+)%の(引き上げ|引き下げ)", text, "基礎年金の改定率")
+    up2 = one(r"令和\d+年度は令和\d+年度から([\d.]+)%の(増額|減額)改定", text, "給付金の改定率")
+    sign = lambda m: float(m[1]) * (1 if m[2] in ("引き上げ", "増額") else -1)
+    return edition(f"FY{y}", f"令和{y - 2018}年度", [V("nenkin.kiso.full", n(full[1]), n(full[2])), V("nenkin.support", n(sup[1]), n(sup[2])), V("nenkin.raise", sign(up)), V("nenkin.support_raise", sign(up2))])
 
 
 def nenkin_shushi(get):
@@ -162,6 +165,8 @@ def gpif(get):
     asset = one(r"年度末時点\n(\d+) ([\d,]+)\n兆億円", text, "年度末の資産額")
     out = [V("gpif.asset", now, prev), V("gpif.gain", gain), V("gpif.cum", n(m[5]) * 10000 + n(m[6])), V("gpif.return_pct", float(m[1])),
            V("gpif.annual_pct_since2001", float(m[2])), V("gpif.real_pct_since2001", float(real)), V("gpif.special_account_trillion", float(special))]
+    paid = one(r"年金特別会計に対し、\n(?:(\d+) )?([\d,]+)\n兆?億円\nを納付", text, "年金特別会計への納付額")
+    out.append(V("gpif.to_special", n(paid[1] or "0") * 10000 + n(paid[2])))
     return edition(f"FY{y}", f"{y}年度", out, (), [("資産額の2か所", now, n(asset[1]) * 10000 + n(asset[2]), 1), ("前年度末からの増減", prev + sum(moves), now, 5),
                                                 ("収益額が増減の内訳にある", 0 if gain in moves else 1, 0, 0)])
 
@@ -374,5 +379,33 @@ def seitou(get):
     return edition(str(y), f"{y}年分", [V("seitou.jimin_share", r[1], r[3]), V("seitou.jimin_sen_yen", r[0], r[2])], (), [("交付額の2つの表", yen, r[0], 0)])
 
 
+def jicc(get):
+    """日本信用情報機構の月ごとの統計: 無担保無保証の借り入れが5件以上ある人(万人)。金融庁の資料の元の数字。"""
+    text = norm(get("main"))
+    part = text[one(r"残高がある者の借入件数毎の登録状況\(無担保無保証\)", text, "無担保無保証の表").start():]
+    y = int(one(r"(20\d\d)年", part, "表の年")[1])
+    # 年度の前半と後半で表が分かれていることも、1つの表に12か月並ぶこともある
+    now, step = [], []
+    for m in re.finditer(r"\n5件以上借入\n登録人数 (.*)\n前月差 (.*)", part):
+        now += row(m[1])
+        step += row(m[2].replace("- ", "-"))
+    if not now or len(now) != len(step) or len(now) > 12:
+        raise ValueError("5件以上の行の数が、月の数と合わない")
+    out, prev = [], round(now[0] - step[0], 1)
+    for i, v in enumerate(now):
+        if abs(prev + step[i] - v) > 0.15:
+            raise ValueError("前月差と合わない")
+        prev = v
+        out.append(V("jicc.over5", v, period=f"{y + (i + 3) // 12}-{(i + 3) % 12 + 1:02d}"))
+    last = out[-1]["period"]
+    return edition(last, f"{last[:4]}年{int(last[5:])}月", out)
+
+
+def kyushoku(get):
+    """学校給食費の負担軽減: 国が支える額(小学校、完全給食、1人1か月)。"""
+    text = plain(get("main"))
+    return edition("今", "公表ページの今の額", [V("kyushoku.kuni", n(one(r"完全給食 ?(?:\n?\([^)]*\))?\n? ?([\d,]+)円", text, "完全給食の基準額")[1]))])
+
+
 READERS = {f.__name__: f for f in (nenkin_gaikyo, nenkin_kaitei, nenkin_shushi, gpif, kakei_chosa, k_tyosa, hogo_kijun, hihogo, futan, zaisei_kankei,
-                                   jinkou, roudou, jumin_ido, kyuka, karoshi_hakusho, taiki, seitou)}
+                                   jinkou, roudou, jumin_ido, kyuka, karoshi_hakusho, taiki, seitou, jicc, kyushoku)}
