@@ -1,4 +1,6 @@
 """scripts/views.py の試験。ネットにはつながない。"""
+import contextlib
+import io
 import tempfile
 from pathlib import Path
 
@@ -28,6 +30,30 @@ with tempfile.TemporaryDirectory() as d:
     views.OUT = d / "views.json"
     views.OUT.write_text("前の数字")
     views.collect = lambda: 1 / 0
-    views.main()
+    with contextlib.redirect_stdout(io.StringIO()):
+        views.main()
     assert views.OUT.read_text() == "前の数字"
+
+# 接続が切れても、つなぎ直して続きを読む
+class Conn:
+    left = 2
+
+    def __init__(self, *a, **k):
+        pass
+
+    def request(self, *a, **k):
+        Conn.left -= 1
+        if Conn.left >= 0:
+            raise ConnectionResetError
+
+    def getresponse(self):
+        r = io.BytesIO(b'{"count":"7"}')
+        r.status, r.headers = 200, {"Age": "600"}
+        return r
+
+
+views.http.client.HTTPSConnection, views.time.sleep = Conn, lambda s: None
+with contextlib.redirect_stdout(io.StringIO()):
+    get = views.Counter()
+    assert views.count(*get("/x")) == 7 and get.age == 600
 print("回数の試験OK")

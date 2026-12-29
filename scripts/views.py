@@ -4,19 +4,18 @@
 1つでも取れなければ何も書かず、前の数字と時点を残す。
 計測のタグ(count.js)があるページを自分で探すので、ページを足したときの作業はない。"""
 import datetime
+import http.client
 import json
 import re
 import sys
 import time
-import urllib.error
 import urllib.parse
-import urllib.request
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "data" / "views.json"
 SITE = "/society"
-COUNTER = "https://tsuki-sola.goatcounter.com/counter/"
+HOST = "tsuki-sola.goatcounter.com"
 TAG = "gc.zgo.at/count.js"
 
 
@@ -26,19 +25,29 @@ def paths(root=ROOT):
     return sorted(SITE if d == "." else f"{SITE}/{d}" for d in found)
 
 
-def fetch(path):
-    url = COUNTER + urllib.parse.quote(path, safe="") + ".json"
-    for wait in (5, 20, 60, None):          # 回線が切れただけなら、間を空けて読み直す
-        try:
-            with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": "society-views/1.0"}), timeout=30) as r:
-                return r.status, r.read().decode("utf-8")
-        except urllib.error.HTTPError as e:
-            return e.code, e.read().decode("utf-8", "replace")
-        except OSError as e:
-            if wait is None:
-                raise
-            print(f"{path}: {e}。{wait}秒後に読み直す")
-            time.sleep(wait)
+class Counter:
+    """1本の接続を使い回して読む。GoatCounter は接続のし始めに切れることがあるので、間を空けてつなぎ直す"""
+    WAITS = (5, 10, 20, 30, 60, 60, None)
+
+    def __init__(self):
+        self.conn, self.age = None, 0
+
+    def __call__(self, path):
+        for wait in self.WAITS:
+            try:
+                if not self.conn:
+                    self.conn = http.client.HTTPSConnection(HOST, timeout=30)
+                self.conn.request("GET", f"/counter/{urllib.parse.quote(path, safe='')}.json", headers={"User-Agent": "society-views/1.0"})
+                r = self.conn.getresponse()
+                body = r.read().decode("utf-8", "replace")
+                self.age = max(self.age, int(r.headers.get("Age") or 0))
+                return r.status, body
+            except (OSError, http.client.HTTPException) as e:
+                self.conn = None
+                if wait is None:
+                    raise
+                print(f"{path}: {type(e).__name__}。{wait}秒後につなぎ直す", flush=True)
+                time.sleep(wait)
 
 
 def count(status, body):
@@ -51,7 +60,8 @@ def count(status, body):
     return int(digits)
 
 
-def collect(get=fetch, root=ROOT, wait=1):
+def collect(get=None, root=ROOT, wait=1):
+    get = get or Counter()
     pages = {}
     for p in paths(root):
         pages[p] = count(*get(p))
@@ -59,7 +69,8 @@ def collect(get=fetch, root=ROOT, wait=1):
     total = count(*get("TOTAL"))
     if not total or total < max(pages.values()):
         raise ValueError(f"合計 {total} がおかしい")
-    now = datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=9)))
+    # GoatCounter は数字を最長4時間とっておいて返す。いちばん古い数字の時刻を「時点」にする
+    now = datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=9))) - datetime.timedelta(seconds=getattr(get, "age", 0))
     return {"asof": now.isoformat(timespec="minutes"), "total": total, "pages": pages}
 
 
