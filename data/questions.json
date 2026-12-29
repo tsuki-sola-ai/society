@@ -434,9 +434,9 @@
   },
   {
     "id": "rokyuka",
-    "title": "人が減る町の橋や水道は、放置されているのか",
+    "title": "人が減る町の橋や水道、学校は、放置されているのか",
     "conclusion": "放置というより、少ない人数で抱える量が多すぎます。1人当たりの橋の数は、大きな市の約15倍です。",
-    "summary": "橋と水道の古さ、直す費用、人口の減り方を、都道府県と町の大きさで重ねて見ます。",
+    "summary": "橋、水道、学校などの古さ、起きた事故、直す費用、人口の減り方を重ね、現実的な直し方を考えます。",
     "url": "rokyuka/",
     "sources": [
       {
@@ -498,14 +498,44 @@
         "data": "12分野の30年間の費用",
         "file": "data/rokyuka.json",
         "as_of": "2018年11月"
+      },
+      {
+        "name": "社会資本の老朽化の現状と将来",
+        "publisher": "国土交通省",
+        "url": "https://www.mlit.go.jp/sogoseisaku/maintenance/02research/02_01.html",
+        "frequency": "新しい資料が出たとき",
+        "method": "手動",
+        "data": "施設ごとの、50年以上たつ割合",
+        "file": "data/rokyuka.json",
+        "as_of": "2023年3月"
+      },
+      {
+        "name": "財政状況資料集(施設類型別ストック情報)",
+        "publisher": "総務省",
+        "url": "https://www.pref.saga.lg.jp/kiji003112378/3_112378_368052_up_2zeqtmag.pdf",
+        "frequency": "年1回",
+        "method": "手動",
+        "data": "市町村の施設の減価償却率の全国平均",
+        "file": "data/rokyuka.json",
+        "as_of": "2023年度"
+      },
+      {
+        "name": "学校施設の個別施設計画の調査",
+        "publisher": "文部科学省",
+        "url": "https://www.mext.go.jp/content/20250801-mxt-sisetujo-100003127_006.pdf",
+        "frequency": "新しい調査が出たとき",
+        "method": "手動",
+        "data": "建て替えと改修の計画の進み具合",
+        "file": "data/rokyuka.json",
+        "as_of": "2025年8月公表"
       }
     ]
   },
   {
     "id": "rokyuka-jitsurei",
-    "title": "古い橋や水道を、町はどうしているのか",
+    "title": "古い橋や水道、学校を、町はどうしているのか",
     "conclusion": "手入れや統合には結果の出た例があります。町全体の費用を下げ続けた例は、見つかりませんでした。",
-    "summary": "住民の手入れ、水道の統合、橋の撤去など9つの実例を、結果と副作用の両方から見ます。",
+    "summary": "住民の手入れ、水道の統合、学校の建て替え、橋の撤去など12の実例を、結果と副作用の両方から見ます。",
     "url": "rokyuka/jitsurei/",
     "sources": [
       {

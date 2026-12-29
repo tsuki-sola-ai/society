@@ -192,6 +192,10 @@ for key, total in {"need": 48494, "started": 33541, "done": 21833, "bad": 44669,
 check(all(k["done"] <= k["started"] <= k["need"] for k in ken), "rokyuka: 完了、着手、必要の大小が合わない")
 for s in rokyuka["size"]:
     check(s["slow"] + s["fast"] <= 100 and 0 < s["done"] <= 100, f"rokyuka: {s['name']} の割合が範囲外")
+for s in rokyuka["school"]:
+    check(sum(s["n"]) == 1057, f"rokyuka: 学校の計画 {s['name']} の合計が1,057にならない")
+for s in rokyuka["kinds"]:
+    check(s["now"] < s["y2030"] < s["y2040"] <= 100, f"rokyuka: {s['name']} の50年以上の割合が増えていない")
 
 rmap = load("rokyuka_map.json")
 check(set(rmap["shapes"]) == {k["name"] for k in ken}, "rokyuka_map: 地図の都道府県が合わない")

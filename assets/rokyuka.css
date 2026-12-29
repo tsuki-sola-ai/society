@@ -101,3 +101,9 @@ div.level .bar i{background:var(--muted)}
 .keyrow i{width:14px;height:14px;border-radius:3px;flex:none}
 .keyrow .pt{width:9px;height:9px;border-radius:50%;background:var(--fg)}
 .keyrow .pt.hot{background:var(--c0)}
+/* 起きた事故 */
+.acc{list-style:none;margin:0;padding:0;display:flex;flex-direction:column}
+.acc li{display:grid;grid-template-columns:6.4em minmax(0,1fr);gap:4px 14px;padding:12px 0;border-top:1px solid var(--line)}
+.acc>li>b{font-size:14px;color:var(--c0);padding-top:2px;font-variant-numeric:tabular-nums}
+.acc p,.judge article>p{font-size:15px;line-height:1.75}
+@media (max-width:640px){.acc li{grid-template-columns:minmax(0,1fr)}}

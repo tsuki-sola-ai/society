@@ -83,6 +83,21 @@ const parts = {
     box.append(list, svg, key, note, el('div', 'pick', lab), read);
     show(view);
   },
+  kinds(box, d) {
+    box.className = 'two';
+    box.append(el('span', 'hd', '施設'), el('span', 'hd', '2023年'), el('span', 'hd', '2040年'));
+    d.kinds.forEach((k) => box.append(el('span', '', k.name),
+      el('div', 'c s1', el('span', '', width(k.now, 100)), el('b', '', k.now + '%')),
+      el('div', 'c', el('span', '', width(k.y2040, 100)), el('b', '', k.y2040 + '%'))));
+  },
+  rate(box, d) { box.append(table(['施設', '使い終えた割合'], d.rate.map(([n, v]) => [n, v.toFixed(1) + '%']))); },
+  school(box, d) {
+    box.className = 'two';
+    box.append(el('span', 'hd', '工事の種類'), el('span', 'hd', 'まったく進んでいない'), el('span', 'hd', 'すべて終えた'));
+    d.school.forEach((s) => { const all = s.n.reduce((a, b) => a + b, 0), p = (i) => s.n[i] / all * 100; box.append(el('span', '', s.name),
+      el('div', 'c', el('span', '', width(p(0), 100)), el('b', '', p(0).toFixed(0) + '%')),
+      el('div', 'c s1', el('span', '', width(p(5), 100)), el('b', '', p(5).toFixed(0) + '%'))); });
+  },
   size(box, d) {
     const top = Math.max(...d.size.map((s) => s.bridges));
     box.className = 'two';

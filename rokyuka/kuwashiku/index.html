@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>橋と水道の老朽化 くわしい数字</title>
+<title>橋、水道、学校の老朽化 くわしい数字</title>
 <meta name="description" content="町の大きさ別、都道府県別の橋と水道の数字、費用の推計、分からなかったことをまとめます。">
 <link rel="stylesheet" href="../../assets/base.css">
 <link rel="stylesheet" href="../../assets/lines.css">
@@ -12,9 +12,9 @@
 <body>
 <main>
   <header>
-    <nav class="muted"><a href="../">← 人が減る町の橋や水道は、放置されているのか</a></nav>
+    <nav class="muted"><a href="../">← 人が減る町の橋や水道、学校は、放置されているのか</a></nav>
     <p class="part">くわしい数字</p>
-    <h1>橋と水道の老朽化を、数字で確かめる</h1>
+    <h1>橋、水道、学校の老朽化を、数字で確かめる</h1>
   </header>
 
   <section id="towa">
@@ -39,8 +39,55 @@
     <p class="muted">「すぐ」のうち、地図に点で示したのは473です。県が管理する7は、市町村が分からないため、県の数にだけ入れました。緊急と判定された橋の全体は597で、直し終えた橋も入ります。</p>
   </section>
 
+  <section id="taisho">
+    <h2>どの施設を見るか</h2>
+    <p>過去の調査が対象にした施設を参考に選びました。</p>
+    <ul class="do">
+      <li><strong>内閣府の推計(2018年):</strong> 学校、庁舎、公共の賃貸住宅、ごみ処理などの建物と、道路、上下水道、河川、港湾、公園など。電気とガスは入っていません。</li>
+      <li><strong>土木学会の健康診断書(2024年):</strong> 道路、上下水道、河川、港湾、鉄道など。2024年版から電力と農業用水が加わりました。</li>
+    </ul>
+    <p>電気とガスは会社が持ち、費用は料金でまかないます。税金で直す橋や学校とは、仕組みが違います。</p>
+    <h3>使える年数の目安を、どれだけ使い終えたか</h3>
+    <div id="z-rate"></div>
+    <p class="muted">2023年度の全国の市町村の平均(有形固定資産減価償却率)です。会計上の年数に対する割合なので、100%に近くても、すぐ危険という意味ではありません。大きな改修をすると下がります。</p>
+  </section>
+
+  <section id="jikokuwashiku">
+    <h2>事故: 古さと、それ以外の原因</h2>
+    <div class="scroll"><table><thead><tr><th>事故</th><th>施設の年数</th><th>被害</th><th>調査で挙がった原因</th></tr></thead><tbody>
+      <tr><td>京都市 水道管(2025年4月)</td><td>66年</td><td>国道の冠水、最大約6,500世帯で水がにごるおそれ</td><td>老朽化による管の破損</td></tr>
+      <tr><td>八潮市 下水道管(2025年1月)</td><td>42年</td><td>1人死亡、約120万人に使用の自粛</td><td>硫化水素による腐食。2021年度の点検で映像のない区間が残った。県の委員会は、当時の技術で陥没を予測できたとは言えないとしている</td></tr>
+      <tr><td>和歌山市 水管橋(2021年10月)</td><td>約47年</td><td>約6万世帯が約6日間断水</td><td>後付けの補強材のつなぎ目の腐食。1993年の調査で腐食を確認したが、維持管理に反映されなかった</td></tr>
+      <tr><td>宮城県白石市 小学校の防球ネット(2021年4月)</td><td>不明</td><td>児童の死傷</td><td>支柱の折損。設置の記録がなく、点検から漏れる設備があることを、県が注意している</td></tr>
+      <tr><td>埼玉県新座市 送電ケーブルの火災(2016年10月)</td><td>約35年</td><td>のべ約58万軒が停電</td><td>工事のときのわずかな隙間が、年月と地震で広がったと推定</td></tr>
+      <tr><td>笹子トンネル 天井板(2012年12月)</td><td>35年</td><td>9人死亡、2人けが</td><td>設計、工事、接着部の弱り、12年間近くで点検していなかったこと</td></tr>
+      <tr><td>北見市 ガス管(2007年1月)</td><td>約40〜50年</td><td>3人死亡</td><td>鋳鉄管の折損。地面の凍結、周りの工事、対応の遅れ</td></tr>
+    </tbody></table></div>
+    <p>文部科学省は2026年3月、学校で外壁やひさしが落ちた例を挙げ、約800kgのひさしが落ちた例も示しました。老朽化による安全面の不具合は、約1.5倍に増えたとしています。</p>
+    <p class="muted">選んだのは、公的な資料などで原因を追えた大きな事故です。件数の全体を示すものではありません。</p>
+  </section>
+
+  <section id="naoshikata">
+    <h2>直し方と予算</h2>
+    <ul class="do">
+      <li><strong>橋で「直した」と数えるもの:</strong> 機能や耐久性を保つ、または戻す工事と、撤去です。見守りと通行止めだけの橋は、数に入りません。</li>
+      <li><strong>緊急と判定された橋:</strong> 1,348橋のうち、修繕か架け替えが649、撤去か廃止が590、未定が104、別の使い方への変更が5です。予定のものも入ります。</li>
+      <li><strong>下水道:</strong> 直径2m以上、30年以上の管5,332kmを調べ、807kmで対策が必要でした(2026年6月末)。</li>
+      <li><strong>学校の財源:</strong> 1,057の自治体のうち940が、財源の確保や庁内の調整を課題に挙げました。中核市の市長会は2025年8月、国の交付金の枠が前の年度の3分の1ほどになり、多くの事業の採択が見送られたと訴えています。</li>
+      <li><strong>市区町村の土木費:</strong> 新しく作る工事も入った額です。物価の違いは調整していません。</li>
+    </ul>
+  </section>
+
   <section id="hashi">
     <h2>橋: 人口の減り方と、修繕の進み方</h2>
+    <div id="z-map"></div>
+    <ul class="do">
+      <li><strong>手つかずの橋の量は、人口の減り方と重なります。</strong>1万人当たりで見ると、減り方の大きい12県は約4.1橋、小さい12都府県は約0.3橋です。</li>
+      <li><strong>着手した割合は、あまり重なりません。</strong>同じ12県で64%、12都府県で75%です。秋田県の43%が最も低い一方、人口があまり減っていない埼玉県も55%です。長崎県は人口が6%減っても89%です。</li>
+      <li><strong>古い水道管は、都市部にも多くあります。</strong>最も高いのは大阪府の36%です。</li>
+    </ul>
+    <p class="muted">1マスが1つの都道府県です。橋は都道府県と市区町村が管理するもので、2025年度末の状況です。「手つかず」は修繕や撤去に着手していない橋で、見守り中や通行止めの橋も入ります。人口は2020年から2025年の増減です。</p>
+    <h3>47都道府県を点で見る</h3>
     <div id="z-scatter"></div>
     <p>点の1つが1つの都道府県です。右上がりにわずかに寄りますが、ばらつきが大きく、関係は弱いものです(相関係数は0.2)。人口の減り方だけでは、修繕の遅れは説明できません。</p>
     <h3>管理者ごとの、修繕に着手した割合</h3>
@@ -93,7 +140,10 @@
       <li><strong>通行止めの橋の数:</strong> 「すぐ」の橋は、国の一覧で多くが通行止めだと分かりました。「5年以内」の橋で通行止めになっている数は、見つけられませんでした。</li>
       <li><strong>秋田県が低い理由:</strong> 着手の割合が43%にとどまる理由は、確かめていません。</li>
       <li><strong>小さな町に古い水道管が少なめな理由:</strong> 水道ができた時期が遅いことが考えられますが、確かめた資料は見つかっていません。</li>
-      <li><strong>学校や役場など建物の古さ:</strong> この案では扱っていません。</li>
+      <li><strong>施設どうしの比較:</strong> 50年以上の割合、築40年以上の割合、会計上の年数に対する割合は、ものさしが違います。施設の間で高い低いを比べることはできません。</li>
+      <li><strong>橋以外の地図:</strong> 学校や役所の古さを市町村ごとに重ねた地図は、元の表を開けなかったため作れていません。</li>
+      <li><strong>補修のもち:</strong> 一時しのぎの補修と、長く使うための補修を分けた全国の統計は、見つかりませんでした。</li>
+      <li><strong>電線と電柱:</strong> 全国の古さの割合は、公開の資料では見つけられませんでした。鉄塔の約200年は、総数を1年の実績で割っただけの計算です。</li>
     </ul>
   </section>
 
@@ -110,9 +160,20 @@
       <li>水道(規模別): 各団体の経営比較分析表(2024年度決算)にのる、同じ規模の平均。例 <a href="https://www.pref.wakayama.lg.jp/prefg/010600/03_zaisei/keieihikaku/R6/d00221796_d/fil/2024_304069_46_010_001.pdf">5千人未満</a>、<a href="https://www.pref.saitama.lg.jp/documents/279693/07.pdf">30万人以上</a></li>
       <li>水道の必要な費用: 国土交通省の <a href="https://www.meti.go.jp/shingikai/sankoshin/chiiki_keizai/kogyoyo_suido/pdf/016_06_00.pdf">2024年6月の資料</a>(2021〜2050年度の平均、2020年の価格)</li>
       <li>陥没: 国土技術政策総合研究所 <a href="https://www.nilim.go.jp/lab/ebg/pdf/R4d_kanrienchou_kanbotsu.pdf">2022年度の件数</a></li>
+      <li>50年以上の割合: 国土交通省 <a href="https://www.mlit.go.jp/sogoseisaku/maintenance/02research/02_01.html">社会資本の老朽化の現状と将来</a></li>
+      <li>施設の選び方: 内閣府 <a href="https://www5.cao.go.jp/keizai-shimon/kaigi/minutes/2018/0329/shiryo_03.pdf">中長期展望(2018年)</a>、土木学会 <a href="https://committees.jsce.or.jp/reportcard/">インフラ健康診断書</a></li>
+      <li>市町村の施設の年数: 総務省の財政状況資料集にのる全国平均。例 <a href="https://www.pref.saga.lg.jp/kiji003112378/3_112378_368052_up_2zeqtmag.pdf">佐賀県(2023年度)</a></li>
+      <li>学校の古さ: 文部科学省 <a href="https://www5.cao.go.jp/keizai-shimon/kaigi/special/reform/wg6/20250411/shiryou1-4.pdf">2025年4月の資料</a>。費用は<a href="https://www5.cao.go.jp/keizai-shimon/kaigi/special/reform/wg6/20250411/shiryou1-1.pdf">内閣府の資料</a>(2012〜2042年度の年平均)</li>
+      <li>学校の計画と財源: 文部科学省 <a href="https://www.mext.go.jp/content/20250801-mxt-sisetujo-100003127_006.pdf">個別施設計画の調査</a>118〜121ページ</li>
+      <li>学校の修繕費と落下の例: 文部科学省 <a href="https://www.mext.go.jp/content/20260324-mxt_shisetuki-000047215-01.pdf">維持管理の手引き(2026年3月)</a>6〜8ページ。交付金: <a href="https://www.chuukakushi.gr.jp/docs/2025082700011/file_contents/gakkou.pdf">中核市市長会の要望</a></li>
+      <li>土木費: 国土交通省 <a href="https://www.mlit.go.jp/policy/shingikai/content/001979810.pdf">これまでの取り組み</a>7ページ</li>
+      <li>ガス: 経済産業省 <a href="https://www.meti.go.jp/shingikai/sankoshin/hoan_shohi/gas_anzen/pdf/001_05_02.pdf">2007〜2011年度</a>、<a href="https://www.meti.go.jp/shingikai/sankoshin/hoan_shohi/gas_anzen/pdf/031_01_02.pdf">2023年度</a>(対象の範囲が少し違う可能性があります)</li>
+      <li>電気: 鉄塔の数は<a href="https://www.meti.go.jp/shingikai/sankoshin/hoan_shohi/denryoku_anzen/denki_setsubi/pdf/005_05_00.pdf">経済産業省の資料</a>(2011年度末)、1年の実績は<a href="https://www.occto.or.jp/assets/kouikikeitou/chokihoushin/files/chokihoushin_23_01_01.pdf">電力広域的運営推進機関</a>(2016〜2020年度の平均)</li>
+      <li>下水道の全国調査: <a href="https://www.nikoukei.co.jp/news/detail/559589">日本工業経済新聞(2026年6月末の結果)</a></li>
+      <li>事故: <a href="https://www.mlit.go.jp/mizukokudo/sewerage/content/001895625.pdf">京都市</a>、<a href="https://www.pref.saitama.lg.jp/documents/265988/0219houkokusyo.pdf">八潮市</a>、<a href="https://www.city.wakayama.wakayama.jp/_res/projects/default_project/_page_/001/046/310/hokoku_main.pdf">和歌山市</a>、<a href="https://www.pref.miyagi.jp/documents/34952/031206.pdf">白石市</a>、新座市(<a href="https://www.meti.go.jp/shingikai/sankoshin/hoan_shohi/denryoku_anzen/pdf/015_03_00.pdf">原因</a>、<a href="https://www.itmedia.co.jp/smartjapan/articles/1610/14/news139.html">年数</a>)、<a href="https://www.mlit.go.jp/road/ir/ir-council/tunnel/pdf/5_12.pdf">笹子トンネル</a>、<a href="https://ja.wikipedia.org/wiki/%E5%8C%97%E8%A6%8B%E5%B8%82%E9%83%BD%E5%B8%82%E3%82%AC%E3%82%B9%E6%BC%8F%E3%82%8C%E4%BA%8B%E6%95%85">北見市(ウィキペディア。公的な報告書は開けませんでした)</a></li>
       <li>費用: 国土交通省 <a href="https://www.mlit.go.jp/sogoseisaku/maintenance/_pdf/research01_02_pdf02.pdf">将来の維持管理・更新費の推計(2018年11月)</a></li>
     </ul>
-    <p class="muted">1人当たり、1万人当たり、割合、「約15倍」「約160年」は、これらの数字からの計算です。</p>
+    <p class="muted">1人当たり、1万人当たり、割合、「約15倍」「約160年」「約200年」は、これらの数字からの計算です。</p>
   </section>
 
   <footer><a href="../">要約に戻る</a> ・ <a href="../jitsurei/">実例</a> ・ <a href="../../kanri/">データの管理状況</a><span data-views="page" hidden> ・ 閲覧 <b></b>回</span></footer>
