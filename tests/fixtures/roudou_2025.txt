@@ -1,0 +1,580 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="ja" lang="ja"><!-- InstanceBegin template="/Templates/tokei.dwt" codeOutsideHTMLIsLocked="false" -->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+<meta name="viewport" content="width=1024, user-scalable=yes" />
+<meta http-equiv="X-UA-Compatible" content="IE=edge" />
+<link rel="shortcut icon" type="image/ico" href="/favicon.ico" />
+<!-- InstanceBeginEditable name="metaDescription" -->
+<meta name="Description" content="労働に関する各種統計調査結果や指標の情報。更新は随時。データのダウンロードも。" />
+<meta name="Keywords" content="独立行政法人,労働政策研究・研修機構,JILPT" />
+<!-- InstanceEndEditable -->
+<!-- InstanceBeginEditable name="doctitle" -->
+<title>失業、雇用保険：主要労働統計指標｜労働政策研究・研修機構（JILPT）</title>
+
+<!-- InstanceEndEditable -->
+<link rel="stylesheet" href="/includes/style.css" media="screen,print" type="text/css" />
+
+
+
+
+
+
+
+
+<!-- InstanceBeginEditable name="head" -->
+<link href="/kokunai/style/kokunai_sw.css" rel="stylesheet" type="text/css" />
+<link href="/kokunai/statistics/style/shuyodata.css" rel="stylesheet" type="text/css" />
+
+<!-- InstanceEndEditable -->
+<!-- InstanceParam name="home" type="text" value="menu-item" -->
+<!-- InstanceParam name="outline" type="text" value="menu-item" -->
+<!-- InstanceParam name="institute" type="text" value="menu-item" -->
+<!-- InstanceParam name="research" type="text" value="menu-item" -->
+
+<!-- InstanceParam name="db" type="text" value="menu-item" -->
+<!-- InstanceParam name="lib" type="text" value="menu-item" -->
+<!-- InstanceParam name="publication" type="text" value="menu-item" -->
+<!-- InstanceParam name="event" type="text" value="menu-item" -->
+<!-- InstanceParam name="bodyClass" type="text" value="page kokunai statistics base_hasNavi" -->
+<!-- InstanceParam name="naviButton" type="boolean" value="true" -->
+<!-- InstanceParam name="add_toiawase" type="boolean" value="false" -->
+<!-- InstanceParam name="add_pdf_viewer" type="boolean" value="false" -->
+<!-- InstanceParam name="add_excel_viewer" type="boolean" value="false" -->
+<!-- InstanceParam name="add_word_viewer" type="boolean" value="false" -->
+
+
+</head>
+<body id="top" class="page kokunai statistics base_hasNavi">
+
+<noscript>
+<p>Javascriptが無効なため一部の機能が動作しません。すべての機能をご利用いただくにはJavaScriptを有効にしてください。<br />
+Javascriptは、表示の調整、文字サイズ変更や検索機能に使用されています。無効のまま利用される場合、正しく表示されない場合がありますので、予めご了承ください。</p>
+</noscript>
+
+<div id="container">
+
+  <div id="headerTop" class="clf">
+    <div class="headerTopInner">
+      <ul class="dl-bullet topBullet">
+        <li class="noBoader"><a href="#honbun">本文へ</a></li>
+      </ul>
+      <div class="dl-bulletWrap fl_R">
+        <ul class="dl-bullet topBullet">
+          <li><a href="/">ホーム</a></li>
+          <li><a href="/sitemap.html">サイトマップ</a></li>
+          <li><a href="/johokokai/index.html">情報公開</a></li>
+          <li><a href="/contact/index.html">お問合せ</a></li> 
+          <li class="noBoader"><a href="/english/index.html" lang="en" xml:lang="en">English</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+  <div id="header" class="clf">
+    <div class="dl-logo fl_L hNavi">
+      <div class="dl-headTxt">労働に関する総合的な調査研究を実施し、その成果を広く提供しています。</div>
+      <a href="/"><img src="/images/hlogo.png" width="394" height="54" alt="独立行政法人 労働政策研究・研修機構" /></a>
+    </div>
+    <div class="search-widget fl_R prelative">
+      <div class="fl_L txtTitle"><img src="/images/fontsizeTi.png" width="70" height="25" alt="文字サイズ" /></div>
+      <div class="textResize clf">
+        <ul id="textResizeBtn">
+          <li><a id="font_s" href="javascript:void(0);"><img src="/images/fontsize_s_ovoff.gif" alt="小" width="46" height="34" /></a></li>
+          <li><a id="font_m" href="javascript:void(0);"><img src="/images/fontsize_m_ovoff.gif" alt="中" width="46" height="34" /></a></li>
+          <li><a id="font_l" href="javascript:void(0);"><img src="/images/fontsize_l_ovoff.gif" alt="大" width="46" height="34" /></a></li>
+          <li><a id="font_ll" href="javascript:void(0);"><img src="/images/fontsize_ll_ovoff.gif" alt="特大" width="46" height="34" /></a></li>
+        </ul>
+      </div>
+      <!-- {} searchform. -->
+      <div class="swSeach clf">
+        <form id="searchform" action="/search/result.html" method="get">
+          <input type="hidden" name="cx" value="010570095951215474116:2k7tgzesafw" />
+          <input name="ie" type="hidden" value="utf-8" />
+          <input name="oe" type="hidden" value="utf-8" />
+          <input type="text" name="q" size="30" class="search-field text" />
+          <input class="gsc-search-button" type="submit" name="sa" value="検索" />
+          <input class="gsc-clear-button" type="button" value="クリア" title="結果をクリア" />
+        </form>
+        
+      </div>
+      <div class="gssk_help"><a href="/search/help.html">ヘルプ</a></div>
+      <!--<div class="gssk"><a href="/search/custom.html">詳細検索</a></div>-->
+    </div>
+    <!-- .search-widget -->
+  </div>
+  <div id="mainMenu">
+    <div class="menu-topmenu-container">
+      <ul id="menu-topmenu" class="menu">
+        <li id="menu-item-29" class="menu-item"><a href="/about/index.html">機構について</a></li>
+        <li id="menu-item-28" class="menu-item"> <a href="/activity/index.html">研究体系</a></li>
+        <li id="menu-item-27" class="menu-item"><a href="/institute/index.html">調査研究成果</a></li>
+        <li id="menu-item-25" class="menu-item current-menu-item"><a href="/kokunai/statistics/index.html">統計情報</a></li>
+        <li id="menu-item-26" class="menu-item"><a href="/db/index.html">データベース</a></li>
+        <li id="menu-item-24" class="menu-item"><a href="/lib/index.html">労働図書館</a></li>
+        <li id="menu-item-23" class="menu-item"><a href="/publication/index.html">刊行物</a></li>
+        <li id="menu-item-22" class="menu-item"><a href="/event/index.html">イベント・講座</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <div id="breadcrumb">現在位置:
+  <!-- InstanceBeginEditable name="pankuzu" --><a href="/">ホーム</a>&nbsp;&gt;&nbsp;<a href="/kokunai/statistics/index.html">統計情報</a>&nbsp;&gt;&nbsp;<a href="/kokunai/statistics/shuyo/index.html">主要労働統計指標</a>&nbsp;&gt;&nbsp;失業、雇用保険
+<!-- InstanceEndEditable -->
+  </div>
+
+  <div id="wrap">
+
+    <div id="content" class="contentLeft clf">
+
+      <div id="honbun" class="h1_hasSubText clf">
+        <div class="h1_deco clf">
+        <!-- InstanceBeginEditable name="h1" -->
+        <h1>失業、雇用保険</h1>  
+    
+        <!-- InstanceEndEditable -->
+        </div>
+      </div>
+
+<div id="contents" class="contentInner">
+  <!-- InstanceBeginEditable name="contents" -->
+
+
+<div id="jtbl">
+<table class="tbl">
+<thead>  <tr>
+    <th colspan="2" rowspan="2" scope="col" style="width:20%">&nbsp;</th>
+    <th rowspan="2" scope="col" style="width:20%">完全失業者数</th>
+    <th colspan="3" scope="col">完全失業率</th>
+    <th rowspan="2" scope="col" style="width:20%">受給者実人員<br />
+      (注)
+    </th>
+  </tr>
+  <tr>
+    <th scope="col">計</th>
+    <th scope="col">男</th>
+    <th scope="col">女</th>
+  </tr>
+
+</thead>
+
+
+
+
+
+
+
+
+
+
+
+
+
+<tbody>
+	<tr>
+		<td colspan="2">&nbsp;</td>
+		<td>万人</td>
+		<td>％</td>
+		<td>％</td>
+		<td>％</td>
+		<td>前年度比 ％</td>
+	</tr>
+	<tr>
+		<td colspan="2">2020年</td>
+		<td>192</td>
+		<td>2.8</td>
+		<td>3.0</td>
+		<td>2.5</td>
+		<td>22.8</td>
+	</tr>
+	<tr>
+		<td colspan="2">2021年</td>
+		<td>195</td>
+		<td>2.8</td>
+		<td>3.1</td>
+		<td>2.5</td>
+		<td>-8.7</td>
+	</tr>
+	<tr>
+		<td colspan="2">2022年</td>
+		<td>179</td>
+		<td>2.6</td>
+		<td>2.8</td>
+		<td>2.4</td>
+		<td>-6.7</td>
+	</tr>
+	<tr>
+		<td colspan="2">2023年</td>
+		<td>178</td>
+		<td>2.6</td>
+		<td>2.8</td>
+		<td>2.3</td>
+		<td>4.4</td>
+	</tr>
+	<tr>
+		<td colspan="2">2024年</td>
+		<td>176</td>
+		<td>2.5</td>
+		<td>2.7</td>
+		<td>2.4</td>
+		<td>1.0</td>
+	</tr>
+	<tr>
+		<td colspan="2">2025年</td>
+		<td>176</td>
+		<td>2.5</td>
+		<td>2.7</td>
+		<td>2.3</td>
+		<td>7.6</td>
+	</tr>
+	<tr>
+		<td colspan="2">&nbsp;</td>
+		<td colspan="4" class="t-center">季節調整値</td>
+		<td>&nbsp;</td>
+	</tr>
+	<tr>
+		<td colspan="2">&nbsp;</td>
+		<td>万人</td>
+		<td>％</td>
+		<td>％</td>
+		<td>％</td>
+		<td>前年同月比 ％</td>
+	</tr>
+	<tr>
+		<td>2025年</td>
+		<td>9月</td>
+		<td>181</td>
+		<td>2.6</td>
+		<td>2.7</td>
+		<td>2.4</td>
+		<td>13.9</td>
+	</tr>
+	<tr>
+		<td>&nbsp;</td>
+		<td>10月</td>
+		<td>184</td>
+		<td>2.6</td>
+		<td>2.8</td>
+		<td>2.4</td>
+		<td>11.8</td>
+	</tr>
+	<tr>
+		<td>&nbsp;</td>
+		<td>11月</td>
+		<td>181</td>
+		<td>2.6</td>
+		<td>2.9</td>
+		<td>2.2</td>
+		<td>9.3</td>
+	</tr>
+	<tr>
+		<td>&nbsp;</td>
+		<td>12月</td>
+		<td>185</td>
+		<td>2.6</td>
+		<td>2.9</td>
+		<td>2.3</td>
+		<td>11.4</td>
+	</tr>
+	<tr>
+		<td>2026年</td>
+		<td>1月</td>
+		<td>191</td>
+		<td>2.7</td>
+		<td>2.9</td>
+		<td>2.5</td>
+		<td>6.5</td>
+	</tr>
+	<tr>
+		<td>&nbsp;</td>
+		<td>2月</td>
+		<td>185</td>
+		<td>2.6</td>
+		<td>2.8</td>
+		<td>2.4</td>
+		<td>5.8</td>
+	</tr>
+	<tr>
+		<td>&nbsp;</td>
+		<td>3月</td>
+		<td>186</td>
+		<td>2.7</td>
+		<td>2.9</td>
+		<td>2.4</td>
+		<td>16.1</td>
+	</tr>
+	<tr>
+		<td>&nbsp;</td>
+		<td>4月</td>
+		<td>179</td>
+		<td>2.5</td>
+		<td>2.7</td>
+		<td>2.3</td>
+		<td>11.6</td>
+	</tr>
+	<tr>
+		<td>&nbsp;</td>
+		<td>5月</td>
+		<td>174</td>
+		<td>2.5</td>
+		<td>2.6</td>
+		<td>2.3</td>
+		<td>6.1</td>
+	</tr>
+	<tr>
+		<td>&nbsp;</td>
+		<td>6月</td>
+		<td>175</td>
+		<td>2.5</td>
+		<td>2.7</td>
+		<td>2.3</td>
+		<td>15.7</td>
+	</tr>
+	<tr>
+		<td>&nbsp;</td>
+		<td>7月</td>
+		<td>167</td>
+		<td>2.4</td>
+		<td>2.6</td>
+		<td>2.1</td>
+		<td>-0.1</td>
+	</tr>
+	<tr>
+		<td>&nbsp;</td>
+		<td>8月</td>
+		<td>177</td>
+		<td>2.5</td>
+		<td>2.8</td>
+		<td>2.3</td>
+		<td>-2.0</td>
+	</tr>
+	<tr>
+		<td>&nbsp;</td>
+		<td>9月</td>
+		<td>167</td>
+		<td>2.4</td>
+		<td>2.5</td>
+		<td>2.2</td>
+		<td>-6.1</td>
+	</tr>
+	<tr>
+		<td>&nbsp;</td>
+		<td>10月</td>
+		<td>170</td>
+		<td>2.4</td>
+		<td>2.5</td>
+		<td>2.3</td>
+		<td>-7.0</td>
+	</tr>
+</tbody>
+
+
+<tfoot>
+<tr>
+<td colspan="2">資料出所</td>
+<td colspan="4">
+  総務省「労働力調査」
+</td>
+<td>
+  厚生労働省<br />
+  「雇用保険<br />
+  事業統計」
+</td>
+</tr>
+</tfoot>
+
+    
+</table></div>
+<div id="notes">
+<dl>
+<dt>（注）</dt>
+
+<dd>一般求職者給付の基本手当（延長給付除く）。年の数字は前年度比。</dd>
+<!--
+<dt>（注2）</dt>
+
+<dd>季節調整値は、１月分結果公表時に、過去に遡って改定されている。</dd>
+-->
+</dl>
+
+</div>
+<div class="marT20 t-center clear"> <img src="/kokunai/statistics/shuyo/images/0206g1.gif" alt="完全失業率の推移のグラフ。グラフデータは上の表を参照" width="660" height="347" /></div>
+
+
+<!-- InstanceEndEditable -->
+
+      
+      
+      
+
+        <!--{ お問合せ先 -->
+        
+        <!--お問合せ先 }-->
+
+        <!--{ PDFのビューワ -->
+        <div class="viewer_box">
+        
+        </div>
+        <!--PDFのビューワ }-->
+
+        <!--{ Excelのビューワ -->
+        <div class="viewer_box">
+        
+        </div>
+        <!--Excelのビューワ }-->
+
+        <!--{ Wordのビューア -->
+        
+        <!--Wordのビューア }-->
+
+    </div>
+    </div>
+
+    <div class="contentRight">
+      <!-- InstanceBeginEditable name="r_changeLibrary" --><!-- #BeginLibraryItem "/Library/r_navi_statistics.lbi" -->
+<div class="dl-second_r_wrap">
+  <div class="dl-second_r_t">
+    <h3 class="t1"><a href="/kokunai/statistics/index.html">統計情報</a></h3>
+  </div>
+  <div class="dl-second_r_m">
+    <ul id="hasACfor2ndNavi" class="dir1">
+      <li>
+        <p class="naviToggle notHref">統計データ</p>
+        <ul class="dir2">
+          <li>
+            <p><a href="/kokunai/statistics/covid-19/index.html">新型コロナが雇用・就業・失業に与える影響<br />
+              <span class="fs13">（新型コロナウイルス感染症関連情報）</span></a></p>
+          </li>
+          <li>
+            <p><a href="/kokunai/statistics/saikin/index.html">最近の統計調査結果から</a></p>
+          </li>
+          <li>
+            <p><a href="/kokunai/statistics/kohyobi/index.html">労働統計公表日一覧</a></p>
+          </li>
+          <li>
+            <p><a href="/kokunai/statistics/shuyo/index.html">主要労働統計指標</a></p>
+          </li>
+          <li>
+            <p><a href="/kokunai/statistics/timeseries/index.html">早わかり グラフでみる長期労働統計</a></p>
+          </li>
+          <li>
+            <p><a href="/kokunai/statistics/chart/index.html">早わかり グラフでみる労働の今</a></p>
+          </li>
+          <li>
+            <p><a href="/kokunai/statistics/dbdata/index.html">労働統計データ検索システムで提供していたデータ</a></p>
+          </li>
+          <li>
+            <p><a href="/kokunai/statistics/databook/index.html">データブック国際労働比較</a></p>
+          </li>
+        </ul>
+      </li>
+      <li>
+        <p class="naviToggle notHref">統計の加工データ</p>
+        <ul class="dir2">
+          <li>
+            <p><a href="/kokunai/statistics/kako/index.html">ユースフル労働統計―労働統計加工指標集―</a></p>
+          </li>
+          <li>
+            <p><a href="/kokunai/statistics/topics/index.html">統計トピックス</a></p>
+          </li>
+        </ul>
+      </li>
+      <li>
+        <p class="naviToggle notHref">個票データ</p>
+        <ul class="dir2">
+          <li>
+            <p><a href="/kokunai/statistics/archive/index.html">JILPTデータ・アーカイブ</a></p>
+          </li>
+        </ul>
+      </li>
+      <li>
+        <p class="naviToggle notHref">推計、調査研究</p>
+        <ul class="dir2">
+          <li>
+            <p><a href="/kokunai/statistics/rouju.html">労働力需給の推計</a></p>
+          </li>
+          <li>
+            <p><a href="/kokunai/statistics/past.html">過去に行った推計、調査研究</a></p>
+          </li>
+        </ul>
+      </li>
+      <li>
+        <p class="naviToggle notHref">労働統計の道案内</p>
+        <ul class="dir2">
+          <li>
+            <p><a href="/kokunai/statistics/guide/index.html">労働統計のあらまし</a></p>
+          </li>
+          <li>
+            <p><a href="/kokunai/statistics/shozai/index.html">労働統計所在案内</a></p>
+          </li>
+          <li>
+            <p><a href="/kokunai/statistics/enquete/datalist.html">JILPTアンケート調査リスト</a></p>
+          </li>
+          <li>
+            <p><a href="/kokunai/statistics/yougo/index.html">労働統計用語解説</a></p>
+          </li>
+          <li>
+            <p><a href="/kokunai/statistics/qa/index.html">統計情報Q&amp;A</a></p>
+          </li>
+        </ul>
+      </li>
+      <li>
+        <p class="naviToggle notHref">リンク集</p>
+        <ul class="dir2">
+          <li>
+            <p><a href="/kokunai/statistics/link/link_gov.html">国の労働統計</a></p>
+          </li>
+          <li>
+            <p><a href="/kokunai/statistics/link/link_local.html">都道府県の労働統計</a></p>
+          </li>
+        </ul>
+      </li>
+    </ul>
+  </div>
+  <div class="dl-second_r_b"></div>
+</div>
+<!-- #EndLibraryItem --><!-- InstanceEndEditable -->
+      
+      <ul class="dl-second_mid_wrap">
+        <li class="m1"><a href="/institute/zassi/index.html"><span>日本労働研究雑誌</span></a></li>
+        <li class="m2"><a href="/kokunai/blt/index.html"><span>ビジネス・レーバー・トレンド</span></a></li>
+        <!--<li class="m3"><a href="/rodoqa/index.html"><span>労働問題Q&amp;A</span></a></li>-->
+        <li class="m4"><a href="/institute/seika/index.html"><span>職業・キャリア関連ツール</span></a></li>
+        <!--<li class="m5"><a href="/hanrei/index.html"><span>雇用関係紛争判例集</span></a></li>-->
+      </ul>
+      
+    </div>
+
+  </div>
+
+<!-- {} footer.-->
+  <div id="footerTop" class="clf">
+    <ul class="dl-bullet">
+      <li class="noBoader pagetop"><a href="#top">このページのトップへ</a></li>
+    </ul>
+  </div>
+
+  <div id="footer" class="clf">
+
+    <div id="footerInner" class="clf">
+      <div class="footerMailMagazine"><a href="/kokunai/mm/index.html"><img src="/images/f_mm_ovoff.png" width="135" height="65" alt="メルマガ労働情報 購読はこちら!" /></a></div>
+      <div class="footerCenter t-center">
+        <div class="clf disp_ilb">
+          <ul class="dl-bullet footer_bul">
+            <li><a href="/kojinjoho/index.html">個人情報保護</a></li>
+            <li><a href="/about/site/guide.html">サイトの使い方</a></li>
+            <li><a href="/information/accessibility/index.html">ウェブアクセシビリティ方針</a></li>
+            <li class="noBoader"><a href="/about/site/policy.html">サイトポリシー</a></li>
+          </ul>
+        </div>
+        <p id="adress" class="clf">独立行政法人労働政策研究・研修機構　法人番号 9011605001191<br />〒177-8502東京都練馬区上石神井4-8-23</p>
+        <p id="copyright"><span lang="en" xml:lang="en">Copyright</span> c 2003- 独立行政法人労働政策研究・研修機構 <span lang="en" xml:lang="en">All Rights Reserved.</span></p>
+      </div>
+      <div class="footerAccess"><a href="/outline/map.html"><img src="/images/f_access_ovoff.png" width="100" height="100" alt="交通アクセス" /></a></div>
+    </div>
+
+  </div>
+
+</div>
+
+</body>
+<!-- InstanceEnd --></html>
