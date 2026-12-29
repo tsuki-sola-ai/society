@@ -1,7 +1,7 @@
 """文章の中で使う数字と、結論が成り立つかの判定に使う数字を、データベースから計算する。"""
 import re
 
-from db import JAPAN, num, series
+from db import JAPAN, last, num, series
 
 FMT = {
     "man1": lambda v: f"{v / 1e4:.1f}",          # 円 → 5.6(万円)
@@ -11,51 +11,44 @@ FMT = {
     "comma": lambda v: f"{v:,.0f}",
     "raw": str,
 }
+# 文章に出てくる指標。名前、名前_y(その年)、名前_prev(1つ前の値)で使える
+NAMES = dict(hard="ktyosa.hard_all", hard_child="ktyosa.hard_child", hard_boshi="ktyosa.hard_boshi", futan="zaimu.futan", unemp="roudou.unemployment", child="ktyosa.child_poverty",
+             poverty="ktyosa.poverty", single_parent="ktyosa.single_parent_poverty", tfr="jinkou.tfr", births="jinkou.births_man", taiki="cfa.taiki", kyuka="roudou.kyuka",
+             retained="houjin.retained", tokyo="idou.tokyo_ken", over60h="roudou.over60h", over5="jicc.over5", seitou="seitou.jimin_share", seishin="karoshi.seishin",
+             support="nenkin.support", kiso_full="nenkin.kiso.full", kyushoku="kyushoku.kuni", kiso_avg="nenkin.kiso.average", kosei_avg="nenkin.kosei.average",
+             gpif_asset="gpif.asset", premium="nenkin.shushi.premium", tax="nenkin.shushi.tax", benefit="nenkin.shushi.benefit", repair_avg="kakei.single65.repair_avg",
+             own_rate="kakei.single65.own_rate", rent_private="jutaku.rent.private", kj_tokyo="hogo.kijun.tokyo.living", kj_rural="hogo.kijun.rural.living", kj_rent="hogo.kijun.tokyo.rent")
 
 
 def compute(obs, sources):
     v = {}
-
-    def at(name, indicator, source, area=JAPAN):
-        row = obs.get((indicator, area, sources[source]["period"]))
-        v[name] = num(row["value"]) if row else None
-
-    def latest(name, indicator):
-        s = series(obs, indicator)
-        v[name], v[name + "_y"] = s[-1][1], s[-1][0].replace("FY", "")
-        v[name + "_prev"] = s[-2][1] if len(s) > 1 else None
-
-    at("kiso_avg", "nenkin.kiso.average", "nenkin_gaikyo")
-    at("kosei_avg", "nenkin.kosei.average", "nenkin_gaikyo")
-    items = {k[0].rsplit(".", 1)[1]: num(r["value"]) for k, r in obs.items() if k[0].startswith("kakei.elderly_single.") and k[2] == sources["kakei_chosa"]["period"]}
-    spend = sum(x for k, x in items.items() if k not in ("deficit", "published_spend", "published_tax"))
-    base = spend - items["housing"]                     # 住まい以外の支出(税金と保険料を含む)
-    for k in ("repair_avg", "own_rate"):
-        at(k, f"kakei.single65.{k}", "kakei_tanshin")
-    own = v["repair_avg"] / v["own_rate"] * 100
-    at("rent_private", "jutaku.rent.private", "jutaku_yachin")
-    v.update(base=base, own_cost=own, gap_own=base + own - v["kiso_avg"], gap_private=base + v["rent_private"] - v["kosei_avg"],
-             gap_own_kosei=base + own - v["kosei_avg"])
+    for name, ind in NAMES.items():
+        s = series(obs, ind)
+        if s:
+            v[name], v[name + "_y"] = s[-1][1], re.sub(r"^FY|-\d\d$", "", s[-1][0])
+            v[name + "_prev"] = s[-2][1] if len(s) > 1 else None
+    # 家計簿から、住まい以外の支出(税金と保険料を含む)と、持ち家の修繕費
+    items = {k: last(obs, f"kakei.elderly_single.{k}")[1] for k in ("food", "utilities", "transport", "medical", "goods", "clothing", "tax", "leisure", "social", "other")}
+    base, own = sum(items.values()), v["repair_avg"] / v["own_rate"] * 100
+    v.update(base=base, own_cost=own, gap_own=base + own - v["kiso_avg"], gap_private=base + v["rent_private"] - v["kosei_avg"], gap_own_kosei=base + own - v["kosei_avg"])
     # 生活保護に届いているか
-    y = sources["k_tyosa_shotoku"]["period"]
-    house = obs[("ktyosa.elderly_households_k", JAPAN, y)]
+    y = last(obs, "ktyosa.elderly.income.median")[0]
     low = sum(num(obs[(f"ktyosa.elderly.income.{lo:03d}", JAPAN, y)]["value"]) for lo in (0, 50))
-    v["under100"] = num(house["value"]) * 1000 * low / 100
-    hogo = obs.get(("hihogo.elderly_households_fy", JAPAN, "FY" + y))
-    v["hogo_fy"] = num(hogo["value"]) if hogo else None
-    # 積立金
-    at("gpif_asset", "gpif.asset", "gpif")
-    for k in ("premium", "tax", "benefit", "to_special_account"):
-        at("flow_" + k, f"nenkin.shushi.{k}", "nenkin_shushi")
-    # 暮らしと負担
-    for name, ind in (("hard", "ktyosa.hard_all"), ("futan", "zaimu.futan"), ("unemp", "roudou.unemployment"), ("child", "ktyosa.child_poverty"),
-                      ("poverty", "ktyosa.poverty"), ("birth", "jinkou.tfr"), ("births", "jinkou.births_man"), ("taiki", "cfa.taiki"), ("kyuka", "roudou.kyuka"),
-                      ("single_parent", "ktyosa.single_parent_poverty"), ("hard_child", "ktyosa.hard_child"), ("hard_boshi", "ktyosa.hard_boshi"),
-                      ("retained", "houjin.retained"), ("tokyo", "idou.tokyo_ken"), ("over60h", "roudou.over60h"), ("over5", "jicc.over5"),
-                      ("seitou", "seitou.jimin_share"), ("seishin", "karoshi.seishin")):
-        latest(name, ind)
+    v["under100"] = num(obs[("ktyosa.elderly_households_k", JAPAN, y)]["value"]) * 1000 * low / 100
+    v["hogo_fy"] = num(obs[("hihogo.elderly_households_fy", JAPAN, "FY" + y)]["value"])
     v["child_in"] = 100 / v["child"]
-    v["past"] = {n: dict(series(obs, i)) for n, i in (("hard", "ktyosa.hard_all"), ("futan", "zaimu.futan"), ("unemp", "roudou.unemployment"), ("child", "ktyosa.child_poverty.old"))}
+    v["past"] = {n: {k.replace("FY", ""): x for k, x in series(obs, i)} for n, i in (("hard", "ktyosa.hard_all"), ("futan", "zaimu.futan"), ("unemp", "roudou.unemployment"), ("child", "ktyosa.child_poverty.old"))}
+    # 向きの言葉。数字が動いたら、言葉も一緒に替わる
+    v["taiki_move"] = "まで減った" if v["taiki"] < v["taiki_prev"] else "に増えた"
+    v["tokyo_floor"] = int(v["tokyo"])
+    # 出典の時点と住所。as_台帳のid、y_(西暦)、r_(令和)、url_ で使える
+    for i, src in sources.items():
+        y = re.search(r"\d{4}", src.get("period", ""))
+        v.update({f"as_{i}": src["as_of"], f"url_{i}": src["url"]})
+        if y:
+            v.update({f"y_{i}": y[0], f"r_{i}": str(int(y[0]) - 2018)})
+    v["Yb"] = last(obs, "ktyosa.elderly.savings_avg")[0]      # 貯蓄と貧困率のある、3年ごとの大規模調査の年
+    v["yb"] = v["Yb"][2:]
     return v
 
 

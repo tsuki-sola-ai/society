@@ -404,7 +404,7 @@ def jicc(get):
 def kyushoku(get):
     """学校給食費の負担軽減: 国が支える額(小学校、完全給食、1人1か月)。"""
     text = plain(get("main"))
-    return edition("今", "公表ページの今の額", [V("kyushoku.kuni", n(one(r"完全給食 ?(?:\n?\([^)]*\))?\n? ?([\d,]+)円", text, "完全給食の基準額")[1]))])
+    return edition("現行", "", [V("kyushoku.kuni", n(one(r"完全給食 ?(?:\n?\([^)]*\))?\n? ?([\d,]+)円", text, "完全給食の基準額")[1]))])
 
 
 READERS = {f.__name__: f for f in (nenkin_gaikyo, nenkin_kaitei, nenkin_shushi, gpif, kakei_chosa, k_tyosa, hogo_kijun, hihogo, futan, zaisei_kankei,

@@ -1,7 +1,7 @@
 """数字の置き場所(data/observations.csv)と、出典の台帳(data/sources.json)の読み書き。
 
 1行が1つの観測値。指標・地域・時点の3つが鍵で、同じ鍵の行は1つだけ。
-手で書き換えず、scripts/update.py か scripts/fetch_*.py を通して足す。
+手で書き換えず、scripts/koushin.py を通して足す。
 SQLite で調べたいとき: python scripts/db.py society.db
 """
 import csv
@@ -44,6 +44,12 @@ def series(obs, indicator, area=JAPAN):
     return sorted((k[2], num(r["value"])) for k, r in obs.items() if k[0] == indicator and k[1] == area)
 
 
+def last(obs, indicator, area=JAPAN):
+    """1つの指標の、いちばん新しい (時点, 値)。なければ None。"""
+    got = [k[2] for k in obs if k[0] == indicator and k[1] == area]
+    return (max(got), num(obs[(indicator, area, max(got))]["value"])) if got else None
+
+
 def load_sources(root=ROOT):
     return {s["id"]: s for s in json.loads((Path(root) / "data" / "sources.json").read_text(encoding="utf-8"))}
 
@@ -57,17 +63,25 @@ def load_json(name, root=ROOT):
     return json.loads((Path(root) / "data" / name).read_text(encoding="utf-8"))
 
 
-def dump_json(data):
-    """人が読める形で書く。短いまとまりは1行、長いものは折り返す。"""
-    def go(x, depth):
-        flat = json.dumps(x, ensure_ascii=False)
-        if not isinstance(x, (list, dict)) or len(flat) + depth <= 200:
-            return flat
-        pad, end = "\n" + " " * (depth + 1), "\n" + " " * depth
-        if isinstance(x, list):
-            return "[" + pad + ("," + pad).join(go(v, depth + 1) for v in x) + end + "]"
-        return "{" + pad + ("," + pad).join(json.dumps(k, ensure_ascii=False) + ": " + go(v, depth + 1) for k, v in x.items()) + end + "}"
-    return go(data, 0) + "\n"
+def _lines(x):
+    """並びは1行に1件、まとまりは1行に1項目で書く。"""
+    flat = lambda v: json.dumps(v, ensure_ascii=False)
+    if isinstance(x, list):
+        return "[\n" + ",\n".join(flat(v) for v in x) + "\n]\n"
+    body = lambda v: "[\n " + ",\n ".join(flat(r) for r in v) + "\n]" if isinstance(v, list) and v and isinstance(v[0], dict) else flat(v)
+    return "{\n" + ",\n".join(flat(k) + ": " + body(v) for k, v in x.items()) + "\n}\n"
+
+
+STYLES = [_lines, lambda x: json.dumps(x, ensure_ascii=False, indent=1) + "\n", lambda x: json.dumps(x, ensure_ascii=False, indent=2) + "\n",
+          lambda x: json.dumps(x, ensure_ascii=False) + "\n"]
+
+
+def dump_like(old, data):
+    """今のファイルと同じ書き方で書く。変わった数字だけが差分に出るようにするため。"""
+    was = json.loads(old)
+    style = next((f for f in STYLES if f(was).strip() == old.strip()), STYLES[1])
+    text = style(data)
+    return text if old.endswith("\n") else text.rstrip("\n")
 
 
 def to_sqlite(path):

@@ -5,6 +5,8 @@ import json
 import sys
 from pathlib import Path
 
+from db import FIELDS, last, load_obs, load_sources
+
 DATA = Path(__file__).resolve().parent.parent / "data"
 errors = []
 
@@ -24,8 +26,9 @@ check(len(pension) == 31, "pension: 階級は31個のはず")
 for row in pension:
     check(row["kiso"] == row["kiso_m"] + row["kiso_f"], f"pension: 基礎のみの男女計が不一致 ({row['label']})")
     check(row["kosei"] == row["kosei_m"] + row["kosei_f"], f"pension: 厚生年金の男女計が不一致 ({row['label']})")
-# 公表資料(令和6年度末)の合計。年次更新のときは、この2つも新しい資料の合計に書き換える
-PUBLISHED_TOTALS = {"kiso": 4_442_745, "kosei": 16_085_696}
+# 資料に載っている合計は、データベースに一緒に入っている
+db = load_obs()
+PUBLISHED_TOTALS = {k: last(db, f"nenkin.{k}.total")[1] for k in ("kiso", "kosei")}
 for key, total in PUBLISHED_TOTALS.items():
     got = sum(row[key] for row in pension)
     check(got == total, f"pension: {key} の合計 {got:,} が公表値 {total:,} と不一致")
@@ -49,8 +52,7 @@ if set(avg) == {"kiso", "kiso_full", "kosei"}:
 
 # 家計簿: 費目の合計が、公表されている消費支出と非消費支出に一致すること(端数の丸めで数円ずれる)
 kakei = load("kakei.json")
-# 公表資料(家計調査 2025年平均、65歳以上の単身無職世帯)。年次更新のときは、この2つも書き換える
-KAKEI_PUBLISHED = {"spend": 148_445, "tax": 12_990}
+KAKEI_PUBLISHED = {k: last(db, f"kakei.elderly_single.published_{k}")[1] for k in ("spend", "tax")}
 for kind, total in KAKEI_PUBLISHED.items():
     got = sum(row["amount"] for row in kakei if row["kind"] == kind)
     check(abs(got - total) <= 5, f"kakei: {kind} の合計 {got:,} が公表値 {total:,} と不一致")
@@ -140,7 +142,7 @@ import csv
 
 with (DATA / "observations.csv").open(encoding="utf-8", newline="") as f:
     obs = list(csv.DictReader(f))
-check(bool(obs) and list(obs[0].keys()) == ["indicator", "area", "period", "value", "unit", "source", "fetched_at"], "observations: 列が想定と違う")
+check(bool(obs) and list(obs[0].keys()) == FIELDS, "observations: 列が想定と違う")
 for r in obs:
     check(not any(ch in str(val) for val in r.values() for ch in ',"\n'), f"observations: 値にカンマ・引用符・改行を含めない ({r['indicator']} {r['period']})")
 keys = [(r["indicator"], r["area"], r["period"]) for r in obs]
@@ -221,6 +223,7 @@ ROOT = DATA.parent
 questions = load("questions.json")
 check(bool(questions), "questions: 問いが1つもない")
 indicators = {r["indicator"] for r in obs}
+ledger = load_sources()
 for q in questions:
     for key in ["id", "title", "conclusion", "summary", "url", "sources"]:
         check(bool(q.get(key)), f"questions: {q.get('id')} に {key} がない")
@@ -229,6 +232,9 @@ for q in questions:
         for key in ["name", "publisher", "url", "frequency", "method", "data", "file"]:
             check(bool(s.get(key)), f"questions: {q.get('id')} の取得先 {s.get('name')} に {key} がない")
         check(s.get("method") in ("自動", "手動"), f"questions: 取得方法は 自動 か 手動 ({s.get('name')})")
+        ids = s.get("source_id") or []
+        for i in [ids] if isinstance(ids, str) else ids:
+            check(i in ledger, f"questions: 台帳(data/sources.json)に {i} がない({s.get('name')})")
         check((ROOT / s.get("file", "")).is_file(), f"questions: {s.get('file')} がない")
         if s.get("method") == "自動":
             check(s.get("indicator") in indicators, f"questions: 自動取得の指標 {s.get('indicator')} が observations.csv にない")

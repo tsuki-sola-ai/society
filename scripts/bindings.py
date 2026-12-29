@@ -1,6 +1,6 @@
 """データベースの数字と、ページが読む data/*.json の対応表。
 
-build.py がこの表のとおりに JSON を書き出す。Bind は「台帳の今の時点の値を1つ入れる場所」、
+build.py がこの表のとおりに JSON を書き出す。Bind は「いちばん新しい値を1つ入れる場所」、
 Series は「時点ごとの値がすべて並ぶ場所」。
 """
 from dataclasses import dataclass
@@ -14,7 +14,7 @@ class Bind:
     file: str
     path: tuple        # JSON の中の場所。("id=kiso", "amount") のように、並びの中は キー=値 で探す
     indicator: str
-    source: str        # 台帳の id。値の時点は台帳の period を使う
+    source: str        # 台帳の id
     unit: str
     area: str = JAPAN
 
@@ -90,23 +90,29 @@ def bindings(load):
     codes = area_codes(load("rent_area.json"))
     for row in load("rent_area.json"):
         for item in ("rent", "rent_paid", "private_small", "private_small_paid"):
-            b.append(Bind("rent_area.json", (f"name={row['name']}", item), f"jutaku.{item}", "jutaku_yachin", "円", codes[row["name"]]))
+            b.append(Bind("rent_area.json", (f"name={row['name']}", item), f"jutaku.{item}", "jutaku", "円", codes[row["name"]]))
     # 積立金
     for item in ("asset", "gain"):
         b.append(Series("reserve.json", ("history", "rows"), f"gpif.{item}", "gpif", "億円", "fy", item, **FY))
     for key, unit in (("special_account_trillion", "兆円"), ("return_pct", "%"), ("annual_pct_since2001", "%"), ("real_pct_since2001", "%")):
         b.append(Bind("reserve.json", ("latest", key), f"gpif.{key}", "gpif", unit))
-    for key in ("premium", "tax", "investment", "benefit", "reserve", "to_special_account"):
+    b.append(Bind("reserve.json", ("kiso_full", "raise_pct"), "nenkin.raise", "nenkin_kaitei", "%"))
+    b.append(Bind("reserve.json", ("kiso_full", "support_raise_pct"), "nenkin.support_raise", "nenkin_kaitei", "%"))
+    for key in ("premium", "tax", "investment", "benefit", "reserve"):
         b.append(Bind("reserve.json", ("flow", key), f"nenkin.shushi.{key}", "nenkin_shushi", "億円"))
     # 政治の成績: 折れ線の並び。part は区切り(途中で基準が変わったもの)
     for chart, s, part, name, src, unit, kw in (
             ("hard", 0, 0, "ktyosa.hard_all", "k_tyosa", "%", {}), ("hard", 1, 0, "zaimu.futan", "futan", "%", FY),
             ("good", 0, 0, "ktyosa.child_poverty.old", "k_tyosa", "%", {}), ("good", 0, 1, "ktyosa.child_poverty", "k_tyosa", "%", {}),
             ("good", 1, 0, "roudou.unemployment", "roudou", "%", {}),
-            ("median", 0, 0, "ktyosa.median_real.old", "k_tyosa", "万円", {}), ("median", 0, 1, "ktyosa.median_real", "k_tyosa", "万円", {})):
+            ("median", 0, 0, "ktyosa.median_real.old", "ktyosa_tedori", "万円", {}), ("median", 0, 1, "ktyosa.median_real", "ktyosa_tedori", "万円", {})):
         b.append(Series("seiseki.json", ("series", chart, "series", s, "parts", part), name, src, unit, "0", "1", **kw))
+    for name in ("日本", "米国", "英国", "カナダ", "ドイツ", "フランス", "イタリア"):
+        b.append(Bind("seiseki.json", ("rows", "name=国の借金の少なさ", "v", name), f"zaimu.debt.{name}", "zaisei_kankei", "%"))
+    for name in ("日本", "米国", "英国", "ドイツ", "フランス"):
+        b.append(Bind("seiseki.json", ("rows", "name=税と社会保険料の軽さ", "v", name), f"zaimu.futan_kokusai.{name}", "futan_kokusai", "%"))
     # 法律と道のりのページの、いちばん新しい値
-    for law, name, src, unit in (("kashikin", "jicc.over5", "tajusaimu", "万人"), ("sousei", "idou.tokyo_ken", "jumin_ido", "万人"),
+    for law, name, src, unit in (("kashikin", "jicc.over5", "jicc", "万人"), ("sousei", "idou.tokyo_ken", "jumin_ido", "万人"),
                                  ("houjinzei", "houjin.retained", "houjin", "兆円"), ("hatarakikata", "roudou.over60h", "karoshi_hakusho", "%")):
         b.append(Bind("houritsu.json", (f"id={law}", "points", -1, 1), name, src, unit))
     return b

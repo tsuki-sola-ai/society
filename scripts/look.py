@@ -3,9 +3,12 @@
   {"next": ["https://…/k-tyosa{yy}/dl/03.pdf", …]}   次の時点の住所を当てはめて、あれば新しい版
   {"page": 住所, "link": 文字の型}                    公表ページの中で、型に合うリンクの年がいちばん新しいもの
   {"hop": 文字の型}                                   見つけたページの先に、もう1回リンクをたどる
-  {"same": 住所}                                      住所が変わらず中身だけ替わるもの。毎回読んで比べる
-  {"watch": 住所, "links": 文字の型}                  Claude が読む資料。リンクの顔ぶれが変わったときだけ知らせる
+  {"index": 住所, "link": 文字の型}                   次の時点の公表ページがあれば、その中のリンク
+  {"same": 住所} / {"pagelink": 住所, "link": 型}     住所が変わらず中身だけ替わるもの。毎回読んで比べる
+Claude が読む資料は、変わったときだけ知らせる。
+  {"watch": 住所, "links": 型} / {"watch": 住所, "text": 型} / {"hash": 住所}   リンクの顔ぶれ / 文字 / 中身の指紋
 """
+import hashlib
 import html
 import io
 import re
@@ -102,11 +105,20 @@ def find(src, web):
         return None
     if "same" in look:
         return {"main": look["same"]}
+    if "pagelink" in look or "index" in look:
+        page = look.get("pagelink") or fill(look["index"], after(period), look.get("shift", 0))
+        if "index" in look and not web.exists(page):
+            return None
+        url = next((u for u, t in links(web.html(page), page) if re.search(look["link"], t + " " + u)), None)
+        if url is None:
+            raise ValueError("公表ページに、資料のリンクが見つからない")
+        return {"main": url}
     have = int(period.replace("FY", "")[:4])
-    best = None
-    for url, text in links(web.html(look["page"]), look["page"]):
+    best, page = None, web.html(look["page"])
+    whole = re.search(look["year"], page) if "year" in look else None        # 年がページの見出しにだけ書かれているもの
+    for url, text in links(page, look["page"]):
         if re.search(look["link"], text):
-            y = year_in(text)
+            y = int(whole[1]) if whole else year_in(text)
             if y and y - look.get("ahead", 0) > have and (best is None or y > best[0]):
                 best = (y, url)
     if best is None:
@@ -120,9 +132,15 @@ def find(src, web):
 
 
 def fingerprint(src, web):
-    """Claude が読む資料の、公表ページにあるリンクの顔ぶれ。"""
+    """Claude が読む資料の、公表ページの顔ぶれ。前と比べて増えたものが、新しい版の手がかりになる。"""
     look = src["look"]
-    got = sorted({f"{t[:80]} {u}" for u, t in links(web.html(look["watch"]), look["watch"]) if re.search(look.get("links", "."), t + " " + u)})
-    if not got:
-        raise ValueError("公表ページに、見張るリンクが1つもない")
+    if "hash" in look:
+        return [hashlib.sha1("".join(re.findall(r"\d", web.text(look["hash"], 5))).encode()).hexdigest()]
+    page = web.html(look["watch"])
+    if "text" in look:
+        got = sorted(set(re.findall(look["text"], re.sub(r"<[^>]+>", " ", page))))
+    else:
+        got = sorted({f"{t[:60]} {u}" for u, t in links(page, look["watch"]) if re.search(look["links"], t) or re.search(look["links"], u)})
+    if not got and not src.get("quiet"):
+        raise ValueError("公表ページに、見張るものが1つもない")
     return got
