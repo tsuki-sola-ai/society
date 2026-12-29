@@ -1,0 +1,33 @@
+○ hihogo: 令和8年9月(概数) 照合 3/3 違い 0 [] [] https://www.mhlw.go.jp/toukei/saikin/hw/hihogosya/m2026/dl/09-01.pdf
+○ hihogo_nendo: 計算で作る
+○ nenkin_gaikyo: 令和7年度末 照合 0/128 違い 0 [] [] https://www.mhlw.go.jp/content/001778802.pdf
+○ nenkin_kaitei: 令和8年度 照合 4/4 違い 0 [] [] https://www.nenkin.go.jp/oshirase/taisetu/kojin/2026/202604/0401.html
+○ nenkin_shushi: 令和6年度 照合 5/5 違い 0 [] [] https://www.mhlw.go.jp/content/12500000/001720885.pdf
+○ gpif: 2025年度 照合 8/8 違い 0 [] [] https://www.gpif.go.jp/operation/73509681gpif/gpif2025_4Q_0703_jp.pdf
+○ kakei_chosa: 2025年平均 照合 14/14 違い 0 [] [] https://www.stat.go.jp/data/kakei/2025np/pdf/summary.pdf
+○ k_tyosa: 2025年調査 照合 70/70 違い 0 [] [] https://www.mhlw.go.jp/toukei/saikin/hw/k-tyosa/k-tyosa25/dl/03.pdf
+○ hogo_kijun: 令和8年10月 照合 3/3 違い 0 [] [] https://www.mhlw.go.jp/content/001152601.pdf
+○ futan: 2024年度 照合 45/45 違い 0 [] [] https://www.mof.go.jp/policy/budget/topics/futanritsu/sy202603a.pdf
+○ zaisei_kankei: 2024年 照合 14/14 違い 0 [] [] https://www.mof.go.jp/policy/budget/fiscal_condition/related_data/202604_01.pdf
+○ jinkou: 2025年 照合 4/4 違い 0 [] [] https://www.mhlw.go.jp/toukei/saikin/hw/jinkou/kakutei25/dl/10_tfrR07.pdf
+○ roudou: 2025年 照合 6/6 違い 0 [] [] https://www.jil.go.jp/kokunai/statistics/shuyo/0206.html
+○ jumin_ido: 2025年 照合 11/11 違い 0 [] [] https://www.stat.go.jp/data/idou/2025np/jissu/pdf/2025all.pdf
+○ kyuka: 2024年 照合 1/1 違い 0 [] [] https://www.mhlw.go.jp/toukei/itiran/roudou/jikan/syurou/25/dl/gaikyou.pdf
+○ karoshi_hakusho: 2025年 照合 2/2 違い 0 [] [] https://www.mhlw.go.jp/content/11200000/001757395.pdf
+○ taiki: 2025年4月 照合 1/1 違い 0 [] [] https://www.cfa.go.jp/policies/hoiku/torimatome/r7
+× seitou: ValueError 「年」が見つからない
+○ jicc: 2026年11月 照合 0/8 違い 0 [] [] https://bucketeer-f4059c47-4409-4145-8d01-0770b258d15b.s3.amazonaws.com/a065i0000085VxNAAU/2026年4月～ 各種統計情報推移.pdf
+○ kyushoku: 現行 照合 1/1 違い 0 [] [] https://www.mext.go.jp/a_menu/sports/syokuiku/kyu-lighten.html
+○ 見張り kakei_tanshin 19 ['2007年', '2008年']
+○ 見張り k_tyosa_shotoku 5 ['令和3年国民生活基礎調査', '令和4年国民生活基礎調査']
+○ 見張り futan_kokusai 1 ['7ef0ad38372e33cdcbaaaf62d1eb7e2dec49f768']
+○ 見張り houjin 1 ['令和7年度(PDF:6866KB) https://www.mof.go.jp/pri/reference/ssc/results/r7.pdf']
+○ 見張り kougaku 8 ['高額療養費制度の見直しについて（ポスター）［PDF形式：705KB］ https://www.mhlw.go.jp/file/06-Seisakujouhou-12400000-Hokenkyoku/0000171931.pdf', '高額療養費制度の見直しについて（ポスター）［PDF形式：705KB］ https://www.mhlw.go.jp/file/06-Seisakujouhou-12400000-Hokenkyoku/0000209856.pdf']
+○ 見張り senkyo 10 ['第44回衆議院議員総選挙・最高裁判所裁判官国民審査（17.9.11執行） https://www.soumu.go.jp/senkyo/senkyo_s/data/shugiin44/index.html', '第45回衆議院議員総選挙・最高裁判所裁判官国民審査（21.8.30執行） https://www.soumu.go.jp/senkyo/senkyo_s/data/shugiin45/index.html']
+○ 見張り senkyo_nendai 3 ['第48回衆議院議員総選挙', '第50回衆議院議員総選挙']
+○ 見張り jutaku 7 [' https://www.stat.go.jp/data/jyutaku/2023/tyousake.html', '令和5年住宅・土地統計調査 住宅の構造等に関する集計（確報集計）結果 https://www.stat.go.jp/data/jyutaku/2023/tyousake.html']
+○ 見張り shorai_suikei 1 ['日本の世帯数将来推計（全国） https://www.ipss.go.jp/pp-ajsetai/j/HPRJ2024/t-page.asp']
+○ 見張り zaisei_kensho 17 ['令和元年以前の財政検証等について https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/nenkin/nenkin/zaisei-kensyo/index.html#h2_free5', '令和元年財政検証結果等について https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/nenkin/nenkin/zaisei-kensyo/R1zaisei_kensyo.html']
+○ 見張り road 12 ['道路メンテナンス年報（令和元年度） https://www.mlit.go.jp/road/sisaku/yobohozen/yobohozen_maint_r01.html', '道路メンテナンス年報（令和２年度） https://www.mlit.go.jp/road/sisaku/yobohozen/yobohozen_maint_r02.html']
+○ 見張り infra50 1 ['9197cd3afac578bd4520976d5cd595362ed12f5b']
+○ 見張り kokusei 0 []
