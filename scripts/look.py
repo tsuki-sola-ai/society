@@ -12,6 +12,7 @@ import hashlib
 import html
 import io
 import re
+import unicodedata
 from urllib.parse import urljoin
 
 AGENT = {"User-Agent": "society-data-bot (github.com/tsuki-sola-ai/society)"}
@@ -138,7 +139,7 @@ def fingerprint(src, web):
         return [hashlib.sha1("".join(re.findall(r"\d", web.text(look["hash"], 5))).encode()).hexdigest()]
     page = web.html(look["watch"])
     if "text" in look:
-        got = sorted(set(re.findall(look["text"], re.sub(r"<[^>]+>", " ", page))))
+        got = sorted(set(re.findall(look["text"], unicodedata.normalize("NFKC", re.sub(r"<[^>]+>", " ", page)))))
     else:
         got = sorted({f"{t[:60]} {u}" for u, t in links(page, look["watch"]) if re.search(look["links"], t) or re.search(look["links"], u)})
     if not got and not src.get("quiet"):

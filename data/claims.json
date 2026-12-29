@@ -60,7 +60,7 @@
 {"file": "data/houritsu.json", "text": "{url_jumin_ido}"},
 {"file": "data/houritsu.json", "text": "{url_karoshi_hakusho}"},
 {"file": "data/houritsu.json", "text": "{url_houjin}"},
-{"file": "data/michinori.json", "text": "\"{taiki_y}年4月\",\n    \"{taiki:comma}人{taiki_move}。\""},
+{"file": "data/michinori.json", "text": "\"{taiki_y}年4月\",\n    \"{taiki_text}。\""},
 {"file": "data/michinori.json", "text": "国が、公立小学校の食材費を1人月{kyushoku:comma}円まで支える"},
 {"file": "data/michinori.json", "text": "中学校は対象外です。{kyushoku:comma}円を超える分"},
 {"file": "data/michinori.json", "text": "{url_taiki}"},

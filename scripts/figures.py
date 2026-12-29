@@ -39,7 +39,9 @@ def compute(obs, sources):
     v["child_in"] = 100 / v["child"]
     v["past"] = {n: {k.replace("FY", ""): x for k, x in series(obs, i)} for n, i in (("hard", "ktyosa.hard_all"), ("futan", "zaimu.futan"), ("unemp", "roudou.unemployment"), ("child", "ktyosa.child_poverty.old"))}
     # 向きの言葉。数字が動いたら、言葉も一緒に替わる
-    v["taiki_move"] = "まで減った" if v["taiki"] < v["taiki_prev"] else "に増えた"
+    diff, peak = v["taiki"] - v["taiki_prev"], max(x for _, x in series(obs, "cfa.taiki"))
+    v["taiki_move"] = "減った" if diff < 0 else "増えた"
+    v["taiki_text"] = f"{v['taiki']:,}人まで減った" if diff < 0 else f"{v['taiki']:,}人。前の年より{diff:,}人増えたが、いちばん多い時の約{v['taiki'] / peak * 10:.0f}割"
     v["tokyo_floor"] = int(v["tokyo"])
     # 出典の時点と住所。as_台帳のid、y_(西暦)、r_(令和)、url_ で使える
     for i, src in sources.items():

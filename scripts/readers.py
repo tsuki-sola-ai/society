@@ -398,7 +398,7 @@ def jicc(get):
         prev = v
         out.append(V("jicc.over5", v, period=f"{y + (i + 3) // 12}-{(i + 3) % 12 + 1:02d}"))
     last = out[-1]["period"]
-    return edition(last, f"{last[:4]}年{int(last[5:])}月", out)
+    return edition(last, f"{last[:4]}年{int(last[5:])}月", out, [dict(like="jicc.", note="前の月との差")])
 
 
 def kyushoku(get):
