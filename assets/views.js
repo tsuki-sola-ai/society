@@ -1,23 +1,24 @@
-// 閲覧数の表示。GoatCounterが応答しないときや、まだ0回のときは何も出さない。
-const GOATCOUNTER = 'https://tsuki-sola.goatcounter.com';
+// 見られた回数の表示。数字は scripts/views.py が1日1回 GoatCounter から取り、data/views.json に保存したもの。
+// 見る人のブラウザーは GoatCounter に数字を取りに行かない。ファイルを読めないときは何も出さない。
+const VIEWS_BASE = document.currentScript.src;
+const views = fetch(new URL('../data/views.json', VIEWS_BASE)).then((r) => (r.ok ? r.json() : null)).catch(() => null);
 
-// GoatCounterは末尾のスラッシュを外した形(/society/nenkin)で記録するので、問い合わせも同じ形に揃える
-const normalize = (path) => (path.length > 1 ? path.replace(/\/+$/, '') : path);
+// ページの番地は末尾のスラッシュを外した形(/society/nenkin)で入っている
+window.viewCount = (path) => views.then((d) => d && d.pages[path.replace(/(index\.html)?\/*$/, '').replace(/\/+$/, '')]);
 
-window.viewCount = (path) => fetch(GOATCOUNTER + '/counter/' + encodeURIComponent(normalize(path)) + '.json')
-  .then((r) => (r.ok ? r.json() : null))
-  .then((d) => (d && d.count != null && /[1-9]/.test(String(d.count)) ? String(d.count) : null))
-  .catch(() => null);
+const viewsAsof = (iso) => { const [, y, m, d, h] = iso.match(/^(\d+)-(\d+)-(\d+)T(\d+)/).map(Number); return `${y}年${m}月${d}日${h}時の時点`; };
 
 // data-views="page" はこのページ、data-views="TOTAL" はサイト全体の回数を入れる
 document.querySelectorAll('[data-views]').forEach((el) => {
-  const path = el.dataset.views === 'TOTAL' ? 'TOTAL' : location.pathname;
-  window.viewCount(path).then((n) => {
-    if (!n) return;
-    el.querySelector('[data-views-n]').textContent = n;
+  const total = el.dataset.views === 'TOTAL';
+  Promise.all([views, total ? null : window.viewCount(location.pathname)]).then(([d, n]) => {
+    if (!d || (!total && n == null)) return;
+    el.textContent = total
+      ? `このサイトのページが見られた回数は、合わせて${d.total.toLocaleString()}回です(${viewsAsof(d.asof)}。1日1回更新)。`
+      : ` ・ このページが見られた回数 ${n.toLocaleString()}回(${viewsAsof(d.asof)})`;
     el.hidden = false;
   });
 });
 
 // 「いつの数字か」の表示も、ここから全ページに付ける
-(() => { const s = document.createElement('script'); s.src = new URL('asof.js', document.currentScript.src); document.body.append(s); })();
+(() => { const s = document.createElement('script'); s.src = new URL('asof.js', VIEWS_BASE); document.body.append(s); })();

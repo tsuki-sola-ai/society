@@ -18,7 +18,8 @@
 | `nenkin/index.html` | 問いの要約ページ(くわしいデータは `nenkin/kuwashiku/`、地域別は `nenkin/chiiki/`)。ビルド不要の静的HTMLで、`data/` を読んで描画する |
 | `kanri/index.html` | 管理用の一覧。`data/questions.json` と `data/observations.csv` から作る |
 | `assets/base.css` | 一覧と管理ページの共通スタイル |
-| `assets/views.js` | 閲覧数の表示。集計は GoatCounter(クッキーなし)。管理ページは計測していない |
+| `assets/views.js` | 見られた回数の表示。集計は GoatCounter(クッキーなし)で、表示は `data/views.json` を読む。管理ページは計測していない |
+| `data/views.json` | 見られた回数と、その時点。`.github/workflows/views.yml` が毎朝 `scripts/views.py` で取る。取れない日は前の数字のまま |
 | `data/questions.json` | 問いの台帳。問いごとの取得先、頻度、取得方法、主なデータ |
 | `data/pension.json` | 年金月額階級別の受給権者数(年1回、自動更新) |
 | `data/thresholds.json` | 必要な額の元になる生活保護の基準(生活扶助の例と住宅扶助の上限。制度改定時に自動更新) |

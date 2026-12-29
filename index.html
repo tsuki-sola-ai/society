@@ -12,13 +12,14 @@
   <header>
     <h1>暮らしの疑問を、公的統計で確かめる</h1>
     <p class="lead">暮らしの中でふと浮かぶ疑問を一つずつ取り上げ、国が公表している統計で確かめます。数字はすべて出典を示し、更新できるものは自動で最新にしています。</p>
+    <p class="muted" data-views="TOTAL" hidden></p>
   </header>
 
   <section>
     <ul class="list" id="questions"><li class="muted">読み込み中…</li></ul>
   </section>
 
-  <footer><a href="kanri/">データの管理状況</a> ・ データと取得コードは <a href="https://github.com/tsuki-sola-ai/society">GitHub</a> で公開しています。<span data-views="TOTAL" hidden> これまでに <span data-views-n></span> 回読まれました。</span><br>閲覧数の集計には GoatCounter を使っています。クッキーは使わず、個人を特定できる情報は集めていません。</footer>
+  <footer><a href="kanri/">データの管理状況</a> ・ データと取得コードは <a href="https://github.com/tsuki-sola-ai/society">GitHub</a> で公開しています。<br>見られた回数の集計には GoatCounter を使っています。クッキーは使わず、個人を特定できる情報は集めていません。広告などを止めるブラウザーで見た分は、回数に入らないことがあります。</footer>
 </main>
 
 <script src="assets/views.js"></script>
@@ -32,7 +33,7 @@ fetch('data/questions.json').then((r) => { if (!r.ok) throw new Error(r.status);
     const p = document.createElement('p'); p.textContent = q.conclusion;
     const v = document.createElement('p'); v.className = 'muted'; v.hidden = true;
     a.append(h, p, v); li.append(a);
-    if (window.viewCount) window.viewCount(new URL(q.url, location.href).pathname).then((n) => { if (n) { v.textContent = n + ' 回閲覧'; v.hidden = false; } });
+    if (window.viewCount) window.viewCount(new URL(q.url, location.href).pathname).then((n) => { if (n != null) { v.textContent = '見られた回数 ' + n.toLocaleString() + '回'; v.hidden = false; } });
     return li;
   }));
 }).catch(() => {

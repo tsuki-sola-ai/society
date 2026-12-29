@@ -1,0 +1,30 @@
+name: 見られた回数
+
+on:
+  schedule:
+    - cron: "23 21 * * *" # 毎朝 6:23 JST(GitHub の都合で遅れることがある)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: views
+
+jobs:
+  views:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - run: python3 scripts/test_views.py && python3 scripts/views.py
+      - name: 変更があれば反映
+        run: |
+          git add data/views.json
+          if git diff --cached --quiet; then echo "変更なし"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "見られた回数 $(TZ=Asia/Tokyo date +%Y-%m-%d)"
+          git push origin HEAD:main || { git pull --rebase origin main && git push origin HEAD:main; }

@@ -1,0 +1,33 @@
+"""scripts/views.py の試験。ネットにはつながない。"""
+import tempfile
+from pathlib import Path
+
+import views
+
+assert views.count(200, '{"count":"1\u202f234"}') == 1234
+assert views.count(404, '{"count":"0"}') == 0
+for bad in [(500, ""), (429, '{"count":"3"}'), (404, "<html>not found</html>"), (404, "{}"), (200, '{"count":""}')]:
+    try:
+        views.count(*bad)
+    except Exception:
+        continue
+    raise SystemExit(f"失敗を見逃した: {bad}")
+
+real = views.paths()
+assert "/society" in real and "/society/seiken/shikumi" in real and "/society/kanri" not in real, real
+
+with tempfile.TemporaryDirectory() as d:
+    d = Path(d)
+    (d / "a").mkdir()
+    for f in (d / "index.html", d / "a/index.html"):
+        f.write_text(views.TAG)
+    table = {"/society": (200, '{"count":"3"}'), "/society/a": (404, '{"count":"0"}'), "TOTAL": (200, '{"count":"5"}')}
+    got = views.collect(table.get, d, 0)
+    assert got["total"] == 5 and got["pages"] == {"/society": 3, "/society/a": 0}
+    # 取れないときは、前のファイルに触らない
+    views.OUT = d / "views.json"
+    views.OUT.write_text("前の数字")
+    views.collect = lambda: 1 / 0
+    views.main()
+    assert views.OUT.read_text() == "前の数字"
+print("回数の試験OK")
