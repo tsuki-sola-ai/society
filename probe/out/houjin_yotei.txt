@@ -1,0 +1,266 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html lang="ja">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=shift_jis">
+<title>公表予定（法人企業統計調査） : 財務総合政策研究所</title>
+
+<meta name="copyright" content="Copyright (C) 財務省 Ministry of Finance, The Japanese Government">
+<meta name="robots" content="INDEX,FOLLOW">
+<meta name="description" content="" />
+<meta name="keywords" content="財務省," />
+<meta name="date" content="2026-11-30" />
+
+<!-- CSS -->
+<link href="/common/css/special.css" rel="stylesheet" type="text/css" media="all">
+<link href="/common/css/special_new.css" rel="stylesheet" type="text/css" media="all">
+
+<!-- 取り込みCSS・JS -->
+
+</head>
+
+
+<body>
+
+<div class="block-skip"><a href="#skipmain" class="js-smooth">このページの本文へ移動</a></div>
+<div class="special-header">
+<div class="special-header-inner">
+<div class="special-header-logo"><a href="/index.htm"><span class="special-header-logo-main"><img src="/common/images/logo_company.png" alt="財務省"></span><span class="special-header-logo-sub"><img src="/common/images/logo_company_sub.png" alt="Ministry of Finance Japan" lang="en"></span></a></div>
+</div>
+</div>
+
+<!-- XHTMLの始まりです。 -->
+<!-- CSS --><link href="/common/css/special.css" rel="stylesheet" type="text/css" media="all"><link href="/pri/css/special.css" rel="stylesheet" type="text/css" media="all"><link href="/pri/css/home-styles.css" rel="stylesheet" type="text/css" media="all"><link href="/pri/css/common4.css" rel="stylesheet" type="text/css" media="all"><a name="top" id="top"></a><!-- top of page -->
+<div class="site__wrapper"><!-- ヘッダー --><header id="header">
+<div class="header__inner flex space_btw">
+<div class="site__title"><!-- 画像 --><img class="site_title_img" alt="" src="/pri/images/pri_logo.gif"> <!-- タイトル -->
+<div class="flex dir_col jstf_f-end" style="height: 67px; align-self: flex-end;">
+<h1 class="site_title_main main-color flex">財務総合政策研究所</h1>
+<h2 class="site_title_sub main-color flex">POLICY RESEARCH INSTITUTE, Ministry Of Finance, JAPAN</h2>
+</div>
+<!-- <div class="flex" style="position: relative; height: 66px;">        <h1 class="site_title_main main-color">財務総合政策研究所</h1>        <span class="main-color" style="font-size: 14px;">POLICY RESEARCH INSTITUTE, Ministry Of Finance, JAPAN</span>      </div> --><!-- タイトル 終わり --></div>
+<div class="search__area"><!-- 検索エリア -->
+<div class="search"><form id="cse-search-box" action="https://www.google.com/search" method="get">
+<div class="flex"><!-- 検索アイコン --><img class="search_area_icon" alt="" src="/pri/images/search_icon.png">
+<div>
+<div id="co"><input name="cx" type="hidden" value="015355283094946217929:qry5ib_fqyq"> <input name="cof" type="hidden" value="https://www.mof.go.jp/pri"> <input name="q" title="ここに検索語を入力" class="search-field text" type="text" size="30"> <input name="sa" class="search__btn" type="submit" alt="検索" src="https://www.mof.go.jp/common/images/search_btn.gif" value="検索"></div>
+</div>
+</div>
+</form></div>
+<!-- 検索エリア 終わり --><!-- 言語設定ボタン -->
+<div class="clearfix">
+<div class="lang__contents fl_r"><a class="lang_contents_btn" href="/pri/index.htm">日本語</a> <a class="lang_contents_btn" href="/english/pri/index.htm">English</a></div>
+</div>
+<!-- 言語設定ボタン 終わり --></div>
+</div>
+<!-- ナビゲーションメニュー --><nav>
+<ul class="header__nav flex space_ard"><!-- インデックス：トップページ -->
+<li><a class="main-color" href="/pri/index.htm">トップページ</a></li>
+<!-- インデックス：トップページ 終わり --><!-- インデックス：財務総合政策研究所について -->
+<li><a class="main-color" href="/pri/summary/what_is_pri/index.htm">財務総合政策研究所について</a> <!-- サブメニュー -->
+<ul class="header_nav_submenu">
+<li><a href="/pri/summary/topics/index.htm">財務総研トピックス</a></li>
+<li><a href="/pri/summary/what_is_pri/greet.htm">所長挨拶</a></li>
+<li><a href="/pri/summary/cv/index.htm">研究官等紹介</a></li>
+<li><a href="/pri/summary/cv_s/index.htm">特別研究官紹介</a></li>
+<li><a href="/pri/summary/what_is_pri/intoroduction.htm#syozaiti">所在地・連絡先</a></li>
+<li><a href="/pri/summary/what_is_pri/intoroduction.htm#sosiki">組織案内・組織図</a></li>
+<li><a href="/pri/summary/what_is_pri/intoroduction.htm#enkaku">沿革</a></li>
+<li><a href="/pri/summary/what_is_pri/intoroduction.htm#rogo">ロゴマーク</a></li>
+<li><a href="/pri/summary/what_is_pri/sns_info.htm">広報活動</a></li>
+<li><a href="/pri/research/kakenhi.htm">公的研究費の不正防止に関する<br>基本方針</a></li>
+</ul>
+<!-- サブメニュー 終わり --></li>
+<!-- インデックス：財務総合政策研究所について 終わり --><!-- インデックス：研究紹介 -->
+<li><a class="main-color" href="/pri/research/index.htm">研究紹介</a> <!-- サブメニュー -->
+<ul class="header_nav_submenu">
+<li><a href="/pri/research/field.htm">研究分野</a></li>
+<li><a href="/pri/research/conference.htm">研究会</a></li>
+<li><a href="/pri/research/seminar/lmeeting.htm">外部有識者による研究所内講演会</a></li>
+<li><a href="/pri/research/seminar/index.htm">シンポジウムコンファレンスディスカッション</a></li>
+<li><a href="/pri/research/contents_index.htm">国別関係資料</a></li>
+</ul>
+<!-- サブメニュー 終わり --></li>
+<!-- インデックス：研究紹介 終わり --><!-- インデックス：報告書・論文 -->
+<li><a class="main-color" href="/pri/research/report_paper.htm">報告書・論文</a> <!-- サブメニュー -->
+<ul class="header_nav_submenu">
+<li><a href="/pri/publication/financial_review/index.htm">フィナンシャル・<br>レビュー</a></li>
+<li><a href="/pri/research/discussion_paper/index.htm">ディスカッション・ペーパー</a></li>
+<li><a href="/pri/publication/research_paper_staff_report/index.htm">財務総研リサーチ・ペーパー/財務総研スタッフ・レポート</a></li>
+<li><a href="/english/pri/publication/pp_review/index.htm">Public Policy Review</a></li>
+<li><a href="/pri/research/special_report/index.html">財務省広報誌<br>「ファイナンス」への財務総合政策研究所職員からの寄稿文</a></li>
+<li><a href="/pri/research/conference/index.htm">研究会報告書</a></li>
+</ul>
+<!-- サブメニュー 終わり --></li>
+<!-- インデックス：報告書・論文 終わり --><!-- インデックス：国際交流活動 -->
+<li><a class="main-color" href="/pri/international_exchange/index.htm">国際交流活動</a> <!-- サブメニュー -->
+<ul class="header_nav_submenu">
+<li><a href="/pri/international_exchange/technical_cooperation/index.htm">発展途上国に対する知的支援</a></li>
+<li><a href="/pri/international_exchange/kouryu/index.htm">海外研究所機関との研究交流会</a></li>
+<li><a href="/pri/international_exchange/visiting_scholar_program/index.htm">外国人客員・実務研究員ワークショップ</a></li>
+</ul>
+<!-- サブメニュー 終わり --></li>
+<!-- インデックス：国際交流活動 終わり --><!-- インデックス：統計資料 -->
+<li><a class="main-color header_nav_current" href="/pri/reference/index.htm">統計資料</a> <!-- サブメニュー -->
+<ul class="header_nav_submenu">
+<li><a href="/pri/reference/index.htm#oshirase">おしらせ</a></li>
+<li><a href="/pri/reference/ssc/index.htm">法人企業統計調査</a></li>
+<li><a href="/pri/reference/bos/index.htm">法人企業景気予測調査</a></li>
+<li><a href="/pri/reference/isalpi/index.htm">酒類製造業<br>投入調査</a></li>
+<li><a href="/pri/reference/index.htm#kankoubutu">刊行物</a></li>
+<li><a href="/pri/reference/index.htm#sankou">参考資料</a></li>
+</ul>
+<!-- サブメニュー 終わり --></li>
+<!-- インデックス：統計資料 終わり --><!-- インデックス：刊行物 -->
+<li><a class="main-color" href="/pri/publication/index.htm">刊行物</a> <!-- サブメニュー -->
+<ul class="header_nav_submenu">
+<li><a href="/pri/publication/periodical.htm">定期刊行物</a></li>
+<li><a href="/pri/publication/book.htm">書籍</a></li>
+<li><a href="/pri/publication/english.htm">英文刊行物</a></li>
+<li><a href="/pri/publication/history.htm">財政史等</a></li>
+</ul>
+<!-- サブメニュー 終わり --></li>
+<!-- インデックス：刊行物 終わり --></ul>
+</nav><!-- ナビゲーションメニュー終わり --></header><!-- ヘッダー終わり --><!-- メインコンテンツ -->
+<div class="body_wrap"><!-- ここからがパンクズリストの設定です。 -->
+<p id="navi">&nbsp;<a href="/pri/index.htm">トップページ</a> &gt;&nbsp;<a href="/pri/reference/index.htm">統計資料</a>&gt;&nbsp;<a href="/pri/reference/ssc/index.htm">法人企業統計調査</a> &gt;&nbsp;調査結果の公表情報</p>
+<div align="right">
+<div id="fb-root">&nbsp;</div>
+<a class="twitter-share-button" href="https://twitter.com/share" data-lang="ja">tweet</a>&nbsp;&nbsp;
+<div class="fb-like" data-layout="button_count" data-action="like" data-size="small" data-show-faces="false">&nbsp;</div>
+<!--=========== /Facebook,,twitter ===========--></div>
+<!-- ここまでがパンクズリストの設定です。 -->
+<div class="contents"><a name="skipmain" id="skipmain"></a>
+<div id="contents-wrap">
+<h2>公表予定</h2>
+<h3>公表情報・公表予定</h3>
+<p style="margin-bottom: 2em;">&nbsp;</p>
+<div align="right"><span style="margin-right: 3em;">更新日：令和8年12月1日</span></div>
+<div class="ml-2h">
+<table style="height: 360px; width: 99%;" border="1">
+<tbody>
+<tr style="height: 19px;">
+<td style="padding-bottom: 0.5em; padding-top: 0.5em; height: 230px; width: 14.0361%;" rowspan="10" valign="top"><center>四半期別調査</center></td>
+<td style="padding-bottom: 0.5em; padding-top: 0.5em; padding-left: 0.5em; height: 19px; width: 20.4375%;" colspan="4" valign="top" align="left">令和7年&nbsp;7〜9月期分</td>
+<td style="height: 19px; width: 65.463%;"><p3>公表日：　　令和7年12月1日 8時50分</p3><br>
+<div style="background-color: #ccffff;"><p4>インターネット情報</p4></div>
+<dl>
+<dt>URL</dt>
+<dd><a href="https://www.mof.go.jp/pri/reference/ssc/results/r7.7-9.pdf">https://www.mof.go.jp/pri/reference/ssc/results/r7.7-9.pdf</a></dd>
+<dt>掲載年月日</dt>
+<dd>令和7年12月1日</dd>
+</dl>
+</td>
+</tr>
+<tr style="height: 19px;">
+<td style="padding-bottom: 0.5em; padding-top: 0.5em; padding-left: 0.5em; width: 20.4375%; height: 19px; vertical-align: top;" colspan="4">令和7年 10〜12月期分</td>
+<td style="width: 65.463%; height: 19px;"><p3>公表日：　　令和8年3月3日 8時50分</p3><br>
+<div style="background-color: #ccffff;"><p4>インターネット情報</p4></div>
+<dl>
+<dt>URL</dt>
+<dd><a href="https://www.mof.go.jp/pri/reference/ssc/results/r7.10-12.pdf">https://www.mof.go.jp/pri/reference/ssc/results/r7.10-12.pdf</a></dd>
+<dt>掲載年月日</dt>
+<dd>令和8年3月3日</dd>
+</dl>
+</td>
+</tr>
+<tr style="height: 19px;">
+<td style="padding-bottom: 0.5em; padding-top: 0.5em; padding-left: 0.5em; height: 32px; vertical-align: top; width: 20.4375%;" colspan="4">令和8年 1〜3月期分</td>
+<td style="width: 65.463%; height: 32px;"><p3>公表日：　　令和8年6月1日 8時50分</p3><br>
+<div style="background-color: #ccffff;"><p4>インターネット情報</p4></div>
+<dl>
+<dt>URL</dt>
+<dd><a href="https://www.mof.go.jp/pri/reference/ssc/results/r8.1-3.pdf">https://www.mof.go.jp/pri/reference/ssc/results/r8.1-3.pdf</a></dd>
+<dt>掲載年月日</dt>
+<dd>令和8年6月1日</dd>
+</dl>
+</td>
+</tr>
+<tr style="height: 19px;">
+<td style="padding-bottom: 0.5em; padding-top: 0.5em; padding-left: 0.5em; width: 20.4375%; height: 19px;" colspan="4">令和8年 4〜6月期分</td>
+<td style="width: 65.463%; height: 19px;"><p3>公表日：　　令和8年9月1日 8時50分</p3><br>
+<div style="background-color: #ccffff;"><p4>インターネット情報</p4></div>
+<dl>
+<dt>URL</dt>
+<dd><a href="https://www.mof.go.jp/pri/reference/ssc/results/r8.4-6.pdf">https://www.mof.go.jp/pri/reference/ssc/results/r8.4-6.pdf</a></dd>
+<dt>掲載年月日</dt>
+<dd>令和8年9月1日</dd>
+</dl>
+</td>
+</tr>
+<tr style="height: 19px;">
+<td style="padding-bottom: 0.5em; padding-top: 0.5em; padding-left: 0.5em; height: 19px; width: 20.4375%;" colspan="4">令和8年 7〜9月期分</td>
+<td style="width: 65.463%; height: 19px;"><p3>公表日：　　令和8年12月1日 8時50分</p3><br>
+<div style="background-color: #ccffff;"><p4>インターネット情報</p4></div>
+<dl>
+<dt>URL</dt>
+<dd><a href="https://www.mof.go.jp/pri/reference/ssc/results/r8.7-9.pdf">https://www.mof.go.jp/pri/reference/ssc/results/r8.7-9.pdf</a></dd>
+<dt>掲載年月日</dt>
+<dd>令和8年12月1日</dd>
+</dl>
+</td>
+</tr>
+<tr style="height: 19px;">
+<td style="padding-bottom: 0.5em; padding-top: 0.5em; padding-left: 0.5em; height: 19px; width: 20.4375%;" colspan="4">令和8年 10〜12月期分</td>
+<td style="width: 65.463%; height: 19px;"><p3>公表予定日：　　令和9年3月2日 8時50分</p3></td>
+</tr>
+<tr style="height: 19px;">
+<td style="padding-bottom: 0.5em; padding-top: 0.5em; padding-left: 0.5em; height: 19px; width: 20.4375%;" colspan="4">令和9年 1〜3月期分</td>
+<td style="width: 65.463%; height: 19px;"><p3>公表予定日：　　令和9年6月1日 8時50分</p3></td>
+</tr>
+<tr style="height: 42px;">
+<td style="padding-bottom: 0.5em; padding-top: 0.5em; padding-left: 0.5em; height: 42px; width: 20.4375%;" colspan="4">令和9年 4〜6月期分</td>
+<td style="width: 65.463%; height: 42px;"><p3>公表予定日：　　令和9年9月1日 8時50分</p3></td>
+</tr>
+<tr>
+<td style="padding-bottom: 0.5em; padding-top: 0.5em; padding-left: 0.5em; width: 20.4375%;" colspan="4">令和9年 7〜9月期分</td>
+<td style="width: 65.463%;"><p3>公表予定日：　　令和9年12月1日 8時50分</p3></td>
+</tr>
+<tr style="height: 42px;">
+<td style="padding-bottom: 0.5em; padding-top: 0.5em; padding-left: 0.5em; height: 42px;" colspan="4">令和9年 10〜12月期分</td>
+<td style="width: 65.463%; height: 42px;"><p3>公表予定日：　　令和10年3月2日 8時50分</p3></td>
+</tr>
+<tr style="height: 111px;">
+<td style="padding-bottom: 0.5em; padding-top: 0.5em; height: 130px; width: 14.0361%;" rowspan="2" valign="top"><center>年次別調査</center></td>
+<td style="padding-bottom: 0.5em; padding-top: 0.5em; padding-left: 0.5em; height: 111px; width: 20.4375%;" colspan="4" valign="top" align="left">令和7年度調査</td>
+<td style="height: 111px; width: 65.463%;"><p3>公表日：　　令和8年9月1日 8時50分</p3> <br>
+<div style="background-color: #ccffff;"><p4>インターネット情報</p4></div>
+<dl>
+<dt>URL</dt>
+<dd><a href="https://www.mof.go.jp/pri/reference/ssc/results/r7.pdf">https://www.mof.go.jp/pri/reference/ssc/results/r7.pdf</a></dd>
+<dt>掲載年月日</dt>
+<dd>令和8年9月1日</dd>
+</dl>
+</td>
+</tr>
+<tr style="height: 19px;">
+<td style="padding-bottom: 0.5em; padding-top: 0.5em; padding-left: 0.5em; height: 19px; width: 20.4375%;" colspan="4" valign="top" align="left">令和8年度調査</td>
+<td style="height: 19px; width: 65.463%;"><p3>公表予定日：　　令和9年9月1日 8時50分</p3></td>
+</tr>
+</tbody>
+</table>
+<p style="margin-bottom: 1em;">&nbsp;</p>
+<p>※　公表予定日は変更することがあります。</p>
+<h3>データの取得方法</h3>
+<p>当ホームページのほか、e-Stat及び財務省財務総合政策研究所調査統計部にて直近の資料を入手することができます。</p>
+<h3>公表期日前の情報保有範囲</h3>
+<p><a href="/statistics/kouhyoukijitumae.pdf">統計の公表期日前資料の共有範囲等について(PDF: 93KB)<img class="fileIcon" alt="PDF" src="/common/images/icon_pdf.gif" width="16" height="16"></a></p>
+</div>
+<p style="margin-bottom: 5em;">&nbsp;</p>
+<!-- ここまでが本文の設定です。 -->
+<p style="margin-bottom: 1em;">&nbsp;</p>
+<p style="text-align: right;"><a href="#top"><img alt="" src="/common/images/icon_arrow_top.gif" width="15" height="15">ページ先頭へ</a></p>
+<p style="margin-bottom: 1em;">&nbsp;</p>
+</div>
+</div>
+</div>
+<!-- メインコンテンツ終わり --><!-- フッター --><footer id="footer">
+<div class="flex jstf_center"><a href="https://www.mof.go.jp/pri/summary/goikenbako.htm">ご意見箱</a> <a href="/pri/summary/policy.htm">サイトポリシー（著作権、免責事項、プライバシーポリシー）</a></div>
+<p>本サイトに掲載の論文などの内容はすべて執筆者個人の見解であり、財務省や財務総合政策研究所の公式的な見解を示すものではありません。</p>
+<p class="site__policy">Ministry of Finance, Policy Research Institute.</p>
+</footer><!-- フッター 終わり --></div>
+<!-- XHTMLの終わりです。 -->
+
+</body>
+</html>
+<!--tjp013-1b -->
+

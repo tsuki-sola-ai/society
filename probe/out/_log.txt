@@ -1,41 +1,42 @@
-hihogo10	404	text/html	48956	None	https://www.mhlw.go.jp/toukei/saikin/hw/hihogosya/m2026/dl/10-01.pdf
-nenkin_page	200	text/html; charset=UTF-8	53055	None	https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000106808_1.html
-nenkin	200	pdf	462506	Tue, 15 Dec 2026 01:00:03 GMT	https://www.mhlw.go.jp/content/001778802.pdf
-kakei	200	pdf	548877	Thu, 06 Aug 2026 23:34:54 GMT	https://www.stat.go.jp/data/kakei/2025np/pdf/summary.pdf
-kakei_next	404	text/html	4691	Sun, 13 Feb 2022 07:05:09 GMT	https://www.stat.go.jp/data/kakei/2026np/pdf/summary.pdf
-ktyosa03	200	pdf	226082	Wed, 15 Jul 2026 05:00:15 GMT	https://www.mhlw.go.jp/toukei/saikin/hw/k-tyosa/k-tyosa25/dl/03.pdf
-ktyosa02	200	pdf	137513	Wed, 15 Jul 2026 05:00:14 GMT	https://www.mhlw.go.jp/toukei/saikin/hw/k-tyosa/k-tyosa25/dl/02.pdf
-ktyosa14	200	pdf	1242151	Wed, 15 Jul 2026 05:00:18 GMT	https://www.mhlw.go.jp/toukei/saikin/hw/k-tyosa/k-tyosa25/dl/14.pdf
-ktyosa_next	404	text/html	48956	None	https://www.mhlw.go.jp/toukei/saikin/hw/k-tyosa/k-tyosa26/index.html
-gpif_page	200	text/html	29571	Fri, 07 Aug 2026 06:30:08 GMT	https://www.gpif.go.jp/operation/last-years-results.html
-gpif	200	pdf	10990284	Mon, 31 Aug 2026 01:00:03 GMT	https://www.gpif.go.jp/about/gpif2025_4Q_0703_jp.pdf
-shushi_page	200	text/html; charset=UTF-8	51891	None	https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000128082_00001.html
-shushi	200	pdf	78764	Thu, 09 Jul 2026 05:03:46 GMT	https://www.mhlw.go.jp/content/12500000/001720885.pdf
-kaitei	200	text/html	30724	Wed, 14 Oct 2026 00:26:22 GMT	https://www.nenkin.go.jp/tokusetsu/nenkingakutou_kaitei.html
-kijun_page	200	text/html; charset=UTF-8	68377	None	https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/hukushi_kaigo/seikatsuhogo/seikatuhogo/index.html
-kijun	200	pdf	54394	Thu, 01 Oct 2026 01:02:12 GMT	https://www.mhlw.go.jp/content/001152601.pdf
-futan	200	pdf	90206	Thu, 05 Mar 2026 05:00:05 GMT	https://www.mof.go.jp/policy/budget/topics/futanritsu/sy202603a.pdf
-futan_kokusai	200	pdf	346907	Thu, 09 Jul 2026 05:13:10 GMT	https://www.mof.go.jp/tax_policy/summary/condition/016.pdf
-futan_page	200	text/html	34062	Thu, 09 Jul 2026 05:19:27 GMT	https://www.mof.go.jp/tax_policy/summary/condition/a04.htm
-zaisei	200	pdf	1695599	Mon, 09 Nov 2026 04:00:03 GMT	https://www.mof.go.jp/policy/budget/fiscal_condition/related_data/202610_01.pdf
-jinkou	200	pdf	223403	Fri, 27 Nov 2026 05:09:56 GMT	https://www.mhlw.go.jp/toukei/saikin/hw/jinkou/kakutei25/dl/10_tfrR07.pdf
-roudou	200	text/html	19904	Wed, 02 Dec 2026 07:37:46 GMT	https://www.jil.go.jp/kokunai/statistics/shuyo/0206.html
-idou	200	pdf	1250367	Mon, 02 Feb 2026 23:32:18 GMT	https://www.stat.go.jp/data/idou/2025np/jissu/pdf/2025all.pdf
-houjin	200	pdf	7031097	Mon, 31 Aug 2026 22:50:47 GMT	https://www.mof.go.jp/pri/reference/ssc/results/r7.pdf
-kyuka	200	pdf	575246	Fri, 18 Dec 2026 05:02:00 GMT	https://www.mhlw.go.jp/toukei/itiran/roudou/jikan/syurou/26/dl/gaikyou.pdf
-karoshi_page	200	text/html; charset=Shift_JIS	6201	Tue, 01 Oct 2019 05:24:18 GMT	https://www.mhlw.go.jp/toukei_hakusho/hakusho/karoushi/
-karoshi	200	pdf	2181667	Fri, 09 Oct 2026 03:00:52 GMT	https://www.mhlw.go.jp/content/11200000/001757395.pdf
-rousai_page	200	text/html; charset=UTF-8	52839	None	https://www.mhlw.go.jp/stf/newpage_04738.html
-rousai	200	pdf	8549473	Wed, 14 Oct 2026 06:20:55 GMT	https://www.mhlw.go.jp/content/11200000/001758976.pdf
-taiki	200	text/html; charset=utf-8	49884	Fri, 28 Aug 2026 01:36:00 GMT	https://www.cfa.go.jp/policies/hoiku/torimatome/r8
-taiki_next	404	text/html	3001	Wed, 27 Nov 2024 08:59:25 GMT	https://www.cfa.go.jp/policies/hoiku/torimatome/r9
-seitou_page	200	text/html	49033	Fri, 18 Dec 2026 05:05:08 GMT	https://www.soumu.go.jp/senkyo/seiji_s/data_seitou/
-seitou	200	pdf	166236	Wed, 08 Apr 2026 05:06:01 GMT	https://www.soumu.go.jp/main_content/001067570.pdf
-kyushoku	200	text/html	14000	Wed, 09 Dec 2026 11:10:42 GMT	https://www.mext.go.jp/a_menu/sports/syokuiku/kyu-lighten.html
-tajusaimu	200	pdf	2746896	Tue, 27 Oct 2026 01:00:03 GMT	https://www.fsa.go.jp/policy/kashikin/tajusaimukondankai/20261028/siryou2.pdf
-hashi	200	text/html	30246	Wed, 26 Aug 2026 05:01:02 GMT	https://www.mlit.go.jp/road/sisaku/yobohozen/yobohozen_maint_r07.html
-estat	200	application/json; charset=utf-8	318	None	https://api.e-stat.go.jp/rest/3.0/app/json/getStatsList?statsCode=00450061
-wage	200	pdf	767334	Fri, 13 Mar 2026 12:39:48 GMT	https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/kaigi/dai21/shiryou1.pdf
-oecd	403	text/html; charset=UTF-8	5407	None	https://oecdbetterlifeindex.org/countries/japan
-sangiin	200	text/html	22685	Thu, 27 Aug 2026 11:36:49 GMT	https://www.sangiin.go.jp/japanese/touhyoulist/touhyoulist.html
-senkyo	200	text/html	40387	Fri, 15 May 2026 11:33:09 GMT	https://www.soumu.go.jp/senkyo/senkyo_s/data/shugiin/ichiran.html
+nenkin_gaikyo_2024	200	pdf	437937	Tue, 15 Dec 2026 02:19:44 GMT	https://www.mhlw.go.jp/content/001780487.pdf
+nenkin_gaikyo_2023	200	pdf	565306	Mon, 23 Dec 2024 01:01:50 GMT	https://www.mhlw.go.jp/content/001359541.pdf
+kaitei_2026	200	text/html	27647	Wed, 14 Oct 2026 00:25:39 GMT	https://www.nenkin.go.jp/oshirase/taisetu/kojin/2026/202604/0401.html
+kaitei_2025	404	text/html	12949	Tue, 10 Mar 2026 02:13:01 GMT	https://www.nenkin.go.jp/oshirase/taisetu/kojin/2025/202504/0401.html
+kaitei_2024	404	text/html	12949	Tue, 10 Mar 2026 02:06:15 GMT	https://www.nenkin.go.jp/oshirase/taisetu/kojin/2024/202404/0401.html
+kaitei_press	200	pdf	1050393	Tue, 31 Mar 2026 04:55:05 GMT	https://www.mhlw.go.jp/content/12600000/001672868.pdf
+shushi_index	200	text/html; charset=UTF-8	53394	None	https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000128082.html
+kakei_chosa_2024	200	pdf	551727	Thu, 07 Aug 2025 23:35:31 GMT	https://www.stat.go.jp/data/kakei/2024np/pdf/summary.pdf
+k_tyosa_2024	200	pdf	115146	Fri, 04 Jul 2025 07:00:07 GMT	https://www.mhlw.go.jp/toukei/saikin/hw/k-tyosa/k-tyosa24/dl/03.pdf
+k_tyosa_2024.setai	200	pdf	135446	Fri, 04 Jul 2025 07:00:07 GMT	https://www.mhlw.go.jp/toukei/saikin/hw/k-tyosa/k-tyosa24/dl/02.pdf
+k_tyosa_2022	200	pdf	227642	Tue, 04 Jul 2023 06:06:14 GMT	https://www.mhlw.go.jp/toukei/saikin/hw/k-tyosa/k-tyosa22/dl/03.pdf
+k_tyosa_2022.setai	200	pdf	142342	Tue, 04 Jul 2023 06:06:13 GMT	https://www.mhlw.go.jp/toukei/saikin/hw/k-tyosa/k-tyosa22/dl/02.pdf
+k_tyosa_index	200	text/html	11590	Fri, 04 Jul 2025 07:00:09 GMT	https://www.mhlw.go.jp/toukei/saikin/hw/k-tyosa/k-tyosa24/index.html
+jumin_ido_2024	404	text/html	4691	Sun, 13 Feb 2022 07:05:09 GMT	https://www.stat.go.jp/data/idou/2024np/jissu/pdf/2024all.pdf
+jinkou_2024	404	text/html	48956	None	https://www.mhlw.go.jp/toukei/saikin/hw/jinkou/kakutei24/dl/10_tfrR06.pdf
+jinkou_index	200	text/html	14035	Thu, 26 Mar 2026 05:51:53 GMT	https://www.mhlw.go.jp/toukei/saikin/hw/jinkou/kakutei24/index.html
+futan_2023	200	pdf	88770	Wed, 05 Mar 2025 10:51:38 GMT	https://www.mof.go.jp/policy/budget/topics/futanritsu/sy202503a.pdf
+futan_index	404	text/html	20480	Fri, 05 Jun 2026 09:25:40 GMT	https://www.mof.go.jp/policy/budget/topics/futanritsu/index.html
+kyuka_2024	200	pdf	641922	Fri, 19 Dec 2025 05:32:46 GMT	https://www.mhlw.go.jp/toukei/itiran/roudou/jikan/syurou/25/dl/gaikyou.pdf
+taiki_2025	200	text/html; charset=utf-8	49818	Fri, 29 Aug 2025 02:19:01 GMT	https://www.cfa.go.jp/policies/hoiku/torimatome/r7
+karoshi_index	200	text/html; charset=UTF-8	54743	None	https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000138529.html
+karoshi_26	200	text/html; charset=UTF-8	46965	None	https://www.mhlw.go.jp/stf/wp/hakusyo/karoushi/26/index.html
+seitou_link	200	text/html	37983	Thu, 14 May 2026 16:04:37 GMT	https://www.soumu.go.jp/menu_news/s-news/01gyosei18_02000206.html
+seitou_link25	200	text/html	37973	Thu, 14 May 2026 16:20:02 GMT	https://www.soumu.go.jp/menu_news/s-news/01gyosei18_02000193.html
+zaisei_index	200	text/html	23912	Fri, 30 Oct 2026 11:46:17 GMT	https://www.mof.go.jp/policy/budget/fiscal_condition/related_data/index.html
+zaisei_2604	200	pdf	4246832	Thu, 30 Apr 2026 11:06:30 GMT	https://www.mof.go.jp/policy/budget/fiscal_condition/related_data/202604_01.pdf
+zaisei_2510	200	pdf	2482301	Fri, 31 Oct 2025 07:00:11 GMT	https://www.mof.go.jp/policy/budget/fiscal_condition/related_data/202510_01.pdf
+houjin_index	200	text/html	20270	Tue, 01 Dec 2026 08:45:02 GMT	https://www.mof.go.jp/pri/reference/ssc/results/data.htm
+houjin_yotei	200	text/html	17667	Mon, 30 Nov 2026 22:50:59 GMT	https://www.mof.go.jp/pri/reference/ssc/results/release_info.htm
+fsa_index	200	text/html	53904	Tue, 24 Nov 2026 01:00:47 GMT	https://www.fsa.go.jp/policy/kashikin/index.html
+fsa_033	200	pdf	67309	Fri, 10 Mar 2017 02:46:21 GMT	https://www.fsa.go.jp/policy/kashikin/03-3.pdf
+fsa_034	200	pdf	68032	Fri, 10 Mar 2017 02:46:21 GMT	https://www.fsa.go.jp/policy/kashikin/03-4.pdf
+jicc	404	text/html; charset=utf-8	12381	None	https://www.jicc.co.jp/company/statistics
+jicc2	200	text/html; charset=utf-8	22491	None	https://www.jicc.co.jp/
+hihogo_2026-09	200	pdf	182552	Wed, 02 Dec 2026 01:00:47 GMT	https://www.mhlw.go.jp/toukei/saikin/hw/hihogosya/m2026/dl/09-01.pdf
+estat_kakei	200	text/html; charset=utf-8	713865	None	https://www.e-stat.go.jp/dbview?sid=0002190004
+estat_ktyosa	200	text/html; charset=utf-8	191844	None	https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00450061&tstat=000001141126
+gpif_2024	404	text/html	23691	Fri, 07 Aug 2026 06:32:49 GMT	https://www.gpif.go.jp/operation/last-years-results_2024.html
+hashi_index	200	text/html	7545	Wed, 26 Aug 2026 05:01:02 GMT	https://www.mlit.go.jp/road/sisaku/yobohozen/yobohozen_maint_index.html
+hashi_r08	404	text/html	234	Wed, 11 Sep 2024 11:32:31 GMT	https://www.mlit.go.jp/road/sisaku/yobohozen/yobohozen_maint_r08.html
+hashi_outline	200	pdf	194349	Wed, 26 Aug 2026 05:01:04 GMT	https://www.mlit.go.jp/road/sisaku/yobohozen/pdf/r07/r07road_outline.pdf
+suidou	200	pdf	2943105	Wed, 10 Sep 2025 01:14:26 GMT	https://www.soumu.go.jp/main_content/001022598.pdf

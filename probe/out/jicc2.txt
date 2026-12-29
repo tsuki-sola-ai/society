@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <!-- Google Tag Manager -->
+  
+  <!-- End Google Tag Manager -->
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="keywords" content="JICC,信用情報,開示,本人申告コメント,信用情報機関">
+  <meta name="description" content="日本信用情報機構（JICC）は、信用情報の収集・提供・管理を通じて、消費者と会員会社の健全な信用取引を支える指定信用情報機関です。">
+  <meta property="og:description" content="日本信用情報機構（JICC）は、信用情報の収集・提供・管理を通じて、消費者と会員会社の健全な信用取引を支える指定信用情報機関です。">
+  <meta property="og:site_name" content="日本信用情報機構（JICC）指定信用情報機関">
+  <meta property="og:title" content="日本信用情報機構（JICC）指定信用情報機関">
+  <meta property="og:url" content="https://www.jicc.co.jp/">
+  <meta property="og:locale" content="ja_JP">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://www.jicc.co.jp/images/ogp.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="https://www.jicc.co.jp/images/apple-touch-icon.png">
+  <link rel="icon" href="/images/favicon.ico">
+  <link rel="stylesheet" href="/css/style.css?v1.0.4">
+  <link rel="stylesheet" href="/css/scroll-hint.css">
+  <title>日本信用情報機構（JICC）指定信用情報機関</title>
+</head>
+<body>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-5R7S3LD"
+ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+<header class="header">
+  <div class="header-inner">
+    <h1 class="header-logo">
+      <a href="/">
+        <img src="/images/logo.png" alt="JICC 指定信用情報機関 株式会社 日本信用情報機構">
+      </a>
+    </h1>
+    <div class="header-nav">
+      <ul class="header-nav-list">
+        <li class="current">
+          <a href="/">開示サービス</a>
+        </li>
+        <li>
+          <a href="/aboutus">企業情報</a>
+        </li>
+      </ul>
+      <div class="header-search">
+        <form action="/search" name="searchPc">
+          <input type="search" class="suggest" maxlength="32" name="q" placeholder="キーワードを入力してください"
+            autocomplete="off" required>
+          <button type="submit">
+            <img src="/images/search-icon.svg" alt="">
+          </button>
+          <div class="header-search-submit">
+            <img src="/images/search-icon.svg" alt="">
+          </div>
+          <div class="header-search-close">
+            <img src="/images/close-icon.svg" alt="">
+          </div>
+        </form>
+      </div>
+      <button class="header-menu">
+        <img src="/images/menu.svg" alt="MENU">
+      </button>
+    </div>
+  </div>
+  <div class="header-search-sp">
+    <form action="/search" name="searchSp">
+      <input type="search" class="suggest" maxlength="32" name="q" placeholder="キーワードを入力してください" autocomplete="off" required>
+      <button type="submit" class="header-search-submit">
+        <img src="/images/search-icon.svg" alt="Search">
+      </button>
+    </form>
+  </div>
+</header>
+<div class="search-suggest">
+  <ul class="search-suggest-list"></ul>
+</div>
+<div class="menu-layer"></div>
+<nav class="menu-box">
+  <div class="menu-inner">
+    <div class="menu-header">
+      <ul class="menu-links">
+        <li>
+          <a href="/recruit">採用情報</a>
+        </li>
+      </ul>
+      <ul class="menu-tabs">
+        <li class="current">開示サービス</li>
+        <li>企業情報</li>
+      </ul>
+      <div class="menu-close">
+        <img src="/images/close-icon.svg" alt="">
+      </div>
+    </div>
+    <div id="kaiji" class="menu-link-blocks active">
+      <div class="menu-link-block">
+          <p class="menu-link-text">
+            <a href="/kaiji">
+              開示を申し込む
+            </a>
+          </p>
+          <ul class="menu-link-list">
+            <li>
+              <a href="/kaiji/01">本人による開示申し込み</a>
+            </li>
+            <li>
+              <a href="/kaiji/11">任意代理人による開示</a>
+            </li>
+            <li>
+              <a href="/kaiji/21">法定代理人による開示</a>
+            </li>
+            <li>
+              <a href="/kaiji/31">二親等以内の血族 法定相続人等による開示</a>
+            </li>
+            <li>
+              <a href="/kaiji/41">法人代表者による開示</a>
+            </li>
+            <li>
+              <a href="/kaiji/viewpoint">開示結果の見方</a>
+            </li>
+          </ul>
+                  <p class="menu-link-text">
+            <a href="/comment">
+              不正利用防止の届出
+            </a>
+          </p>
+          <ul class="menu-link-list">
+            <li>
+              <a href="/comment/01">本人による届出</a>
+            </li>
+          </ul>
+        
+      </div>
+      <div class="menu-link-block">
+          <p class="menu-link-text">
+            <a href="/membership-search">
+              加盟会員検索
+            </a>
+          </p>
+                  <p class="menu-link-text">
+            <a href="/self-control">
+              貸付自粛制度
+            </a>
+          </p>
+                  <p class="menu-link-text">
+            <a href="/faq">
+              よくある質問
+            </a>
+          </p>
+          <ul class="menu-link-list">
+            <li>
+              <a href="/faq/a0G5i000008DEnIEAW">開示手続き</a>
+            </li>
+            <li>
+              <a href="/faq/a0G5i000008DEnNEAW">開示結果の見方</a>
+            </li>
+            <li>
+              <a href="/faq/a0G5i000008DEnJEAW">本人申告コメント</a>
+            </li>
+            <li>
+              <a href="/faq/a0G5i000008DEnSEAW">その他</a>
+            </li>
+          </ul>
+                  <p class="menu-link-text">
+            <a href="/contact">
+              お問い合わせ
+            </a>
+          </p>
+                  <p class="menu-link-text">
+            <a href="/notes">
+              ご注意事項
+            </a>
+          </p>
+                  <p class="menu-link-text">
+            <a href="/news">
+              お知らせ
+            </a>
+          </p>
+              </div>
+    </div>
+    <div id="gaiyou" class="menu-link-blocks">
+      <div class="menu-link-block">
+          <p class="menu-link-text">
+            <a
+              href="/aboutus/company">
+              会社概要
+            </a>
+          </p>
+            <ul class="menu-link-list">
+                <li><a
+                    href="/aboutus/company/philosophy">
+                    経営理念
+                  </a></li>
+                <li><a
+                    href="/aboutus/company/message">
+                    社長メッセージ
+                  </a></li>
+                <li><a
+                    href="/aboutus/company/organization">
+                    組織図
+                  </a></li>
+                <li><a
+                    href="/aboutus/company/stockholder">
+                    株主構成
+                  </a></li>
+                <li><a
+                    href="/aboutus/company/official">
+                    役員一覧
+                  </a></li>
+                <li><a
+                    href="/aboutus/company/history">
+                    沿革
+                  </a></li>
+                <li><a
+                    href="/aboutus/company/settlement">
+                    決算概況
+                  </a></li>
+                <li><a
+                    href="/aboutus/company/access">
+                    アクセスマップ
+                  </a></li>
+                <li><a
+                    href="/aboutus/company/privacypolicy">
+                    個人情報保護への取り組み
+                  </a></li>
+                <li><a
+                    href="/aboutus/company/corporate-governance">
+                    コーポレートガバナンス
+                  </a></li>
+                <li><a
+                    href="/aboutus/company/compliance">
+                    コンプライアンス宣言
+                  </a></li>
+            </ul>
+                        <p class="menu-link-text">
+            <a
+              href="/aboutus/member-entry">
+              JICCへの加盟
+            </a>
+          </p>
+            <ul class="menu-link-list">
+                <li><a
+                    href="/aboutus/member-entry/membership-application">
+                    加盟申請書類の送付依頼フォーム
+                  </a></li>
+            </ul>
+              
+      </div>
+      <div class="menu-link-block">
+          <p class="menu-link-text">
+            <a
+              href="/aboutus/credit-info">
+              信用情報について
+            </a>
+          </p>
+            <ul class="menu-link-list">
+                <li><a
+                    href="/aboutus/credit-info/understanding">
+                    よく分かる信用情報
+                  </a></li>
+                <li><a
+                    href="/aboutus/credit-info/registration">
+                    信用情報の内容と登録期間
+                  </a></li>
+                <li><a
+                    href="/aboutus/credit-info/safety-management">
+                    信用情報の安全管理について
+                  </a></li>
+                <li><a
+                    href="/aboutus/credit-info/consent">
+                    信用情報に関する同意について
+                  </a></li>
+                <li><a
+                    href="/aboutus/credit-info/statistics">
+                    信用情報に関する統計
+                  </a></li>
+                <li><a
+                    href="/aboutus/credit-info/center">
+                    信用情報機関について
+                  </a></li>
+                <li><a
+                    href="/aboutus/credit-info/information-exchange">
+                    他の信用情報機関との交流
+                  </a></li>
+                <li><a
+                    href="/aboutus/credit-info/designated-credit">
+                    指定信用情報機関制度について
+                  </a></li>
+            </ul>
+                        <p class="menu-link-text">
+            <a
+              href="/aboutus/notes">
+              ご注意事項
+            </a>
+          </p>
+                        <p class="menu-link-text">
+            <a
+              href="/aboutus/news">
+              お知らせ
+            </a>
+          </p>
+                    </div>
+    </div>
+  </div>
+</nav>
+  <main class="main root">
+    <div class="main-visual">
+      <img src="/images/main-visual.png" alt="" class="pc">
+      <div class="main-menu">
+        <div class="main-menu-box">
+          <div class="main-menu-box-inner">
+            <div class="main-menu-box-block">
+              <p class="main-menu-box-title">信用情報を確認したい方</p>
+              <p class="main-menu-box-button _kaiji">
+                <a href="/kaiji">開示を申し込む</a>
+              </p>
+              <p class="main-menu-box-button-small">
+                <a href="/kaiji/viewpoint">開示結果の見方</a>
+              </p>
+            </div>
+            <div class="main-menu-box-block">
+              <p class="main-menu-box-button-text">本人確認書類を紛失、盗難に遭ったため<br>不正利用や悪用を防止したい方</p>
+              <p class="main-menu-box-button _shinkoku">
+                <a href="/comment">不正利用防止の届出</a>
+              </p>
+              <ul class="main-menu-box-buttons">
+                <li>
+                  <a href="/faq">よくある質問</a>
+                </li>
+                <li>
+                  <a href="/aboutus">JICCを知る</a>
+                </li>
+                <li>
+                  <a href="/sitemap">サイトマップ</a>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+      <div class="top-attention">
+        <p class="top-attention-title">重要なお知らせ</p>
+        <ul class="top-attention-list">
+            <li>
+              <a href="/news/a04TL00001eAyudYAC">
+                信用情報開示・本人申告コメントのお手続きに時間を要している状況について
+              </a>
+            </li>
+        </ul>
+      </div>
+
+          <div class="top-notes">
+            <div class="top-notes-header">
+              <h2 class="top-notes-header-head">ご注意事項</h2>
+              <p class="top-notes-header-link">
+                <a href="/notes">ご注意事項一覧</a>
+              </p>
+            </div>
+            <div class="top-notes-body">
+              <ul class="top-notes-list">
+                  <li>
+                    <span>
+                      2026年07月29日
+                    </span>
+                    <a href="/notes/a045i000008Mfq8AAC">
+                      「災害救助法適用地域において被災された方」に係る信用情報への対応及び開示手続き等について
+                    </a>
+                  </li>
+                  <li>
+                    <span>
+                      2025年12月24日
+                    </span>
+                    <a href="/notes/a04TL00000uEoskYAC">
+                      信用情報開示等お申込み時に送付いただく書類について
+                    </a>
+                  </li>
+                  <li>
+                    <span>
+                      2025年06月20日
+                    </span>
+                    <a href="/notes/a045i000008Mfq2AAC">
+                      日本信用情報機構（ＪＩＣＣ）等を名乗る詐欺行為について
+                    </a>
+                  </li>
+                  <li>
+                    <span>
+                      2021年08月13日
+                    </span>
+                    <a href="/notes/a045i000008Mfq5AAC">
+                      新型コロナウイルス感染症の影響を踏まえた信用情報の取り扱いに関する重要なお知らせ
+                    </a>
+                  </li>
+                  <li>
+                    <span>
+                      2019年10月02日
+                    </span>
+                    <a href="/notes/a045i000008Mfq4AAC">
+                      信用情報の開示申込等に使用する書式に関するお願い
+                    </a>
+                  </li>
+              </ul>
+            </div>
+          </div>
+
+              <div class="top-news">
+                <div class="top-news-header">
+                  <h2 class="top-news-header-head">お知らせ</h2>
+                  <p class="top-news-header-link">
+                    <a href="/news">お知らせ一覧</a>
+                  </p>
+                </div>
+                <div class="top-news-body">
+                  <ul class="top-news-list">
+                      <li>
+                        <span>
+                          2026年12月24日
+                        </span>
+                        <a href="/news/a04TL00001iHgqcYAC">
+                          スマホアプリ　システムメンテナンスのお知らせ
+                        </a>
+                      </li>
+                      <li>
+                        <span>
+                          2026年12月24日
+                        </span>
+                        <a href="/news/a04TL00001iECh2YAG">
+                          【変更】年末年始における信用情報開示等の受付に関するご案内
+                        </a>
+                      </li>
+                      <li>
+                        <span>
+                          2026年12月18日
+                        </span>
+                        <a href="/news/a04TL00001hLVFdYAO">
+                          スマホアプリ　サービス再開のお知らせ
+                        </a>
+                      </li>
+                      <li>
+                        <span>
+                          2026年12月17日
+                        </span>
+                        <a href="/news/a04TL00001cyrvtYAA">
+                          スマホアプリ　システムメンテナンスのお知らせ
+                        </a>
+                      </li>
+                      <li>
+                        <span>
+                          2026年12月04日
+                        </span>
+                        <a href="/news/a04TL00001fK7EwYAK">
+                          加盟会員一覧を更新しました
+                        </a>
+                      </li>
+                  </ul>
+                </div>
+              </div>
+                <div class="top-logo-images">
+                  <ul class="top-logo-images-list">
+                    <li class="logo-3">
+                      <a href="/aboutus/credit-info/safety-management">
+                        <img src="/images/top-logo-3.png" alt="ISMS">
+                      </a>
+                    </li>
+                    <li class="logo-4">
+                      <a href="https://www.j-fsa.or.jp/" target="_blank" rel="noopener noreferrer">
+                        <img src="/images/top-logo-4.png" alt="日本貸金業協会">
+                      </a>
+                    </li>
+                    <li class="logo-5">
+                      <div id="ss_gmo_globalsign_secured_site_seal" oncontextmenu="return false;" style="width:100px; height:50px">
+                        <img id="ss_gmo_globalsign_img" src="data:image/gif;base64,R0lGODlhAQABAGAAACH5BAEKAP8ALAAAAAABAAEAAAgEAP8FBAA7" alt="" onclick="ss_open_profile()" style="cursor:pointer; border:0; width:100%" >
+                      </div>
+                      
+                    </li>
+                  </ul>
+                </div>
+  </main>
+<div class="questionFrame">
+  <button type="button" class="questionFrameMinimize">
+    <svg xmlns="http://www.w3.org/2000/svg" width="19" height="3" viewBox="0 0 19 3">
+      <rect width="19" height="3" fill="#0046a6"/>
+    </svg>
+  </button>
+  <button type="button" class="questionFrameClose">
+    <img src="/images/close-icon.svg" alt="">
+  </button>
+  <iframe id="chatbot" src="" frameborder="0"></iframe>
+</div>
+<button class="questionButton chatAction" type="button">
+  <img src="/images/question.svg" alt="">
+</button>
+<div class="questionMinimized">
+  <span class="questionMinimizedLabel">JICCチャットサービス</span>
+  <button type="button" class="questionMinimizedClose">
+    <img src="/images/close-icon.svg" alt="">
+  </button>
+</div>
+
+
+
+<div id="scroll-top" class="scroll-top">
+  <img src="/images/pagetop.svg" alt="">
+</div>
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-bottom">
+      <ul class="footer-bottom-link">
+        <li>
+          <a href="/sitemap">サイトマップ</a>
+        </li>
+        <li>
+          <a href="/policy">本サイトのご利用にあたって</a>
+        </li>
+      </ul>
+      <small class="footer-bottom-copyright">Copyright © 2026 Japan Credit Information Reference Center Corp. All Rights Reserved.</small>
+    </div>
+  </div>
+</footer>
+
+
+</body>
+</html>

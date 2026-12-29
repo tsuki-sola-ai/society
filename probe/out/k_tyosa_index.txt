@@ -1,0 +1,286 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ja" xml:lang="ja">
+<head>
+<meta http-equiv="content-type" content="text/html; charset=shift_jis" />
+<meta http-equiv="content-style-type" content="text/css; charset=shift_jis" />
+<meta http-equiv="content-script-type" content="text/javascript" />
+<meta name="copyright" content="Copyright &copy; Ministry of Health, Labour and Welfare, All Rights reserved." />
+<meta http-equiv="X-UA-Compatible" content="IE=EmulateIE11" />
+<title>調査の概要｜厚生労働省</title>
+<meta name="description" content="調査の概要について紹介しています。" />
+<meta name="keywords" content="統計,調査,白書,報告書,厚生労働省,Ministry of Health, Labour and Welfare,mhlw,健康,医療,子ども,子育て,福祉,介護,雇用,労働,年金,戦没者遺族,研究事業,国際関係,社会保障" />
+<link type="text/css" href="/common/styles/import.css" rel="stylesheet" media="all" />
+
+
+<link type="text/css" href="/common/styles/base/googleSearch.css" rel="stylesheet" >
+
+
+</head>
+
+
+<body class="toukei_hakusho">
+<div id="document">
+<div id="headerNavi"><div class="inner">
+<ul class="skip">
+<li><a href="#contents">本文へジャンプ</a></li>
+<li><a href="#globalnavi">サイトの主なメニューへジャンプ</a></li>
+<li><a href="#localnavi">このカテゴリ内のメニューへジャンプ</a></li>
+<li><a href="#footerNavi">フッターメニューへジャンプ</a></li>
+<li><a href="#searchArea">検索機能へジャンプ</a></li>
+</ul>
+<p id="description">ひと、くらし、みらいのために</p>
+<ul class="menu">
+<li class="home"><a href="/">ホーム</a></li>
+
+<li><a href="/otoiawase/">お問合せ窓口</a></li>
+<li><a href="/qa/">よくあるご質問</a></li>
+<li><a href="/sitemap/">サイトマップ</a></li>
+<li><a href="/tenji/">点字ダウンロード</a></li>
+<li><a href="/etsuranshien/">サイト閲覧支援ツール</a></li>
+<li lang="en" class="lang"><a href="/english/">English</a></li>
+</ul>
+<!-- /#headerNavi --></div></div>
+
+<div id="header">
+<p class="logo"><a href="/"><img src="/common/images/base/header_logo_mhlw.png" alt="厚生労働省" width="234" height="66" /></a></p>
+
+<dl id="changeFontSize">
+<dt>文字サイズの変更</dt>
+<dd class="normal"><a href="#font-normal">標準</a></dd>
+<dd class="large"><a href="#font-large">大</a></dd>
+<dd class="extraLarge"><a href="#font-extraLarge">特大</a></dd>
+</dl>
+<div id="ggle_search_id">
+<gcse:searchbox-only resultsUrl="/site_kensaku.html"></gcse:searchbox-only>
+</div>
+
+<dl id="publicComment">
+<dt>ご意見募集やパブリックコメントはこちら</dt>
+<dd><a href="/houdou_kouhou/sanka/">国民参加の場</a></dd>
+</dl>
+<!-- /#header --></div>
+
+<div id="globalnavi"><div class="inner">
+<ul class="menu">
+<li id="gnavi01"><a href="/theme/">テーマ別にさがす</a></li>
+
+<li id="gnavi02"><a href="/houdou_kouhou/">報道・広報</a></li>
+<li id="gnavi03"><a href="/seisakunitsuite/">政策について</a></li>
+<li id="gnavi04"><a href="/kouseiroudoushou/">厚生労働省について</a></li>
+<li id="gnavi05"><a href="/toukei_hakusho/">統計情報・白書</a></li>
+<li id="gnavi06"><a href="/shokanhourei/">所管の法令等</a></li>
+<li id="gnavi07"><a href="/shinsei_boshu/">申請・募集・情報公開</a></li>
+</ul>
+<!-- /#globalnavi --></div></div>
+
+
+<div id="main"><div id="mainInner">
+
+<p class="topicpath"><a href="/">ホーム</a> &gt; <a href="/toukei_hakusho/">統計情報・白書</a> &gt; <a href="/toukei_hakusho/toukei/">各種統計調査</a> &gt; <a href="/toukei/itiran/">厚生労働統計一覧</a> &gt; <a href="/toukei/list/20-21.html">国民生活基礎調査</a> &gt; <a href="/toukei/list/20-21kekka.html">結果の概要</a> &gt; 2024（令和６）年　国民生活基礎調査の概況</p>
+
+<h1 id="pageTitle">2024（令和６）年　国民生活基礎調査の概況</h1>
+
+<div id="contents"><div id="contentsInner">
+<!-- ====== #contents start ================================================================================== -->
+
+
+
+<div class="prt-topContents"><div class="topContents-inner"><div class="topContents-inner">
+<div class="section">
+<ul class="ml5">
+<li class="ico-down"><a href="#download">概況の全体を見たい場合は、こちらの「概況」をご覧ください。</a></li>
+</ul>
+<!-- /.section --></div>
+<!-- /.prt-topContents --></div></div></div>
+
+<div class="section">
+<div class="heading-lv3"><div class="inner">
+<h3 id="link01">調査の概要</h3>
+<!-- /.heading-lv3 --></div></div>
+<ul>
+<li class="ico-pdf"><a href="./dl/01.pdf" target="_blank">調査の概要</a>&nbsp;[123KB]</li>
+</ul>
+
+<!-- /.section --></div>
+
+<div class="section">
+<div class="heading-lv3"><div class="inner">
+<h3 id="link01">結果の概要</h3>
+<!-- /.heading-lv3 --></div></div>
+<ul>
+<li class="ico-pdf"><a href="./dl/02.pdf" target="_blank">I　世帯数と世帯人員の状況</a>&nbsp;[133KB]
+  <ol class="li-numberB ml15">
+<li><dfn class="num">1</dfn>世帯構造及び世帯類型の状況</li>
+<li><dfn class="num">2</dfn>65歳以上の者のいる世帯の状況</li>
+<li><dfn class="num">3</dfn>65歳以上の者の状況</li>
+<li><dfn class="num">4</dfn>児童のいる世帯の状況</li>
+</ol>
+</li>
+<li class="ico-pdf"><a href="./dl/03.pdf" target="_blank">II　各種世帯の所得等の状況</a>&nbsp;[113KB]
+  <ol class="li-numberB ml15">
+<li><dfn class="num">1</dfn>年次別の所得の状況</li>
+<li><dfn class="num">2</dfn>所得の分布状況</li>
+<li><dfn class="num">3</dfn>世帯主の年齢階級別の所得の状況</li>
+<li><dfn class="num">4</dfn>所得の種類別の状況</li>
+<li><dfn class="num">5</dfn>生活意識の状況</li>
+</ol>
+</li>
+
+</ul>
+
+<!-- /.section --></div>
+
+<div class="section">
+<ul>
+<li class="ico-pdf"><a href="./dl/04.pdf" target="_blank">統計表</a>&nbsp;[78KB]</li>
+<li class="ico-pdf"><a href="./dl/05.pdf" target="_blank">用語の説明</a>&nbsp;[114KB]</li>
+</ul>
+
+<!-- /.section --></div>
+
+<div class="prt-hr"><div class="inner"><hr /></div></div>
+
+<div class="section">
+<ul>
+<li class="ico-excel"><a href="./xlsx/06.xlsx">世帯に関する図表を、xlsx形式でダウンロードできます。</a>&nbsp;[172KB]</li>
+<li class="ico-excel"><a href="./xlsx/07.xlsx">所得に関する図表を、xlsx形式でダウンロードできます。</a>&nbsp;[118KB]</li>
+<li class="ico-excel"><a href="./xlsx/08.xlsx">統計表を、xlsx形式でダウンロードできます。</a>&nbsp;[43KB]</li>
+</ul>
+
+<div class="heading-lv4" id="download">
+<h4>PDFファイルのダウンロードはこちらから</h4>
+<!-- /.heading-lv4 --></div>
+
+
+<ul>
+<li class="ico-pdf"><a href="./dl/09.pdf" target="_blank">報道発表資料</a>&nbsp;[111KB]</li>
+<li class="ico-pdf"><a href="./dl/10.pdf" target="_blank">概況</a>&nbsp;[653KB]</li>
+</ul>
+
+
+<div class="heading-lv4" id="download">
+<h4>詳細な統計表</h4>
+<!-- /.heading-lv4 --></div>
+
+<ul>
+<li class="ico-blank"><a href="https://www.e-stat.go.jp/stat-search/files?page=1&layout=normal&toukei=00450061&metadata=1&data=1" target="_blank" ?class="ico-blank">
+国民生活基礎調査の詳細な統計表はこちらから(政府統計の総合窓口(e-Stat))</a></li></ul>
+<!-- /.section --></div>
+
+
+</br>
+</br>
+</br>
+
+<div class="section">
+<div class="heading-lv2"><div class="inner"><div class="inner">
+<h2>問い合わせ先</h2>
+<!-- /.heading-lv2 --></div></div></div>
+
+
+<table cellpadding="0" cellspacing="0">
+<tr><td>政策統括官付参事官付世帯統計室</td></tr>
+<tr><td>
+<table cellpadding="0" cellspacing="0" style="margin-left:2em;">
+<tr><td>（担当・内線）</td></tr>
+</table>
+</td></tr>
+<tr><td>
+<table cellpadding="0" cellspacing="0" style="margin-left:4em;">
+<tr>
+<td>世帯担当</td>
+<td>&nbsp;&nbsp;</td>
+<td>国民生活基礎統計第一係(7500)</td>
+</tr>
+<tr>
+<td>所得担当</td>
+<td>&nbsp;&nbsp;</td>
+<td>国民生活基礎統計第二係(7588)</td>
+</tr>
+</table>
+</td></tr>
+<tr><td>
+<table cellpadding="0" cellspacing="0" style="margin-left:2em;">
+<tr>
+<td>（代表電話）</td>
+<td>　</td>
+<td align="right">03(5253)1111</td></tr>
+<tr>
+<td>（直通電話）</td>
+<td>&nbsp;</td>
+<td align="right">03(3595)2974</td>
+</tr>
+</table>
+</td></tr>
+</table>
+
+
+<!-- /.section --></div>
+
+<div class="prt-hr"><div class="inner"><hr /></div></div>
+<div class="prt-plugin">
+<div class="banner"><a href="https://get.adobe.com/jp/reader/" target="_blank"><img src="/common/images/parts/get_adobe_reader.png" alt="Get Adobe Reader" width="158" height="39" /></a></div>
+<div class="contents">
+<p>PDFファイルを見るためには、Adobe Readerというソフトが必要です。Adobe Readerは無料で配布されていますので、左記のアイコンをクリックしてダウンロードしてください。</p>
+</div>
+<!-- /.prt-plugin --></div>
+
+<!-- ====== #contents end ==================================================================================== -->
+<!-- /#contents --></div></div>
+
+<div id="localnavi">
+<div class="menu"><div class="inner"><div class="inner">
+<h2><a href="/toukei_hakusho/">統計情報・白書</a></h2>
+<ul>
+<li><a href="/toukei_hakusho/toukei/">各種統計調査</a><ul class="more">
+<li><a href="/toukei/oshirase/">統計調査実施のお知らせ</a></li>
+<li><a href="/toukei/saikin/">最近公表の統計資料</a></li>
+<li><a href="/toukei/itiran/" class="current">厚生労働統計一覧</a></li>
+<li><a href="/toukei/youran/">統計要覧一覧</a></li>
+<li><a href="/toukei/goriyou/">統計情報をご利用の方へ</a></li>
+</ul></li>
+<li><a href="/toukei_hakusho/hakusho/">白書、年次報告書</a></li>
+</ul>
+<!-- /.menu --></div></div></div>
+<div class="section">
+<div class="banner">
+<ul>
+<li><a href="/toukei/itaku/"><img width="208" height="38" alt="オーダーメード集計・匿名データ提供" src="/common/images/base/localnavi_banner_bnr_order_made.gif" /></a></li>
+<li><a href="/toukei/seifu_logo/index.html"><img width="208" height="38" alt="政府統計の統一ロゴタイプ" src="/common/images/base/localnavi_banner_bnr_seifutoukei.gif" /></a></li>
+</ul>
+</div>
+<!-- /.section --></div>
+<!-- /#localnavi --></div>
+
+<p class="topicpath"><a href="/">ホーム</a> &gt; <a href="/toukei_hakusho/">統計情報・白書</a> &gt; <a href="/toukei_hakusho/toukei/">各種統計調査</a> &gt; <a href="/toukei/itiran/">厚生労働統計一覧</a> &gt; <a href="/toukei/list/20-21.html">国民生活基礎調査</a> &gt; <a href="/toukei/list/20-21kekka.html">結果の概要</a> &gt; 2024（令和６）年　国民生活基礎調査の概況</p>
+
+<!-- /#main --></div></div>
+
+<div id="pageTop">
+<p><a href="#document">ページの先頭へ戻る</a></p>
+<!-- /#pageTop --></div>
+
+<div id="footerNavi"><div class="inner">
+<ul class="menu">
+<li><a href="/chosakuken/">リンク・著作権等について</a></li>
+<li><a href="/kojinjouhouhogo/">個人情報保護方針</a></li>
+<li><a href="/kouseiroudoushou/shozaiannai/">所在地案内</a></li>
+<li><a href="/link/">他府省、地方支分部局へのリンク</a></li>
+
+</ul>
+<ul class="menu">
+<li><a href="/accessibility/">アクセシビリティについて</a></li>
+<li><a href="/tsukaikata/">サイトの使い方(ヘルプ)</a></li>
+<li><a href="/rss/">RSSについて</a></li>
+</ul>
+<!-- /#footerNavi --></div></div>
+
+<div id="footer">
+<p class="logo"><a href="/"><img src="/common/images/base/footer_logo_mhlw.png" alt="厚生労働省" width="176" height="52" /></a></p>
+<address>〒100-8916 東京都千代田区霞が関1-2-2 電話：03-5253-1111(代表)</address>
+<p id="copyright">Copyright &copy; Ministry of Health, Labour and Welfare, All Right reserved.</p>
+
+<!-- /#footer --></div>
+<!-- /#document --></div>
+</body>
+</html>
