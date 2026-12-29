@@ -137,7 +137,7 @@ button.level:focus-visible{outline:2px solid var(--c1);outline-offset:2px}
 .stack td:first-child{font-weight:600}
 .stack td:not(:first-child)::before{content:attr(data-l);display:block;font-size:13px;font-weight:600;color:var(--muted)}
 }
-@media (max-width:420px){.zure b{font-size:24px}.zure div{padding:12px}}
+@media (max-width:560px){.zure b{font-size:24px}.zure div{padding:12px}}
 /* 残す場合と減らす場合の課題を並べる */
 .kabe{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:4px 0 0}
 .kabe>div{background:var(--panel);border:1px solid var(--line);border-top:4px solid var(--c0);border-radius:8px;padding:12px 14px;display:flex;flex-direction:column;gap:2px}
