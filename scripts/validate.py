@@ -210,6 +210,7 @@ facts = rokyuka["facts"]
 # お金の順番。文章の数字(rokyuka/ の #kensa)と合わなくなったら、文章も直す
 def order(f):
     return [k["short"] for k in sorted(ken, key=f, reverse=True)]
+check([s["bridges"] for s in (rokyuka["size"][0], rokyuka["size"][-1])] == [32.2, 2.2] and [s["done"] for s in (rokyuka["size"][0], rokyuka["size"][-1])] == [66, 73], "rokyuka: 町の大きさ別の橋の数と割合が、文章(#ryou の箱)と違う")
 by_money, by_done, by_all = order(lambda k: k["repair"] / k["need"]), order(lambda k: k["done"] / k["need"]), order(lambda k: k["repair"] / k["bridges"])
 check(all(k["repair"] > 0 for k in ken) and round(sum(k["repair"] for k in ken), -4) == 370000, "rokyuka: 橋の補助事業の合計が、文章の約3,700億円と合わない")
 check([by_money.index("兵庫"), by_all.index("兵庫"), by_money.index("茨城"), by_done.index("茨城"), by_done.index("秋田")] == [9, 33, 2, 43, 46] and len(set(by_money[:10]) & set(by_done[:10])) == 6, "rokyuka: お金と修繕の順番が文章と違う")
