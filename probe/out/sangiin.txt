@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="ja" class="font-std">
+
+<head>
+    <!-- head（全ページ共通） -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="参議院のホームページです。">
+    <title>本会議投票結果：参議院</title>
+    <link rel="icon" type="image/png" href="/jpn/images/favicon.png">
+    <!-- 選ばれている文字サイズを、画面が描かれる前に適用する。
+         これが無いと、ページを開くたびに標準→拡大へ切り替わる一瞬のガタつきが出る（編集不可） -->
+    
+    <!-- リセットCSS（編集不可） -->
+    <link rel="stylesheet" href="/jpn/css/normalize.min.css">
+    <!-- サイト全体CSS -->
+    <link rel="stylesheet" href="/jpn/css/style.css?v=20260803f">
+
+    <!-- サイト共通スクリプト -->
+    
+
+</head>
+
+<body>
+
+    <!-- 本文へ移動するリンク。キーボードでTabを押したときだけ現れる（アクセシビリティ対応） -->
+    <a class="skip-link" href="#MainContents">本文へ</a>
+    <link rel="stylesheet" href="/jpn/css/legacy/import_h25.css">
+    <link rel="stylesheet" href="/jpn/css/legacy/table_h25.css">
+    <link rel="stylesheet" href="/jpn/css/legacy_style.css?v=20260804b">
+    <!-- ■個別CSSここから -->
+		     
+    <!-- ■個別CSSここまで -->
+    <!-- ヘッダー（白） -->
+    <div class="sub-header-wrap">
+        <!-- ヘッダー（全ページ共通）。白・黒は呼び出す側の囲みタグで決まる -->
+        <header class="l-header" role="banner">
+            <nav class="l-gnav" aria-label="グローバルナビゲーション">
+                <div class="gnav-inner">
+                    <!-- 左側：「参議院」ロゴ -->
+                    <a class="gnav-logo" href="/">
+                        <img src="/jpn/images/logo_sangiin.png" alt="参議院">
+                    </a>
+                    <!-- 右側：文字サイズ・English・サイト内検索・メニュー -->
+                    <div class="gnav-util">
+                        <div class="fontsize-switch" role="group" aria-label="文字サイズ切替">
+                            <span class="fontsize-switch__label">文字サイズ</span>
+                            <button class="fontsize-switch__btn" data-size="font-std" aria-pressed="true">標準</button>
+                            <button class="fontsize-switch__btn" data-size="font-lg" aria-pressed="false">拡大</button>
+                            <button class="fontsize-switch__btn" data-size="font-xl" aria-pressed="false">最大</button>
+                        </div>
+                        <a href="/eng/index.htm" class="gnav-util__lang">
+                            <span class="material-symbols-outlined" aria-hidden="true">language</span>
+                            English
+                        </a>
+                        <a href="/cgi-bin/search/search.cgi?q=&search=検索" class="header-search-link">
+                            <span class="material-symbols-outlined" aria-hidden="true">search</span>
+                            <span class="header-search-link__label">サイト内検索</span>
+                        </a>
+                        <!-- メニューボタン。href の menu02_common.html は、ページ側で指定したメニュー名に置き換わる -->
+                        <a class="header-menu-btn" href="/jpn/menu02_common.html" aria-label="メニューを開く">
+                            <span class="bar"></span>
+                            <span class="bar"></span>
+                            <span class="bar"></span>
+                            <span class="header-menu-btn__glyph" aria-hidden="true">&#8801;</span>
+                            <span class="header-menu-btn__label">メニュー</span>
+                        </a>
+                    </div>
+                </div><!-- /.gnav-inner -->
+            </nav>
+        </header><!-- /.l-header -->
+    </div>
+
+    <div class="l-wrapper">
+        <main id="MainContents" class="sub-main legacy-page">
+
+            <!-- ■個別ページここから -->
+        <div id="LocalRight">
+          <!--　パンくずここから　-->
+          <div id="BreadCrimbs">
+            <ol>
+              <li><a href="../../index.htm">トップ</a>&gt; </li>
+              <li>本会議投票結果</li>
+            </ol>
+          </div>
+          <!--//　パンくずここまで　-->
+          <!--　コンテンツここから　-->
+          <div id="ContentsBox">
+            <h1 id="Title01" class="mb10">本会議投票結果</h1>
+            <p class="exp">国会回次を選択すると当該回次の投票結果リストが表示されます。<br>
+              起立採決、記名投票及び押しボタン式投票、内閣総理大臣の指名（単記記名投票）の結果を掲載しています。</p>
+
+            <ol class="list_n pd01em">
+              <li><a href="/japanese/touhyoulist/221/vote_ind.htm">第221回国会（特別会）（令和8年2月18日～令和8年7月25日）（158日間）</a></li>
+
+              <li><a href="/japanese/touhyoulist/220/vote_ind.htm">第220回国会（常会）（令和8年1月23日～令和8年1月23日）（1日間）</a></li>
+
+              <li><a href="/japanese/touhyoulist/219/vote_ind.htm">第219回国会（臨時会）（令和7年10月21日～令和7年12月17日）（58日間）</a></li>
+
+              <li><a href="/japanese/touhyoulist/218/vote_ind.htm">第218回国会（臨時会）（令和7年8月1日～令和7年8月5日）（5日間）</a></li>
+
+              <li><a href="/japanese/touhyoulist/217/vote_ind.htm">第217回国会（常会）（令和7年1月24日～令和7年6月22日）（150日間）</a></li>
+
+              <li><a href="/japanese/touhyoulist/216/vote_ind.htm">第216回国会（臨時会）（令和6年11月28日～令和6年12月24日）（27日間）</a></li>
+
+              <li><a href="/japanese/touhyoulist/215/vote_ind.htm">第215回国会（特別会）（令和6年11月11日～令和6年11月14日）（4日間）</a></li>
+
+              <li><a href="/japanese/touhyoulist/214/vote_ind.htm">第214回国会（臨時会）（令和6年10月1日～令和6年10月9日）（9日間）</a></li>
+
+              <li><a href="/japanese/touhyoulist/213/vote_ind.htm">第213回国会（常会）（令和6年1月26日～令和6年6月23日）（150日間）</a></li>
+
+              <li><a href="/japanese/touhyoulist/212/vote_ind.htm">第212回国会（臨時会）（令和5年11月20日～令和5年12月13日）（55日間）</a></li>
+
+              <li><a href="/japanese/touhyoulist/211/vote_ind.htm">第211回国会（常会）（令和5年1月23日～令和5年6月21日）（150日間）</a></li>
+
+              <li><a href="/japanese/touhyoulist/210/vote_ind.htm">第210回国会（臨時会）（令和4年10月3日～令和4年12月10日）（69日間）</a></li>
+
+              <li><a href="/japanese/touhyoulist/209/vote_ind.htm">第209回国会（臨時会）（令和4年8月3日～令和4年8月5日）（3日間）</a></li>
+
+              <li><a href="/japanese/touhyoulist/208/vote_ind.htm">第208回国会（常会）（令和4年1月17日～令和4年6月15日）（150日間）</a></li>
+
+              <li><a href="/japanese/touhyoulist/207/vote_ind.htm">第207回国会（臨時会）（令和3年12月6日～令和3年12月21日）（16日間）</a></li>
+
+              <li><a href="/japanese/touhyoulist/206/vote_ind.htm">第206回国会（特別会）（令和3年11月10日～令和3年11月12日）（3日間）</a></li>
+
+              <li><a href="/japanese/touhyoulist/205/vote_ind.htm">第205回国会（臨時会）（令和3年10月4日～令和3年10月14日）（11日間）</a></li>
+
+              <li><a href="/japanese/touhyoulist/204/vote_ind.htm">第204回国会（常会）（令和3年1月18日～令和3年6月16日）（150日間）</a></li>
+
+              <li><a href="/japanese/touhyoulist/203/vote_ind.htm">第203回国会（臨時会）（令和2年10月26日～令和2年12月5日）（41日間）</a></li>
+
+              <li><a href="/japanese/touhyoulist/202/vote_ind.htm">第202回国会（臨時会）（令和2年9月16日～令和2年9月18日）（3日間）</a></li>
+
+              <li><a href="/japanese/touhyoulist/201/vote_ind.htm">第201回国会（常会）（令和2年1月20日～令和2年6月17日）（150日間）</a></li>
+
+              <li><a href="/japanese/touhyoulist/200/vote_ind.htm">第200回国会（臨時会）（令和元年10月4日～令和元年12月9日）（67日間）</a></li>
+
+              <li><a href="/japanese/touhyoulist/199/vote_ind.htm">第199回国会（臨時会）（令和元年8月1日～令和元年8月5日）（5日間）</a></li>
+
+              <li><a href="/japanese/touhyoulist/198/vote_ind.htm">第198回国会（常会）（平成31年1月28日～令和元年6月26日）（150日間）</a></li>
+
+              <li><a href="/japanese/touhyoulist/197/vote_ind.htm">第197回国会（臨時会）（平成30年10月24日～平成30年12月10日）（48日間）</a></li>
+
+              <li><a href="/japanese/touhyoulist/196/vote_ind.htm">第196回国会（常会）（平成30年1月22日～平成30年7月22日）（182日間）</a></li>
+
+              <li><a href="/japanese/touhyoulist/195/vote_ind.htm">第195回国会（特別会）（平成29年11月1日～平成29年12月9日）（39日間）</a></li>
+
+              <li><a href="/japanese/touhyoulist/194/vote_ind.htm">第194回国会（臨時会）（平成29年9月28日～平成29年9月28日）（1日間）</a></li>
+
+              <li><a href="/japanese/touhyoulist/193/vote_ind.htm">第193回国会（常会）（平成29年1月20日～平成29年6月18日）（150日間）</a></li>
+
+              <li><a href="/japanese/touhyoulist/192/vote_ind.htm">第192回国会（臨時会）（平成28年9月26日～平成28年12月17日）（83日間）</a></li>
+
+              <li><a href="/japanese/touhyoulist/191/vote_ind.htm">第191回国会（臨時会）（平成28年8月1日～平成28年8月3日）（3日間）</a></li>
+
+              <li><a href="/japanese/touhyoulist/190/vote_ind.htm">第190回国会（常会）（平成28年1月4日～平成28年6月1日）（150日間）</a></li>
+
+              <li><a href="/japanese/touhyoulist/189/vote_ind.htm">第189回国会（常会）（平成27年1月26日～平成27年9月27日）（245日間）</a></li>
+
+              <li><a href="/japanese/touhyoulist/188/vote_ind.htm">第188回国会（特別会）（平成26年12月24日～平成26年12月26日）（3日間）</a></li>
+
+              <li><a href="/japanese/touhyoulist/187/vote_ind.htm">第187回国会（臨時会）（平成26年9月29日～平成26年11月21日）（54日間）</a></li>
+
+              <li><a href="/japanese/touhyoulist/186/vote_ind.htm">第186回国会（常会）（平成26年1月24日～平成26年6月22日）（150日間）</a></li>
+
+              <li><a href="/japanese/touhyoulist/185/vote_ind.htm">第185回国会（臨時会）（平成25年10月15日～平成25年12月8日）（55日間）</a></li>
+
+              <li><a href="/japanese/touhyoulist/184/vote_ind.htm">第184回国会（臨時会）（平成25年8月2日～平成25年8月7日）（6日間）</a></li>
+
+              <li><a href="/japanese/touhyoulist/183/vote_ind.htm">第183回国会（常会）（平成25年1月28日～平成25年6月26日）（150日間）</a></li>
+
+              <li><a href="/japanese/touhyoulist/182/vote_ind.htm">第182回国会（特別会）（平成24年12月26日～平成24年12月28日）（3日間）</a></li>
+
+              <li><a href="/japanese/touhyoulist/181/vote_ind.htm">第181回国会（臨時会）（平成24年10月29日～平成24年11月16日）（19日間）</a></li>
+
+              <li><a href="/japanese/touhyoulist/180/vote_ind.htm">第180回国会（常会）（平成24年1月24日～平成24年9月8日）（229日間）</a></li>
+
+              <li><a href="/japanese/touhyoulist/179/vote_ind.htm">第179回国会（臨時会）（平成23年10月20日～平成23年12月9日）（51日間）</a></li>
+
+              <li><a href="/japanese/touhyoulist/178/vote_ind.htm">第178回国会（臨時会）（平成23年9月13日～平成23年9月30日）（18日間）</a></li>
+
+              <li><a href="/japanese/touhyoulist/177/vote_ind.htm">第177回国会（常会）（平成23年1月24日～平成23年8月31日）（220日間）</a></li>
+
+              <li><a href="/japanese/touhyoulist/176/vote_ind.htm">第176回国会（臨時会）（平成22年10月1日～平成22年12月3日）（64日間）</a></li>
+
+              <li><a href="/japanese/touhyoulist/175/vote_ind.htm">第175回国会（臨時会）（平成22年7月30日～平成22年8月6日）（8日間）</a></li>
+
+              <li><a href="/japanese/touhyoulist/174/vote_ind.htm">第174回国会（常会）（平成22年1月18日～平成22年6月16日）（150日間）</a></li>
+
+              <li><a href="/japanese/touhyoulist/173/vote_ind.htm">第173回国会（臨時会）（平成21年10月26日～平成21年12月4日）（40日間）</a></li>
+
+              <li><a href="/japanese/touhyoulist/172/vote_ind.htm">第172回国会（特別会）（平成21年9月16日～平成21年9月19日）（4日間）</a></li>
+
+              <li><a href="/japanese/touhyoulist/171/vote_ind.htm">第171回国会（常会）（平成21年1月5日～平成21年7月21日）（198日間）</a></li>
+
+              <li><a href="/japanese/touhyoulist/170/vote_ind.htm">第170回国会（臨時会）（平成20年9月24日～平成20年12月25日）（93日間）</a></li>
+
+              <li><a href="/japanese/touhyoulist/169/vote_ind.htm">第169回国会（常会）（平成20年1月18日～平成20年6月21日）（156日間）</a></li>
+
+              <li><a href="/japanese/touhyoulist/168/vote_ind.htm">第168回国会（臨時会）（平成19年9月10日～平成20年1月15日）（128日間）</a></li>
+
+              <li><a href="/japanese/touhyoulist/167/vote_ind.htm">第167回国会（臨時会）（平成19年8月7日～平成19年8月10日）（4日間）</a></li>
+
+              <li><a href="/japanese/touhyoulist/166/vote_ind.htm">第166回国会（常会）（平成19年1月25日～平成19年7月5日）（162日間）</a></li>
+
+              <li><a href="/japanese/touhyoulist/165/vote_ind.htm">第165回国会（臨時会）（平成18年9月26日～平成18年12月19日）（85日間）</a></li>
+
+              <li><a href="/japanese/touhyoulist/164/vote_ind.htm">第164回国会（常会）（平成18年1月20日～平成18年6月18日）（150日間）</a></li>
+
+              <li><a href="/japanese/touhyoulist/163/vote_ind.htm">第163回国会（特別会）（平成17年9月21日～平成17年11月1日）（42日間）</a></li>
+
+              <li><a href="/japanese/touhyoulist/162/vote_ind.htm">第162回国会（常会）（平成17年1月21日～平成17年8月8日）（200日間）</a></li>
+
+              <li><a href="/japanese/touhyoulist/161/vote_ind.htm">第161回国会（臨時会）（平成16年10月12日～平成16年12月3日）（53日間）</a></li>
+
+              <li><a href="/japanese/touhyoulist/160/vote_ind.htm">第160回国会（臨時会）（平成16年7月30日～平成16年8月6日）（8日間）</a></li>
+
+              <li><a href="/japanese/touhyoulist/159/vote_ind.htm">第159回国会（常会）（平成16年1月19日～平成16年6月16日）（150日間）</a></li>
+
+              <li><a href="/japanese/touhyoulist/158/vote_ind.htm">第158回国会（特別会）（平成15年11月19日～平成15年11月27日）（9日間）</a></li>
+
+              <li><a href="/japanese/touhyoulist/157/vote_ind.htm">第157回国会（臨時会）（平成15年9月26日～平成15年10月10日）（15日間）</a></li>
+
+              <li><a href="/japanese/touhyoulist/156/vote_ind.htm">第156回国会（常会）（平成15年1月20日～平成15年7月28日）（190日間）</a></li>
+
+              <li><a href="/japanese/touhyoulist/155/vote_ind.htm">第155回国会（臨時会）（平成14年10月18日～平成14年12月13日）（57日間）</a></li>
+
+              <li><a href="/japanese/touhyoulist/154/vote_ind.htm">第154回国会（常会）（平成14年1月21日～平成14年7月31日）（192日間）</a></li>
+
+              <li><a href="/japanese/touhyoulist/153/vote_ind.htm">第153回国会（臨時会）（平成13年9月27日～平成13年12月7日）（72日間）</a></li>
+
+              <li><a href="/japanese/touhyoulist/152/vote_ind.htm">第152回国会（臨時会）（平成13年8月7日～平成13年8月10日）（4日間）</a></li>
+
+              <li><a href="/japanese/touhyoulist/151/vote_ind.htm">第151回国会（常会）（平成13年1月31日～平成13年6月29日）（150日間）</a></li>
+
+              <li><a href="/japanese/touhyoulist/150/vote_ind.htm">第150回国会（臨時会）（平成12年9月21日～平成12年12月1日）（72日間）</a></li>
+
+              <li><a href="/japanese/touhyoulist/149/vote_ind.htm">第149回国会（臨時会）（平成12年7月28日～平成12年8月9日）（13日間）</a></li>
+
+              <li><a href="/japanese/touhyoulist/148/vote_ind.htm">第148回国会（特別会）（平成12年7月4日～平成12年7月6日）（3日間）</a></li>
+
+              <li><a href="/japanese/touhyoulist/147/vote_ind.htm">第147回国会（常会）（平成12年1月20日～平成12年6月2日）（135日間）</a></li>
+
+              <li><a href="/japanese/touhyoulist/146/vote_ind.htm">第146回国会（臨時会）（平成11年10月29日～平成11年12月15日）（48日間）</a></li>
+
+              <li><a href="/japanese/touhyoulist/145/vote_ind.htm">第145回国会（常会）（平成11年1月19日～平成11年8月13日）（207日間）</a></li>
+
+              <li><a href="/japanese/touhyoulist/144/vote_ind.htm">第144回国会（臨時会）（平成10年11月27日～平成10年12月14日）（18日間）</a></li>
+
+              <li><a href="/japanese/touhyoulist/143/vote_ind.htm">第143回国会（臨時会）（平成10年7月30日～平成10年10月16日）（79日間）</a></li>
+
+              <li><a href="/japanese/touhyoulist/142/vote_ind.htm">第142回国会（常会）（平成10年1月12日～平成10年6月18日）（158日間）</a></li>
+            </ol>
+
+          </div>
+          <!--//　コンテンツここまで　-->
+        </div>
+        <!--//右ボックスここまで　-->
+
+            <div class="clearing"></div>
+            <!-- ■個別ページここまで -->
+
+        </main>
+    </div>
+
+    
+    <!-- フッター（全ページ共通） -->
+    <footer class="l-footer" role="contentinfo">
+        <div class="footer-inner">
+            <!-- 住所・アクセス・ご意見ご質問 -->
+            <div class="footer-address-row">
+                <address class="footer-address">
+                    〒100-0014 東京都千代田区永田町1-7-1<br>
+                    電話：03-3581-3111（大代表）
+                </address>
+                <a class="footer-access-link" href="/jpn/footer/access.html">アクセス</a>
+            </div>
+            <!-- フッターリンク -->
+            <ul class="footer-links" role="list">
+                <li><a class="footer-links__link" href="/jpn/footer/riyou.html">利用案内</a></li>
+                <li><a class="footer-links__link" href="/jpn/footer/chosaku.html">著作権</a></li>
+                <li><a class="footer-links__link" href="/jpn/footer/menseki.html">免責事項</a></li>
+                <li><a class="footer-links__link" href="/jpn/footer/privacy.html">プライバシーポリシー</a></li>
+                <li><a class="footer-links__link" href="/jpn/footer/sitemap.html">サイトマップ</a></li>
+            </ul>
+            <!-- コピーライト -->
+            <p class="footer-copyright">
+                &copy; 参議院
+            </p>
+        </div><!-- /.footer-inner -->
+    </footer>
+</body>
+
+</html>
