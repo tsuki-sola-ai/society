@@ -207,6 +207,12 @@ check(sum(k["soon"] for k in ken) == 44072 and sum(k["later"] for k in ken) == 3
 # 文章の中の数字(data-f)は、データの値と同じにしておく。もとの数字とも合わせる
 import re
 facts = rokyuka["facts"]
+# お金の順番。文章の数字(rokyuka/ の #kensa)と合わなくなったら、文章も直す
+def order(f):
+    return [k["short"] for k in sorted(ken, key=f, reverse=True)]
+by_money, by_done, by_all = order(lambda k: k["repair"] / k["need"]), order(lambda k: k["done"] / k["need"]), order(lambda k: k["repair"] / k["bridges"])
+check(all(k["repair"] > 0 for k in ken) and round(sum(k["repair"] for k in ken), -4) == 370000, "rokyuka: 橋の補助事業の合計が、文章の約3,700億円と合わない")
+check([by_money.index("兵庫"), by_all.index("兵庫"), by_money.index("茨城"), by_done.index("茨城"), by_done.index("秋田")] == [9, 33, 2, 43, 46] and len(set(by_money[:10]) & set(by_done[:10])) == 6, "rokyuka: お金と修繕の順番が文章と違う")
 for page in ["rokyuka/index.html", "rokyuka/hoka/index.html"]:
     for key, text in re.findall(r'data-f="(\w+)">([^<]*)<', (DATA.parent / page).read_text(encoding="utf-8")):
         check(facts.get(key) == text, f"{page}: {key} の数字がデータと違う")

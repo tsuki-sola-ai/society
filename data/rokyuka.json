@@ -1,5 +1,5 @@
 {
- "note": "老朽化のページで使う数字。出典と時点は各ページの下。率と1人当たりの値はページ側で計算する",
+ "note": "老朽化のページで使う数字。出典と時点は各ページの下。率と1人当たりの値はページ側で計算する repair は、2026年度当初の国の補助事業「橋梁長寿命化修繕計画」の事業費(県と市町村の合計、百万円)。",
  "ken": [
   {
    "name": "北海道",
@@ -21,7 +21,8 @@
    "pipe_old": 27.5,
    "pipe_renew": 0.6,
    "pipe_km": 43200,
-   "sewer_old": 11.3
+   "sewer_old": 11.3,
+   "repair": 31603
   },
   {
    "name": "青森県",
@@ -43,7 +44,8 @@
    "pipe_old": 28.3,
    "pipe_renew": 0.6,
    "pipe_km": 10200,
-   "sewer_old": 5.7
+   "sewer_old": 5.7,
+   "repair": 8363
   },
   {
    "name": "岩手県",
@@ -65,7 +67,8 @@
    "pipe_old": 20.0,
    "pipe_renew": 0.6,
    "pipe_km": 15000,
-   "sewer_old": 2.1
+   "sewer_old": 2.1,
+   "repair": 14199
   },
   {
    "name": "宮城県",
@@ -87,7 +90,8 @@
    "pipe_old": 28.3,
    "pipe_renew": 0.6,
    "pipe_km": 17600,
-   "sewer_old": 7.0
+   "sewer_old": 7.0,
+   "repair": 6925
   },
   {
    "name": "秋田県",
@@ -109,7 +113,8 @@
    "pipe_old": 17.8,
    "pipe_renew": 0.5,
    "pipe_km": 10400,
-   "sewer_old": 3.7
+   "sewer_old": 3.7,
+   "repair": 6804
   },
   {
    "name": "山形県",
@@ -131,7 +136,8 @@
    "pipe_old": 20.5,
    "pipe_renew": 0.6,
    "pipe_km": 10100,
-   "sewer_old": 1.2
+   "sewer_old": 1.2,
+   "repair": 7234
   },
   {
    "name": "福島県",
@@ -153,7 +159,8 @@
    "pipe_old": 21.0,
    "pipe_renew": 0.6,
    "pipe_km": 15400,
-   "sewer_old": 4.2
+   "sewer_old": 4.2,
+   "repair": 13929
   },
   {
    "name": "茨城県",
@@ -175,7 +182,8 @@
    "pipe_old": 20.2,
    "pipe_renew": 0.4,
    "pipe_km": 26100,
-   "sewer_old": 1.2
+   "sewer_old": 1.2,
+   "repair": 14199
   },
   {
    "name": "栃木県",
@@ -197,7 +205,8 @@
    "pipe_old": 16.7,
    "pipe_renew": 0.4,
    "pipe_km": 17400,
-   "sewer_old": 3.5
+   "sewer_old": 3.5,
+   "repair": 3541
   },
   {
    "name": "群馬県",
@@ -219,7 +228,8 @@
    "pipe_old": 21.5,
    "pipe_renew": 0.6,
    "pipe_km": 16000,
-   "sewer_old": 4.9
+   "sewer_old": 4.9,
+   "repair": 4980
   },
   {
    "name": "埼玉県",
@@ -241,7 +251,8 @@
    "pipe_old": 22.6,
    "pipe_renew": 0.7,
    "pipe_km": 29900,
-   "sewer_old": 8.0
+   "sewer_old": 8.0,
+   "repair": 7322
   },
   {
    "name": "千葉県",
@@ -263,7 +274,8 @@
    "pipe_old": 31.4,
    "pipe_renew": 0.6,
    "pipe_km": 29700,
-   "sewer_old": 6.5
+   "sewer_old": 6.5,
+   "repair": 8524
   },
   {
    "name": "東京都",
@@ -285,7 +297,8 @@
    "pipe_old": 22.0,
    "pipe_renew": 1.1,
    "pipe_km": 29600,
-   "sewer_old": 16.3
+   "sewer_old": 16.3,
+   "repair": 2002
   },
   {
    "name": "神奈川県",
@@ -307,7 +320,8 @@
    "pipe_old": 31.3,
    "pipe_renew": 1.1,
    "pipe_km": 26600,
-   "sewer_old": 9.1
+   "sewer_old": 9.1,
+   "repair": 6976
   },
   {
    "name": "新潟県",
@@ -329,7 +343,8 @@
    "pipe_old": 22.6,
    "pipe_renew": 0.4,
    "pipe_km": 20900,
-   "sewer_old": 2.2
+   "sewer_old": 2.2,
+   "repair": 9582
   },
   {
    "name": "富山県",
@@ -351,7 +366,8 @@
    "pipe_old": 28.7,
    "pipe_renew": 0.4,
    "pipe_km": 9000,
-   "sewer_old": 4.1
+   "sewer_old": 4.1,
+   "repair": 7155
   },
   {
    "name": "石川県",
@@ -373,7 +389,8 @@
    "pipe_old": 26.1,
    "pipe_renew": 0.5,
    "pipe_km": 10100,
-   "sewer_old": 1.7
+   "sewer_old": 1.7,
+   "repair": 5098
   },
   {
    "name": "福井県",
@@ -395,7 +412,8 @@
    "pipe_old": 30.0,
    "pipe_renew": 0.4,
    "pipe_km": 7400,
-   "sewer_old": 4.1
+   "sewer_old": 4.1,
+   "repair": 3801
   },
   {
    "name": "山梨県",
@@ -417,7 +435,8 @@
    "pipe_old": 20.1,
    "pipe_renew": 0.6,
    "pipe_km": 7700,
-   "sewer_old": 2.4
+   "sewer_old": 2.4,
+   "repair": 6212
   },
   {
    "name": "長野県",
@@ -439,7 +458,8 @@
    "pipe_old": 20.0,
    "pipe_renew": 0.3,
    "pipe_km": 22000,
-   "sewer_old": 1.2
+   "sewer_old": 1.2,
+   "repair": 12468
   },
   {
    "name": "岐阜県",
@@ -461,7 +481,8 @@
    "pipe_old": 19.4,
    "pipe_renew": 0.6,
    "pipe_km": 19100,
-   "sewer_old": 4.3
+   "sewer_old": 4.3,
+   "repair": 6500
   },
   {
    "name": "静岡県",
@@ -483,7 +504,8 @@
    "pipe_old": 26.9,
    "pipe_renew": 0.6,
    "pipe_km": 24200,
-   "sewer_old": 3.7
+   "sewer_old": 3.7,
+   "repair": 18051
   },
   {
    "name": "愛知県",
@@ -505,7 +527,8 @@
    "pipe_old": 27.6,
    "pipe_renew": 0.8,
    "pipe_km": 43100,
-   "sewer_old": 9.8
+   "sewer_old": 9.8,
+   "repair": 12193
   },
   {
    "name": "三重県",
@@ -527,7 +550,8 @@
    "pipe_old": 31.0,
    "pipe_renew": 0.6,
    "pipe_km": 17500,
-   "sewer_old": 4.9
+   "sewer_old": 4.9,
+   "repair": 8476
   },
   {
    "name": "滋賀県",
@@ -549,7 +573,8 @@
    "pipe_old": 16.4,
    "pipe_renew": 0.4,
    "pipe_km": 10600,
-   "sewer_old": 0.8
+   "sewer_old": 0.8,
+   "repair": 4051
   },
   {
    "name": "京都府",
@@ -571,7 +596,8 @@
    "pipe_old": 28.0,
    "pipe_renew": 0.7,
    "pipe_km": 12800,
-   "sewer_old": 10.0
+   "sewer_old": 10.0,
+   "repair": 6050
   },
   {
    "name": "大阪府",
@@ -593,7 +619,8 @@
    "pipe_old": 36.3,
    "pipe_renew": 0.8,
    "pipe_km": 24900,
-   "sewer_old": 20.2
+   "sewer_old": 20.2,
+   "repair": 5112
   },
   {
    "name": "兵庫県",
@@ -615,7 +642,8 @@
    "pipe_old": 27.6,
    "pipe_renew": 0.5,
    "pipe_km": 28700,
-   "sewer_old": 10.1
+   "sewer_old": 10.1,
+   "repair": 12669
   },
   {
    "name": "奈良県",
@@ -637,7 +665,8 @@
    "pipe_old": 31.6,
    "pipe_renew": 0.6,
    "pipe_km": 9300,
-   "sewer_old": 3.7
+   "sewer_old": 3.7,
+   "repair": 5968
   },
   {
    "name": "和歌山県",
@@ -659,7 +688,8 @@
    "pipe_old": 24.5,
    "pipe_renew": 0.5,
    "pipe_km": 8300,
-   "sewer_old": 3.7
+   "sewer_old": 3.7,
+   "repair": 6416
   },
   {
    "name": "鳥取県",
@@ -681,7 +711,8 @@
    "pipe_old": 18.7,
    "pipe_renew": 0.6,
    "pipe_km": 5100,
-   "sewer_old": 2.8
+   "sewer_old": 2.8,
+   "repair": 4679
   },
   {
    "name": "島根県",
@@ -703,7 +734,8 @@
    "pipe_old": 23.9,
    "pipe_renew": 0.5,
    "pipe_km": 10200,
-   "sewer_old": 0.0
+   "sewer_old": 0.0,
+   "repair": 4649
   },
   {
    "name": "岡山県",
@@ -725,7 +757,8 @@
    "pipe_old": 23.5,
    "pipe_renew": 0.5,
    "pipe_km": 19600,
-   "sewer_old": 2.3
+   "sewer_old": 2.3,
+   "repair": 6895
   },
   {
    "name": "広島県",
@@ -747,7 +780,8 @@
    "pipe_old": 28.5,
    "pipe_renew": 0.6,
    "pipe_km": 18200,
-   "sewer_old": 7.3
+   "sewer_old": 7.3,
+   "repair": 10542
   },
   {
    "name": "山口県",
@@ -769,7 +803,8 @@
    "pipe_old": 30.3,
    "pipe_renew": 0.6,
    "pipe_km": 10600,
-   "sewer_old": 5.4
+   "sewer_old": 5.4,
+   "repair": 11082
   },
   {
    "name": "徳島県",
@@ -791,7 +826,8 @@
    "pipe_old": 30.9,
    "pipe_renew": 0.4,
    "pipe_km": 6300,
-   "sewer_old": 10.3
+   "sewer_old": 10.3,
+   "repair": 6035
   },
   {
    "name": "香川県",
@@ -813,7 +849,8 @@
    "pipe_old": 31.6,
    "pipe_renew": 0.6,
    "pipe_km": 8800,
-   "sewer_old": 13.8
+   "sewer_old": 13.8,
+   "repair": 3279
   },
   {
    "name": "愛媛県",
@@ -835,7 +872,8 @@
    "pipe_old": 23.9,
    "pipe_renew": 0.6,
    "pipe_km": 11800,
-   "sewer_old": 3.6
+   "sewer_old": 3.6,
+   "repair": 5652
   },
   {
    "name": "高知県",
@@ -857,7 +895,8 @@
    "pipe_old": 27.2,
    "pipe_renew": 0.4,
    "pipe_km": 6400,
-   "sewer_old": 8.1
+   "sewer_old": 8.1,
+   "repair": 6753
   },
   {
    "name": "福岡県",
@@ -879,7 +918,8 @@
    "pipe_old": 26.0,
    "pipe_renew": 0.7,
    "pipe_km": 24800,
-   "sewer_old": 7.8
+   "sewer_old": 7.8,
+   "repair": 14271
   },
   {
    "name": "佐賀県",
@@ -901,7 +941,8 @@
    "pipe_old": 19.5,
    "pipe_renew": 0.6,
    "pipe_km": 7000,
-   "sewer_old": 0.05
+   "sewer_old": 0.05,
+   "repair": 3020
   },
   {
    "name": "長崎県",
@@ -923,7 +964,8 @@
    "pipe_old": 24.1,
    "pipe_renew": 0.6,
    "pipe_km": 13800,
-   "sewer_old": 4.6
+   "sewer_old": 4.6,
+   "repair": 3912
   },
   {
    "name": "熊本県",
@@ -945,7 +987,8 @@
    "pipe_old": 20.0,
    "pipe_renew": 0.5,
    "pipe_km": 12200,
-   "sewer_old": 3.3
+   "sewer_old": 3.3,
+   "repair": 6188
   },
   {
    "name": "大分県",
@@ -967,7 +1010,8 @@
    "pipe_old": 22.6,
    "pipe_renew": 0.7,
    "pipe_km": 9000,
-   "sewer_old": 2.8
+   "sewer_old": 2.8,
+   "repair": 6943
   },
   {
    "name": "宮崎県",
@@ -989,7 +1033,8 @@
    "pipe_old": 28.7,
    "pipe_renew": 0.6,
    "pipe_km": 10100,
-   "sewer_old": 4.1
+   "sewer_old": 4.1,
+   "repair": 4795
   },
   {
    "name": "鹿児島県",
@@ -1011,7 +1056,8 @@
    "pipe_old": 26.5,
    "pipe_renew": 0.6,
    "pipe_km": 18400,
-   "sewer_old": 7.7
+   "sewer_old": 7.7,
+   "repair": 5013
   },
   {
    "name": "沖縄県",
@@ -1033,7 +1079,8 @@
    "pipe_old": 20.1,
    "pipe_renew": 0.5,
    "pipe_km": 8700,
-   "sewer_old": 6.1
+   "sewer_old": 6.1,
+   "repair": 1793
   }
  ],
  "danger": [

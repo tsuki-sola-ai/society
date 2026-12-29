@@ -7,7 +7,7 @@
 <meta name="description" content="町の大きさ別、都道府県別の橋と水道の数字、費用の推計、分からなかったことをまとめます。">
 <link rel="stylesheet" href="../../assets/base.css">
 <link rel="stylesheet" href="../../assets/lines.css">
-<link rel="stylesheet" href="../../assets/rokyuka.css?v=5">
+<link rel="stylesheet" href="../../assets/rokyuka.css?v=6">
 </head>
 <body>
 <main>
@@ -126,6 +126,42 @@
     <p>町ごとの将来の費用は、総務省が全国分の表を公開しています。この案では中身を確かめられなかったため、町ごとの金額は載せていません。</p>
   </section>
 
+  <section id="hitsuyou">
+    <h2>必要なお金と、実際のお金</h2>
+    <ul class="do">
+      <li><strong>12分野の全体:</strong> 上のグラフの、30年で約177兆〜195兆円です。同じ範囲で、国と自治体が実際に使った額をまとめた数字は、見つかりませんでした。</li>
+      <li><strong>道路の全体(橋、トンネル、舗装など):</strong> 2018年の推計では、2019〜2048年に71.6兆〜76.1兆円、1年に2.4兆〜2.5兆円です。2021年の実績は2.7兆円でした。額は届いて見えますが、国は材料費などの値上がりで実績が増えたと説明しています。足りているという意味にはなりません。</li>
+      <li><strong>橋だけ:</strong> 県や市町村で直し終えていない橋は約4万です。1年に約7,000を直し、約5,000が加わります。国はこの差の約2,000で割って、約20年としています。</li>
+    </ul>
+    <p>5年で片づける場合は、残りの約8,000(4万÷5)と、新しく加わる約5,000を足して、1年に約13,000橋です。いまの約7,000の約1.9倍になります。2026年度の補助事業 約3,700億円に1.9倍をかけて、約6,900億円としました。</p>
+    <p class="muted">補助事業の額には、国の負担と自治体の負担の両方が入っています。補助を使わない修繕は入っていないので、実際の橋のお金はこれより多くなります。</p>
+  </section>
+  <section id="okane">
+    <h2>橋を直すお金の、県ごとの順番</h2>
+    <p>2026年度当初の国の補助事業(橋梁長寿命化修繕計画)の額を、2019〜2023年度の点検で直すべきとされた橋の数で割りました。県と市町村の合計です。並べ方は、結果を見る前に決めました。</p>
+    <div id="z-money"></div>
+    <ul class="do">
+      <li><strong>お金と進み方のつながりは弱い:</strong> 順番どうしの相関は0.26です(1なら同じ順番、0なら関係なし)。</li>
+      <li><strong>町の豊かさとも、ほとんど関係がない:</strong> 県の収入の力を示す指数(2024年度)と、直し終えた割合の相関は0.08でした。指数が近い茨城県と兵庫県で、割合は31%と74%に分かれています。</li>
+      <li><strong>足りているかは分からない:</strong> 県ごとの必要な額は公表されていません。</li>
+      <li><strong>入っていないもの:</strong> 国の交付金、自治体だけで出すお金、積み立てたお金、橋の大きさの差です。1年だけの額なので、年によって順番は動きます。兵庫県の橋の額は、2024年度が約152億円、2025年度が約82億円、2026年度が約127億円でした。</li>
+      <li><strong>読み取り:</strong> 47の資料の行を読み取って、足し合わせました。1行ずつ見比べて確かめたのは、兵庫県だけです。</li>
+    </ul>
+    <p class="muted">「直し終えた」には、撤去した橋も入ります。直した橋と撤去した橋の内訳は、公表されていません。</p>
+  </section>
+  <section id="seijika">
+    <h2>力のある政治家の地元に、橋が多く残ったのか</h2>
+    <p><strong>県どうしを比べた範囲では、はっきりした傾向は見えませんでした。</strong>ただし、影響がなかったとも言えません。</p>
+    <ul class="do">
+      <li><strong>比べ方:</strong> 1960〜1999年に、建設大臣、自民党の幹事長、大きな派閥の会長を合わせて3年以上つとめた衆議院議員の選挙区がある県を選びました。20県です。この基準は、結果を見る前に決めました。</li>
+      <li><strong>1人当たりの道路の投資(40年の合計):</strong> 20県の平均が約256万円、ほかの26県が約245万円です。このくらいの差は、偶然でもよく出ます。</li>
+      <li><strong>人口千人当たりの橋:</strong> 20県が7.7、ほかの26県が7.9で、差はありません。</li>
+      <li><strong>役職についていた間:</strong> 全国と比べて投資が増えた県と、減った県が、10ずつでした。</li>
+      <li><strong>合う県と、合わない県:</strong> 新潟県、島根県、山梨県、徳島県は、基準に当てはまり、投資も多い県です。京都府、栃木県、茨城県、神奈川県は、当てはまっても少ない県です。北海道、高知県、鳥取県、長野県は、当てはまらないのに多い県です。</li>
+    </ul>
+    <p>橋の数といちばん強くつながっていたのは、人口の少なさでした。</p>
+    <p class="muted">沖縄県は、復帰前の数字がないため除きました。橋を造った年を県ごとに数えた表がないので、道路の投資で代わりに見ています。県の中のかたよりと、役職に表れない影響力は、この比べ方では見えません。</p>
+  </section>
   <section id="ken47">
     <h2>47都道府県の表</h2>
     <p class="muted">人口の減り方が大きい順です。橋は都道府県と市区町村が管理するもので、2019〜2023年度の点検で早めに直すべきとされた分、2025年度末の状況です。水道は2023年度です。</p>
@@ -182,6 +218,12 @@
       <li>撤去の費用と危険: 国土交通省 <a href="https://www.mlit.go.jp/road/sisaku/yobohozen/pdf/tekkyo-jirei.pdf">道路施設の集約・撤去ガイドライン(2026年3月)</a>3ページ、<a href="https://hidakashimpo.co.jp/?p=104990">日高新報(2026年3月)</a></li>
       <li>話し合いの経過: <a href="../jitsurei/#goui">実例のページ</a>の、それぞれの例の下にあります。</li>
       <li>橋の修繕と撤去への国の補助: 国土交通省 <a href="https://www.mlit.go.jp/road/sisaku/yobohozen/pdf/jigyo-hojo.pdf">道路メンテナンス事業補助制度</a>(55%に、町の財政の弱さに応じた上乗せがあります)</li>
+      <li>道路の費用と、橋の減り方: 国土交通省の<a href="https://www.soumu.go.jp/main_content/001021706.pdf">道路の老朽化対策の資料(2025年7月)</a>スライド32、36</li>
+      <li>県ごとの橋の補助事業の額: 国土交通省 2026年度当初の都道府県別の箇所表。例 <a href="https://www.mlit.go.jp/road/ir/ir-yosan/r8yhai/pdf/ho/1228k.pdf">兵庫県</a>11〜15ページ。県の収入の力: <a href="https://www.pref.kochi.lg.jp/doc/2026syuyousihyou/file_contents/k05_D.pdf">財政力指数の順位(高知県)</a></li>
+      <li>「すぐ」の橋の今後の予定: 上の年報の本文117〜141ページ。2019年3月末の予定: <a href="https://www.mlit.go.jp/road/sisaku/yobohozen/pdf/h30/R1_03maint.pdf">2018年度の年報</a>80〜89ページ</li>
+      <li>福井県の3つの橋: <a href="https://www.kkr.mlit.go.jp/fukui/road/iinkai/maintenance/e9uk5i00000091y4-att/R6shiryou-maintenance1.pdf">福井県道路メンテナンス会議の資料</a>10ページ</li>
+      <li>県の技術の団体の手伝い: 兵庫県(<a href="https://web.pref.hyogo.lg.jp/ks04/documents/maintegaiyour0604sizedown.pdf">県の計画の概要</a>)、福井県(<a href="https://www.fk-kosha.or.jp/koueki/bridge">福井県建設技術公社</a>)、神奈川県(<a href="https://toshiseibi.or.jp/dorosisetumente/">都市整備技術センター</a>)、秋田県(<a href="https://www.hido.or.jp/14gyousei_backnumber/2020data/2006/2006chiiki-akita_pref.pdf">道路行政セミナー、2020年</a>)</li>
+      <li>道路の投資(1960〜1999年): 内閣府 <a href="https://www5.cao.go.jp/keizai2/ioj/result/csvver.html">社会資本ストックの推計</a>(2015年の価格)。人口で割り、40年分を足しました</li>
       <li>費用: 国土交通省 <a href="https://www.mlit.go.jp/sogoseisaku/maintenance/_pdf/research01_02_pdf02.pdf">将来の維持管理・更新費の推計(2018年11月)</a></li>
     </ul>
     <p class="muted">1人当たり、1万人当たり、割合、「約15倍」「約160年」「約200年」は、これらの数字からの計算です。</p>
@@ -191,7 +233,7 @@
 </main>
 <script src="../../assets/views.js"></script>
 <script src="../../assets/lines.js"></script>
-<script src="../../assets/rokyuka.js?v=5"></script>
+<script src="../../assets/rokyuka.js?v=6"></script>
 <script>
 fetch('../../data/rokyuka.json').then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); }).then((d) => rokyuka(document, d))
   .catch((e) => { console.error(e); document.querySelectorAll('[id^="z-"]').forEach((b) => { if (!b.childNodes.length) b.textContent = 'データを読み込めませんでした。'; }); });

@@ -673,6 +673,39 @@
         "file": "rokyuka/index.html",
         "as_of": "2013年度末",
         "source_id": "kaikei_choju"
+      },
+      {
+        "name": "道路関係予算の都道府県別の箇所表(橋梁長寿命化修繕計画)",
+        "publisher": "国土交通省",
+        "url": "https://www.mlit.go.jp/road/ir/ir-yosan/r8yhai/pdf/ho/1228k.pdf",
+        "frequency": "年1回(4月ごろ)",
+        "method": "手動",
+        "data": "橋の修繕の補助事業の額(県と市町村の合計)",
+        "file": "data/rokyuka.json",
+        "as_of": "2026年度当初",
+        "source_id": "road_yosan"
+      },
+      {
+        "name": "道路の老朽化対策の資料",
+        "publisher": "国土交通省",
+        "url": "https://www.soumu.go.jp/main_content/001021706.pdf",
+        "frequency": "新しい資料が出たとき",
+        "method": "手動",
+        "data": "1年に直す橋と新しく加わる橋の数、道路の維持更新費の見込みと実績",
+        "file": "rokyuka/index.html",
+        "as_of": "2023年度末",
+        "source_id": "road_genjo"
+      },
+      {
+        "name": "社会資本ストックの推計",
+        "publisher": "内閣府",
+        "url": "https://www5.cao.go.jp/keizai2/ioj/result/csvver.html",
+        "frequency": "不定期",
+        "method": "手動",
+        "data": "都道府県別の道路の投資(1960〜1999年)",
+        "file": "rokyuka/kuwashiku/index.html",
+        "as_of": "1960〜1999年度",
+        "source_id": "shakai_stock"
       }
     ]
   },

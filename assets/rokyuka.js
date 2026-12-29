@@ -64,10 +64,10 @@ const prefMap = (box, d, o) => {
   d.ken.forEach((k) => { const s = svgEl('path', { d: d.map.shapes[k.name] }); s.addEventListener('click', () => pick(k.name)); s.addEventListener('pointerenter', (e) => { if (e.pointerType === 'mouse') pick(k.name); }); shape[k.name] = s; svg.append(s); const p = el('option', '', k.name); p.value = k.name; sel.append(p); });
   const edge = svgEl('path', { class: 'edge' }); svg.append(edge, svgEl('path', { d: `M4 ${d.map.inset[1]}H${d.map.inset[0]}V6`, class: 'inset' }));
   // 数の多い所から描き、小さい丸が大きい丸に隠れないようにする
-  const spots = svgEl('g', { class: 'spots' }), spotKey = el('div', 'spotkey'), R = (c) => 3 + 1.6 * Math.sqrt(c);
+  const spots = svgEl('g', { class: 'spots' }), spotKey = el('div', 'spotkey'), R = (c) => 3 + 1.2 * Math.sqrt(c);
   if (o.dots) {
     [...o.dots.at].sort((a, b) => b[2] - a[2]).forEach(([, , c, x, y]) => spots.append(svgEl('circle', { cx: x, cy: y, r: R(c) })));
-    svg.append(spots);
+    svg.insertBefore(spots, edge);
     spotKey.append(el('b', '', o.dots.title), ...o.dots.sizes.map((c) => { const q = R(c) + 1, g = svgEl('svg', { viewBox: `${-q} ${-q} ${2 * q} ${2 * q}`, 'aria-hidden': 'true' }); g.append(svgEl('circle', { r: R(c) })); g.dataset.w = 2 * q / W; return el('span', '', g, c + '橋'); }), el('p', '', o.dots.note));
   }
   const spotFit = () => { const w = stage.clientWidth || 640; spotKey.querySelectorAll('svg').forEach((g) => { g.style.width = g.style.height = g.dataset.w * w + 'px'; }); };
@@ -82,6 +82,8 @@ const prefMap = (box, d, o) => {
   box.style.cssText = 'display:flex;flex-direction:column;gap:12px';
   box.append(choices, how, key, spotKey, stage, note, el('div', 'pick', lab), read); show(o.first); spotFit(); onResize(stage, () => { spotFit(); pick(now); });
 };
+// 直すべき橋1つ当たりの、国の補助事業の額(百万円)と、直し終えた割合(%)
+const money = (k) => k.repair / k.need, fixed = (k) => k.done / k.need * 100, yen = (v) => (Math.round(v * 10) * 10).toLocaleString() + '万円';
 const rankList = (title, rows, cls) => { const top = rows[0][1]; return el('div', 'rank ' + cls, el('h3', '', title), ...rows.map(([n, v, t]) => el('div', 'r', el('span', '', n), el('span', 'b', width(v, top)), el('b', '', t)))); };
 
 const parts = {
@@ -101,6 +103,16 @@ const parts = {
     const top = (f, s) => [...d.ken].sort((a, b) => f(b) - f(a)).slice(0, 7).map((k) => [k.short, f(k), s(f(k))]);
     box.className = 'ranks';
     box.append(rankList('数が多い県', top((k) => k.soon, (v) => v.toLocaleString() + '橋'), ''), rankList('1万人当たりで多い県', top((k) => per(k.soon, k, 1e4), (v) => v.toFixed(1) + '橋'), 's1'));
+  },
+  // お金と修繕の進み方を、同じ47都道府県で並べる
+  moneytop(box, d) {
+    const top = (f, s) => [...d.ken].sort((a, b) => f(b) - f(a)).slice(0, 10).map((k) => [k.short, f(k), s(f(k))]);
+    box.className = 'ranks';
+    box.append(rankList('直すべき橋1つ当たりのお金', top(money, yen), ''), rankList('直し終えた割合', top(fixed, (v) => v.toFixed(0) + '%'), 's1'));
+  },
+  money(box, d) {
+    const place = (f) => (k) => 1 + d.ken.filter((x) => f(x) > f(k)).length + '番目', a = place(money), b = place(fixed);
+    box.append(table(['都道府県', '直すべき橋1つ当たりのお金', 'お金の順番', '直し終えた割合', '割合の順番', '補助事業の額', '直すべき橋'], [...d.ken].sort((x, y) => money(y) - money(x)).map((k) => [k.name, yen(money(k)), a(k), fixed(k).toFixed(0) + '%', b(k), (k.repair / 100).toFixed(0) + '億円', k.need.toLocaleString()])));
   },
   pipes(box, d) {
     prefMap(box, d, { id: 'ken-pipes', first: 'each', start: '島根県', label: '日本地図。1人当たりの水道管は、島根、岩手、鹿児島、秋田、長野などで長く、東京、大阪、神奈川で短い。古い下水道管の割合は、大阪と東京で高い。', modes: {
