@@ -1,0 +1,611 @@
+diff --git a/data/hogo_rate.json b/data/hogo_rate.json
+index 337c388..5fee5c3 100644
+--- a/data/hogo_rate.json
++++ b/data/hogo_rate.json
+@@ -7,5 +7,5 @@
+ {"year": 2022, "hogo": 908609, "all_k": 16931, "kind": "確定値"},
+ {"year": 2023, "hogo": 908629, "all_k": 16560, "kind": "確定値"},
+ {"year": 2024, "hogo": 905933, "all_k": 17207, "kind": "確定値", "note": "保護世帯数は二次資料で確認"},
+-{"year": 2025, "hogo_period": "2025-06", "all_k": 17546, "kind": "6月の概数"}
++{"year": 2025, "hogo": 902170, "all_k": 17546, "kind": "月ごとの概数の平均"}
+ ]
+diff --git a/data/houritsu.json b/data/houritsu.json
+index c85c264..41c0930 100644
+--- a/data/houritsu.json
++++ b/data/houritsu.json
+@@ -21,8 +21,8 @@
+     8.6
+    ],
+    [
+-    "2025年3月",
+-    14.4
++    "2026年11月",
++    16.8
+    ]
+   ],
+   "max": 171,
+@@ -242,7 +242,7 @@
+    ]
+   ],
+   "max": 14,
+-  "moved": "減りました。有給休暇の取得率も、2018年の52.4%から2024年は66.9%に上がりました。",
++  "moved": "減りました。有給休暇の取得率も、2018年の52.4%から2025年は68.5%に上がりました。",
+   "gain": "長く働いていた会社員、休みが取りやすくなった人。",
+   "burden": "人手の足りない会社。",
+   "other": "長時間労働は法律の前から減り続けていました(2000年は16.6%)。コロナ禍の影響もあります。",
+diff --git a/data/observations.csv b/data/observations.csv
+index 905cc17..531af2a 100644
+--- a/data/observations.csv
++++ b/data/observations.csv
+@@ -101,6 +101,7 @@ hihogo.elderly_households_fy,00000,FY2019,896945,世帯,https://www.mhlw.go.jp/t
+ hihogo.elderly_households_fy,00000,FY2022,908609,世帯,https://www.mhlw.go.jp/toukei/list/74-16.html,2026-12-29,hihogo_nendo,,取り込み
+ hihogo.elderly_households_fy,00000,FY2023,908629,世帯,https://www.mhlw.go.jp/toukei/list/74-16.html,2026-12-29,hihogo_nendo,,取り込み
+ hihogo.elderly_households_fy,00000,FY2024,905933,世帯,https://www.mhlw.go.jp/toukei/list/74-16.html,2026-12-29,hihogo_nendo,,取り込み
++hihogo.elderly_households_fy,00000,FY2025,902170,世帯,https://www.mhlw.go.jp/toukei/list/74-16.html,2026-12-29,hihogo_nendo,,プログラム
+ hihogo.elderly_share,00000,2023-11,55.2,%,https://www.mhlw.go.jp/toukei/saikin/hw/hihogosya/m2023/dl/11-01.pdf,2026-11-19,hihogo,,プログラム
+ hihogo.elderly_share,00000,2023-12,55.1,%,https://www.mhlw.go.jp/toukei/saikin/hw/hihogosya/m2023/dl/12-01.pdf,2026-11-19,hihogo,,プログラム
+ hihogo.elderly_share,00000,2024-01,55.1,%,https://www.mhlw.go.jp/toukei/saikin/hw/hihogosya/m2024/dl/01-01.pdf,2026-11-19,hihogo,,プログラム
+@@ -188,6 +189,14 @@ idou.tokyo_ken,00000,2023,11.5,万人,https://www.stat.go.jp/data/idou/2025np/ji
+ idou.tokyo_ken,00000,2024,11.9,万人,https://www.stat.go.jp/data/idou/2025np/jissu/pdf/2025all.pdf,2026-12-29,jumin_ido,,プログラム
+ idou.tokyo_ken,00000,2025,11.3,万人,https://www.stat.go.jp/data/idou/2025np/jissu/pdf/2025all.pdf,2026-12-29,jumin_ido,,プログラム
+ jicc.over5,00000,2025-03,14.4,万人,https://www.fsa.go.jp/policy/kashikin/tajusaimukondankai/20261028/siryou2.pdf,2026-12-29,jicc,,取り込み
++jicc.over5,00000,2026-04,14.9,万人,https://bucketeer-f4059c47-4409-4145-8d01-0770b258d15b.s3.amazonaws.com/a065i0000085VxNAAU/2026年4月～ 各種統計情報推移.pdf,2026-12-29,jicc,,プログラム
++jicc.over5,00000,2026-05,15.1,万人,https://bucketeer-f4059c47-4409-4145-8d01-0770b258d15b.s3.amazonaws.com/a065i0000085VxNAAU/2026年4月～ 各種統計情報推移.pdf,2026-12-29,jicc,,プログラム
++jicc.over5,00000,2026-06,15.3,万人,https://bucketeer-f4059c47-4409-4145-8d01-0770b258d15b.s3.amazonaws.com/a065i0000085VxNAAU/2026年4月～ 各種統計情報推移.pdf,2026-12-29,jicc,,プログラム
++jicc.over5,00000,2026-07,15.2,万人,https://bucketeer-f4059c47-4409-4145-8d01-0770b258d15b.s3.amazonaws.com/a065i0000085VxNAAU/2026年4月～ 各種統計情報推移.pdf,2026-12-29,jicc,,プログラム
++jicc.over5,00000,2026-08,15.5,万人,https://bucketeer-f4059c47-4409-4145-8d01-0770b258d15b.s3.amazonaws.com/a065i0000085VxNAAU/2026年4月～ 各種統計情報推移.pdf,2026-12-29,jicc,,プログラム
++jicc.over5,00000,2026-09,16.0,万人,https://bucketeer-f4059c47-4409-4145-8d01-0770b258d15b.s3.amazonaws.com/a065i0000085VxNAAU/2026年4月～ 各種統計情報推移.pdf,2026-12-29,jicc,,プログラム
++jicc.over5,00000,2026-10,16.2,万人,https://bucketeer-f4059c47-4409-4145-8d01-0770b258d15b.s3.amazonaws.com/a065i0000085VxNAAU/2026年4月～ 各種統計情報推移.pdf,2026-12-29,jicc,,プログラム
++jicc.over5,00000,2026-11,16.8,万人,https://bucketeer-f4059c47-4409-4145-8d01-0770b258d15b.s3.amazonaws.com/a065i0000085VxNAAU/2026年4月～ 各種統計情報推移.pdf,2026-12-29,jicc,,プログラム
+ jinkou.births_man,00000,2024,68.6,万人,https://www.mhlw.go.jp/toukei/saikin/hw/jinkou/kakutei25/dl/10_tfrR07.pdf,2026-12-29,jinkou,,プログラム
+ jinkou.births_man,00000,2025,67.1,万人,https://www.mhlw.go.jp/toukei/saikin/hw/jinkou/kakutei25/dl/10_tfrR07.pdf,2026-12-29,jinkou,,プログラム
+ jinkou.tfr,00000,2024,1.15,人,https://www.mhlw.go.jp/toukei/saikin/hw/jinkou/kakutei25/dl/10_tfrR07.pdf,2026-12-29,jinkou,,プログラム
+@@ -617,136 +626,264 @@ ktyosa.single_parent_poverty.old,00000,2015,50.8,%,https://www.mhlw.go.jp/toukei
+ ktyosa.single_parent_poverty.old,00000,2018,48.1,%,https://www.mhlw.go.jp/toukei/saikin/hw/k-tyosa/k-tyosa25/dl/03.pdf,2026-12-29,k_tyosa,,プログラム
+ kyushoku.kuni,00000,現行,5200,円,https://www.mext.go.jp/a_menu/sports/syokuiku/kyu-lighten.html,2026-12-29,kyushoku,,プログラム
+ nenkin.kiso.average,00000,FY2024,54412,円,https://www.mhlw.go.jp/content/001780487.pdf,2026-12-29,nenkin_gaikyo,,プログラム
++nenkin.kiso.average,00000,FY2025,55714,円,https://www.mhlw.go.jp/content/001778802.pdf,2026-12-29,nenkin_gaikyo,参考資料4,プログラム
+ nenkin.kiso.f.00,00000,FY2024,18340,人,https://www.mhlw.go.jp/content/001780487.pdf,2026-12-29,nenkin_gaikyo,,プログラム
++nenkin.kiso.f.00,00000,FY2025,15416,人,https://www.mhlw.go.jp/content/001778802.pdf,2026-12-29,nenkin_gaikyo,参考資料4,プログラム
+ nenkin.kiso.f.01,00000,FY2024,64351,人,https://www.mhlw.go.jp/content/001780487.pdf,2026-12-29,nenkin_gaikyo,,プログラム
++nenkin.kiso.f.01,00000,FY2025,56335,人,https://www.mhlw.go.jp/content/001778802.pdf,2026-12-29,nenkin_gaikyo,参考資料4,プログラム
+ nenkin.kiso.f.02,00000,FY2024,171053,人,https://www.mhlw.go.jp/content/001780487.pdf,2026-12-29,nenkin_gaikyo,,プログラム
++nenkin.kiso.f.02,00000,FY2025,147415,人,https://www.mhlw.go.jp/content/001778802.pdf,2026-12-29,nenkin_gaikyo,参考資料4,プログラム
+ nenkin.kiso.f.03,00000,FY2024,563371,人,https://www.mhlw.go.jp/content/001780487.pdf,2026-12-29,nenkin_gaikyo,,プログラム
++nenkin.kiso.f.03,00000,FY2025,394873,人,https://www.mhlw.go.jp/content/001778802.pdf,2026-12-29,nenkin_gaikyo,参考資料4,プログラム
+ nenkin.kiso.f.04,00000,FY2024,628734,人,https://www.mhlw.go.jp/content/001780487.pdf,2026-12-29,nenkin_gaikyo,,プログラム
++nenkin.kiso.f.04,00000,FY2025,672085,人,https://www.mhlw.go.jp/content/001778802.pdf,2026-12-29,nenkin_gaikyo,参考資料4,プログラム
+ nenkin.kiso.f.05,00000,FY2024,760587,人,https://www.mhlw.go.jp/content/001780487.pdf,2026-12-29,nenkin_gaikyo,,プログラム
++nenkin.kiso.f.05,00000,FY2025,699816,人,https://www.mhlw.go.jp/content/001778802.pdf,2026-12-29,nenkin_gaikyo,参考資料4,プログラム
+ nenkin.kiso.f.06,00000,FY2024,934042,人,https://www.mhlw.go.jp/content/001780487.pdf,2026-12-29,nenkin_gaikyo,,プログラム
++nenkin.kiso.f.06,00000,FY2025,923037,人,https://www.mhlw.go.jp/content/001778802.pdf,2026-12-29,nenkin_gaikyo,参考資料4,プログラム
+ nenkin.kiso.f.07,00000,FY2024,471390,人,https://www.mhlw.go.jp/content/001780487.pdf,2026-12-29,nenkin_gaikyo,,プログラム
++nenkin.kiso.f.07,00000,FY2025,509053,人,https://www.mhlw.go.jp/content/001778802.pdf,2026-12-29,nenkin_gaikyo,参考資料4,プログラム
+ nenkin.kiso.f.08,00000,FY2024,0,人,https://www.mhlw.go.jp/content/001780487.pdf,2026-12-29,nenkin_gaikyo,,プログラム
++nenkin.kiso.f.08,00000,FY2025,0,人,https://www.mhlw.go.jp/content/001778802.pdf,2026-12-29,nenkin_gaikyo,参考資料4,プログラム
+ nenkin.kiso.f.09,00000,FY2024,0,人,https://www.mhlw.go.jp/content/001780487.pdf,2026-12-29,nenkin_gaikyo,,プログラム
++nenkin.kiso.f.09,00000,FY2025,0,人,https://www.mhlw.go.jp/content/001778802.pdf,2026-12-29,nenkin_gaikyo,参考資料4,プログラム
+ nenkin.kiso.f.10,00000,FY2024,0,人,https://www.mhlw.go.jp/content/001780487.pdf,2026-12-29,nenkin_gaikyo,,プログラム
++nenkin.kiso.f.10,00000,FY2025,0,人,https://www.mhlw.go.jp/content/001778802.pdf,2026-12-29,nenkin_gaikyo,参考資料4,プログラム
+ nenkin.kiso.f.11,00000,FY2024,0,人,https://www.mhlw.go.jp/content/001780487.pdf,2026-12-29,nenkin_gaikyo,,プログラム
++nenkin.kiso.f.11,00000,FY2025,0,人,https://www.mhlw.go.jp/content/001778802.pdf,2026-12-29,nenkin_gaikyo,参考資料4,プログラム
+ nenkin.kiso.f.12,00000,FY2024,0,人,https://www.mhlw.go.jp/content/001780487.pdf,2026-12-29,nenkin_gaikyo,,プログラム
++nenkin.kiso.f.12,00000,FY2025,0,人,https://www.mhlw.go.jp/content/001778802.pdf,2026-12-29,nenkin_gaikyo,参考資料4,プログラム
+ nenkin.kiso.f.13,00000,FY2024,0,人,https://www.mhlw.go.jp/content/001780487.pdf,2026-12-29,nenkin_gaikyo,,プログラム
++nenkin.kiso.f.13,00000,FY2025,0,人,https://www.mhlw.go.jp/content/001778802.pdf,2026-12-29,nenkin_gaikyo,参考資料4,プログラム
+ nenkin.kiso.f.14,00000,FY2024,0,人,https://www.mhlw.go.jp/content/001780487.pdf,2026-12-29,nenkin_gaikyo,,プログラム
++nenkin.kiso.f.14,00000,FY2025,0,人,https://www.mhlw.go.jp/content/001778802.pdf,2026-12-29,nenkin_gaikyo,参考資料4,プログラム
+ nenkin.kiso.f.15,00000,FY2024,0,人,https://www.mhlw.go.jp/content/001780487.pdf,2026-12-29,nenkin_gaikyo,,プログラム
++nenkin.kiso.f.15,00000,FY2025,0,人,https://www.mhlw.go.jp/content/001778802.pdf,2026-12-29,nenkin_gaikyo,参考資料4,プログラム
+ nenkin.kiso.f.16,00000,FY2024,0,人,https://www.mhlw.go.jp/content/001780487.pdf,2026-12-29,nenkin_gaikyo,,プログラム
++nenkin.kiso.f.16,00000,FY2025,0,人,https://www.mhlw.go.jp/content/001778802.pdf,2026-12-29,nenkin_gaikyo,参考資料4,プログラム
+ nenkin.kiso.f.17,00000,FY2024,0,人,https://www.mhlw.go.jp/content/001780487.pdf,2026-12-29,nenkin_gaikyo,,プログラム
++nenkin.kiso.f.17,00000,FY2025,0,人,https://www.mhlw.go.jp/content/001778802.pdf,2026-12-29,nenkin_gaikyo,参考資料4,プログラム
+ nenkin.kiso.f.18,00000,FY2024,0,人,https://www.mhlw.go.jp/content/001780487.pdf,2026-12-29,nenkin_gaikyo,,プログラム
++nenkin.kiso.f.18,00000,FY2025,0,人,https://www.mhlw.go.jp/content/001778802.pdf,2026-12-29,nenkin_gaikyo,参考資料4,プログラム
+ nenkin.kiso.f.19,00000,FY2024,0,人,https://www.mhlw.go.jp/content/001780487.pdf,2026-12-29,nenkin_gaikyo,,プログラム
++nenkin.kiso.f.19,00000,FY2025,0,人,https://www.mhlw.go.jp/content/001778802.pdf,2026-12-29,nenkin_gaikyo,参考資料4,プログラム
+ nenkin.kiso.f.20,00000,FY2024,0,人,https://www.mhlw.go.jp/content/001780487.pdf,2026-12-29,nenkin_gaikyo,,プログラム
++nenkin.kiso.f.20,00000,FY2025,0,人,https://www.mhlw.go.jp/content/001778802.pdf,2026-12-29,nenkin_gaikyo,参考資料4,プログラム
+ nenkin.kiso.f.21,00000,FY2024,0,人,https://www.mhlw.go.jp/content/001780487.pdf,2026-12-29,nenkin_gaikyo,,プログラム
++nenkin.kiso.f.21,00000,FY2025,0,人,https://www.mhlw.go.jp/content/001778802.pdf,2026-12-29,nenkin_gaikyo,参考資料4,プログラム
+ nenkin.kiso.f.22,00000,FY2024,0,人,https://www.mhlw.go.jp/content/001780487.pdf,2026-12-29,nenkin_gaikyo,,プログラム
++nenkin.kiso.f.22,00000,FY2025,0,人,https://www.mhlw.go.jp/content/001778802.pdf,2026-12-29,nenkin_gaikyo,参考資料4,プログラム
+ nenkin.kiso.f.23,00000,FY2024,0,人,https://www.mhlw.go.jp/content/001780487.pdf,2026-12-29,nenkin_gaikyo,,プログラム
++nenkin.kiso.f.23,00000,FY2025,0,人,https://www.mhlw.go.jp/content/001778802.pdf,2026-12-29,nenkin_gaikyo,参考資料4,プログラム
+ nenkin.kiso.f.24,00000,FY2024,0,人,https://www.mhlw.go.jp/content/001780487.pdf,2026-12-29,nenkin_gaikyo,,プログラム
++nenkin.kiso.f.24,00000,FY2025,0,人,https://www.mhlw.go.jp/content/001778802.pdf,2026-12-29,nenkin_gaikyo,参考資料4,プログラム
+ nenkin.kiso.f.25,00000,FY2024,0,人,https://www.mhlw.go.jp/content/001780487.pdf,2026-12-29,nenkin_gaikyo,,プログラム
++nenkin.kiso.f.25,00000,FY2025,0,人,https://www.mhlw.go.jp/content/001778802.pdf,2026-12-29,nenkin_gaikyo,参考資料4,プログラム
+ nenkin.kiso.f.26,00000,FY2024,0,人,https://www.mhlw.go.jp/content/001780487.pdf,2026-12-29,nenkin_gaikyo,,プログラム
++nenkin.kiso.f.26,00000,FY2025,0,人,https://www.mhlw.go.jp/content/001778802.pdf,2026-12-29,nenkin_gaikyo,参考資料4,プログラム
+ nenkin.kiso.f.27,00000,FY2024,0,人,https://www.mhlw.go.jp/content/001780487.pdf,2026-12-29,nenkin_gaikyo,,プログラム
++nenkin.kiso.f.27,00000,FY2025,0,人,https://www.mhlw.go.jp/content/001778802.pdf,2026-12-29,nenkin_gaikyo,参考資料4,プログラム
+ nenkin.kiso.f.28,00000,FY2024,0,人,https://www.mhlw.go.jp/content/001780487.pdf,2026-12-29,nenkin_gaikyo,,プログラム
++nenkin.kiso.f.28,00000,FY2025,0,人,https://www.mhlw.go.jp/content/001778802.pdf,2026-12-29,nenkin_gaikyo,参考資料4,プログラム
+ nenkin.kiso.f.29,00000,FY2024,0,人,https://www.mhlw.go.jp/content/001780487.pdf,2026-12-29,nenkin_gaikyo,,プログラム
++nenkin.kiso.f.29,00000,FY2025,0,人,https://www.mhlw.go.jp/content/001778802.pdf,2026-12-29,nenkin_gaikyo,参考資料4,プログラム
+ nenkin.kiso.f.30,00000,FY2024,0,人,https://www.mhlw.go.jp/content/001780487.pdf,2026-12-29,nenkin_gaikyo,,プログラム
++nenkin.kiso.f.30,00000,FY2025,0,人,https://www.mhlw.go.jp/content/001778802.pdf,2026-12-29,nenkin_gaikyo,参考資料4,プログラム
+ nenkin.kiso.full,00000,FY2024,68000,円,https://www.nenkin.go.jp/oshirase/taisetu/kojin/2026/202604/0401.html,2026-12-29,nenkin_kaitei,,取り込み
+ nenkin.kiso.full,00000,FY2025,69308,円,https://www.nenkin.go.jp/oshirase/taisetu/kojin/2026/202604/0401.html,2026-12-29,nenkin_kaitei,,取り込み
+ nenkin.kiso.full,00000,FY2026,70608,円,https://www.nenkin.go.jp/oshirase/taisetu/kojin/2026/202604/0401.html,2026-12-29,nenkin_kaitei,,プログラム
+ nenkin.kiso.m.00,00000,FY2024,1183,人,https://www.mhlw.go.jp/content/001780487.pdf,2026-12-29,nenkin_gaikyo,,プログラム
++nenkin.kiso.m.00,00000,FY2025,1115,人,https://www.mhlw.go.jp/content/001778802.pdf,2026-12-29,nenkin_gaikyo,参考資料4,プログラム
+ nenkin.kiso.m.01,00000,FY2024,7154,人,https://www.mhlw.go.jp/content/001780487.pdf,2026-12-29,nenkin_gaikyo,,プログラム
++nenkin.kiso.m.01,00000,FY2025,6385,人,https://www.mhlw.go.jp/content/001778802.pdf,2026-12-29,nenkin_gaikyo,参考資料4,プログラム
+ nenkin.kiso.m.02,00000,FY2024,28189,人,https://www.mhlw.go.jp/content/001780487.pdf,2026-12-29,nenkin_gaikyo,,プログラム
++nenkin.kiso.m.02,00000,FY2025,25989,人,https://www.mhlw.go.jp/content/001778802.pdf,2026-12-29,nenkin_gaikyo,参考資料4,プログラム
+ nenkin.kiso.m.03,00000,FY2024,85509,人,https://www.mhlw.go.jp/content/001780487.pdf,2026-12-29,nenkin_gaikyo,,プログラム
++nenkin.kiso.m.03,00000,FY2025,58506,人,https://www.mhlw.go.jp/content/001778802.pdf,2026-12-29,nenkin_gaikyo,参考資料4,プログラム
+ nenkin.kiso.m.04,00000,FY2024,142939,人,https://www.mhlw.go.jp/content/001780487.pdf,2026-12-29,nenkin_gaikyo,,プログラム
++nenkin.kiso.m.04,00000,FY2025,145423,人,https://www.mhlw.go.jp/content/001778802.pdf,2026-12-29,nenkin_gaikyo,参考資料4,プログラム
+ nenkin.kiso.m.05,00000,FY2024,151682,人,https://www.mhlw.go.jp/content/001780487.pdf,2026-12-29,nenkin_gaikyo,,プログラム
++nenkin.kiso.m.05,00000,FY2025,139084,人,https://www.mhlw.go.jp/content/001778802.pdf,2026-12-29,nenkin_gaikyo,参考資料4,プログラム
+ nenkin.kiso.m.06,00000,FY2024,265747,人,https://www.mhlw.go.jp/content/001780487.pdf,2026-12-29,nenkin_gaikyo,,プログラム
++nenkin.kiso.m.06,00000,FY2025,263396,人,https://www.mhlw.go.jp/content/001778802.pdf,2026-12-29,nenkin_gaikyo,参考資料4,プログラム
+ nenkin.kiso.m.07,00000,FY2024,148474,人,https://www.mhlw.go.jp/content/001780487.pdf,2026-12-29,nenkin_gaikyo,,プログラム
++nenkin.kiso.m.07,00000,FY2025,153074,人,https://www.mhlw.go.jp/content/001778802.pdf,2026-12-29,nenkin_gaikyo,参考資料4,プログラム
+ nenkin.kiso.m.08,00000,FY2024,0,人,https://www.mhlw.go.jp/content/001780487.pdf,2026-12-29,nenkin_gaikyo,,プログラム
++nenkin.kiso.m.08,00000,FY2025,0,人,https://www.mhlw.go.jp/content/001778802.pdf,2026-12-29,nenkin_gaikyo,参考資料4,プログラム
+ nenkin.kiso.m.09,00000,FY2024,0,人,https://www.mhlw.go.jp/content/001780487.pdf,2026-12-29,nenkin_gaikyo,,プログラム
++nenkin.kiso.m.09,00000,FY2025,0,人,https://www.mhlw.go.jp/content/001778802.pdf,2026-12-29,nenkin_gaikyo,参考資料4,プログラム
+ nenkin.kiso.m.10,00000,FY2024,0,人,https://www.mhlw.go.jp/content/001780487.pdf,2026-12-29,nenkin_gaikyo,,プログラム
++nenkin.kiso.m.10,00000,FY2025,0,人,https://www.mhlw.go.jp/content/001778802.pdf,2026-12-29,nenkin_gaikyo,参考資料4,プログラム
+ nenkin.kiso.m.11,00000,FY2024,0,人,https://www.mhlw.go.jp/content/001780487.pdf,2026-12-29,nenkin_gaikyo,,プログラム
++nenkin.kiso.m.11,00000,FY2025,0,人,https://www.mhlw.go.jp/content/001778802.pdf,2026-12-29,nenkin_gaikyo,参考資料4,プログラム
+ nenkin.kiso.m.12,00000,FY2024,0,人,https://www.mhlw.go.jp/content/001780487.pdf,2026-12-29,nenkin_gaikyo,,プログラム
++nenkin.kiso.m.12,00000,FY2025,0,人,https://www.mhlw.go.jp/content/001778802.pdf,2026-12-29,nenkin_gaikyo,参考資料4,プログラム
+ nenkin.kiso.m.13,00000,FY2024,0,人,https://www.mhlw.go.jp/content/001780487.pdf,2026-12-29,nenkin_gaikyo,,プログラム
++nenkin.kiso.m.13,00000,FY2025,0,人,https://www.mhlw.go.jp/content/001778802.pdf,2026-12-29,nenkin_gaikyo,参考資料4,プログラム
+ nenkin.kiso.m.14,00000,FY2024,0,人,https://www.mhlw.go.jp/content/001780487.pdf,2026-12-29,nenkin_gaikyo,,プログラム
++nenkin.kiso.m.14,00000,FY2025,0,人,https://www.mhlw.go.jp/content/001778802.pdf,2026-12-29,nenkin_gaikyo,参考資料4,プログラム
+ nenkin.kiso.m.15,00000,FY2024,0,人,https://www.mhlw.go.jp/content/001780487.pdf,2026-12-29,nenkin_gaikyo,,プログラム
++nenkin.kiso.m.15,00000,FY2025,0,人,https://www.mhlw.go.jp/content/001778802.pdf,2026-12-29,nenkin_gaikyo,参考資料4,プログラム
+ nenkin.kiso.m.16,00000,FY2024,0,人,https://www.mhlw.go.jp/content/001780487.pdf,2026-12-29,nenkin_gaikyo,,プログラム
++nenkin.kiso.m.16,00000,FY2025,0,人,https://www.mhlw.go.jp/content/001778802.pdf,2026-12-29,nenkin_gaikyo,参考資料4,プログラム
+ nenkin.kiso.m.17,00000,FY2024,0,人,https://www.mhlw.go.jp/content/001780487.pdf,2026-12-29,nenkin_gaikyo,,プログラム
++nenkin.kiso.m.17,00000,FY2025,0,人,https://www.mhlw.go.jp/content/001778802.pdf,2026-12-29,nenkin_gaikyo,参考資料4,プログラム
+ nenkin.kiso.m.18,00000,FY2024,0,人,https://www.mhlw.go.jp/content/001780487.pdf,2026-12-29,nenkin_gaikyo,,プログラム
++nenkin.kiso.m.18,00000,FY2025,0,人,https://www.mhlw.go.jp/content/001778802.pdf,2026-12-29,nenkin_gaikyo,参考資料4,プログラム
+ nenkin.kiso.m.19,00000,FY2024,0,人,https://www.mhlw.go.jp/content/001780487.pdf,2026-12-29,nenkin_gaikyo,,プログラム
++nenkin.kiso.m.19,00000,FY2025,0,人,https://www.mhlw.go.jp/content/001778802.pdf,2026-12-29,nenkin_gaikyo,参考資料4,プログラム
+ nenkin.kiso.m.20,00000,FY2024,0,人,https://www.mhlw.go.jp/content/001780487.pdf,2026-12-29,nenkin_gaikyo,,プログラム
++nenkin.kiso.m.20,00000,FY2025,0,人,https://www.mhlw.go.jp/content/001778802.pdf,2026-12-29,nenkin_gaikyo,参考資料4,プログラム
+ nenkin.kiso.m.21,00000,FY2024,0,人,https://www.mhlw.go.jp/content/001780487.pdf,2026-12-29,nenkin_gaikyo,,プログラム
++nenkin.kiso.m.21,00000,FY2025,0,人,https://www.mhlw.go.jp/content/001778802.pdf,2026-12-29,nenkin_gaikyo,参考資料4,プログラム
+ nenkin.kiso.m.22,00000,FY2024,0,人,https://www.mhlw.go.jp/content/001780487.pdf,2026-12-29,nenkin_gaikyo,,プログラム
++nenkin.kiso.m.22,00000,FY2025,0,人,https://www.mhlw.go.jp/content/001778802.pdf,2026-12-29,nenkin_gaikyo,参考資料4,プログラム
+ nenkin.kiso.m.23,00000,FY2024,0,人,https://www.mhlw.go.jp/content/001780487.pdf,2026-12-29,nenkin_gaikyo,,プログラム
++nenkin.kiso.m.23,00000,FY2025,0,人,https://www.mhlw.go.jp/content/001778802.pdf,2026-12-29,nenkin_gaikyo,参考資料4,プログラム
+ nenkin.kiso.m.24,00000,FY2024,0,人,https://www.mhlw.go.jp/content/001780487.pdf,2026-12-29,nenkin_gaikyo,,プログラム
++nenkin.kiso.m.24,00000,FY2025,0,人,https://www.mhlw.go.jp/content/001778802.pdf,2026-12-29,nenkin_gaikyo,参考資料4,プログラム
+ nenkin.kiso.m.25,00000,FY2024,0,人,https://www.mhlw.go.jp/content/001780487.pdf,2026-12-29,nenkin_gaikyo,,プログラム
++nenkin.kiso.m.25,00000,FY2025,0,人,https://www.mhlw.go.jp/content/001778802.pdf,2026-12-29,nenkin_gaikyo,参考資料4,プログラム
+ nenkin.kiso.m.26,00000,FY2024,0,人,https://www.mhlw.go.jp/content/001780487.pdf,2026-12-29,nenkin_gaikyo,,プログラム
++nenkin.kiso.m.26,00000,FY2025,0,人,https://www.mhlw.go.jp/content/001778802.pdf,2026-12-29,nenkin_gaikyo,参考資料4,プログラム
+ nenkin.kiso.m.27,00000,FY2024,0,人,https://www.mhlw.go.jp/content/001780487.pdf,2026-12-29,nenkin_gaikyo,,プログラム
++nenkin.kiso.m.27,00000,FY2025,0,人,https://www.mhlw.go.jp/content/001778802.pdf,2026-12-29,nenkin_gaikyo,参考資料4,プログラム
+ nenkin.kiso.m.28,00000,FY2024,0,人,https://www.mhlw.go.jp/content/001780487.pdf,2026-12-29,nenkin_gaikyo,,プログラム
++nenkin.kiso.m.28,00000,FY2025,0,人,https://www.mhlw.go.jp/content/001778802.pdf,2026-12-29,nenkin_gaikyo,参考資料4,プログラム
+ nenkin.kiso.m.29,00000,FY2024,0,人,https://www.mhlw.go.jp/content/001780487.pdf,2026-12-29,nenkin_gaikyo,,プログラム
++nenkin.kiso.m.29,00000,FY2025,0,人,https://www.mhlw.go.jp/content/001778802.pdf,2026-12-29,nenkin_gaikyo,参考資料4,プログラム
+ nenkin.kiso.m.30,00000,FY2024,0,人,https://www.mhlw.go.jp/content/001780487.pdf,2026-12-29,nenkin_gaikyo,,プログラム
++nenkin.kiso.m.30,00000,FY2025,0,人,https://www.mhlw.go.jp/content/001778802.pdf,2026-12-29,nenkin_gaikyo,参考資料4,プログラム
+ nenkin.kiso.total,00000,FY2024,4442745,人,https://www.mhlw.go.jp/content/001780487.pdf,2026-12-29,nenkin_gaikyo,,プログラム
++nenkin.kiso.total,00000,FY2025,4211002,人,https://www.mhlw.go.jp/content/001778802.pdf,2026-12-29,nenkin_gaikyo,参考資料4,プログラム
+ nenkin.kosei.average,00000,FY2024,150289,円,https://www.mhlw.go.jp/content/001780487.pdf,2026-12-29,nenkin_gaikyo,,プログラム
++nenkin.kosei.average,00000,FY2025,154001,円,https://www.mhlw.go.jp/content/001778802.pdf,2026-12-29,nenkin_gaikyo,表9、参考資料3,プログラム
+ nenkin.kosei.f.00,00000,FY2024,12953,人,https://www.mhlw.go.jp/content/001780487.pdf,2026-12-29,nenkin_gaikyo,,プログラム
++nenkin.kosei.f.00,00000,FY2025,2583,人,https://www.mhlw.go.jp/content/001778802.pdf,2026-12-29,nenkin_gaikyo,参考資料3,プログラム
+ nenkin.kosei.f.01,00000,FY2024,3880,人,https://www.mhlw.go.jp/content/001780487.pdf,2026-12-29,nenkin_gaikyo,,プログラム
++nenkin.kosei.f.01,00000,FY2025,2017,人,https://www.mhlw.go.jp/content/001778802.pdf,2026-12-29,nenkin_gaikyo,参考資料3,プログラム
+ nenkin.kosei.f.02,00000,FY2024,29993,人,https://www.mhlw.go.jp/content/001780487.pdf,2026-12-29,nenkin_gaikyo,,プログラム
++nenkin.kosei.f.02,00000,FY2025,24633,人,https://www.mhlw.go.jp/content/001778802.pdf,2026-12-29,nenkin_gaikyo,参考資料3,プログラム
+ nenkin.kosei.f.03,00000,FY2024,63025,人,https://www.mhlw.go.jp/content/001780487.pdf,2026-12-29,nenkin_gaikyo,,プログラム
++nenkin.kosei.f.03,00000,FY2025,58058,人,https://www.mhlw.go.jp/content/001778802.pdf,2026-12-29,nenkin_gaikyo,参考資料3,プログラム
+ nenkin.kosei.f.04,00000,FY2024,61945,人,https://www.mhlw.go.jp/content/001780487.pdf,2026-12-29,nenkin_gaikyo,,プログラム
++nenkin.kosei.f.04,00000,FY2025,59103,人,https://www.mhlw.go.jp/content/001778802.pdf,2026-12-29,nenkin_gaikyo,参考資料3,プログラム
+ nenkin.kosei.f.05,00000,FY2024,69313,人,https://www.mhlw.go.jp/content/001780487.pdf,2026-12-29,nenkin_gaikyo,,プログラム
++nenkin.kosei.f.05,00000,FY2025,63662,人,https://www.mhlw.go.jp/content/001778802.pdf,2026-12-29,nenkin_gaikyo,参考資料3,プログラム
+ nenkin.kosei.f.06,00000,FY2024,180892,人,https://www.mhlw.go.jp/content/001780487.pdf,2026-12-29,nenkin_gaikyo,,プログラム
++nenkin.kosei.f.06,00000,FY2025,156610,人,https://www.mhlw.go.jp/content/001778802.pdf,2026-12-29,nenkin_gaikyo,参考資料3,プログラム
+ nenkin.kosei.f.07,00000,FY2024,348764,人,https://www.mhlw.go.jp/content/001780487.pdf,2026-12-29,nenkin_gaikyo,,プログラム
++nenkin.kosei.f.07,00000,FY2025,321376,人,https://www.mhlw.go.jp/content/001778802.pdf,2026-12-29,nenkin_gaikyo,参考資料3,プログラム
+ nenkin.kosei.f.08,00000,FY2024,541901,人,https://www.mhlw.go.jp/content/001780487.pdf,2026-12-29,nenkin_gaikyo,,プログラム
++nenkin.kosei.f.08,00000,FY2025,490500,人,https://www.mhlw.go.jp/content/001778802.pdf,2026-12-29,nenkin_gaikyo,参考資料3,プログラム
+ nenkin.kosei.f.09,00000,FY2024,751358,人,https://www.mhlw.go.jp/content/001780487.pdf,2026-12-29,nenkin_gaikyo,,プログラム
++nenkin.kosei.f.09,00000,FY2025,695825,人,https://www.mhlw.go.jp/content/001778802.pdf,2026-12-29,nenkin_gaikyo,参考資料3,プログラム
+ nenkin.kosei.f.10,00000,FY2024,813990,人,https://www.mhlw.go.jp/content/001780487.pdf,2026-12-29,nenkin_gaikyo,,プログラム
++nenkin.kosei.f.10,00000,FY2025,808649,人,https://www.mhlw.go.jp/content/001778802.pdf,2026-12-29,nenkin_gaikyo,参考資料3,プログラム
+ nenkin.kosei.f.11,00000,FY2024,695128,人,https://www.mhlw.go.jp/content/001780487.pdf,2026-12-29,nenkin_gaikyo,,プログラム
++nenkin.kosei.f.11,00000,FY2025,728740,人,https://www.mhlw.go.jp/content/001778802.pdf,2026-12-29,nenkin_gaikyo,参考資料3,プログラム
+ nenkin.kosei.f.12,00000,FY2024,522466,人,https://www.mhlw.go.jp/content/001780487.pdf,2026-12-29,nenkin_gaikyo,,プログラム
++nenkin.kosei.f.12,00000,FY2025,569434,人,https://www.mhlw.go.jp/content/001778802.pdf,2026-12-29,nenkin_gaikyo,参考資料3,プログラム
+ nenkin.kosei.f.13,00000,FY2024,374169,人,https://www.mhlw.go.jp/content/001780487.pdf,2026-12-29,nenkin_gaikyo,,プログラム
++nenkin.kosei.f.13,00000,FY2025,413455,人,https://www.mhlw.go.jp/content/001778802.pdf,2026-12-29,nenkin_gaikyo,参考資料3,プログラム
+ nenkin.kosei.f.14,00000,FY2024,271489,人,https://www.mhlw.go.jp/content/001780487.pdf,2026-12-29,nenkin_gaikyo,,プログラム
++nenkin.kosei.f.14,00000,FY2025,300240,人,https://www.mhlw.go.jp/content/001778802.pdf,2026-12-29,nenkin_gaikyo,参考資料3,プログラム
+ nenkin.kosei.f.15,00000,FY2024,200322,人,https://www.mhlw.go.jp/content/001780487.pdf,2026-12-29,nenkin_gaikyo,,プログラム
++nenkin.kosei.f.15,00000,FY2025,223189,人,https://www.mhlw.go.jp/content/001778802.pdf,2026-12-29,nenkin_gaikyo,参考資料3,プログラム
+ nenkin.kosei.f.16,00000,FY2024,147604,人,https://www.mhlw.go.jp/content/001780487.pdf,2026-12-29,nenkin_gaikyo,,プログラム
++nenkin.kosei.f.16,00000,FY2025,165706,人,https://www.mhlw.go.jp/content/001778802.pdf,2026-12-29,nenkin_gaikyo,参考資料3,プログラム
+ nenkin.kosei.f.17,00000,FY2024,105489,人,https://www.mhlw.go.jp/content/001780487.pdf,2026-12-29,nenkin_gaikyo,,プログラム
++nenkin.kosei.f.17,00000,FY2025,121018,人,https://www.mhlw.go.jp/content/001778802.pdf,2026-12-29,nenkin_gaikyo,参考資料3,プログラム
+ nenkin.kosei.f.18,00000,FY2024,71561,人,https://www.mhlw.go.jp/content/001780487.pdf,2026-12-29,nenkin_gaikyo,,プログラム
++nenkin.kosei.f.18,00000,FY2025,83251,人,https://www.mhlw.go.jp/content/001778802.pdf,2026-12-29,nenkin_gaikyo,参考資料3,プログラム
+ nenkin.kosei.f.19,00000,FY2024,48617,人,https://www.mhlw.go.jp/content/001780487.pdf,2026-12-29,nenkin_gaikyo,,プログラム
++nenkin.kosei.f.19,00000,FY2025,56369,人,https://www.mhlw.go.jp/content/001778802.pdf,2026-12-29,nenkin_gaikyo,参考資料3,プログラム
+ nenkin.kosei.f.20,00000,FY2024,33387,人,https://www.mhlw.go.jp/content/001780487.pdf,2026-12-29,nenkin_gaikyo,,プログラム
++nenkin.kosei.f.20,00000,FY2025,39237,人,https://www.mhlw.go.jp/content/001778802.pdf,2026-12-29,nenkin_gaikyo,参考資料3,プログラム
+ nenkin.kosei.f.21,00000,FY2024,21931,人,https://www.mhlw.go.jp/content/001780487.pdf,2026-12-29,nenkin_gaikyo,,プログラム
++nenkin.kosei.f.21,00000,FY2025,25733,人,https://www.mhlw.go.jp/content/001778802.pdf,2026-12-29,nenkin_gaikyo,参考資料3,プログラム
+ nenkin.kosei.f.22,00000,FY2024,14116,人,https://www.mhlw.go.jp/content/001780487.pdf,2026-12-29,nenkin_gaikyo,,プログラム
++nenkin.kosei.f.22,00000,FY2025,16560,人,https://www.mhlw.go.jp/content/001778802.pdf,2026-12-29,nenkin_gaikyo,参考資料3,プログラム
+ nenkin.kosei.f.23,00000,FY2024,8813,人,https://www.mhlw.go.jp/content/001780487.pdf,2026-12-29,nenkin_gaikyo,,プログラム
++nenkin.kosei.f.23,00000,FY2025,10755,人,https://www.mhlw.go.jp/content/001778802.pdf,2026-12-29,nenkin_gaikyo,参考資料3,プログラム
+ nenkin.kosei.f.24,00000,FY2024,5491,人,https://www.mhlw.go.jp/content/001780487.pdf,2026-12-29,nenkin_gaikyo,,プログラム
++nenkin.kosei.f.24,00000,FY2025,6578,人,https://www.mhlw.go.jp/content/001778802.pdf,2026-12-29,nenkin_gaikyo,参考資料3,プログラム
+ nenkin.kosei.f.25,00000,FY2024,3233,人,https://www.mhlw.go.jp/content/001780487.pdf,2026-12-29,nenkin_gaikyo,,プログラム
++nenkin.kosei.f.25,00000,FY2025,4096,人,https://www.mhlw.go.jp/content/001778802.pdf,2026-12-29,nenkin_gaikyo,参考資料3,プログラム
+ nenkin.kosei.f.26,00000,FY2024,1811,人,https://www.mhlw.go.jp/content/001780487.pdf,2026-12-29,nenkin_gaikyo,,プログラム
++nenkin.kosei.f.26,00000,FY2025,2390,人,https://www.mhlw.go.jp/content/001778802.pdf,2026-12-29,nenkin_gaikyo,参考資料3,プログラム
+ nenkin.kosei.f.27,00000,FY2024,927,人,https://www.mhlw.go.jp/content/001780487.pdf,2026-12-29,nenkin_gaikyo,,プログラム
++nenkin.kosei.f.27,00000,FY2025,1291,人,https://www.mhlw.go.jp/content/001778802.pdf,2026-12-29,nenkin_gaikyo,参考資料3,プログラム
+ nenkin.kosei.f.28,00000,FY2024,479,人,https://www.mhlw.go.jp/content/001780487.pdf,2026-12-29,nenkin_gaikyo,,プログラム
++nenkin.kosei.f.28,00000,FY2025,669,人,https://www.mhlw.go.jp/content/001778802.pdf,2026-12-29,nenkin_gaikyo,参考資料3,プログラム
+ nenkin.kosei.f.29,00000,FY2024,223,人,https://www.mhlw.go.jp/content/001780487.pdf,2026-12-29,nenkin_gaikyo,,プログラム
++nenkin.kosei.f.29,00000,FY2025,348,人,https://www.mhlw.go.jp/content/001778802.pdf,2026-12-29,nenkin_gaikyo,参考資料3,プログラム
+ nenkin.kosei.f.30,00000,FY2024,482,人,https://www.mhlw.go.jp/content/001780487.pdf,2026-12-29,nenkin_gaikyo,,プログラム
++nenkin.kosei.f.30,00000,FY2025,605,人,https://www.mhlw.go.jp/content/001778802.pdf,2026-12-29,nenkin_gaikyo,参考資料3,プログラム
+ nenkin.kosei.m.00,00000,FY2024,30446,人,https://www.mhlw.go.jp/content/001780487.pdf,2026-12-29,nenkin_gaikyo,,プログラム
++nenkin.kosei.m.00,00000,FY2025,3942,人,https://www.mhlw.go.jp/content/001778802.pdf,2026-12-29,nenkin_gaikyo,参考資料3,プログラム
+ nenkin.kosei.m.01,00000,FY2024,10257,人,https://www.mhlw.go.jp/content/001780487.pdf,2026-12-29,nenkin_gaikyo,,プログラム
++nenkin.kosei.m.01,00000,FY2025,3932,人,https://www.mhlw.go.jp/content/001778802.pdf,2026-12-29,nenkin_gaikyo,参考資料3,プログラム
+ nenkin.kosei.m.02,00000,FY2024,5404,人,https://www.mhlw.go.jp/content/001780487.pdf,2026-12-29,nenkin_gaikyo,,プログラム
++nenkin.kosei.m.02,00000,FY2025,3142,人,https://www.mhlw.go.jp/content/001778802.pdf,2026-12-29,nenkin_gaikyo,参考資料3,プログラム
+ nenkin.kosei.m.03,00000,FY2024,5185,人,https://www.mhlw.go.jp/content/001780487.pdf,2026-12-29,nenkin_gaikyo,,プログラム
++nenkin.kosei.m.03,00000,FY2025,2045,人,https://www.mhlw.go.jp/content/001778802.pdf,2026-12-29,nenkin_gaikyo,参考資料3,プログラム
+ nenkin.kosei.m.04,00000,FY2024,14747,人,https://www.mhlw.go.jp/content/001780487.pdf,2026-12-29,nenkin_gaikyo,,プログラム
++nenkin.kosei.m.04,00000,FY2025,5549,人,https://www.mhlw.go.jp/content/001778802.pdf,2026-12-29,nenkin_gaikyo,参考資料3,プログラム
+ nenkin.kosei.m.05,00000,FY2024,39134,人,https://www.mhlw.go.jp/content/001780487.pdf,2026-12-29,nenkin_gaikyo,,プログラム
++nenkin.kosei.m.05,00000,FY2025,22012,人,https://www.mhlw.go.jp/content/001778802.pdf,2026-12-29,nenkin_gaikyo,参考資料3,プログラム
+ nenkin.kosei.m.06,00000,FY2024,134214,人,https://www.mhlw.go.jp/content/001780487.pdf,2026-12-29,nenkin_gaikyo,,プログラム
++nenkin.kosei.m.06,00000,FY2025,103364,人,https://www.mhlw.go.jp/content/001778802.pdf,2026-12-29,nenkin_gaikyo,参考資料3,プログラム
+ nenkin.kosei.m.07,00000,FY2024,230186,人,https://www.mhlw.go.jp/content/001780487.pdf,2026-12-29,nenkin_gaikyo,,プログラム
++nenkin.kosei.m.07,00000,FY2025,206587,人,https://www.mhlw.go.jp/content/001778802.pdf,2026-12-29,nenkin_gaikyo,参考資料3,プログラム
+ nenkin.kosei.m.08,00000,FY2024,260278,人,https://www.mhlw.go.jp/content/001780487.pdf,2026-12-29,nenkin_gaikyo,,プログラム
++nenkin.kosei.m.08,00000,FY2025,239729,人,https://www.mhlw.go.jp/content/001778802.pdf,2026-12-29,nenkin_gaikyo,参考資料3,プログラム
+ nenkin.kosei.m.09,00000,FY2024,260099,人,https://www.mhlw.go.jp/content/001780487.pdf,2026-12-29,nenkin_gaikyo,,プログラム
++nenkin.kosei.m.09,00000,FY2025,236492,人,https://www.mhlw.go.jp/content/001778802.pdf,2026-12-29,nenkin_gaikyo,参考資料3,プログラム
+ nenkin.kosei.m.10,00000,FY2024,298838,人,https://www.mhlw.go.jp/content/001780487.pdf,2026-12-29,nenkin_gaikyo,,プログラム
++nenkin.kosei.m.10,00000,FY2025,260955,人,https://www.mhlw.go.jp/content/001778802.pdf,2026-12-29,nenkin_gaikyo,参考資料3,プログラム
+ nenkin.kosei.m.11,00000,FY2024,376357,人,https://www.mhlw.go.jp/content/001780487.pdf,2026-12-29,nenkin_gaikyo,,プログラム
++nenkin.kosei.m.11,00000,FY2025,330915,人,https://www.mhlw.go.jp/content/001778802.pdf,2026-12-29,nenkin_gaikyo,参考資料3,プログラム
+ nenkin.kosei.m.12,00000,FY2024,456689,人,https://www.mhlw.go.jp/content/001780487.pdf,2026-12-29,nenkin_gaikyo,,プログラム
++nenkin.kosei.m.12,00000,FY2025,411447,人,https://www.mhlw.go.jp/content/001778802.pdf,2026-12-29,nenkin_gaikyo,参考資料3,プログラム
+ nenkin.kosei.m.13,00000,FY2024,549337,人,https://www.mhlw.go.jp/content/001780487.pdf,2026-12-29,nenkin_gaikyo,,プログラム
++nenkin.kosei.m.13,00000,FY2025,500208,人,https://www.mhlw.go.jp/content/001778802.pdf,2026-12-29,nenkin_gaikyo,参考資料3,プログラム
+ nenkin.kosei.m.14,00000,FY2024,657775,人,https://www.mhlw.go.jp/content/001780487.pdf,2026-12-29,nenkin_gaikyo,,プログラム
++nenkin.kosei.m.14,00000,FY2025,606280,人,https://www.mhlw.go.jp/content/001778802.pdf,2026-12-29,nenkin_gaikyo,参考資料3,プログラム
+ nenkin.kosei.m.15,00000,FY2024,764713,人,https://www.mhlw.go.jp/content/001780487.pdf,2026-12-29,nenkin_gaikyo,,プログラム
++nenkin.kosei.m.15,00000,FY2025,720710,人,https://www.mhlw.go.jp/content/001778802.pdf,2026-12-29,nenkin_gaikyo,参考資料3,プログラム
+ nenkin.kosei.m.16,00000,FY2024,853718,人,https://www.mhlw.go.jp/content/001780487.pdf,2026-12-29,nenkin_gaikyo,,プログラム
++nenkin.kosei.m.16,00000,FY2025,818700,人,https://www.mhlw.go.jp/content/001778802.pdf,2026-12-29,nenkin_gaikyo,参考資料3,プログラム
+ nenkin.kosei.m.17,00000,FY2024,926462,人,https://www.mhlw.go.jp/content/001780487.pdf,2026-12-29,nenkin_gaikyo,,プログラム
++nenkin.kosei.m.17,00000,FY2025,896884,人,https://www.mhlw.go.jp/content/001778802.pdf,2026-12-29,nenkin_gaikyo,参考資料3,プログラム
+ nenkin.kosei.m.18,00000,FY2024,955327,人,https://www.mhlw.go.jp/content/001780487.pdf,2026-12-29,nenkin_gaikyo,,プログラム
++nenkin.kosei.m.18,00000,FY2025,943656,人,https://www.mhlw.go.jp/content/001778802.pdf,2026-12-29,nenkin_gaikyo,参考資料3,プログラム
+ nenkin.kosei.m.19,00000,FY2024,913998,人,https://www.mhlw.go.jp/content/001780487.pdf,2026-12-29,nenkin_gaikyo,,プログラム
++nenkin.kosei.m.19,00000,FY2025,922036,人,https://www.mhlw.go.jp/content/001778802.pdf,2026-12-29,nenkin_gaikyo,参考資料3,プログラム
+ nenkin.kosei.m.20,00000,FY2024,820204,人,https://www.mhlw.go.jp/content/001780487.pdf,2026-12-29,nenkin_gaikyo,,プログラム
++nenkin.kosei.m.20,00000,FY2025,847856,人,https://www.mhlw.go.jp/content/001778802.pdf,2026-12-29,nenkin_gaikyo,参考資料3,プログラム
+ nenkin.kosei.m.21,00000,FY2024,682702,人,https://www.mhlw.go.jp/content/001780487.pdf,2026-12-29,nenkin_gaikyo,,プログラム
++nenkin.kosei.m.21,00000,FY2025,726732,人,https://www.mhlw.go.jp/content/001778802.pdf,2026-12-29,nenkin_gaikyo,参考資料3,プログラム
+ nenkin.kosei.m.22,00000,FY2024,509842,人,https://www.mhlw.go.jp/content/001780487.pdf,2026-12-29,nenkin_gaikyo,,プログラム
++nenkin.kosei.m.22,00000,FY2025,568975,人,https://www.mhlw.go.jp/content/001778802.pdf,2026-12-29,nenkin_gaikyo,参考資料3,プログラム
+ nenkin.kosei.m.23,00000,FY2024,341191,人,https://www.mhlw.go.jp/content/001780487.pdf,2026-12-29,nenkin_gaikyo,,プログラム
++nenkin.kosei.m.23,00000,FY2025,396063,人,https://www.mhlw.go.jp/content/001778802.pdf,2026-12-29,nenkin_gaikyo,参考資料3,プログラム
+ nenkin.kosei.m.24,00000,FY2024,224720,人,https://www.mhlw.go.jp/content/001780487.pdf,2026-12-29,nenkin_gaikyo,,プログラム
++nenkin.kosei.m.24,00000,FY2025,259421,人,https://www.mhlw.go.jp/content/001778802.pdf,2026-12-29,nenkin_gaikyo,参考資料3,プログラム
+ nenkin.kosei.m.25,00000,FY2024,147563,人,https://www.mhlw.go.jp/content/001780487.pdf,2026-12-29,nenkin_gaikyo,,プログラム
++nenkin.kosei.m.25,00000,FY2025,172087,人,https://www.mhlw.go.jp/content/001778802.pdf,2026-12-29,nenkin_gaikyo,参考資料3,プログラム
+ nenkin.kosei.m.26,00000,FY2024,92856,人,https://www.mhlw.go.jp/content/001780487.pdf,2026-12-29,nenkin_gaikyo,,プログラム
++nenkin.kosei.m.26,00000,FY2025,110856,人,https://www.mhlw.go.jp/content/001778802.pdf,2026-12-29,nenkin_gaikyo,参考資料3,プログラム
+ nenkin.kosei.m.27,00000,FY2024,54156,人,https://www.mhlw.go.jp/content/001780487.pdf,2026-12-29,nenkin_gaikyo,,プログラム
++nenkin.kosei.m.27,00000,FY2025,67547,人,https://www.mhlw.go.jp/content/001778802.pdf,2026-12-29,nenkin_gaikyo,参考資料3,プログラム
+ nenkin.kosei.m.28,00000,FY2024,29810,人,https://www.mhlw.go.jp/content/001780487.pdf,2026-12-29,nenkin_gaikyo,,プログラム
++nenkin.kosei.m.28,00000,FY2025,37913,人,https://www.mhlw.go.jp/content/001778802.pdf,2026-12-29,nenkin_gaikyo,参考資料3,プログラム
+ nenkin.kosei.m.29,00000,FY2024,14935,人,https://www.mhlw.go.jp/content/001780487.pdf,2026-12-29,nenkin_gaikyo,,プログラム
++nenkin.kosei.m.29,00000,FY2025,20371,人,https://www.mhlw.go.jp/content/001778802.pdf,2026-12-29,nenkin_gaikyo,参考資料3,プログラム
+ nenkin.kosei.m.30,00000,FY2024,18801,人,https://www.mhlw.go.jp/content/001780487.pdf,2026-12-29,nenkin_gaikyo,,プログラム
++nenkin.kosei.m.30,00000,FY2025,24165,人,https://www.mhlw.go.jp/content/001778802.pdf,2026-12-29,nenkin_gaikyo,参考資料3,プログラム
+ nenkin.kosei.total,00000,FY2024,16085696,人,https://www.mhlw.go.jp/content/001780487.pdf,2026-12-29,nenkin_gaikyo,,プログラム
++nenkin.kosei.total,00000,FY2025,15923251,人,https://www.mhlw.go.jp/content/001778802.pdf,2026-12-29,nenkin_gaikyo,参考資料3,プログラム
+ nenkin.raise,00000,FY2026,1.9,%,https://www.nenkin.go.jp/oshirase/taisetu/kojin/2026/202604/0401.html,2026-12-29,nenkin_kaitei,,プログラム
+ nenkin.shushi.benefit,00000,FY2024,553401,億円,https://www.mhlw.go.jp/content/12500000/001720885.pdf,2026-12-29,nenkin_shushi,,プログラム
+ nenkin.shushi.investment,00000,FY2024,20231,億円,https://www.mhlw.go.jp/content/12500000/001720885.pdf,2026-12-29,nenkin_shushi,,プログラム
+@@ -757,6 +894,7 @@ nenkin.support,00000,FY2026,5620,円,https://www.nenkin.go.jp/oshirase/taisetu/k
+ nenkin.support_raise,00000,FY2026,3.2,%,https://www.nenkin.go.jp/oshirase/taisetu/kojin/2026/202604/0401.html,2026-12-29,nenkin_kaitei,,プログラム
+ roudou.kyuka,00000,2018,52.4,%,https://www.mhlw.go.jp/toukei/itiran/roudou/jikan/syurou/25/dl/gaikyou.pdf,2026-12-29,kyuka,,取り込み
+ roudou.kyuka,00000,2024,66.9,%,https://www.mhlw.go.jp/toukei/itiran/roudou/jikan/syurou/25/dl/gaikyou.pdf,2026-12-29,kyuka,,プログラム
++roudou.kyuka,00000,2025,68.5,%,https://www.mhlw.go.jp/toukei/itiran/roudou/jikan/syurou/26/dl/gaikyou.pdf,2026-12-29,kyuka,,プログラム
+ roudou.over60h,00000,2025,7.7,%,https://www.mhlw.go.jp/content/11200000/001757395.pdf,2026-12-29,karoshi_hakusho,,プログラム
+ roudou.unemployment,00000,1980,2.0,%,https://www.jil.go.jp/kokunai/statistics/shuyo/0206.html,2026-12-29,roudou,,取り込み
+ roudou.unemployment,00000,1981,2.2,%,https://www.jil.go.jp/kokunai/statistics/shuyo/0206.html,2026-12-29,roudou,,取り込み
+diff --git a/data/pension.json b/data/pension.json
+index 61af593..0333c23 100644
+--- a/data/pension.json
++++ b/data/pension.json
+@@ -1,33 +1,33 @@
+ [
+-{"low": 0, "label": "1万円未満", "kiso": 19523, "kiso_m": 1183, "kiso_f": 18340, "kosei": 43399, "kosei_m": 30446, "kosei_f": 12953},
+-{"low": 1, "label": "1〜2万円", "kiso": 71505, "kiso_m": 7154, "kiso_f": 64351, "kosei": 14137, "kosei_m": 10257, "kosei_f": 3880},
+-{"low": 2, "label": "2〜3万円", "kiso": 199242, "kiso_m": 28189, "kiso_f": 171053, "kosei": 35397, "kosei_m": 5404, "kosei_f": 29993},
+-{"low": 3, "label": "3〜4万円", "kiso": 648880, "kiso_m": 85509, "kiso_f": 563371, "kosei": 68210, "kosei_m": 5185, "kosei_f": 63025},
+-{"low": 4, "label": "4〜5万円", "kiso": 771673, "kiso_m": 142939, "kiso_f": 628734, "kosei": 76692, "kosei_m": 14747, "kosei_f": 61945},
+-{"low": 5, "label": "5〜6万円", "kiso": 912269, "kiso_m": 151682, "kiso_f": 760587, "kosei": 108447, "kosei_m": 39134, "kosei_f": 69313},
+-{"low": 6, "label": "6〜7万円", "kiso": 1199789, "kiso_m": 265747, "kiso_f": 934042, "kosei": 315106, "kosei_m": 134214, "kosei_f": 180892},
+-{"low": 7, "label": "7〜8万円", "kiso": 619864, "kiso_m": 148474, "kiso_f": 471390, "kosei": 578950, "kosei_m": 230186, "kosei_f": 348764},
+-{"low": 8, "label": "8〜9万円", "kiso": 0, "kiso_m": 0, "kiso_f": 0, "kosei": 802179, "kosei_m": 260278, "kosei_f": 541901},
+-{"low": 9, "label": "9〜10万円", "kiso": 0, "kiso_m": 0, "kiso_f": 0, "kosei": 1011457, "kosei_m": 260099, "kosei_f": 751358},
+-{"low": 10, "label": "10〜11万円", "kiso": 0, "kiso_m": 0, "kiso_f": 0, "kosei": 1112828, "kosei_m": 298838, "kosei_f": 813990},
+-{"low": 11, "label": "11〜12万円", "kiso": 0, "kiso_m": 0, "kiso_f": 0, "kosei": 1071485, "kosei_m": 376357, "kosei_f": 695128},
+-{"low": 12, "label": "12〜13万円", "kiso": 0, "kiso_m": 0, "kiso_f": 0, "kosei": 979155, "kosei_m": 456689, "kosei_f": 522466},
+-{"low": 13, "label": "13〜14万円", "kiso": 0, "kiso_m": 0, "kiso_f": 0, "kosei": 923506, "kosei_m": 549337, "kosei_f": 374169},
+-{"low": 14, "label": "14〜15万円", "kiso": 0, "kiso_m": 0, "kiso_f": 0, "kosei": 929264, "kosei_m": 657775, "kosei_f": 271489},
+-{"low": 15, "label": "15〜16万円", "kiso": 0, "kiso_m": 0, "kiso_f": 0, "kosei": 965035, "kosei_m": 764713, "kosei_f": 200322},
+-{"low": 16, "label": "16〜17万円", "kiso": 0, "kiso_m": 0, "kiso_f": 0, "kosei": 1001322, "kosei_m": 853718, "kosei_f": 147604},
+-{"low": 17, "label": "17〜18万円", "kiso": 0, "kiso_m": 0, "kiso_f": 0, "kosei": 1031951, "kosei_m": 926462, "kosei_f": 105489},
+-{"low": 18, "label": "18〜19万円", "kiso": 0, "kiso_m": 0, "kiso_f": 0, "kosei": 1026888, "kosei_m": 955327, "kosei_f": 71561},
+-{"low": 19, "label": "19〜20万円", "kiso": 0, "kiso_m": 0, "kiso_f": 0, "kosei": 962615, "kosei_m": 913998, "kosei_f": 48617},
+-{"low": 20, "label": "20〜21万円", "kiso": 0, "kiso_m": 0, "kiso_f": 0, "kosei": 853591, "kosei_m": 820204, "kosei_f": 33387},
+-{"low": 21, "label": "21〜22万円", "kiso": 0, "kiso_m": 0, "kiso_f": 0, "kosei": 704633, "kosei_m": 682702, "kosei_f": 21931},
+-{"low": 22, "label": "22〜23万円", "kiso": 0, "kiso_m": 0, "kiso_f": 0, "kosei": 523958, "kosei_m": 509842, "kosei_f": 14116},
+-{"low": 23, "label": "23〜24万円", "kiso": 0, "kiso_m": 0, "kiso_f": 0, "kosei": 350004, "kosei_m": 341191, "kosei_f": 8813},
+-{"low": 24, "label": "24〜25万円", "kiso": 0, "kiso_m": 0, "kiso_f": 0, "kosei": 230211, "kosei_m": 224720, "kosei_f": 5491},
+-{"low": 25, "label": "25〜26万円", "kiso": 0, "kiso_m": 0, "kiso_f": 0, "kosei": 150796, "kosei_m": 147563, "kosei_f": 3233},
+-{"low": 26, "label": "26〜27万円", "kiso": 0, "kiso_m": 0, "kiso_f": 0, "kosei": 94667, "kosei_m": 92856, "kosei_f": 1811},
+-{"low": 27, "label": "27〜28万円", "kiso": 0, "kiso_m": 0, "kiso_f": 0, "kosei": 55083, "kosei_m": 54156, "kosei_f": 927},
+-{"low": 28, "label": "28〜29万円", "kiso": 0, "kiso_m": 0, "kiso_f": 0, "kosei": 30289, "kosei_m": 29810, "kosei_f": 479},
+-{"low": 29, "label": "29〜30万円", "kiso": 0, "kiso_m": 0, "kiso_f": 0, "kosei": 15158, "kosei_m": 14935, "kosei_f": 223},
+-{"low": 30, "label": "30万円以上", "kiso": 0, "kiso_m": 0, "kiso_f": 0, "kosei": 19283, "kosei_m": 18801, "kosei_f": 482}
++{"low": 0, "label": "1万円未満", "kiso": 16531, "kiso_m": 1115, "kiso_f": 15416, "kosei": 6525, "kosei_m": 3942, "kosei_f": 2583},
++{"low": 1, "label": "1〜2万円", "kiso": 62720, "kiso_m": 6385, "kiso_f": 56335, "kosei": 5949, "kosei_m": 3932, "kosei_f": 2017},
++{"low": 2, "label": "2〜3万円", "kiso": 173404, "kiso_m": 25989, "kiso_f": 147415, "kosei": 27775, "kosei_m": 3142, "kosei_f": 24633},
++{"low": 3, "label": "3〜4万円", "kiso": 453379, "kiso_m": 58506, "kiso_f": 394873, "kosei": 60103, "kosei_m": 2045, "kosei_f": 58058},
++{"low": 4, "label": "4〜5万円", "kiso": 817508, "kiso_m": 145423, "kiso_f": 672085, "kosei": 64652, "kosei_m": 5549, "kosei_f": 59103},
++{"low": 5, "label": "5〜6万円", "kiso": 838900, "kiso_m": 139084, "kiso_f": 699816, "kosei": 85674, "kosei_m": 22012, "kosei_f": 63662},
++{"low": 6, "label": "6〜7万円", "kiso": 1186433, "kiso_m": 263396, "kiso_f": 923037, "kosei": 259974, "kosei_m": 103364, "kosei_f": 156610},
++{"low": 7, "label": "7〜8万円", "kiso": 662127, "kiso_m": 153074, "kiso_f": 509053, "kosei": 527963, "kosei_m": 206587, "kosei_f": 321376},
++{"low": 8, "label": "8〜9万円", "kiso": 0, "kiso_m": 0, "kiso_f": 0, "kosei": 730229, "kosei_m": 239729, "kosei_f": 490500},
++{"low": 9, "label": "9〜10万円", "kiso": 0, "kiso_m": 0, "kiso_f": 0, "kosei": 932317, "kosei_m": 236492, "kosei_f": 695825},
++{"low": 10, "label": "10〜11万円", "kiso": 0, "kiso_m": 0, "kiso_f": 0, "kosei": 1069604, "kosei_m": 260955, "kosei_f": 808649},
++{"low": 11, "label": "11〜12万円", "kiso": 0, "kiso_m": 0, "kiso_f": 0, "kosei": 1059655, "kosei_m": 330915, "kosei_f": 728740},
++{"low": 12, "label": "12〜13万円", "kiso": 0, "kiso_m": 0, "kiso_f": 0, "kosei": 980881, "kosei_m": 411447, "kosei_f": 569434},
++{"low": 13, "label": "13〜14万円", "kiso": 0, "kiso_m": 0, "kiso_f": 0, "kosei": 913663, "kosei_m": 500208, "kosei_f": 413455},
++{"low": 14, "label": "14〜15万円", "kiso": 0, "kiso_m": 0, "kiso_f": 0, "kosei": 906520, "kosei_m": 606280, "kosei_f": 300240},
++{"low": 15, "label": "15〜16万円", "kiso": 0, "kiso_m": 0, "kiso_f": 0, "kosei": 943899, "kosei_m": 720710, "kosei_f": 223189},
++{"low": 16, "label": "16〜17万円", "kiso": 0, "kiso_m": 0, "kiso_f": 0, "kosei": 984406, "kosei_m": 818700, "kosei_f": 165706},
++{"low": 17, "label": "17〜18万円", "kiso": 0, "kiso_m": 0, "kiso_f": 0, "kosei": 1017902, "kosei_m": 896884, "kosei_f": 121018},
++{"low": 18, "label": "18〜19万円", "kiso": 0, "kiso_m": 0, "kiso_f": 0, "kosei": 1026907, "kosei_m": 943656, "kosei_f": 83251},
++{"low": 19, "label": "19〜20万円", "kiso": 0, "kiso_m": 0, "kiso_f": 0, "kosei": 978405, "kosei_m": 922036, "kosei_f": 56369},
++{"low": 20, "label": "20〜21万円", "kiso": 0, "kiso_m": 0, "kiso_f": 0, "kosei": 887093, "kosei_m": 847856, "kosei_f": 39237},
++{"low": 21, "label": "21〜22万円", "kiso": 0, "kiso_m": 0, "kiso_f": 0, "kosei": 752465, "kosei_m": 726732, "kosei_f": 25733},
++{"low": 22, "label": "22〜23万円", "kiso": 0, "kiso_m": 0, "kiso_f": 0, "kosei": 585535, "kosei_m": 568975, "kosei_f": 16560},
++{"low": 23, "label": "23〜24万円", "kiso": 0, "kiso_m": 0, "kiso_f": 0, "kosei": 406818, "kosei_m": 396063, "kosei_f": 10755},
++{"low": 24, "label": "24〜25万円", "kiso": 0, "kiso_m": 0, "kiso_f": 0, "kosei": 265999, "kosei_m": 259421, "kosei_f": 6578},
++{"low": 25, "label": "25〜26万円", "kiso": 0, "kiso_m": 0, "kiso_f": 0, "kosei": 176183, "kosei_m": 172087, "kosei_f": 4096},
++{"low": 26, "label": "26〜27万円", "kiso": 0, "kiso_m": 0, "kiso_f": 0, "kosei": 113246, "kosei_m": 110856, "kosei_f": 2390},
++{"low": 27, "label": "27〜28万円", "kiso": 0, "kiso_m": 0, "kiso_f": 0, "kosei": 68838, "kosei_m": 67547, "kosei_f": 1291},
++{"low": 28, "label": "28〜29万円", "kiso": 0, "kiso_m": 0, "kiso_f": 0, "kosei": 38582, "kosei_m": 37913, "kosei_f": 669},
++{"low": 29, "label": "29〜30万円", "kiso": 0, "kiso_m": 0, "kiso_f": 0, "kosei": 20719, "kosei_m": 20371, "kosei_f": 348},
++{"low": 30, "label": "30万円以上", "kiso": 0, "kiso_m": 0, "kiso_f": 0, "kosei": 24770, "kosei_m": 24165, "kosei_f": 605}
+ ]
+diff --git a/data/pension_avg.json b/data/pension_avg.json
+index 8ddf929..ee9c139 100644
+--- a/data/pension_avg.json
++++ b/data/pension_avg.json
+@@ -1,5 +1,5 @@
+ [
+-{"id": "kiso", "label": "基礎年金のみの人の平均", "amount": 54412, "as_of": "令和6年度末"},
++{"id": "kiso", "label": "基礎年金のみの人の平均", "amount": 55714, "as_of": "令和7年度末"},
+ {"id": "kiso_full", "label": "基礎年金の満額", "amount": 70608, "as_of": "令和8年度"},
+-{"id": "kosei", "label": "厚生年金の人の平均(基礎年金を含む)", "amount": 150289, "as_of": "令和6年度末"}
++{"id": "kosei", "label": "厚生年金の人の平均(基礎年金を含む)", "amount": 154001, "as_of": "令和7年度末"}
+ ]
+diff --git a/data/questions.json b/data/questions.json
+index 2cde83e..0a36d66 100644
+--- a/data/questions.json
++++ b/data/questions.json
+@@ -52,12 +52,12 @@
+       {
+         "name": "厚生年金保険・国民年金事業の概況",
+         "publisher": "厚生労働省",
+-        "url": "https://www.mhlw.go.jp/content/001617995.pdf",
++        "url": "https://www.mhlw.go.jp/content/001778802.pdf",
+         "frequency": "年1回(12月ごろ)",
+         "method": "手動",
+         "data": "年金月額階級別の受給権者数と平均年金月額(基礎年金のみ、厚生年金)",
+         "file": "data/pension.json",
+-        "as_of": "令和6年度末",
++        "as_of": "令和7年度末",
+         "source_id": "nenkin_gaikyo"
+       },
+       {
+diff --git a/data/sources.json b/data/sources.json
+index cf2d391..c25885a 100644
+--- a/data/sources.json
++++ b/data/sources.json
+@@ -1,7 +1,7 @@
+ [
+ {"id": "hihogo", "name": "被保護者調査(月ごとの概数)", "publisher": "厚生労働省", "page": "https://www.mhlw.go.jp/toukei/list/74-16.html", "url": "https://www.mhlw.go.jp/toukei/saikin/hw/hihogosya/m2026/dl/09-01.pdf", "who": "program", "months": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12], "period": "2026-09", "as_of": "2026年9月", "next": "2026-12", "checked": "2026-12-29", "look": {"next": ["https://www.mhlw.go.jp/toukei/saikin/hw/hihogosya/m{y}/dl/{mm}-01.pdf"]}, "late": 6},
+-{"id": "hihogo_nendo", "name": "被保護者調査(1年の平均)", "publisher": "厚生労働省", "page": "https://www.mhlw.go.jp/toukei/list/74-16.html", "url": "https://www.mhlw.go.jp/toukei/list/74-16.html", "who": "program", "months": [6], "period": "FY2024", "as_of": "2024年度", "next": "2026-12", "checked": "2026-12-29", "look": {"compute": "hihogo_nendo"}, "how": "月ごとの概数12か月分の平均。2024年度は確定値905,933に対して905,945で、差は0.01%未満"},
+-{"id": "nenkin_gaikyo", "name": "厚生年金保険・国民年金事業の概況", "publisher": "厚生労働省", "page": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000106808_1.html", "url": "https://www.mhlw.go.jp/content/001617995.pdf", "who": "program", "months": [12], "period": "FY2024", "as_of": "令和6年度末", "next": "2026-12", "checked": "2026-12-29", "look": {"page": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000106808_1.html", "link": "^令和[\\d０-９元]+年度 PDF形式"}},
++{"id": "hihogo_nendo", "name": "被保護者調査(1年の平均)", "publisher": "厚生労働省", "page": "https://www.mhlw.go.jp/toukei/list/74-16.html", "url": "https://www.mhlw.go.jp/toukei/list/74-16.html", "who": "program", "months": [6], "period": "FY2025", "as_of": "2025年度", "next": "2027-06", "checked": "2026-12-29", "look": {"compute": "hihogo_nendo"}, "how": "月ごとの概数12か月分の平均。2024年度は確定値905,933に対して905,945で、差は0.01%未満"},
++{"id": "nenkin_gaikyo", "name": "厚生年金保険・国民年金事業の概況", "publisher": "厚生労働省", "page": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000106808_1.html", "url": "https://www.mhlw.go.jp/content/001778802.pdf", "who": "program", "months": [12], "period": "FY2025", "as_of": "令和7年度末", "next": "2027-12", "checked": "2026-12-29", "look": {"page": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000106808_1.html", "link": "^令和[\\d０-９元]+年度 PDF形式"}},
+ {"id": "nenkin_kaitei", "name": "年金額の改定", "publisher": "日本年金機構", "page": "https://www.nenkin.go.jp/oshirase/taisetu/kojin/2026/202604/0401.html", "url": "https://www.nenkin.go.jp/oshirase/taisetu/kojin/2026/202604/0401.html", "who": "program", "months": [4], "period": "FY2026", "as_of": "令和8年度", "next": "2027-04", "checked": "2026-12-29", "look": {"next": ["https://www.nenkin.go.jp/oshirase/taisetu/kojin/{y}/{y}04/0401.html"]}},
+ {"id": "nenkin_shushi", "name": "公的年金の単年度収支状況", "publisher": "厚生労働省", "page": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000128082.html", "url": "https://www.mhlw.go.jp/content/12500000/001720885.pdf", "who": "program", "months": [7], "period": "FY2024", "as_of": "令和6年度", "next": "2027-07", "checked": "2026-12-29", "look": {"page": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000128082.html", "link": "年度.*単年度収支状況"}},
+ {"id": "gpif", "name": "GPIF 業務概況書", "publisher": "年金積立金管理運用独立行政法人(GPIF)", "page": "https://www.gpif.go.jp/operation/last-years-results.html", "url": "https://www.mhlw.go.jp/content/12501000/001728095.pdf", "who": "program", "months": [7], "period": "FY2025", "as_of": "2025年度", "next": "2027-07", "checked": "2026-12-29", "look": {"page": "https://www.gpif.go.jp/operation/last-years-results.html", "link": "業務概況書.*PDF", "year": "(20\\d\\d)年度の運用状況"}, "pages": 60},
+@@ -13,11 +13,11 @@
+ {"id": "jinkou", "name": "人口動態統計(確定数)", "publisher": "厚生労働省", "page": "https://www.mhlw.go.jp/toukei/list/81-1a.html", "url": "https://www.mhlw.go.jp/toukei/saikin/hw/jinkou/kakutei25/dl/10_tfrR07.pdf", "who": "program", "months": [9], "period": "2025", "as_of": "2025年", "next": "2027-09", "checked": "2026-12-29", "look": {"index": "https://www.mhlw.go.jp/toukei/saikin/hw/jinkou/kakutei{yy}/index.html", "link": "合計特殊出生率について"}},
+ {"id": "roudou", "name": "労働力調査(長期の失業率)", "publisher": "総務省", "page": "https://www.jil.go.jp/kokunai/statistics/shuyo/0206.html", "url": "https://www.jil.go.jp/kokunai/statistics/shuyo/0206.html", "who": "program", "months": [2], "period": "2025", "as_of": "2025年", "next": "2027-02", "checked": "2026-12-29", "look": {"same": "https://www.jil.go.jp/kokunai/statistics/shuyo/0206.html"}},
+ {"id": "jumin_ido", "name": "住民基本台帳人口移動報告", "publisher": "総務省統計局", "page": "https://www.stat.go.jp/data/idou/index.html", "url": "https://www.stat.go.jp/data/idou/2025np/jissu/pdf/2025all.pdf", "who": "program", "months": [2], "period": "2025", "as_of": "2025年", "next": "2027-02", "checked": "2026-12-29", "look": {"index": "https://www.stat.go.jp/data/idou/{y}np/jissu/youyaku/index.html", "link": "pdf/(20\\d\\d)?all\\.pdf"}},
+-{"id": "kyuka", "name": "就労条件総合調査(有給休暇の取得率)", "publisher": "厚生労働省", "page": "https://www.mhlw.go.jp/toukei/list/11-23c.html", "url": "https://www.mhlw.go.jp/toukei/itiran/roudou/jikan/syurou/25/dl/gaikyou.pdf", "who": "program", "months": [12], "period": "2024", "as_of": "2024年", "next": "2026-12", "checked": "2026-12-29", "look": {"next": ["https://www.mhlw.go.jp/toukei/itiran/roudou/jikan/syurou/{yy}/dl/gaikyou.pdf"], "shift": 1}},
++{"id": "kyuka", "name": "就労条件総合調査(有給休暇の取得率)", "publisher": "厚生労働省", "page": "https://www.mhlw.go.jp/toukei/list/11-23c.html", "url": "https://www.mhlw.go.jp/toukei/itiran/roudou/jikan/syurou/26/dl/gaikyou.pdf", "who": "program", "months": [12], "period": "2025", "as_of": "2025年", "next": "2027-12", "checked": "2026-12-29", "look": {"next": ["https://www.mhlw.go.jp/toukei/itiran/roudou/jikan/syurou/{yy}/dl/gaikyou.pdf"], "shift": 1}},
+ {"id": "karoshi_hakusho", "name": "過労死等防止対策白書", "publisher": "厚生労働省", "page": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000138529.html", "url": "https://www.mhlw.go.jp/content/11200000/001757395.pdf", "who": "program", "months": [10], "period": "2025", "as_of": "2025年", "next": "2027-10", "checked": "2026-12-29", "look": {"page": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000138529.html", "link": "年版過労死等防止対策白書", "hop": "概要版", "ahead": 1}},
+-{"id": "taiki", "name": "保育所等関連状況取りまとめ", "publisher": "こども家庭庁", "page": "https://www.cfa.go.jp/policies/hoiku/torimatome", "url": "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/b0a8057b-34bf-4c20-84fb-ae592708ca9b/c853cacb/20250828_policies_hoiku_torimatome_r7_01.pdf", "who": "program", "months": [9], "period": "2025", "as_of": "2025年4月", "next": "2026-12", "checked": "2026-12-29", "look": {"next": ["https://www.cfa.go.jp/policies/hoiku/torimatome/r{r}"]}},
++{"id": "taiki", "name": "保育所等関連状況取りまとめ", "publisher": "こども家庭庁", "page": "https://www.cfa.go.jp/policies/hoiku/torimatome", "url": "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/b0a8057b-34bf-4c20-84fb-ae592708ca9b/c853cacb/20250828_policies_hoiku_torimatome_r7_01.pdf", "who": "program", "months": [9], "period": "2025", "as_of": "2025年4月", "next": "2026-12", "checked": "2026-12-29", "look": {"next": ["https://www.cfa.go.jp/policies/hoiku/torimatome/r{r}"]}, "hold": "2026年4月"},
+ {"id": "seitou", "name": "政党交付金の交付決定", "publisher": "総務省", "page": "https://www.soumu.go.jp/senkyo/seiji_s/data_seitou/", "url": "https://www.soumu.go.jp/main_content/001067570.pdf", "who": "program", "months": [4], "period": "2026", "as_of": "2026年分", "next": "2027-04", "checked": "2026-12-29", "look": {"page": "https://www.soumu.go.jp/senkyo/seiji_s/data_seitou/", "link": "年分政党交付金の交付決定$", "hop": "報道資料"}},
+-{"id": "jicc", "name": "無担保の借り入れが5件以上ある人(信用情報の統計)", "publisher": "日本信用情報機構", "page": "https://www.jicc.co.jp/aboutus/credit-info/statistics", "url": "https://www.fsa.go.jp/policy/kashikin/tajusaimukondankai/20261028/siryou2.pdf", "who": "program", "months": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12], "period": "2025-03", "as_of": "2025年3月", "next": "2026-12", "checked": "2026-12-29", "look": {"pagelink": "https://www.jicc.co.jp/aboutus/credit-info/statistics", "link": "各種統計情報推移"}, "late": 6},
++{"id": "jicc", "name": "無担保の借り入れが5件以上ある人(信用情報の統計)", "publisher": "日本信用情報機構", "page": "https://www.jicc.co.jp/aboutus/credit-info/statistics", "url": "https://bucketeer-f4059c47-4409-4145-8d01-0770b258d15b.s3.amazonaws.com/a065i0000085VxNAAU/2026年4月～ 各種統計情報推移.pdf", "who": "program", "months": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12], "period": "2026-11", "as_of": "2026年11月", "next": "2026-12", "checked": "2026-12-29", "look": {"pagelink": "https://www.jicc.co.jp/aboutus/credit-info/statistics", "link": "各種統計情報推移"}, "late": 6},
+ {"id": "kyushoku", "name": "学校給食費の抜本的な負担軽減", "publisher": "文部科学省", "page": "https://www.mext.go.jp/a_menu/sports/syokuiku/kyu-lighten.html", "url": "https://www.mext.go.jp/a_menu/sports/syokuiku/kyu-lighten.html", "who": "program", "months": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12], "period": "現行", "as_of": "2026年4月から", "next": "2026-12", "checked": "2026-12-29", "look": {"same": "https://www.mext.go.jp/a_menu/sports/syokuiku/kyu-lighten.html"}, "late": 99},
+ {"id": "kakei_tanshin", "name": "家計調査 単身世帯 用途分類(年齢階級別)", "publisher": "総務省統計局", "page": "https://www.e-stat.go.jp/dbview?sid=0002190004", "url": "https://www.e-stat.go.jp/dbview?sid=0002190004", "who": "claude", "months": [2], "period": "2025", "as_of": "2025年", "next": "2027-02", "checked": "2026-12-29", "find": "e-Stat の画面で、65歳以上の設備修繕・維持、持家率、家賃地代、家賃を払う世帯の割合、住居の計を読む。修繕+家賃地代=住居の計", "later": "e-Stat の利用登録をすれば、プログラムで読める", "look": {"watch": "https://www.e-stat.go.jp/dbview?sid=0002190004", "text": "20\\d\\d年"}},
+ {"id": "k_tyosa_shotoku", "name": "国民生活基礎調査(所得の分布 第21表)", "publisher": "厚生労働省", "page": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00450061", "url": "https://www.e-stat.go.jp/dbview?sid=0002137132", "who": "claude", "months": [7], "period": "2024", "as_of": "2024年調査", "next": "2026-12", "checked": "2026-12-29", "find": "e-Stat で、その年の調査の「所得」の表から、高齢者世帯の所得金額階級別の割合(50万円刻みで300万円まで)、中央値、平均を読む", "later": "e-Stat の利用登録をすれば、プログラムで読める", "look": {"watch": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00450061", "text": "令和\\d+年国民生活基礎調査"}},
+diff --git a/data/watch.json b/data/watch.json
+index 426b997..a8d6973 100644
+--- a/data/watch.json
++++ b/data/watch.json
+@@ -3,6 +3,96 @@
+   "令和3年国民生活基礎調査",
+   "令和4年国民生活基礎調査",
+   "令和5年国民生活基礎調査",
+-  "令和6年国民生活基礎調査"
+- ]
+-}
+\ No newline at end of file
++  "令和6年国民生活基礎調査",
++  "令和7年国民生活基礎調査"
++ ],
++ "kakei_tanshin": [
++  "2007年",
++  "2008年",
++  "2009年",
++  "2010年",
++  "2011年",
++  "2012年",
++  "2013年",
++  "2014年",
++  "2015年",
++  "2016年",
++  "2017年",
++  "2018年",
++  "2019年",
++  "2020年",
++  "2021年",
++  "2022年",
++  "2023年",
++  "2024年",
++  "2025年"
++ ],
++ "futan_kokusai": [
++  "7ef0ad38372e33cdcbaaaf62d1eb7e2dec49f768"
++ ],
++ "houjin": [
++  "令和7年度(PDF:6866KB) https://www.mof.go.jp/pri/reference/ssc/results/r7.pdf"
++ ],
++ "kougaku": [
++  "高額療養費制度の見直しについて（ポスター）［PDF形式：705KB］ https://www.mhlw.go.jp/file/06-Seisakujouhou-12400000-Hokenkyoku/0000171931.pdf",
++  "高額療養費制度の見直しについて（ポスター）［PDF形式：705KB］ https://www.mhlw.go.jp/file/06-Seisakujouhou-12400000-Hokenkyoku/0000209856.pdf",
++  "高額療養費制度の見直しについて（リーフレット）［6.6MB］ https://www.mhlw.go.jp/content/001725284.pdf",
++  "高額療養費制度の見直しについて（リーフレット）［PDF形式：897KB］ https://www.mhlw.go.jp/file/06-Seisakujouhou-12400000-Hokenkyoku/0000158766.pdf",
++  "高額療養費制度の見直しについて（リーフレット）［PDF形式：897KB］ https://www.mhlw.go.jp/file/06-Seisakujouhou-12400000-Hokenkyoku/0000209857.pdf",
++  "高額療養費制度の見直しについて（令和８年８月診療分から）［1.1MB］ https://www.mhlw.go.jp/content/001726232.pdf",
++  "高額療養費制度の見直しについて（見直し概要）［PDF形式：529KB］ https://www.mhlw.go.jp/file/06-Seisakujouhou-12400000-Hokenkyoku/0000209855.pdf",
++  "高額療養費制度の見直しについて（見直し概要）［PDF形式：529KB］ https://www.mhlw.go.jp/file/06-Seisakujouhou-12400000-Hokenkyoku/0000209863.pdf"
++ ],
++ "senkyo": [
++  "第44回衆議院議員総選挙・最高裁判所裁判官国民審査（17.9.11執行） https://www.soumu.go.jp/senkyo/senkyo_s/data/shugiin44/index.html",
++  "第45回衆議院議員総選挙・最高裁判所裁判官国民審査（21.8.30執行） https://www.soumu.go.jp/senkyo/senkyo_s/data/shugiin45/index.html",
++  "第46回衆議院議員総選挙・最高裁判所裁判官国民審査（24.12.16執行） https://www.soumu.go.jp/senkyo/senkyo_s/data/shugiin46/index.html",
++  "第47回衆議院議員総選挙・最高裁判所裁判官国民審査（26.12.14執行） https://www.soumu.go.jp/senkyo/senkyo_s/data/shugiin47/index.html",
++  "第48回衆議院議員総選挙・最高裁判所裁判官国民審査（29.10.22執行） https://www.soumu.go.jp/main_content/000612972.pdf",
++  "第48回衆議院議員総選挙・最高裁判所裁判官国民審査（29.10.22執行） https://www.soumu.go.jp/senkyo/senkyo_s/data/shugiin48/index.html",
++  "第49回衆議院議員総選挙・最高裁判所裁判官国民審査（3.10.31執行） https://www.soumu.go.jp/main_content/000930924.pdf",
++  "第49回衆議院議員総選挙・最高裁判所裁判官国民審査（3.10.31執行） https://www.soumu.go.jp/senkyo/senkyo_s/data/shugiin49/index.html",
++  "第50回衆議院議員総選挙・最高裁判所裁判官国民審査（6.10.27執行） https://www.soumu.go.jp/senkyo/senkyo_s/data/shugiin50/index.html",
++  "第51回衆議院議員総選挙・最高裁判所裁判官国民審査（8.2.8 執行） https://www.soumu.go.jp/senkyo/senkyo_s/data/shugiin51/index.html"
++ ],
++ "senkyo_nendai": [
++  "第48回衆議院議員総選挙",
++  "第50回衆議院議員総選挙",
++  "第51回衆議院議員総選挙"
++ ],
++ "jutaku": [
++  " https://www.stat.go.jp/data/jyutaku/2023/tyousake.html",
++  "令和5年住宅・土地統計調査 住宅の構造等に関する集計（確報集計）結果 https://www.stat.go.jp/data/jyutaku/2023/tyousake.html",
++  "令和5年住宅・土地統計調査 住宅及び世帯に関する基本集計（確報集計）結果 https://www.stat.go.jp/data/jyutaku/2023/tyousake.html",
++  "令和5年住宅・土地統計調査 住宅数概数集計（速報集計）結果 https://www.stat.go.jp/data/jyutaku/2023/gaisuu.html",
++  "令和5年住宅・土地統計調査 土地集計（確報集計）結果 https://www.stat.go.jp/data/jyutaku/2023/tyousake.html",
++  "平成30年住宅・土地統計調査結果のページはこちら https://www.stat.go.jp/data/jyutaku/2018/tyousake.html#1",
++  "調査の結果 https://www.stat.go.jp/data/jyutaku/2023/tyousake.html"
++ ],
++ "shorai_suikei": [
++  "日本の世帯数将来推計（全国） https://www.ipss.go.jp/pp-ajsetai/j/HPRJ2024/t-page.asp"
++ ],
++ "zaisei_kensho": [
++  "令和元年以前の財政検証等について https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/nenkin/nenkin/zaisei-kensyo/index.html#h2_free5",
++  "令和元年財政検証結果等について https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/nenkin/nenkin/zaisei-kensyo/R1zaisei_kensyo.html",
++  "令和６（2024）年財政検証、オプション試算及び年金額の分布推計の概要［3.5MB］ https://www.mhlw.go.jp/content/12500000/2024report1.pdf",
++  "令和６（2024）年財政検証の資料 https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/nenkin/nenkin/zaisei-kensyo/index.html#h2_free1",
++  "令和６（2024）年財政検証結果の概要［1.7MB］ https://www.mhlw.go.jp/content/001270476.pdf",
++  "令和６（2024）年財政検証結果レポート https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/nenkin/nenkin/zaisei-kensyo/R6suuri_report.html",
++  "令和６（2024）年財政検証結果（詳細版） https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/nenkin/nenkin/zaisei-kensyo/index.html#h2_free3",
++  "令和６（2024）年財政検証関連資料①［11.3MB］ https://www.mhlw.go.jp/content/001299208.pdf",
++  "令和６（2024）年財政検証関連資料②－年金額の分布推計－［2.6MB］ https://www.mhlw.go.jp/content/001270498.pdf",
++  "国民年金及び厚生年金に係る財政の現況及び見通し（詳細結果）－令和６（2024）年財政検証詳細結果（財政見通し等）－［99 https://www.mhlw.go.jp/content/001270532.pdf",
++  "国民年金及び厚生年金に係る財政の現況及び見通し－令和６（2024）年財政検証結果－［3.2MB］ https://www.mhlw.go.jp/content/001270530.pdf",
++  "平成21年財政検証結果等について https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/nenkin/nenkin/zaisei-kensyo/h21zaisei_kensyo.html",
++  "平成26年財政検証結果等について https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/nenkin/nenkin/zaisei-kensyo/h26zaisei_kensyo.html",
++  "財政検証詳細結果等１（Zipファイル）［ZIP形式：28,286KB］ https://www.mhlw.go.jp/content/001286770.zip",
++  "財政検証詳細結果等２（Zipファイル）［ZIP形式：37,319KB］ https://www.mhlw.go.jp/content/001286771.zip",
++  "財政検証詳細結果等３（Zipファイル）［ZIP形式：371KB］ https://www.mhlw.go.jp/content/001270447.zip",
++  "財政検証詳細結果等４（Zipファイル） [ZIP形式：14,645KB] https://www.mhlw.go.jp/content/001365945.zip"
++ ],
++ "infra50": [
++  "9197cd3afac578bd4520976d5cd595362ed12f5b"
++ ],
++ "kokusei": []
++}
+diff --git a/nenkin/kuwashiku/index.html b/nenkin/kuwashiku/index.html
+index 8664cda..5763818 100644
+--- a/nenkin/kuwashiku/index.html
++++ b/nenkin/kuwashiku/index.html
+@@ -144,7 +144,7 @@ footer{font-size:13px;color:var(--muted)}
+     </ul>
+     <div class="chart" id="chart"></div>
+     <p>基礎年金のみの <b data-n="kiso_total_man">—</b>万人のうち、<b data-n="kiso_under7_man">—</b>万人(<b data-n="kiso_under7_pct">—</b>%)は月7万円未満で、家賃がなくても最低限の額に届きません。その <b data-n="kiso_women_pct">—</b>%は女性です。厚生年金を受け取る <b data-n="kosei_total_man">—</b>万人でも、月 <b data-n="rent_lo_man">—</b>万円未満の人が <b data-n="kosei_under_lo_man">—</b>万人(<b data-n="kosei_under_lo_pct">—</b>%)、月 <b data-n="rent_hi_man">—</b>万円未満の人が <b data-n="kosei_under_hi_man">—</b>万人(<b data-n="kosei_under_hi_pct">—</b>%)います。賃貸で一人暮らしになれば、厚生年金があっても足りない人が少なくないということです。</p>
+-    <details class="note"><summary>計算のしかたと注意</summary><p class="muted">ここでは、あえて一人ひとりの年金額で見ています。憲法25条が保障する最低限度の生活は個人の権利であり、一人で暮らすことになったときに自分の年金で届くかどうかを示すためです。帯より左にいる人には、配偶者の年金や仕事の収入、貯蓄と合わせて暮らしている人も含まれ、全員が今困窮しているわけではありません。ただ、死別や離別でその支えがなくなれば、自分の年金だけでは目安に届かなくなります。なお、生活保護を受けられるかどうかは、個人ではなく世帯単位で判定されます。また、65歳以上の8割以上は持ち家に住んでいるので、家賃を含む水準が当てはまるのは一部の人です。年金額は令和6年度末、最低限の額は令和8年10月、家計簿は2025年の水準で、その間に年金は約4%引き上げられています。</p></details>
++    <details class="note"><summary>計算のしかたと注意</summary><p class="muted">ここでは、あえて一人ひとりの年金額で見ています。憲法25条が保障する最低限度の生活は個人の権利であり、一人で暮らすことになったときに自分の年金で届くかどうかを示すためです。帯より左にいる人には、配偶者の年金や仕事の収入、貯蓄と合わせて暮らしている人も含まれ、全員が今困窮しているわけではありません。ただ、死別や離別でその支えがなくなれば、自分の年金だけでは目安に届かなくなります。なお、生活保護を受けられるかどうかは、個人ではなく世帯単位で判定されます。また、65歳以上の8割以上は持ち家に住んでいるので、家賃を含む水準が当てはまるのは一部の人です。年金額は令和7年度末、最低限の額は令和8年10月、家計簿は2025年の水準で、その間に年金は約4%引き上げられています。</p></details>
+   </section>
+ 
+   <p class="group">それでも暮らせているのはなぜか</p>
+@@ -298,13 +298,13 @@ footer{font-size:13px;color:var(--muted)}
+   <details id="notes">
+     <summary>出典と、数字の読み方の注意</summary>
+     <ul>
+-      <li>年金月額の分布: <a href="https://www.mhlw.go.jp/content/001617995.pdf">厚生労働省「令和6年度 厚生年金保険・国民年金事業の概況」</a>参考資料3・4。「基礎年金のみ」は、厚生年金と共済の加入期間がない老齢基礎年金の受給権者と、旧国民年金の受給権者。厚生年金は民間企業の加入者(第1号)で、金額に基礎年金を含みます。公務員などの共済は入っていません。基礎年金のみの「7万円以上」は、7〜8万円の位置にまとめて描いています。</li>
++      <li>年金月額の分布: <a href="https://www.mhlw.go.jp/content/001778802.pdf">厚生労働省「令和7年度 厚生年金保険・国民年金事業の概況」</a>参考資料3・4。「基礎年金のみ」は、厚生年金と共済の加入期間がない老齢基礎年金の受給権者と、旧国民年金の受給権者。厚生年金は民間企業の加入者(第1号)で、金額に基礎年金を含みます。公務員などの共済は入っていません。基礎年金のみの「7万円以上」は、7〜8万円の位置にまとめて描いています。</li>
+       <li>家計簿: <a href="https://www.stat.go.jp/data/kakei/2025np/pdf/summary.pdf">総務省統計局「家計調査報告(家計収支編)2025年平均結果の概要」</a>の、65歳以上の単身無職世帯。「その他」は、その他の消費支出から交際費を除いた額。費目の呼び名は、分かりやすいように言い換えています。</li>
+       <li>賃貸の家賃: <a href="https://www.e-stat.go.jp/dbview?sid=0004021824">総務省統計局「令和5年住宅・土地統計調査」第96-2表</a>の、65歳以上の単身世帯(専用住宅)。公営の借家が月18,689円、民営借家が月50,847円、UR・公社が月59,814円(家賃0円を含む平均)。世帯数の内訳は同調査の結果の概要によります。</li>
+       <li>持ち家の修繕費: <a href="https://www.e-stat.go.jp/dbview?sid=0002190004">総務省統計局「家計調査」単身世帯 用途分類(年齢階級別)</a>の2025年、65歳以上。設備修繕・維持の平均(月6,291円)を持家率(85.0%)で割った計算値で、統計にそのまま載っている数字ではありません。働いている人も含みます。</li>
+       <li>最低限の額のうち生活費(生活扶助): <a href="https://www.mhlw.go.jp/content/001152601.pdf">厚生労働省「生活扶助基準額の算出方法」</a>と、同省が公表している世帯類型別の例(高齢者単身世帯・68歳、令和8年10月)。例の金額は二次情報で確認しました。75歳以上はこれよりやや低くなります。</li>
+       <li>最低限の額のうち家賃(住宅扶助): 厚生労働省の通知で定められた単身世帯の限度額。東京23区は53,700円、地方の例は青森県の3級地(町村部)で30,000円。<a href="https://kobekoubora.life.coocan.jp/202004juutakufujo.pdf">令和2年4月時点の限度額一覧の写し</a>などで確認しました。限度額は都道府県や市によって異なり、単身ではおよそ2.5万〜5.4万円の幅があります。支給されるのは、限度額までの実際の家賃です。</li>
+-      <li>年金の平均額と満額: 平均は上と同じ「事業の概況」(令和6年度末)。基礎年金の満額は<a href="https://www.nenkin.go.jp/oshirase/taisetu/kojin/2026/202604/0401.html">日本年金機構「令和8年4月分からの年金額等について」</a>。</li>
++      <li>年金の平均額と満額: 平均は上と同じ「事業の概況」(令和7年度末)。基礎年金の満額は<a href="https://www.nenkin.go.jp/oshirase/taisetu/kojin/2026/202604/0401.html">日本年金機構「令和8年4月分からの年金額等について」</a>。</li>
+       <li>持ち家と借家の割合: <a href="https://www.stat.go.jp/data/jyutaku/2023/pdf/kihon_gaiyou.pdf">総務省統計局「令和5年住宅・土地統計調査 基本集計結果」</a>。大阪市の数字は<a href="https://www.city.osaka.lg.jp/toshikeikaku/cmsfiles/contents/0000645/645639/R5zyuutyou-gaiyou.pdf">同市の結果の概要</a>。</li>
+       <li>高齢者世帯の所得の内訳、年金だけの世帯の割合、貯蓄、生活意識: <a href="https://www.mhlw.go.jp/toukei/saikin/hw/k-tyosa/k-tyosa25/dl/03.pdf">厚生労働省「2025年 国民生活基礎調査の概況」</a>。</li>
+       <li>配偶者のいない受給者の年金額の分布: 厚生労働省「年金制度基礎調査(老齢年金受給者実態調査)令和4年」を、<a href="https://financial-field.com/pension/entry-381945">記事の集計</a>で確認。</li>
+diff --git a/seiken/seiseki/index.html b/seiken/seiseki/index.html
+index b053081..7b21efa 100644
+--- a/seiken/seiseki/index.html
++++ b/seiken/seiseki/index.html
+@@ -125,7 +125,7 @@ details[open]>summary{margin-bottom:12px}
+     <p>この問いの出発点になった3つの実感を、数字と比べます。</p>
+     <div class="sedai">
+       <article><h3>お年寄り: 年金が、普通の生活に大きく足りない <span class="mark good">データが支える</span></h3>
+-        <p>基礎年金だけの人は、平均で月5.4万円です。持ち家でも、月に約10万円足りません。厚生年金の平均の15.0万円でも、民間の賃貸なら約5万円足りません。持ち家なら不足は1万円より小さく、住まいで大きく変わります。</p>
++        <p>基礎年金だけの人は、平均で月5.6万円です。持ち家でも、月に約10万円足りません。厚生年金の平均の15.4万円でも、民間の賃貸なら約5万円足りません。持ち家なら不足は1万円より小さく、住まいで大きく変わります。</p>
+         <p><strong>政策との関係:</strong> 年金の額は国が決めています。経済が過去30年と同じ調子なら、基礎年金は現役の手取りの36.2%から25.5%まで下がる見通しです。</p>
+         <p class="muted"><a href="../../nenkin/">年金だけで暮らせるのか</a>で、計算の中身を見られます。</p></article>
+       <article><h3>若い世代: 賃金が伸びない <span class="mark mix">一部違う</span></h3>

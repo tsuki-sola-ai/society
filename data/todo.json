@@ -1,0 +1,25 @@
+{
+ "claude": {
+  "k_tyosa_shotoku": {
+   "name": "国民生活基礎調査(所得の分布 第21表)",
+   "why": [
+    "公表ページに新しいものが出た: 令和7年国民生活基礎調査"
+   ],
+   "since": "2026-12-29",
+   "page": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00450061",
+   "url": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00450061",
+   "find": "e-Stat で、その年の調査の「所得」の表から、高齢者世帯の所得金額階級別の割合(50万円刻みで300万円まで)、中央値、平均を読む"
+  }
+ },
+ "sola": {
+  "taiki": {
+   "name": "保育所等関連状況取りまとめ",
+   "why": [
+    "増えたか減ったかの向きが変わる: 「減った」→「増えた」"
+   ],
+   "since": "2026-12-29",
+   "page": "https://www.cfa.go.jp/policies/hoiku/torimatome",
+   "as_of": "2026年4月"
+  }
+ }
+}
