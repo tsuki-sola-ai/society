@@ -23,9 +23,9 @@ with tempfile.TemporaryDirectory() as d:
     (d / "a").mkdir()
     for f in (d / "index.html", d / "a/index.html"):
         f.write_text(views.TAG)
-    table = {"/society": (200, '{"count":"3"}'), "/society/a": (404, '{"count":"0"}'), "TOTAL": (200, '{"count":"5"}')}
+    table = {"/society": (200, '{"count":"3"}'), "/society/a": (404, '{"count":"0"}')}
     got = views.collect(table.get, d, 0)
-    assert got["total"] == 5 and got["pages"] == {"/society": 3, "/society/a": 0}
+    assert got["total"] == 3 and got["pages"] == {"/society": 3, "/society/a": 0}
     # 取れないときは、前のファイルに触らない
     views.OUT = d / "views.json"
     views.OUT.write_text("前の数字")

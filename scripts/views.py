@@ -66,9 +66,9 @@ def collect(get=None, root=ROOT, wait=1):
     for p in paths(root):
         pages[p] = count(*get(p))
         time.sleep(wait)
-    total = count(*get("TOTAL"))
-    if not total or total < max(pages.values()):
-        raise ValueError(f"合計 {total} がおかしい")
+    total = sum(pages.values())            # GoatCounter の合計は別の時刻の数字が返り、足し算と合わないことがある
+    if not total:
+        raise ValueError("どのページも0回になっている")
     # GoatCounter は数字を最長4時間とっておいて返す。いちばん古い数字の時刻を「時点」にする
     now = datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=9))) - datetime.timedelta(seconds=getattr(get, "age", 0))
     return {"asof": now.isoformat(timespec="minutes"), "total": total, "pages": pages}
