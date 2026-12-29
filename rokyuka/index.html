@@ -7,7 +7,7 @@
 <meta name="description" content="早く直すべき橋やトンネルの数、これからの見込み、1人で支える量、海外の人口が減った町の成功と失敗を、公開データで確かめます。">
 <link rel="stylesheet" href="../assets/base.css">
 <link rel="stylesheet" href="../assets/lines.css">
-<link rel="stylesheet" href="../assets/rokyuka.css?v=6">
+<link rel="stylesheet" href="../assets/rokyuka.css?v=7">
 </head>
 <body>
 <main>
@@ -116,8 +116,8 @@
     <p class="muted">費用は2018年の推計で、その後の工事費の値上がりは入っていません。</p>
     <h3>橋だけで見ると、あと少しでは足りない</h3>
     <div class="zure">
-      <div><b>約7,000橋</b><p>県や市町村が、1年に直し終える数</p></div>
-      <div><b>約5,000橋</b><p>点検で、1年に新しく加わる「直すべき橋」の数</p></div>
+      <div><b><small>約</small>7,000<small>橋</small></b><p>県や市町村が、1年に直し終える数</p></div>
+      <div><b><small>約</small>5,000<small>橋</small></b><p>点検で、1年に新しく加わる「直すべき橋」の数</p></div>
     </div>
     <p>差し引きで減るのは、1年に約2,000です。直し終えていない橋は約4万あります。<strong>いまの予算の水準では、こわれる前に直す形に移るまで、約20年かかる</strong>と国は見ています。</p>
     <p>次の点検までの5年で片づけるなら、1年に約13,000橋、いまの約2倍の速さが要ります。お金も同じ割合で増えるとすると、国の補助事業で年に約3,700億円のところ、<strong>約6,900億円</strong>になる計算です。</p>
@@ -292,7 +292,7 @@
 </main>
 <script src="../assets/views.js"></script>
 <script src="../assets/lines.js"></script>
-<script src="../assets/rokyuka.js?v=6"></script>
+<script src="../assets/rokyuka.js?v=7"></script>
 <script>
 Promise.all(['rokyuka', 'rokyuka_map'].map((f) => fetch(`../data/${f}.json`).then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); }))).then(([d, map]) => rokyuka(document, { ...d, map }))
   .catch((e) => { console.error(e); document.querySelectorAll('[id^="z-"]').forEach((b) => { if (!b.childNodes.length) b.textContent = 'データを読み込めませんでした。'; }); });

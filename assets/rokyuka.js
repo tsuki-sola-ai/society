@@ -57,14 +57,14 @@ const prefMap = (box, d, o) => {
   let now = o.start, view = o.first;
   const pick = (n) => {
     now = n; sel.value = n; edge.setAttribute('d', d.map.shapes[n]);
-    const k = d.ken.find((x) => x.name === n), m = modes[view], v = m.of(k), at = `多いほうから${1 + d.ken.filter((x) => m.of(x) > v).length}番目`;
+    const k = d.ken.find((x) => x.name === n), m = modes[view], v = m.of(k), at = v === 0 ? `0の県は${d.ken.filter((x) => m.of(x) === 0).length}つ` : `多いほうから${1 + d.ken.filter((x) => m.of(x) > v).length}番目`;
     placeTip(stage, tip, shape[n], n, m.say(k), at);
     read.replaceChildren(el('strong', '', n), ': ' + (o.text ? o.text(k) : `${m.text(k)} ${at}です。`));
   };
   d.ken.forEach((k) => { const s = svgEl('path', { d: d.map.shapes[k.name] }); s.addEventListener('click', () => pick(k.name)); s.addEventListener('pointerenter', (e) => { if (e.pointerType === 'mouse') pick(k.name); }); shape[k.name] = s; svg.append(s); const p = el('option', '', k.name); p.value = k.name; sel.append(p); });
   const edge = svgEl('path', { class: 'edge' }); svg.append(edge, svgEl('path', { d: `M4 ${d.map.inset[1]}H${d.map.inset[0]}V6`, class: 'inset' }));
   // 数の多い所から描き、小さい丸が大きい丸に隠れないようにする
-  const spots = svgEl('g', { class: 'spots' }), spotKey = el('div', 'spotkey'), R = (c) => 3 + 1.2 * Math.sqrt(c);
+  const spots = svgEl('g', { class: 'spots' }), spotKey = el('div', 'spotkey'), R = (c) => 2 + 1.8 * Math.sqrt(c);
   if (o.dots) {
     [...o.dots.at].sort((a, b) => b[2] - a[2]).forEach(([, , c, x, y]) => spots.append(svgEl('circle', { cx: x, cy: y, r: R(c) })));
     svg.insertBefore(spots, edge);
