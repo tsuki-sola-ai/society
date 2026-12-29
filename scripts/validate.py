@@ -183,6 +183,39 @@ check(reserve["outlook"].get("kind") == "推計", "reserve: 見通しに 推計 
 for key in ["history", "latest", "flow", "financing", "outlook", "replacement", "kiso_full"]:
     check(bool(reserve[key].get("source", {}).get("url")), f"reserve: {key} に出典がない")
 
+# 老朽化: 47都道府県の合計が、国の公表値(道路メンテナンス年報 2025年度)と一致すること
+rokyuka = load("rokyuka.json")
+ken = rokyuka["ken"]
+check(len(ken) == 47 and len({tuple(k["at"]) for k in ken}) == 47, "rokyuka: 都道府県が47でないか、地図の位置が重なっている")
+for key, total in {"need": 48494, "started": 33541, "done": 21833, "bad": 44669, "bridges": 661931, "pop": 122972528}.items():
+    check(sum(k[key] for k in ken) == total, f"rokyuka: {key} の合計が公表値と合わない")
+check(all(k["done"] <= k["started"] <= k["need"] for k in ken), "rokyuka: 完了、着手、必要の大小が合わない")
+for s in rokyuka["size"]:
+    check(s["slow"] + s["fast"] <= 100 and 0 < s["done"] <= 100, f"rokyuka: {s['name']} の割合が範囲外")
+for s in rokyuka["school"]:
+    check(sum(s["n"]) == 1057, f"rokyuka: 学校の計画 {s['name']} の合計が1,057にならない")
+for s in rokyuka["kinds"]:
+    check(s["now"] < s["y2030"] < s["y2040"] <= 100, f"rokyuka: {s['name']} の50年以上の割合が増えていない")
+
+rmap = load("rokyuka_map.json")
+check(set(rmap["shapes"]) == {k["name"] for k in ken}, "rokyuka_map: 地図の都道府県が合わない")
+check(sum(u[2] for u in rmap["urgent"]) + sum(rmap["urgent_pref"].values()) == 480, "rokyuka_map: 緊急の橋の合計が公表値(14+466)と合わない")
+check(sum(k["soon"] for k in ken) == 44072 and sum(k["later"] for k in ken) == 325708 and sum(k["fine"] for k in ken) == 291554, "rokyuka: 段階ごとの橋の合計が公表値と合わない")
+
+# 文章の中の数字(data-f)は、データの値と同じにしておく。もとの数字とも合わせる
+import re
+facts = rokyuka["facts"]
+for page in ["rokyuka/index.html", "rokyuka/hoka/index.html"]:
+    for key, text in re.findall(r'data-f="(\w+)">([^<]*)<', (DATA.parent / page).read_text(encoding="utf-8")):
+        check(facts.get(key) == text, f"{page}: {key} の数字がデータと違う")
+by_soon = sorted(ken, key=lambda k: -k["soon"])
+per = sorted(k["bridges"] / k["pop"] * 1000 for k in ken)
+bridge, tunnel = rokyuka["danger"][:2]
+check([facts["top_ken"], facts["second_ken"]] == [k["name"] for k in by_soon[:2]] and [facts["top_n"], facts["second_n"]] == [f"{k['soon']:,}" for k in by_soon[:2]], "rokyuka: 橋の多い県の順位が文章と違う")
+check(facts["max_per"] == f"{per[-1]:.1f}" and facts["min_per"] == f"{per[0]:.1f}", "rokyuka: 千人当たりの橋の最大と最小が文章と違う")
+check(facts["bridge_share"] == str(round(bridge["of"] / (bridge["early"] + bridge["urgent"]))) and facts["tunnel_share"] == str(round(tunnel["of"] / (tunnel["early"] + tunnel["urgent"]))), "rokyuka: 何分の1かが文章と違う")
+check(facts["now50"] == str(rokyuka["kinds"][0]["now"]) and facts["y2040"] == str(rokyuka["kinds"][0]["y2040"]), "rokyuka: 50年以上の橋の割合が文章と違う")
+
 # 問いの台帳: 一覧と管理ページの元になる。ページとデータファイルが実在すること
 ROOT = DATA.parent
 questions = load("questions.json")

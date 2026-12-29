@@ -16,12 +16,13 @@ window.lineChart = (box, c) => {
   table.append(top, body); wrap.append(table); more.append(htmlEl('summary', '', '数字の表を見る'), wrap);
   box.replaceChildren(htmlEl('h3', '', c.title), ...(c.series.length > 1 ? [keys] : []), plot, more);
   const draw = () => {
-    const W = Math.max(260, plot.clientWidth || 640), H = 250, L = 34, R = 52, T = 18, B = 26;
+    const W = Math.max(260, plot.clientWidth || 640), H = c.height || 250, L = 34, R = c.right || 52, T = 18, B = 26;
     const x = (y) => L + (y - c.from) / (c.to - c.from) * (W - L - R), yy = (v) => T + (1 - v / c.max) * (H - T - B);
     const svg = svgEl('svg', { width: W, height: H, viewBox: `0 0 ${W} ${H}`, role: 'img', tabindex: 0, 'aria-label': c.title + '。' + c.series.map((s, i) => { const l = [...points[i]], a = l[0], b = l[l.length - 1]; return `${s.name}は${a[0]}年${show(a[1])}、${b[0]}年${show(b[1])}`; }).join('。') });
     for (let v = 0; v <= c.max; v += c.step) { svg.append(svgEl('line', { x1: L, x2: W - R, y1: yy(v), y2: yy(v), class: 'lc-grid' }), svgEl('text', { x: L - 6, y: yy(v) + 4, class: 'lc-ax', 'text-anchor': 'end' }, String(v))); }
     const gap = W < 420 ? 20 : 10;
     for (let y = Math.ceil(c.from / 10) * 10; y <= c.to; y += gap) svg.append(svgEl('text', { x: x(y), y: H - 6, class: 'lc-ax', 'text-anchor': 'middle' }, y + '年'));
+    if (c.split) svg.append(svgEl('line', { x1: x(c.split[0]), x2: x(c.split[0]), y1: T, y2: H - B, class: 'lc-split' }), svgEl('text', { x: x(c.split[0]) + 6, y: T + 15, class: 'lc-ax' }, c.split[1]));
     const cross = svgEl('line', { y1: T, y2: H - B, class: 'lc-cross', visibility: 'hidden' }); svg.append(cross);
     c.series.forEach((s, i) => {
       s.parts.forEach((part) => {
@@ -29,7 +30,7 @@ window.lineChart = (box, c) => {
         if (s.dots) part.forEach(([y, v]) => svg.append(svgEl('circle', { cx: x(y), cy: yy(v), r: 2.5, class: 'lc-dot ' + s.cls })));
       });
       const last = s.parts[s.parts.length - 1], end = last[last.length - 1];
-      svg.append(svgEl('circle', { cx: x(end[0]), cy: yy(end[1]), r: 4.5, class: 'lc-dot ' + s.cls }), svgEl('text', { x: x(end[0]) + 8, y: yy(end[1]) + 5, class: 'lc-num' }, show(end[1])));
+      svg.append(svgEl('circle', { cx: x(end[0]), cy: yy(end[1]), r: 4.5, class: 'lc-dot ' + s.cls }), svgEl('text', { x: x(end[0]) + 8, y: yy(end[1]) + 5, class: 'lc-num' }, (s.tail ? s.tail + ' ' : '') + show(end[1])));
       (s.mark || []).forEach(([y, below]) => { const v = points[i].get(y); svg.append(svgEl('circle', { cx: x(y), cy: yy(v), r: 4.5, class: 'lc-dot ' + s.cls }), svgEl('text', { x: x(y), y: yy(v) + (below ? 20 : -10), class: 'lc-num', 'text-anchor': x(y) < L + 20 ? 'start' : 'middle' }, show(v))); });
     });
     let at = years.length - 1;
