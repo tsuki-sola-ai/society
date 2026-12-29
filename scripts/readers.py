@@ -124,16 +124,12 @@ def nenkin_gaikyo(get):
 
 
 def nenkin_kaitei(get):
-    """年金額の改定: 老齢基礎年金の満額と、年金生活者支援給付金の基準額。"""
+    """年金額の改定のお知らせ: 老齢基礎年金の満額と、年金生活者支援給付金の基準額。今年度と前の年度が並んでいる。"""
     text = plain(get("main"))
-    y = reiwa(one(r"令和(\d+)年4月分からの年金額", text, "改定の年度")[1])
-    m = one(r"老齢基礎年金\(満額\)(?s:.*?)([67]\d,\d{3}) ?円", text, "基礎年金の満額")
-    pair = [n(x) for x in re.findall(r"\b([5-9]\d,\d{3}) ?円", text[m.start():m.start() + 400])]
-    out = [V("nenkin.kiso.full", n(m[1]), next((x for x in pair if x != n(m[1]) and abs(x / n(m[1]) - 1) < 0.06), None))]
-    s = re.search(r"老齢年金生活者支援給付金.*?([4-9],\d{3}) ?円", text, flags=re.S)
-    if s:
-        out.append(V("nenkin.support", n(s[1])))
-    return edition(f"FY{y}", f"令和{y - 2018}年度", out)
+    y = reiwa(one(r"令和(\d+)年4月分からの年金額等について", text, "改定の年度")[1])
+    full = one(r"老齢基礎年金\(満額\)\)(?:※\d)? ([\d,]+)円 ([\d,]+)円", text, "基礎年金の満額")
+    sup = one(r"\n老齢年金生活者支援給付金\n([\d,]+)円(?:※\d)?\n([\d,]+)円", text, "給付金の基準額")
+    return edition(f"FY{y}", f"令和{y - 2018}年度", [V("nenkin.kiso.full", n(full[1]), n(full[2])), V("nenkin.support", n(sup[1]), n(sup[2]))])
 
 
 def nenkin_shushi(get):
@@ -191,44 +187,55 @@ def kakei_chosa(get):
 
 
 def k_tyosa(get):
-    """国民生活基礎調査の概況: 03(所得、貯蓄、貧困率、生活意識)と 02(世帯数)。"""
+    """国民生活基礎調査の概況: 03(所得、貯蓄、貧困率、生活意識)と 02(世帯数)。
+
+    3年ごとの大規模調査の年(2022、2025、2028…)だけ、貯蓄と貧困率と母子世帯がある。
+    """
     text, house = norm(get("main")), norm(get("setai"))
-    y = int(one(r"(20\d\d)\(令和\d+\)年の貯蓄の状況", text, "調査の年")[1])
+    y = int(one(r"各種世帯の生活意識\n(20\d\d)\(令和\d+\)年", text, "調査の年")[1])
+    big = "貧困率の年次推移" in text
     f1 = lambda pat, what: float(one(pat, text, what)[1])
-    hh = {}
-    for m in re.finditer(r"(?m)^(?:'(\d\d)|(20\d\d))\( ?(?:令和)?(?:元|\d+)\) ([\d ]+) \(\d", house):
-        hh.setdefault(2000 + int(m[1]) if m[1] and int(m[1]) < 80 else int(m[2] or 1900 + int(m[1])), n(m[3]))
-    save = one(r"\n1世帯当たり\n((?:1 )?\d+\.\d) ((?:\d )?\d+\.\d) .*\n平均貯蓄額", text, "平均貯蓄額")
-    row5 = lambda label: row(one(rf"\n{label} (.*)", text, label)[1])
-    a, b = one(r"\n高齢者世帯 ([\d.]+)【([\d.]+)】 ([\d.]+) ?【([\d.]+)】", text, "高齢者世帯の生活意識"), one(r"\n全世帯 ([\d.]+)【([\d.]+)】 ([\d.]+) ?【([\d.]+)】", text, "全世帯の生活意識")
+    table = lambda label: row(one(rf"\n{label} (.*)", text, label)[1])
+    k = lambda x: f"ktyosa.elderly.{x}"
+    four = r" ([\d.]+)【([\d.]+)】 ([\d.]+) ?【([\d.]+)】"
+    a, b = one(r"\n高齢者世帯" + four, text, "高齢者世帯の生活意識"), one(r"\n全世帯" + four, text, "全世帯の生活意識")
     pct = one(r"\(([\d.]+)%【([\d.]+)%】\)\n(?:.*\n){0,3}?高齢者世帯 ", text, "高齢者世帯の「苦しい」")
     allp = one(r"苦しい \(([\d.]+)%【([\d.]+)%】\)", text, "全世帯の「苦しい」")
-    k = lambda x: f"ktyosa.elderly.{x}"
-    out = [V(k("pension_only"), f1(r"100%の世帯」は ?([\d.]+)%", "所得が年金だけの世帯")), V(k("work_share"), f1(r"「稼働所得」が ?([\d.]+) ?%となっている", "働いて得た所得の割合")),
-           V(k("savings_avg"), n(save[2])), V(k("savings_none"), row5("貯蓄がない")[1]), V(k("savings_have"), row5("貯蓄がある")[1]),
-           V(k("hard"), float(pct[1])), V(k("very_hard"), float(a[1])), V("ktyosa.hard_all", float(allp[1])),
-           V("ktyosa.hard_boshi", f1(r"「母子世帯」が ?([\d.]+)%", "母子世帯の「苦しい」")), V("ktyosa.hard_child", f1(r"「児童のいる世帯?\n?帯?」が ?([\d.]+)%", "子どものいる世帯の「苦しい」"))]
-    for m in re.finditer(r"\n\(([\d.]+)%\)\n(20\d\d)\n", text):       # 図15 この5年の「苦しい」
+    child = one(r"\(([\d.]+)%【([\d.]+)%】\)\n(?:.*\n){0,3}?児童のいる世帯 ", text, "子どものいる世帯の「苦しい」")
+    out = [V(k("pension_only"), f1(r"100%の世帯」は ?([\d.]+)%", "所得が年金だけの世帯")), V(k("work_share"), f1(r"\n高齢者世帯 100\.0 ([\d.]+) ", "働いて得た所得の割合")),
+           V(k("hard"), float(pct[1])), V(k("very_hard"), float(a[1])), V("ktyosa.hard_all", float(allp[1])), V("ktyosa.hard_child", float(child[1]))]
+    for m in re.finditer(r"\n\(([\d.]+)%\)\n(20\d\d)\n", text):       # この5年の「苦しい」
         if int(m[2]) != y:
             out.append(V("ktyosa.hard_all", float(m[1]), period=m[2]))
-    for yy, v in hh.items():
-        if yy >= 2007:
-            out.append(V("ktyosa.elderly_households_k", v, period=str(yy), table="02 表1"))
-    # 表11 貧困率: 3年ごと。2018年は旧基準と新基準の2つが並ぶ
-    part = one(r"表 ?11 ?貧困率の年次推移(?s:(.*?))\n注", text, "表11")[1]
-    years = [int(x) for x in re.findall(r"\b(?:19|20)\d\d\b", part.split("旧基準")[0])]
-    at = years.index(2018)
-    old, new = years[:at + 1], years[at:]
-    for label, ind in (("相対的貧困率", "ktyosa.poverty"), (r"子どもの貧困率", "ktyosa.child_poverty"), (r"大人が一人", "ktyosa.single_parent_poverty"), (r"貧困線 ?\( ?a/2 ?\)", "ktyosa.poverty_line")):
-        got = row(one(rf"\n{label} (.*)", part, label)[1])
-        if len(got) != len(years) + 1:
-            raise ValueError(f"表11 {label} の数が年の数と合わない")
-        if ind == "ktyosa.child_poverty":
-            out += [V(ind + ".old", v, period=str(yy)) for yy, v in zip(old, got[:at + 1])]
-        out += [V(ind, v, period=str(yy)) for yy, v in zip(new, got[at + 1:])]
-    checks = [("大変苦しい+やや苦しい(高齢者)", float(a[1]) + float(a[3]), float(pct[1]), 0.15), ("大変苦しい+やや苦しい(全世帯)", float(b[1]) + float(b[3]), float(allp[1]), 0.15)]
+    hh = {}
+    for m in re.finditer(r"(?m)^(?:'(\d\d)|(20\d\d))\( ?(?:令和)?(?:元|\d+)\) (.*)$", house):
+        yy = int(m[2]) if m[2] else (2000 if int(m[1]) < 80 else 1900) + int(m[1])
+        cells = re.findall(r"\d{1,2} \d{3}|\d+\.\d+|\d+", m[3])
+        if len(cells) == 11 and " " in cells[7] and yy >= 2007:   # 世帯数の表。割合の表は小数なので除く
+            hh.setdefault(yy, n(cells[7]))
+        elif re.match(r"[\d ]+ \(\d", m[3]) and yy >= 2007:
+            hh.setdefault(yy, n(m[3].split(" (")[0]))
     if y not in hh:
         raise ValueError("その年の高齢者世帯数がない")
+    out += [V("ktyosa.elderly_households_k", v, period=str(yy), table="02") for yy, v in hh.items()]
+    checks = [("大変苦しい+やや苦しい(高齢者)", float(a[1]) + float(a[3]), float(pct[1]), 0.15), ("大変苦しい+やや苦しい(全世帯)", float(b[1]) + float(b[3]), float(allp[1]), 0.15)]
+    if big:
+        save = one(r"\n1世帯当たり\n((?:\d )?\d+\.\d) ((?:\d )?\d+\.\d) .*\n平均貯蓄額", text, "平均貯蓄額")
+        none, have, unknown = table("貯蓄がない")[1], table("貯蓄がある")[1], table("貯蓄の有無不詳")[1]
+        checks.append(("貯蓄がない+ある+不詳", none + have + unknown, 100, 0.15))
+        out += [V(k("savings_avg"), n(save[2])), V(k("savings_none"), none), V(k("savings_have"), have), V("ktyosa.hard_boshi", f1(r"「母子世帯」が ?([\d.]+)%", "母子世帯の「苦しい」"))]
+        # 表11 貧困率: 3年ごと。2018年は旧基準と新基準の2つが並ぶ
+        part = one(r"表 ?11 ?貧困率の年次推移(?s:(.*?))\n注", text, "表11")[1]
+        years = [int(x) for x in re.findall(r"\b(?:19|20)\d\d\b", part.split("旧基準")[0])]
+        at = years.index(2018)
+        old, new = years[:at + 1], years[at:]
+        for label, ind in (("相対的貧困率", "ktyosa.poverty"), ("子どもの貧困率", "ktyosa.child_poverty"), ("大人が一人", "ktyosa.single_parent_poverty"), (r"貧困線 ?\( ?a/2 ?\)", "ktyosa.poverty_line")):
+            got = row(one(rf"\n{label} (.*)", part, label)[1])
+            if len(got) != len(years) + 1:
+                raise ValueError(f"表11 {label} の数が年の数と合わない")
+            if ind != "ktyosa.poverty_line":
+                out += [V(ind + ".old", v, period=str(yy)) for yy, v in zip(old, got[:at + 1])]
+            out += [V(ind, v, period=str(yy)) for yy, v in zip(new, got[at + 1:])]
     return edition(str(y), f"{y}年調査", out, [dict(like="ktyosa.", note="割合の合計")], checks)
 
 
@@ -256,7 +263,7 @@ def hihogo(get):
     from fetch_hihogosya import parse
     text = get("main")
     households, share, single = parse(text)
-    m = one(r"令和(\d+)年(\d+)月分?", norm(text), "時点")
+    m = one(r"被保護者調査\(令和(\d+)年(\d+)月分概数\)", norm(text), "時点")
     y, mon = reiwa(m[1]), int(m[2])
     return edition(f"{y}-{mon:02d}", f"令和{y - 2018}年{mon}月(概数)", [V("hihogo.elderly_households", households), V("hihogo.elderly_share", share), V("hihogo.elderly_single_households", single)])
 
@@ -284,7 +291,7 @@ def zaisei_kankei(get):
     """日本の財政関係資料: 国の借金の国際比較(対GDP比、7か国)。"""
     text = norm(get("main"))
     part = one(r"債務残高の国際比較\(対GDP比\)(?s:(.*?))World Economic Outlook", text, "国際比較の表")[1]
-    y = int(one(r"数値は令和\d+年\((20\d\d)年\)又は同年度", part, "比べる年")[1])
+    y = int(one(r"数値は令和\d+年\((20\d\d)年\)", part, "比べる年")[1])
     years = [int(x) for x in re.findall(r"\((20\d\d)\)", part)]
     i = years.index(y)
     out = []
@@ -341,11 +348,14 @@ def kyuka(get):
 
 
 def karoshi_hakusho(get):
-    """過労死等防止対策白書: 週40時間以上働く人のうち、週60時間以上の割合。"""
+    """過労死等防止対策白書 概要版: 週40時間以上働く人のうち週60時間以上の割合と、心の病気の労災の件数。"""
     text = norm(get("main")).replace("\n", "")
     m = one(r"令和(\d+)年は([\d.]+)%と令和\d+年から([\d.]+)ポイント(減少|増加)", text, "週60時間以上の割合")
     now, diff = float(m[2]), float(m[3])
-    return edition(str(reiwa(m[1])), f"{reiwa(m[1])}年", [V("roudou.over60h", now, round(now + diff if m[4] == "減少" else now - diff, 1))])
+    w = one(r"精神障害は、[^。]*?前年度より([\d,]+)件(増加|減少)\(令和(\d+)年度:([\d,]+)件\)", text, "精神障害の労災支給決定件数")
+    a, b = n(w[4]), n(w[1])
+    return edition(str(reiwa(m[1])), f"{reiwa(m[1])}年", [V("roudou.over60h", now, round(now + diff if m[4] == "減少" else now - diff, 1)),
+                                                          V("karoshi.seishin", a, a - b if w[2] == "増加" else a + b, period=f"FY{reiwa(w[3])}")])
 
 
 def taiki(get):
