@@ -18,6 +18,19 @@ from urllib.parse import urljoin
 AGENT = {"User-Agent": "society-data-bot (github.com/tsuki-sola-ai/society)"}
 
 
+class Down(Exception):
+    """相手のサイトの都合で開けない(つながらない、時間切れ、503、メンテナンスの案内)。資料の形の問題ではないので、翌週に読み直す。"""
+
+
+BUSY = re.compile(r"メンテナンス中|メンテナンスのため|メンテナンスを(実施|行)|サービスを(一時)?停止|(ただいま|現在)[^。<]{0,30}(停止|混み合|つながりにく|ご利用(に)?(なれ|いただけ))|アクセスが集中|一時的に(ご)?(利用|アクセス)(でき|いただけ)|Service (Temporarily )?Unavailable|under maintenance", re.I)
+
+
+def busy(text):
+    """200 で返ってくる、メンテナンスや混雑の案内か。本物の資料は文が長いので、短いページだけを見る。"""
+    body = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", re.sub(r"(?is)<(script|style)\b.*?</\1>", " ", text)))
+    return len(body) < 1500 and bool(BUSY.search(body))
+
+
 class Web:
     """ネットワークの窓口。試験のときは、同じ形の別のもの(tests)に差し替える。"""
 
@@ -27,12 +40,20 @@ class Web:
             try:
                 r = requests.get(url, timeout=60, headers=AGENT)
                 break
-            except requests.RequestException:
+            except requests.RequestException as e:
                 if i == 2:
-                    raise
+                    raise Down(f"つながらない({type(e).__name__})") from e
         if r.status_code in (404, 410):
             return None
-        r.raise_for_status()
+        if r.status_code >= 400:
+            raise Down(f"HTTP {r.status_code}")
+        pdf = b"%PDF" in r.content[:1024]
+        if not pdf and url.split("?")[0].lower().endswith(".pdf"):
+            raise Down("PDF の代わりに別のページが返ってきた")
+        if not pdf and "text/" in r.headers.get("content-type", "text/"):
+            r.encoding = r.apparent_encoding
+            if busy(r.text):
+                raise Down("メンテナンスか混雑の案内が出ている")
         return r
 
     def exists(self, url):
@@ -41,7 +62,7 @@ class Web:
     def html(self, url):
         r = self.raw(url)
         if r is None:
-            raise ValueError(f"ページがない: {url}")
+            raise Down(f"ページがない(404): {url}")
         r.encoding = r.apparent_encoding
         return r.text
 
@@ -49,7 +70,7 @@ class Web:
         """PDF か HTML を文字にする。"""
         r = self.raw(url)
         if r is None:
-            raise ValueError(f"資料がない: {url}")
+            raise Down(f"資料がない(404): {url}")
         at = r.content.find(b"%PDF", 0, 1024)
         if at < 0:
             r.encoding = r.apparent_encoding

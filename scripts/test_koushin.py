@@ -67,6 +67,8 @@ class Fake(look.Web):
     def text(self, url, pages=60):
         for k, v in self.pages.items():
             if k in url:
+                if isinstance(v, Exception):
+                    raise v
                 return v
         raise ValueError("資料がない: " + url)
 
@@ -147,6 +149,49 @@ def flow():
                 assert ok and db.last(q.obs, "cfa.taiki") == ("2026", 2435) and (tmp / "data/kakunin.csv").exists(), "確かめた数字が出ない"
             except SystemExit:
                 assert not ok and db.last(db.load_obs(), "cfa.taiki") == ("2025", 2254), "文章を直していないのに出した"
+        # 相手のサイトが止まっている: 2週目までは宿題にしない。3週で宿題。同じ週に2回動いても1回。開けたら消える
+        week = lambda n: day + datetime.timedelta(days=n)
+        todo = {"claude": {}, "sola": {}}
+        def at(n, page, who="program"):
+            q = koushin.Run(week(n), Fake({"torimatome/r8": page, "x/list": page}))
+            q.obs, q.sources = put("2025", 2254)
+            q.sources = {"taiki": q.sources["taiki"]}
+            q.todo = todo
+            q.watch = {}
+            if who == "claude":
+                q.sources["taiki"].update(who="claude", find="数字を読む", look={"watch": "https://x/list", "links": "r\\d+"})
+            q.weekly()
+            return q
+        for who in ("program", "claude"):
+            todo.update(claude={}, sola={}, retry={})
+            stop = look.Down("HTTP 503")
+            for n, weeks in ((0, 1), (1, 1), (7, 2)):
+                at(n, stop, who)
+                assert not todo["claude"] and todo["retry"]["taiki"]["weeks"] == weeks, f"止まっているだけなのに宿題にした: {who} {n}"
+            at(14, stop, who)
+            assert todo["claude"]["taiki"].get("down"), "3週続けて開けないのに宿題にしていない"
+            q = at(21, taiki if who == "program" else '<a href="https://x/r8">r8</a>', who)
+            assert not todo["retry"] and not todo["claude"].get("taiki", {}).get("down"), "開けたのに、止まっていたときの宿題が残った"
+            todo.update(claude={}, retry={})
+            at(28, taiki.replace("待機児童数は", "待っている子どもの数は") if who == "program" else "<p>別の形</p>", who)
+            assert "taiki" in todo["claude"] and not todo["retry"], "開けたのに読めないとき、すぐ宿題にしていない"
+        # 公表月になるまで取りに行かない。改定のない年もある資料は、公表月が過ぎたら次の公表月まで休む
+        class Never(Fake):
+            def raw(self, url):
+                raise AssertionError("公表月でないのに取りに行った: " + url)
+            text = html = exists = raw
+        q = koushin.Run(datetime.date(2027, 1, 4), Never({}))
+        q.sources = {k: v for k, v in db.load_sources(HERE).items() if v.get("months") and len(v["months"]) != 12}
+        q.todo = {"claude": {}, "sola": {}}
+        q.watch = {k: [] for k in q.sources}
+        q.weekly()
+        assert not q.todo["claude"], q.todo["claude"]
+        src = dict(id="s", name="s", steady=True, months=[4], period="現行", next="2027-04", page="")
+        q.today = datetime.date(2027, 4, 26); q.same(src); assert src["next"] == "2027-04"
+        q.today = datetime.date(2027, 5, 3); q.same(src); assert src["next"] == "2028-04" and not q.todo["claude"]
+        assert koushin.next_due({"months": list(range(1, 13))}, datetime.date(2026, 12, 8)) == "2027-01"
+        assert look.busy("<html><body><h1>ただいまメンテナンス中です</h1></body></html>") and not look.busy("<p>道路メンテナンス年報を公表しました</p>")
+        assert all(set(s["months"]) <= {2, 3, 6, 7, 8, 9, 12} for s in db.load_sources(HERE).values() if s["who"] == "claude"), "Claude が動かない月に、Claude の資料がある"
         # 改定: 前の値が少しだけ直されていたら、新しい方を使い、前の値を記録に残す
         src = r.sources["taiki"]
         ed = readers.taiki(lambda _: taiki)
@@ -169,7 +214,7 @@ def flow():
             else:
                 k.__defaults__ = v
         shutil.rmtree(tmp)
-    print("流れ: 変化なし、形の変化、合わない値、大きな動き、向きの変化、過去の直し、結論、Claudeの返事、確かめた後の公開の9つを確かめた")
+    print("流れ: 変化なし、形の変化、合わない値、大きな動き、向きの変化、過去の直し、結論、Claudeの返事、確かめた後の公開、サイトの停止、公表月の11個を確かめた")
 
 
 def history():

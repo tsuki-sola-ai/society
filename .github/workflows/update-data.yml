@@ -75,7 +75,7 @@ jobs:
         run: git push origin --delete "$BRANCH"
       - name: 残った仕事を知らせる
         run: python scripts/notify.py
-      - name: 40日続けて失敗したときだけ知らせる # ふだんの失敗は、月1回の Claude が直す
+      - name: 40日続けて失敗したときだけ知らせる # ふだんの失敗は、Claude が次に動くときに直す
         if: failure()
         run: |
           last=$(git log -1 --format=%ct origin/main -- data/sources.json)

@@ -10,7 +10,8 @@
 流れ:
   新しい版がない        → 何もしない
   あって、読めた        → 検算して、増えた時点だけ足す。過去の値が直されていたら新しい方を使い、前の値は data/changes.csv に残す
-  読めない・検算が合わない → data/todo.json の claude に入れる(Claude が読み直し、読み取り役も直す)
+  相手のサイトが止まっている → 何もせず、翌週に読み直す。3週続けて開けないときだけ Claude に渡す
+  形が変わって読めない・検算が合わない → data/todo.json の claude に入れる(Claude が読み直し、読み取り役も直す)
   大きく動いた・結論が変わる → ページには出さず data/hold/ に置く。Claude が元の資料で確かめ、文章も数字に合わせてから出す。人の承認は待たない
   Claude にも確かめられない → data/todo.json の sola に入れる。持ち主に聞くのはこのときだけ
 """
@@ -50,9 +51,7 @@ def before(period):
 
 
 def next_due(src, today):
-    """次に見始める月。毎月のものは、いつも見る。"""
-    if len(src["months"]) == 12:
-        return ym(today)
+    """次に見始める月。その月になるまでは、資料を取りに行かない。"""
     later = [m for m in src["months"] if m > today.month]
     return f"{today.year}-{later[0]:02d}" if later else f"{today.year + 1}-{src['months'][0]:02d}" if src["months"] else ""
 
@@ -173,11 +172,8 @@ class Run:
             return self.ask("claude", src, bad, url=url)
         obs = copy.deepcopy(self.obs)
         changes = merge(ed, src, obs, url, self.today, by)
-        fixed = src.get("late") == 99 or ed["period"] == "現行"
-        if not changes:
-            if ed["period"] == src["period"] or fixed:
-                src["checked"] = self.today.isoformat()
-                return
+        if not changes and (ed["period"] == src["period"] or src.get("steady")):
+            return self.same(src)
         sources = copy.deepcopy(self.sources)
         s = sources[src["id"]]
         s.update(period=ed["period"], as_of=ed["as_of"] or f"{self.today.year}年{self.today.month}月に確認", checked=self.today.isoformat(), next=next_due(src, self.today))
@@ -238,6 +234,38 @@ class Run:
                 w.writerow(["date", "indicator", "area", "period", "old", "new", "source_id"])
             w.writerows([self.today.isoformat(), c[1], c[2], c[3], c[4], c[5], src["id"]] for c in changes if c[0] == "改定")
 
+    def same(self, src):
+        """新しい版がなかった。改定のない年もある資料(steady)は、公表月が過ぎたら次の公表月まで休む。"""
+        src["checked"] = self.today.isoformat()
+        monthly = len(src["months"]) == 12
+        if src.get("steady"):
+            if ym(self.today) > src["next"]:
+                src["next"] = next_due(src, self.today)
+        elif months_between(src["period"] if monthly and "-" in src["period"] else src["next"], ym(self.today)) >= src.get("late", 3):
+            self.ask("claude", src, ["出るはずの月を過ぎても、新しい版が見つからない。公表の場所か名前が変わったかもしれない"], url=src["page"])
+
+    def down(self, src, e):
+        """相手のサイトの都合で開けない。翌週に読み直し、3週続いたら Claude に渡す。同じ週に何度動かしても1回と数える。"""
+        was = self.todo.setdefault("retry", {}).get(src["id"])
+        now = was or dict(name=src["name"], weeks=0, first=self.today.isoformat(), last="")
+        if not now["last"] or (self.today - datetime.date.fromisoformat(now["last"])).days >= 5:
+            now.update(weeks=now["weeks"] + 1, last=self.today.isoformat())
+        now["why"] = str(e)
+        self.todo["retry"][src["id"]] = now
+        if now["weeks"] >= 3:
+            return self.ask("claude", src, [f"{now['first']} から3週続けて開けない: {e}"], url=src["page"], down=True, **({"find": src["find"]} if "find" in src else {}))
+        self.say(src, f"相手のサイトを開けない。翌週に読み直す({now['weeks']}週目、{e})")
+
+    def opened(self, src):
+        """開けた。止まっていた間の記録と、そのために出した宿題を消す。"""
+        self.todo.get("retry", {}).pop(src["id"], None)
+        if self.todo["claude"].get(src["id"], {}).get("down"):
+            self.todo["claude"].pop(src["id"])
+
+    def busy(self, src):
+        """Claude か持ち主の返事を待っている。サイトが止まっているだけの宿題なら、プログラムも毎週試し続ける。"""
+        return src["id"] in self.todo["sola"] or src["id"] in self.todo["claude"] and not self.todo["claude"][src["id"]].get("down")
+
     # 1つの資料を見る
     def program(self, src, urls=None):
         try:
@@ -248,15 +276,14 @@ class Run:
                 urls = urls or look.find(src, self.web)
                 if urls:
                     ed = readers.READERS[src["id"]](lambda name: self.web.text(urls[name], src.get("pages", 60)))
-        except Exception as e:       # 読めない理由は何でも Claude に渡す。ページは前のまま
+        except look.Down as e:       # 相手の都合。形は変わっていないかもしれないので、まだ Claude に渡さない
+            return self.down(src, e)
+        except Exception as e:       # 資料は開けたのに読めない。Claude に渡す。ページは前のまま
+            self.opened(src)
             return self.ask("claude", src, [f"{type(e).__name__}: {e}"], url=(urls or {}).get("main", src["page"]))
+        self.opened(src)
         if not urls or ed is None:
-            src["checked"] = self.today.isoformat()
-            monthly = len(src["months"]) == 12
-            wait = months_between(src["period"], ym(self.today)) if monthly and "-" in src["period"] else months_between(src["next"], ym(self.today)) if not monthly else 0
-            if wait >= src.get("late", 3):
-                self.ask("claude", src, ["出るはずの月を過ぎても、新しい版が見つからない。公表の場所か名前が変わったかもしれない"], url=src["page"])
-            return
+            return self.same(src)
         if ed["period"] < src["period"] and ed["period"][:2] == src["period"][:2]:
             return self.ask("claude", src, [f"手元の {src['as_of']} より古い版({ed['as_of']})を読んだ"], url=urls["main"])
         self.take(src, ed, urls["main"], "プログラム")
@@ -271,21 +298,25 @@ class Run:
         return readers.edition(fy, f"{y}年度", [readers.V("hihogo.elderly_households_fy", round(sum(num(r["value"]) for r in got) / 12))], [dict(like="hihogo.", note="12か月の平均")])
 
     def claude(self, src):
-        if src["id"] in self.todo["claude"]:
+        if self.busy(src):
             return
         if "look" in src:
+            if src["next"] > ym(self.today) and src["id"] in self.watch:
+                return                                    # 公表月が決まっているものは、その月まで見に行かない
             try:
                 got = look.fingerprint(src, self.web)
+            except look.Down as e:
+                return self.down(src, e)
             except Exception as e:
-                got = None
-                self.say(src, f"公表ページを開けない({e})")
-            if got is not None:
-                old = self.watch.get(src["id"])
-                self.watch[src["id"]] = got
-                src["checked"] = self.today.isoformat()
-                fresh = [x for x in got if x not in (old or got)]
-                if fresh:
-                    return self.ask("claude", src, ["公表ページに新しいものが出た: " + "、".join(fresh[:3])], url=src["look"].get("watch") or src["look"].get("hash"), find=src["find"])
+                self.opened(src)
+                return self.ask("claude", src, [f"公表ページの形が変わった: {e}"], url=src["page"], find=src["find"])
+            self.opened(src)
+            old = self.watch.get(src["id"])
+            self.watch[src["id"]] = got
+            src["checked"] = self.today.isoformat()
+            fresh = [x for x in got if x not in (old or got)]
+            if fresh:
+                return self.ask("claude", src, ["公表ページに新しいものが出た: " + "、".join(fresh[:3])], url=src["look"].get("watch") or src["look"].get("hash"), find=src["find"])
         wait = 6 if "look" in src else 0
         if src["next"] and months_between(src["next"], ym(self.today)) >= wait:
             self.ask("claude", src, ["年に1回の点検" if not wait else "出るはずの月を半年過ぎた"], url=src["page"], find=src["find"])
@@ -300,8 +331,13 @@ class Run:
             src = self.sources[i]
             if only and i not in only:
                 continue
-            if src["who"] == "program" and i not in self.todo["sola"] and i not in self.todo["claude"] and (src["next"] <= ym(self.today) or len(src["months"]) == 12):
-                self.program(src)
+            if src["who"] == "program" and not self.busy(src) and src["next"] <= ym(self.today):
+                for _ in range(12):                      # 毎月の資料が何か月か分たまっていたら、続けて読む
+                    was = src["period"]
+                    self.program(src)
+                    src = self.sources[i]
+                    if src["period"] == was or len(src["months"]) != 12:
+                        break
             elif src["who"] == "claude":
                 self.claude(src)
         self.save()

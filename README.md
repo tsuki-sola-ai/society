@@ -61,7 +61,8 @@
 4. 門番が見る。数字が大きく動いたとき(`scripts/conclusions.py` の `LIMITS`)と、結論が成り立たなくなるとき(同じく `RULES`)は、いったん止める。Claude が元の資料で確かめ、文章も数字に合わせてから出す。Claude にも確かめられないときだけ、持ち主に Issue で聞く
 5. `scripts/build.py` が、ページの読む JSON と、文章の中の数字(`data/claims.json`)を書き直す
 
-読めなかったものだけが `data/todo.json` に残り、月1回 Claude が読みます(`docs/claude-shukudai.md`)。
+読めなかったものだけが `data/todo.json` に残り、担当の資料が出る月の25日に Claude が読みます(`docs/claude-shukudai.md`)。
+相手のサイトが止まっていて開けないときは `retry` に数え、翌週に読み直します。3週続いたときだけ Claude に渡し、その間もプログラムは試し続けます。
 
 手元で試すとき:
 
