@@ -233,6 +233,7 @@ for q in questions:
             check(bool(s.get(key)), f"questions: {q.get('id')} の取得先 {s.get('name')} に {key} がない")
         check(s.get("method") in ("自動", "手動"), f"questions: 取得方法は 自動 か 手動 ({s.get('name')})")
         ids = s.get("source_id") or []
+        check(bool(ids), f"questions: {s.get('name')} に source_id がない。data/sources.json(台帳)に足して、その id を書く")
         for i in [ids] if isinstance(ids, str) else ids:
             check(i in ledger, f"questions: 台帳(data/sources.json)に {i} がない({s.get('name')})")
         check((ROOT / s.get("file", "")).is_file(), f"questions: {s.get('file')} がない")

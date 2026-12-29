@@ -119,7 +119,7 @@ def build_json(obs, sources, root=ROOT):
     for q in load("questions.json"):
         for x in q["sources"]:
             ids = x.get("source_id")
-            if ids and isinstance(ids, str) and x.get("method") != "自動":
+            if ids and isinstance(ids, str) and x.get("method") != "自動" and ids != "rokyuka_jirei":
                 x["as_of"] = s[ids]["as_of"]
     return files
 

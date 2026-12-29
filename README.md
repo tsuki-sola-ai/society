@@ -20,17 +20,19 @@
 | `assets/base.css` | 一覧と管理ページの共通スタイル |
 | `assets/views.js` | 閲覧数の表示。集計は GoatCounter(クッキーなし)。管理ページは計測していない |
 | `data/questions.json` | 問いの台帳。問いごとの取得先、頻度、取得方法、主なデータ |
-| `data/pension.json` | 年金月額階級別の受給権者数(年1回、手動更新) |
-| `data/thresholds.json` | 必要な額の元になる生活保護の基準(生活扶助の例と住宅扶助の上限。制度改定時に手動更新) |
-| `data/kakei.json` | 家計簿の費目と金額(家計調査の65歳以上単身無職世帯。年1回、手動更新) |
-| `data/supports.json` | 年金が少なくても暮らせている理由の数字(持ち家、所得の内訳、貯蓄、生活意識。手動更新) |
+| `data/pension.json` | 年金月額階級別の受給権者数(年1回、自動更新) |
+| `data/thresholds.json` | 必要な額の元になる生活保護の基準(生活扶助の例と住宅扶助の上限。制度改定時に自動更新) |
+| `data/kakei.json` | 家計簿の費目と金額(家計調査の65歳以上単身無職世帯。年1回、自動更新) |
+| `data/supports.json` | 年金が少なくても暮らせている理由の数字(持ち家、所得の内訳、貯蓄、生活意識。自動更新) |
 | `data/outlook.json` | 今後の見通し(国の機関による将来推計。実績と推計の区別つき) |
-| `data/pension_avg.json` | 年金の平均額と基礎年金の満額(年1回、手動更新) |
-| `data/reach.json` | 受給実態の数字。高齢者世帯の3項目だけ毎月自動更新 |
+| `data/pension_avg.json` | 年金の平均額と基礎年金の満額(年1回、自動更新) |
+| `data/reach.json` | 受給実態の数字。高齢者世帯の3項目は毎月更新 |
 | `data/observations.csv` | 蓄積用のテーブル。取得した値を上書きせず1行ずつ積み上げる |
-| `scripts/fetch_hihogosya.py` | 被保護者調査の月次PDFから高齢者世帯の数字を取り込む |
+| `data/sources.json` | 出典の台帳。いつの版を持っているか、次にいつ見るか、どう見つけるか |
+| `data/claims.json` | 文章の中の動く数字の一覧 |
+| `scripts/koushin.py` | 新しい版を探して、検算と門番に通し、ページに反映する |
 | `scripts/validate.py` | 検算。通らないデータは反映しない |
-| `.github/workflows/update-data.yml` | 毎月8日に取得→検算→コミット。手動実行もできる |
+| `.github/workflows/update-data.yml` | 毎週月曜に確認→検算→反映。手動実行もできる |
 
 ## ページの型
 
@@ -51,26 +53,31 @@
 
 ## データの更新
 
-| データ | 頻度 | 方法 |
-|---|---|---|
-| 被保護者調査(高齢者世帯数・割合・単身) | 毎月 | 自動 |
-| 年金月額の分布と平均額 | 年1回(12月ごろ公表) | 手動。`pension.json`、`pension_avg.json` と `validate.py` の `PUBLISHED_TOTALS` を新しい資料に合わせる |
-| 生活扶助の例と住宅扶助の上限 | 制度改定時 | 手動 |
-| 家計簿(家計調査) | 年1回(2月ごろ公表) | 手動。`kakei.json` と `validate.py` の `KAKEI_PUBLISHED` を新しい資料に合わせる |
-| 推計や事例の数字 | 新しい資料が出たとき | 手動 |
+手で数字を書き換えません。毎週月曜に `.github/workflows/update-data.yml` が `scripts/koushin.py` を動かします。
 
-自動更新は、PDFの体裁が変わって読めなくなったときや数字が不自然なときには、何も書き換えずに失敗します。
-失敗するとGitHubから通知メールが届き、サイトには前回のデータが残ります。
+1. 台帳 `data/sources.json` を見て、新しい版が出る月のものだけ、出たかを確かめる(`scripts/look.py`)
+2. 出ていれば `scripts/readers.py` が読む。増えた時点だけを `data/observations.csv` に足す
+3. 検算する。前の値、合計、内訳が合わなければ、読み違いとして入れない
+4. 門番が見る。数字が大きく動いたとき(`scripts/conclusions.py` の `LIMITS`)と、結論が成り立たなくなるとき(同じく `RULES`)は、公開せずに確認の Issue を出す
+5. `scripts/build.py` が、ページの読む JSON と、文章の中の数字(`data/claims.json`)を書き直す
+
+読めなかったものだけが `data/todo.json` に残り、月1回 Claude が読みます(`docs/claude-shukudai.md`)。
 
 手元で試すとき:
 
 ```
 pip install requests pdfplumber
-python scripts/fetch_hihogosya.py --selftest   # 解析部分だけ確認
-python scripts/fetch_hihogosya.py              # 実際に取得
-python scripts/validate.py
+python scripts/test_koushin.py                 # 試験(ネットワークなし)
+python scripts/koushin.py                      # 新しい版を探して反映
+python scripts/validate.py && python scripts/build.py --check
 python -m http.server                          # http://localhost:8000 で表示
 ```
+
+### 新しいページを足すとき
+
+1. 出典を `data/sources.json` に足し、`data/questions.json` の取得先に `source_id` を書く。「いつの数字か」は自動でページの下に出る
+2. 動く数字は `data/observations.csv` に入れ、JSON は `scripts/bindings.py`、文章は `data/claims.json` につなぐ
+3. 結論が成り立つ条件を `scripts/conclusions.py` の `RULES` に1つ以上足す
 
 ## 蓄積用のテーブル
 

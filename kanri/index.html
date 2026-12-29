@@ -27,7 +27,7 @@
   </section>
 
   <section>
-    <p class="muted">「自動」は、毎月8日にGitHub Actionsが取得し、検算に通ったものだけを反映します。実行の履歴と結果は <a href="https://github.com/tsuki-sola-ai/society/actions">Actionsの画面</a> で確認できます。「手動」は、新しい資料が出たときにファイルを書き換えます。「手元の最新」は、このサイトが持っているデータの時点で、取得先にそれより新しいものが出ている場合があります。</p>
+    <p class="muted">毎週月曜に、新しい版が出たかを確かめています。「プログラム」は、出た分をプログラムが読み、検算に通ったものだけを反映します。「Claudeが点検」は、公表ページが変わったときと、年1回の点検のときに、Claudeが資料を読みます。数字が大きく動いたときと、結論が変わるときは、人が確かめるまで公開しません。過去の値が直されたときは新しい値を使い、<a href="https://github.com/tsuki-sola-ai/society/blob/main/data/changes.csv">前の値の記録</a>を残します。実行の履歴は<a href="https://github.com/tsuki-sola-ai/society/actions">Actionsの画面</a>で見られます。</p>
   </section>
 
   <footer><a href="../">問いの一覧</a> ・ <a href="https://github.com/tsuki-sola-ai/society">GitHub</a></footer>
@@ -45,7 +45,7 @@ const parseCsv = (text) => {
 };
 const get = (path) => fetch('../' + path).then((r) => { if (!r.ok) throw new Error(path); return r; });
 
-Promise.all([get('data/questions.json').then((r) => r.json()), get('data/observations.csv').then((r) => r.text()).then(parseCsv)]).then(([questions, obs]) => {
+Promise.all([get('data/questions.json').then((r) => r.json()), get('data/observations.csv').then((r) => r.text()).then(parseCsv), get('data/sources.json').then((r) => r.json()), get('data/todo.json').then((r) => r.json()).catch(() => ({ sola: {} }))]).then(([questions, obs, ledger, todo]) => {
   const latest = (indicator) => {
     const rows = obs.filter((r) => r.indicator === indicator).sort((a, b) => (a.period < b.period ? -1 : a.period > b.period ? 1 : 0));
     return rows.length ? rows[rows.length - 1] : null;
@@ -64,7 +64,10 @@ Promise.all([get('data/questions.json').then((r) => r.json()), get('data/observa
       const src = el('td');
       src.append(link(s.name, /^https?:/.test(s.url) ? s.url : '../' + s.url), el('div', s.publisher, 'muted'));
       const how = el('td', null, 'nowrap');
-      how.append(el('span', s.method, 'tag ' + (s.method === '自動' ? 'auto' : 'manual')));
+      const ids = [].concat(s.source_id || []), who = ids.map((i) => (ledger.find((x) => x.id === i) || {}).who);
+      const kinds = [['program', 'プログラム', 'auto'], ['claude', 'Claudeが点検', 'manual'], ['fixed', '変わらない記録', '']].filter((k) => who.includes(k[0]));
+      kinds.forEach((k, j) => { if (j) how.append(el('br')); how.append(el('span', k[1], 'tag ' + k[2])); });
+      ids.filter((i) => todo.sola[i]).forEach((i) => how.append(el('div', '新しい版を確認中', 'muted')));
       const now = el('td', null, 'nowrap');
       const row = s.indicator ? latest(s.indicator) : null;
       if (row) now.append(el('div', jp(row.period)), el('div', row.fetched_at + ' に取得', 'muted'));

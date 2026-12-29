@@ -1,3 +1,0 @@
-jicc26	200	pdf	669984	Fri, 25 Dec 2026 05:16:16 GMT	https://bucketeer-f4059c47-4409-4145-8d01-0770b258d15b.s3.amazonaws.com/a065i0000085VxNAAU/2026年4月～%20各種統計情報推移.pdf
-mainmenu	200	text/html	18075	None	https://www.ipss.go.jp/syoushika/tohkei/Mainmenu.asp
-estat_h	200	text/html; charset=utf-8	380088	None	https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00450061

@@ -618,6 +618,50 @@
         "file": "rokyuka/hoka/index.html",
         "as_of": "項目ごとに異なる",
         "source_id": "rokyuka_jirei"
+      },
+      {
+        "name": "道路施設の集約・撤去ガイドライン",
+        "publisher": "国土交通省",
+        "url": "https://www.mlit.go.jp/road/sisaku/yobohozen/pdf/tekkyo-jirei.pdf",
+        "frequency": "新しい資料が出たとき",
+        "method": "手動",
+        "data": "橋の撤去で住民と合意した例",
+        "file": "rokyuka/jitsurei/index.html",
+        "as_of": "2026年3月",
+        "source_id": "tekkyo"
+      },
+      {
+        "name": "地方財政白書ビジュアル版",
+        "publisher": "総務省",
+        "url": "https://www.soumu.go.jp/iken/zaisei/r08data/chihouzaisei_2026_jp.pdf",
+        "frequency": "年1回(3月ごろ)",
+        "method": "手動",
+        "data": "町村の収入に占める税と地方交付税の割合",
+        "file": "rokyuka/index.html",
+        "as_of": "2024年度",
+        "source_id": "chihou_zaisei"
+      },
+      {
+        "name": "秋田県管理道路の見直し(社説)",
+        "publisher": "秋田魁新報",
+        "url": "https://www.sakigake.jp/news/article/20260704AK0006/",
+        "frequency": "県の決定が出たとき",
+        "method": "手動",
+        "data": "廃止や手入れの縮小を検討する道路と橋",
+        "file": "rokyuka/jitsurei/index.html",
+        "as_of": "2026年7月",
+        "source_id": "rokyuka_jirei"
+      },
+      {
+        "name": "予算執行調査 道路メンテナンス事業補助制度",
+        "publisher": "財務省",
+        "url": "https://www.mof.go.jp/policy/budget/topics/budget_execution_audit/fy2025/sy0706/22.pdf",
+        "frequency": "新しい資料が出たとき",
+        "method": "手動",
+        "data": "橋の撤去が進まない理由と、点検で新しい技術を使った自治体の割合",
+        "file": "rokyuka/index.html",
+        "as_of": "2024年度",
+        "source_id": "yosan_shikko"
       }
     ]
   },
