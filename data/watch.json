@@ -3,9 +3,110 @@
   "令和3年国民生活基礎調査",
   "令和4年国民生活基礎調査",
   "令和5年国民生活基礎調査",
-  "令和6年国民生活基礎調査"
+  "令和6年国民生活基礎調査",
+  "令和7年国民生活基礎調査"
  ],
  "houjin": [
-  "令和6年度 https://www.mof.go.jp/pri/reference/ssc/results/r6.pdf"
- ]
+  "令和7年度(PDF:6866KB) https://www.mof.go.jp/pri/reference/ssc/results/r7.pdf"
+ ],
+ "kakei_tanshin": [
+  "2007年",
+  "2008年",
+  "2009年",
+  "2010年",
+  "2011年",
+  "2012年",
+  "2013年",
+  "2014年",
+  "2015年",
+  "2016年",
+  "2017年",
+  "2018年",
+  "2019年",
+  "2020年",
+  "2021年",
+  "2022年",
+  "2023年",
+  "2024年",
+  "2025年"
+ ],
+ "futan_kokusai": [
+  "7ef0ad38372e33cdcbaaaf62d1eb7e2dec49f768"
+ ],
+ "kougaku": [
+  "高額療養費制度の見直しについて（ポスター）［PDF形式：705KB］ https://www.mhlw.go.jp/file/06-Seisakujouhou-12400000-Hokenkyoku/0000171931.pdf",
+  "高額療養費制度の見直しについて（ポスター）［PDF形式：705KB］ https://www.mhlw.go.jp/file/06-Seisakujouhou-12400000-Hokenkyoku/0000209856.pdf",
+  "高額療養費制度の見直しについて（リーフレット）［6.6MB］ https://www.mhlw.go.jp/content/001725284.pdf",
+  "高額療養費制度の見直しについて（リーフレット）［PDF形式：897KB］ https://www.mhlw.go.jp/file/06-Seisakujouhou-12400000-Hokenkyoku/0000158766.pdf",
+  "高額療養費制度の見直しについて（リーフレット）［PDF形式：897KB］ https://www.mhlw.go.jp/file/06-Seisakujouhou-12400000-Hokenkyoku/0000209857.pdf",
+  "高額療養費制度の見直しについて（令和８年８月診療分から）［1.1MB］ https://www.mhlw.go.jp/content/001726232.pdf",
+  "高額療養費制度の見直しについて（見直し概要）［PDF形式：529KB］ https://www.mhlw.go.jp/file/06-Seisakujouhou-12400000-Hokenkyoku/0000209855.pdf",
+  "高額療養費制度の見直しについて（見直し概要）［PDF形式：529KB］ https://www.mhlw.go.jp/file/06-Seisakujouhou-12400000-Hokenkyoku/0000209863.pdf"
+ ],
+ "senkyo": [
+  "第44回衆議院議員総選挙・最高裁判所裁判官国民審査（17.9.11執行） https://www.soumu.go.jp/senkyo/senkyo_s/data/shugiin44/index.html",
+  "第45回衆議院議員総選挙・最高裁判所裁判官国民審査（21.8.30執行） https://www.soumu.go.jp/senkyo/senkyo_s/data/shugiin45/index.html",
+  "第46回衆議院議員総選挙・最高裁判所裁判官国民審査（24.12.16執行） https://www.soumu.go.jp/senkyo/senkyo_s/data/shugiin46/index.html",
+  "第47回衆議院議員総選挙・最高裁判所裁判官国民審査（26.12.14執行） https://www.soumu.go.jp/senkyo/senkyo_s/data/shugiin47/index.html",
+  "第48回衆議院議員総選挙・最高裁判所裁判官国民審査（29.10.22執行） https://www.soumu.go.jp/main_content/000612972.pdf",
+  "第48回衆議院議員総選挙・最高裁判所裁判官国民審査（29.10.22執行） https://www.soumu.go.jp/senkyo/senkyo_s/data/shugiin48/index.html",
+  "第49回衆議院議員総選挙・最高裁判所裁判官国民審査（3.10.31執行） https://www.soumu.go.jp/main_content/000930924.pdf",
+  "第49回衆議院議員総選挙・最高裁判所裁判官国民審査（3.10.31執行） https://www.soumu.go.jp/senkyo/senkyo_s/data/shugiin49/index.html",
+  "第50回衆議院議員総選挙・最高裁判所裁判官国民審査（6.10.27執行） https://www.soumu.go.jp/senkyo/senkyo_s/data/shugiin50/index.html",
+  "第51回衆議院議員総選挙・最高裁判所裁判官国民審査（8.2.8 執行） https://www.soumu.go.jp/senkyo/senkyo_s/data/shugiin51/index.html"
+ ],
+ "senkyo_nendai": [
+  "第48回衆議院議員総選挙",
+  "第50回衆議院議員総選挙",
+  "第51回衆議院議員総選挙"
+ ],
+ "jutaku": [
+  " https://www.stat.go.jp/data/jyutaku/2023/tyousake.html",
+  "令和5年住宅・土地統計調査 住宅の構造等に関する集計（確報集計）結果 https://www.stat.go.jp/data/jyutaku/2023/tyousake.html",
+  "令和5年住宅・土地統計調査 住宅及び世帯に関する基本集計（確報集計）結果 https://www.stat.go.jp/data/jyutaku/2023/tyousake.html",
+  "令和5年住宅・土地統計調査 住宅数概数集計（速報集計）結果 https://www.stat.go.jp/data/jyutaku/2023/gaisuu.html",
+  "令和5年住宅・土地統計調査 土地集計（確報集計）結果 https://www.stat.go.jp/data/jyutaku/2023/tyousake.html",
+  "平成30年住宅・土地統計調査結果のページはこちら https://www.stat.go.jp/data/jyutaku/2018/tyousake.html#1",
+  "調査の結果 https://www.stat.go.jp/data/jyutaku/2023/tyousake.html"
+ ],
+ "shorai_suikei": [
+  "日本の世帯数将来推計（全国） https://www.ipss.go.jp/pp-ajsetai/j/HPRJ2024/t-page.asp"
+ ],
+ "zaisei_kensho": [
+  "令和元年以前の財政検証等について https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/nenkin/nenkin/zaisei-kensyo/index.html#h2_free5",
+  "令和元年財政検証結果等について https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/nenkin/nenkin/zaisei-kensyo/R1zaisei_kensyo.html",
+  "令和６（2024）年財政検証、オプション試算及び年金額の分布推計の概要［3.5MB］ https://www.mhlw.go.jp/content/12500000/2024report1.pdf",
+  "令和６（2024）年財政検証の資料 https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/nenkin/nenkin/zaisei-kensyo/index.html#h2_free1",
+  "令和６（2024）年財政検証結果の概要［1.7MB］ https://www.mhlw.go.jp/content/001270476.pdf",
+  "令和６（2024）年財政検証結果レポート https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/nenkin/nenkin/zaisei-kensyo/R6suuri_report.html",
+  "令和６（2024）年財政検証結果（詳細版） https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/nenkin/nenkin/zaisei-kensyo/index.html#h2_free3",
+  "令和６（2024）年財政検証関連資料①［11.3MB］ https://www.mhlw.go.jp/content/001299208.pdf",
+  "令和６（2024）年財政検証関連資料②－年金額の分布推計－［2.6MB］ https://www.mhlw.go.jp/content/001270498.pdf",
+  "国民年金及び厚生年金に係る財政の現況及び見通し（詳細結果）－令和６（2024）年財政検証詳細結果（財政見通し等）－［99 https://www.mhlw.go.jp/content/001270532.pdf",
+  "国民年金及び厚生年金に係る財政の現況及び見通し－令和６（2024）年財政検証結果－［3.2MB］ https://www.mhlw.go.jp/content/001270530.pdf",
+  "平成21年財政検証結果等について https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/nenkin/nenkin/zaisei-kensyo/h21zaisei_kensyo.html",
+  "平成26年財政検証結果等について https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/nenkin/nenkin/zaisei-kensyo/h26zaisei_kensyo.html",
+  "財政検証詳細結果等１（Zipファイル）［ZIP形式：28,286KB］ https://www.mhlw.go.jp/content/001286770.zip",
+  "財政検証詳細結果等２（Zipファイル）［ZIP形式：37,319KB］ https://www.mhlw.go.jp/content/001286771.zip",
+  "財政検証詳細結果等３（Zipファイル）［ZIP形式：371KB］ https://www.mhlw.go.jp/content/001270447.zip",
+  "財政検証詳細結果等４（Zipファイル） [ZIP形式：14,645KB] https://www.mhlw.go.jp/content/001365945.zip"
+ ],
+ "road": [
+  "道路メンテナンス年報（令和元年度） https://www.mlit.go.jp/road/sisaku/yobohozen/yobohozen_maint_r01.html",
+  "道路メンテナンス年報（令和２年度） https://www.mlit.go.jp/road/sisaku/yobohozen/yobohozen_maint_r02.html",
+  "道路メンテナンス年報（令和３年度） https://www.mlit.go.jp/road/sisaku/yobohozen/yobohozen_maint_r03.html",
+  "道路メンテナンス年報（令和４年度） https://www.mlit.go.jp/road/sisaku/yobohozen/yobohozen_maint_r04.html",
+  "道路メンテナンス年報（令和５年度） https://www.mlit.go.jp/road/sisaku/yobohozen/yobohozen_maint_r05.html",
+  "道路メンテナンス年報（令和６年度） https://www.mlit.go.jp/road/sisaku/yobohozen/yobohozen_maint_r06.html",
+  "道路メンテナンス年報（令和７年度） https://www.mlit.go.jp/road/sisaku/yobohozen/yobohozen_maint_r07.html",
+  "道路メンテナンス年報（平成２６年度） https://www.mlit.go.jp/road/sisaku/yobohozen/yobohozen_maint_h26.html",
+  "道路メンテナンス年報（平成２７年度） https://www.mlit.go.jp/road/sisaku/yobohozen/yobohozen_maint_h27.html",
+  "道路メンテナンス年報（平成２８年度） https://www.mlit.go.jp/road/sisaku/yobohozen/yobohozen_maint_h28.html",
+  "道路メンテナンス年報（平成２９年度） https://www.mlit.go.jp/road/sisaku/yobohozen/yobohozen_maint_h29.html",
+  "道路メンテナンス年報（平成３０年度） https://www.mlit.go.jp/road/sisaku/yobohozen/yobohozen_maint_h30.html"
+ ],
+ "infra50": [
+  "9197cd3afac578bd4520976d5cd595362ed12f5b"
+ ],
+ "kokusei": []
 }

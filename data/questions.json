@@ -52,12 +52,12 @@
       {
         "name": "厚生年金保険・国民年金事業の概況",
         "publisher": "厚生労働省",
-        "url": "https://www.mhlw.go.jp/content/001617995.pdf",
+        "url": "https://www.mhlw.go.jp/content/001778802.pdf",
         "frequency": "年1回(12月ごろ)",
         "method": "手動",
         "data": "年金月額階級別の受給権者数と平均年金月額(基礎年金のみ、厚生年金)",
         "file": "data/pension.json",
-        "as_of": "令和6年度末",
+        "as_of": "令和7年度末",
         "source_id": "nenkin_gaikyo"
       },
       {

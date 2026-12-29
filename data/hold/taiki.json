@@ -1,0 +1,18 @@
+{
+ "period": "2026",
+ "as_of": "2026年4月",
+ "values": [
+  {
+   "indicator": "cfa.taiki",
+   "value": 2435,
+   "prev": 2254,
+   "period": "2026",
+   "area": "00000",
+   "table": ""
+  }
+ ],
+ "sums": [],
+ "source": "taiki",
+ "url": "https://www.cfa.go.jp/policies/hoiku/torimatome/r8",
+ "by": "プログラム"
+}
