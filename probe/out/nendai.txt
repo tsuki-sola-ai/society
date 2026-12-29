@@ -6,12 +6,12 @@
 <meta http-equiv="Content-Style-Type" content="text/css" />
 <meta http-equiv="Content-Script-Type" content="text/javascript" />
 <meta name="viewport" content="width=device-width,initial-scale=1.0" />
-<title>総務省｜報道資料｜令和8年分政党交付金の交付決定</title>
+<title>総務省｜国政選挙の年代別投票率の推移について</title>
 
 <meta property="og:type" content="government" />
-<meta property="og:title" content="総務省｜報道資料｜令和8年分政党交付金の交付決定" />
+<meta property="og:title" content="総務省｜国政選挙の年代別投票率の推移について" />
 <meta property="og:image" content="https://www.soumu.go.jp/main_content/000372150.jpg" />
-<meta property="og:url" content="https://www.soumu.go.jp/menu_news/s-news/01gyosei18_02000206.html" />
+<meta property="og:url" content="https://www.soumu.go.jp/senkyo/senkyo_s/news/sonota/nendaibetu/index.html" />
 <meta property="og:site_name" content="総務省" />
 
 <meta name="twitter:card" content="summary" />
@@ -21,6 +21,8 @@
 <link href="/main_content/new2_base.css" rel="stylesheet" type="text/css" media="all" />
 <link href="/main_content/print.css" rel="stylesheet" type="text/css" media="print" />
 
+<link href="/senkyo/_common/css/_base2.css" rel="stylesheet" type="text/css" media="all" />
+<link href="/senkyo/_common/css/_print2.css" rel="stylesheet" type="text/css" media="print" />
 
 <!-- 追加 -->
 <link rel="stylesheet" type="text/css" media="screen and (min-width:769px)" href="/main_content/top.css" />
@@ -29,17 +31,15 @@
 
 
 
-
 <!-- 追加 -->
 
 
 
-<!-- 
+<!--
 
- -->
+-->
 
 <!-- 追加 -->
-
 
 <!--googleCSE-->
 
@@ -67,7 +67,7 @@
 <link rel="stylesheet" type="text/css" href="/main_content/soumu-menu.css" />
 </head>
 
-<body class="press">
+<body>
 <a name="pTop" id="pTop"></a>
 <noscript><div id="nsBelt"><div class="nsMsg">すべての機能をご利用いただくにはJavascriptを有効にして下さい。</div></div></noscript>
 
@@ -206,55 +206,81 @@
 <!-- ヘッダーここまで -->
 
 <div id="container">
+
 <a name="jumpToContents" id="jumpToContents" class="hidden"></a>
 <div id="contentsWrapper">
 <!-- コンテンツここから -->
 
-<!-- パンくずリスト -->
-<div class="bread">
-<a href="/index.html">総務省トップ</a> &gt;
-<a href="/menu_news/index.html">広報・報道</a> &gt;
-<a href="/menu_news/s-news/index.html">報道資料一覧</a> &gt;
-令和8年分政党交付金の交付決定
-</div>
 
 <div class="contentsBody">
-<h1>報道資料</h1>
+<h1>選挙・政治資金</h1>
+<div id="site"><!--ヘッダーここから--><!--ヘッダーここまで--><!--コンテンツここから-->
+ <div id="contents">
+  <p id="pankuzu"><a href="/index.html">総務省トップ</a> &gt; <a href="/menu_seisaku/index.html">政策</a> &gt; <a href="/menu_seisaku/senkyo/index.html">選挙・政治資金制度</a> &gt; <a href="/senkyo/senkyo_s/index.html">選挙</a> &gt; <a href="/senkyo/senkyo_s/data/index.html">選挙関連資料</a> &gt; 国政選挙の年代別投票率の推移について</p>
+  <!--選挙コンテンツここから-->
 
-<div class="press_datearea rightPosT">令和8年4月8日</div>
-<h2 class="ttl">令和8年分政党交付金の交付決定</h2>
-<div class="innerBox">
+  <div id="container_senkyo">
+   <div class="senkyo_s" id="main">
+    <div class="wrapper news"><!-- サイドメニューここから -->
+     <div class="common-text-container" data-source="/senkyo/senkyo_navi.html">&nbsp;</div>
+     <!-- サイドメニューここまで -->
 
-<div id="press_mainarea">
-<div class="innerBox">
-<div class="aly_tx">
-<a href="/main_content/001067570.pdf">報道資料はこちら<img alt="PDF" height="15" src="/main_content/000000011.gif" width="15" /></a>
-</div>
-</div>
-</div>
+     <hr />
+     <div id="contentBody">
+      <div id="leadArea">
+       <p class="category">選挙関連資料</p>
 
+       <h3>選挙結果</h3>
+      </div>
 
-<div id="contact_information" class="boxNormal rightPos wHalf">
-<dl>
-<dt>連絡先</dt>
-<dd class="idt"><address>自治行政局選挙部政党助成室<br />
-電話：(代表) 03-5253-5111<br />
-　&nbsp; 　&nbsp; (直通) 03-5253-5582<br />
-&nbsp;　 　　(E-mail）senkyo.shikin＠soumu.go.jp<br />
-<br />
-（注）迷惑メール防止のため、メールアドレスの一部を変えています。「＠」を「@」に置き換えてください。</address></dd>
-</dl>
-</div>
+      <div id="bodyArea">
+       <h4>国政選挙における年代別投票率について</h4>
 
-</div>
+       <p>　国政選挙の年代別投票率は、令和8年2月に行われた第51回衆議院議員総選挙では、10歳代が43.45％、20歳代が39.01％、30歳代が50.89％となっています。（全年代を通じた投票率は56.26％）<br />
+        　また、令和7年7月に行われた第27回参議院議員通常選挙では、10歳代が45.29％、20歳代が47.30％、30歳代が56.52％となっています。（全年代を通じた投票率は58.51％）<br />
+        　このように、いずれの選挙でも他の年代と比べて、若年層の投票率は低い水準にとどまっていることから、総務省では、特に若年層への選挙啓発や主権者教育に取り組むとともに、関係機関等と緊密な連携を図り、投票率の向上に努めることとしています。<br />
+        　※年代別投票率は、全国から標準的な投票率を示している投票区を抽出し、調査したものです。<br />
+        　※10歳代の投票率は、第24回参議院議員通常選挙及び第48回衆議院議員総選挙のみ全数調査によるものです。</p>
 
+       <h4>衆議院議員総選挙における年代別投票率の推移</h4>
+
+       <p><img alt="衆議院議員総選挙における年代別投票率の推移のグラフ　詳細はPDFを参照" height="800" src="/main_content/000255963.png" width="600" /></p>
+
+       <ul class="cols linklist">
+        <li><a href="/main_content/000255967.pdf">上記グラフのPDFファイルはこちら<img alt="PDF" height="15" src="/main_content/000000011.gif" width="15" /></a></li>
+        <li><a href="/main_content/000255968.pdf">第31回〜第50回衆議院議員総選挙年齢別投票率調<img alt="PDF" height="15" src="/main_content/000000011.gif" width="15" /></a></li>
+       </ul>
+       &nbsp;
+
+       <h4>参議院議員通常選挙における年代別投票率の推移</h4>
+
+       <p><img alt="参議院議員通常選挙における年代別投票率の推移のグラフ　詳細はPDFを参照" height="800" src="/main_content/000646947.png" width="600" /></p>
+
+       <ul class="cols linklist">
+        <li><a href="/main_content/000646811.pdf">上記グラフのPDFファイルはこちら<img alt="PDF" height="15" src="/main_content/000000011.gif" width="15" /></a></li>
+        <li><a href="/main_content/000646950.pdf">第15回〜第26回参議院議員通常選挙年齢別投票率調<img alt="PDF" height="15" src="/main_content/000000011.gif" width="15" /></a></li>
+       </ul>
+
+       <p class="backtop"><a class="up" href="#header">このページの先頭へ</a></p>
+      </div>
+
+      <hr /></div>
+
+     <hr /><!-- サイドメニューここから -->
+     <div class="common-text-container" data-source="/senkyo/senkyo_sidebar.html">&nbsp;</div>
+     <!-- サイドメニューここまで -->
+
+     <hr /></div>
+   </div>
+  </div>
+  <!--選挙コンテンツここまで--></div>
+ <!--コンテンツここまで--><!--フッターここから--><!--フッターここまで--></div>
 
 
 <p class="rightPos pTop"><a href="#pTop">ページトップへ戻る</a></p>
 </div>
-
-</div>
 <!-- コンテンツここまで -->
+</div>
 
 <!-- フッターここから -->
 <a id="jumpToFooter" name="jumpToFooter"></a>
@@ -371,5 +397,6 @@
 <!-- フッターここまで -->
 
 </div>
+
 </body>
 </html>

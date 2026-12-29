@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="ja">
+ <head> 
+  <meta charset="Shift_JIS"> 
+  <meta http-equiv="x-ua-compatible" content="IE=Edge"> 
+  <meta name="viewport" content="width=device-width, initial-scale=1"> 
+  <meta name="format-detection" content="telephone=no"> 
+  <meta name="author" content="総務省統計局"> 
+  <meta name="description" content="総務省統計局、統計研究研修所の共同運営によるサイトです。国勢の基本に関する統計の企画・作成・提供、国及び地方公共団体の統計職員に専門的な研修を行っています。"> 
+  <meta name="keywords" content="総務省,統計局,政策統括官（統計基準担当）,統計研修所,統計,調査"> 
+  <title>統計局ホームページ/令和7年国勢調査/調査の結果</title> 
+  <link href="/shared2017/css2/free_import.css" rel="stylesheet" type="text/css"> 
+  <link href="/shared2017/css2/color/color0.css" rel="stylesheet" type="text/css"> 
+  <link href="/shared2017/css3/default.css" rel="stylesheet" type="text/css" media="all"> 
+  <link href="/shared2017/css3/shared.css" rel="stylesheet" type="text/css" media="all"> 
+  <link href="/shared2017/css/reset.css" rel="stylesheet" type="text/css" media="all"> 
+  <link href="/shared2017/css/default.css" rel="stylesheet" type="text/css" media="screen,print"> 
+  <link href="/shared2017/css/color/color0.css" rel="stylesheet" type="text/css" id="changecss"> 
+  <link href="/shared2025/css/style.css" rel="stylesheet" type="text/css" media="screen,print">
+  <div>
+  &nbsp; 
+</div> 
+<link rel="stylesheet" type="text/css" href="/data/kokusei/2020/tab.css">
+   
+   
+   
+  <div> 
+  
+  
+  
+  
+  
+</div>
+ </head> 
+ <body> 
+  <noscript> 
+   <p>このサイトではJavaScriptを使用したコンテンツ・機能を提供しています。JavaScriptを有効にするとご利用いただけます。</p> 
+  </noscript> 
+  <div id="wrapper" class="cf"> 
+   <!-- ヘッダー start --> 
+   <header id="header"> 
+    <div class="header_logo"> 
+     <!-- <p class="jump"><a href="#top_main" class="skip">本文へスキップします。</a></p>  --> 
+     <h1 style="float: left;"> <a href="/index.html"><img src="/shared2/images/kyoutuu/logo_jp_side.png" alt="総務省統計局"></a> </h1> 
+     <span class="menu_btn"> <input type="checkbox" id="mini_menu" class="on-off" title="Mini Menu"> 
+      <ul class="mini_menu"> 
+       <li> 
+        <form id="site_Search2" action="/gsearch/result.html" style=" display: inline;" accept-charset="UTF-8"> 
+         <dl> 
+          <dt> 
+           <label id="site_Search_label2" class="speak_only" for="site_Search_textbox">サイト内検索</label> 
+          </dt> 
+          <dd> 
+           <div class="header_site_Search"> 
+            <input id="site_Search_textbox2" type="text" name="q" size="27" placeholder=" "> 
+            <input title="サイト内検索を実行" type="image" name="sa" alt="検索" src="/shared2017/images/kyoutuu/func_sch_btn.jpg"> 
+           </div> 
+           <div id="site_Search_hidden2"> 
+            <input type="hidden" name="cx" value="016486846640492889152:gpmt0gq8joc"> 
+            <input type="hidden" name="ie" value="Shift_JIS">
+            <input type="hidden" name="oe" value="utf-8"> 
+            <input type="hidden" name="cof" value="FORID:9"> 
+           </div> 
+          </dd> 
+         </dl> 
+        </form> </li> 
+       <li><a href="/info/chotatsu/index.html">調達情報</a></li>
+       <li><a href="/info/link/index.html">リンク集</a></li> 
+       <li><a href="/info/guide/7.html">お問合せ</a></li> 
+       <li><a href="/useful/ac_on.html">文字サイズ等の変更</a></li>
+       <li><a href="/info/sitemap.html">サイトマップ</a></li> 
+       <li><a href="/english/index.html" lang="en">English</a></li>
+      </ul> </span> 
+    </div> 
+    <div class="header_menu"> 
+     <div class="header_mobile"> 
+      <form id="site_Search" action="/gsearch/result.html" style=" display: inline;" accept-charset="UTF-8"> 
+       <dl> 
+        <dt> 
+         <label id="site_Search_label" class="speak_only" for="site_Search_textbox">サイト内検索</label> 
+        </dt> 
+        <dd> 
+         <div class="header_site_Search"> 
+          <input id="site_Search_textbox" type="text" name="q" size="27" placeholder=" "> 
+          <input title="サイト内検索を実行" type="image" name="sa" alt="検索" src="/shared2017/images/kyoutuu/func_sch_btn.jpg"> 
+         </div> 
+         <div id="site_Search_hidden"> 
+          <input type="hidden" name="cx" value="016486846640492889152:gpmt0gq8joc"> 
+          <input type="hidden" name="ie" value="Shift_JIS">
+          <input type="hidden" name="oe" value="utf-8"> 
+          <input type="hidden" name="cof" value="FORID:9"> 
+         </div> 
+        </dd> 
+       </dl> 
+      </form> 
+      <ul id="header_nav" class="cf"> 
+       <li><a href="/info/chotatsu/index.html">調達情報</a></li> 
+       <li><a href="/info/link/index.html">リンク集</a></li> 
+       <li><a href="/info/guide/7.html">お問合せ</a></li> 
+       <li><a href="/useful/ac_on.html">文字サイズ等の変更</a></li> 
+       <li><a href="/info/sitemap.html">サイトマップ</a></li> 
+       <li><a href="/english/index.html" lang="en">English</a></li>
+      </ul> 
+     </div> 
+    </div> 
+   </header> 
+   <!-- ヘッダー end --> 
+   <!-- グローバルナビゲーション start --> 
+   <nav id="global_nav"> 
+    <ul> 
+     <li id="global_nav1"> 
+      <div class="nav_name"> 
+        <a href="/index.html"><span>ホーム</span></a>
+      </div></li> 
+     <li id="global_nav2"> 
+      <div class="nav_name"> 
+        <a href="/data/index.html"><span>統計データ</span></a>
+      </div> 
+      <ul class="global_nav_sub"> 
+      <li class="mobile_link"><a href="/data/index.html">統計データTOP</a></li>
+      <li><a href="/data/guide/1.html">分野別一覧</a></li> 
+      <li><a href="/data/guide/3.html">公表スケジュール</a></li> 
+      <li><a href="/data/topics/index.html">統計トピックス</a></li> 
+      <li><a href="https://www.e-stat.go.jp/microdata/"target="_blank">miripo（ミクロデータ利用ポータルサイト）</a></li> 
+       <li><a href="https://www.e-stat.go.jp/release-calendar"target="_blank">政府統計公表・提供状況<br>（府省別）（政府統計の<br>総合窓口へリンク）</a></li> 
+       <li><a href="/data/guide/4.html">結果の利用案内</a></li> 
+      </ul> </li> 
+     <li id="global_nav3"> 
+      <div class="nav_name"> 
+        <a href="/training/index.html"><span>統計研究研修</span></a>
+      </div> 
+      <ul class="global_nav_sub"> 
+       <li class="mobile_link"><a href="/training/index.html">統計研究研修TOP</a></li> 
+       <li><a href="/training/index.html">統計研究研修所について</a></li> 
+       <li><a href="/training/2kenkyu/2.html">統計研究</a></li> 
+       <li><a href="/training/1kenshu/1.html">統計研修</a></li> 
+       <li><a href="/training/link.html">統計研究研修所リンク集</a></li> 
+       <li><a href="/training/6kouryu/6-1.html">統計研修受講記</a></li> 
+       <li><a href="/training/shozai.html">所在地・交通案内</a></li> 
+      </ul> </li> 
+     <li id="global_nav4"> 
+      <div class="nav_name"> 
+        <a href="/info/index.html"><span>広報・報道</span></a>
+      </div> 
+      <ul class="global_nav_sub"> 
+       <li class="mobile_link"><a href="/info/index.html">広報・報道TOP</a></li> 
+       <li><a href="/info/kouhou.html">広報資料</a></li> 
+       <li><a href="/info/houdou.html">報道発表資料<br>（調査結果の公表を除く）</a></li> 
+       <li><a href="/info/guide/8.html">パブリックコメント</a></li> 
+       <li><a href="/info/hyoka/index.html">統計センターと独立行政法人評価について</a></li> 
+       <li><a href="/data/guide/pdf/before_r.pdf">公表期日前統計情報等を共有する者の範囲（PDF）</a></li> 
+       <li><a href="/info/mail/index.html">統計メールニュース</a></li> 
+      </ul> </li> 
+     <li id="global_nav5"> 
+      <div class="nav_name"> 
+        <a href="/info/guide/index.html"><span>統計局の取組</span></a>
+      </div> 
+      <ul class="global_nav_sub"> 
+       <li class="mobile_link"><a href="/info/guide/index.html">統計局の取組TOP</a></li> 
+       <li><a href="/info/guide/pamphlet/index.html">統計局等業務案内</a></li> 
+       <li><a href="/info/guide/shimei.html">統計局の使命と行動指針</a></li> 
+       <li><a href="/info/guide/image.html">統計局のイメージデザイン</a></li> 
+       <li><a href="/info/meetings/index.html">統計に関する国際協力</a></li> 
+       <li><a href="/data/guide/hinsitu.html">品質管理への取組</a></li> 
+        <li><a href="/info/guide/7-1.html">所在地・交通案内</a></li> 
+      </ul> </li> 
+    <li id="global_nav6"> 
+      <div class="nav_name"> 
+        <a href="/info/saiyo/index.html"><span>採用情報</span></a>
+      </div> 
+      <ul class="global_nav_sub"> 
+       <li class="mobile_link"><a href="/info/saiyo/index.html">採用情報TOP</a></li> 
+       <li><a href="/info/saiyo/sougou_top.html">総合職事務系（理工系）</a></li> 
+       <li><a href="/info/saiyo/daisotsu.html">一般職（大卒程度）</a></li> 
+       <li><a href="/info/saiyo/kousotsu.html">一般職（高卒者）</a></li> 
+      </ul> </li>
+     <li id="global_nav7"> 
+      <div class="nav_name"> 
+        <a href="/training/toshokan/faq.html"><span>FAQ</span></a>
+      </div> 
+      <ul class="global_nav_sub"> 
+       <li class="mobile_link"><a href="/training/toshokan/faq.html">FAQTOP</a></li> 
+       <li><a href="/training/toshokan/faq.html">統計データの入手先に<br>関する問い合わせ</a></li> 
+       <li><a href="/training/toshokan/faq.html#toukei">統計局等が作成する統計のQ&amp;A</a></li> 
+      </ul> </li>
+    </ul> 
+    <span id="menu_close">閉じる</span> 
+   </nav> 
+   <!-- グローバルナビゲーション end --> 
+   <!-- パンクズエリア start --> 
+   <div id="breadcrumbs"> 
+ <ul> 
+  <li><a href="/index.html">ホーム</a></li> 
+  <li><a href="/data/index.html">統計データ</a></li> 
+  <li><a href="/data/kokusei/2025/index.html">令和7年国勢調査</a></li> 
+  <li>令和7年国勢調査　調査の結果</li> 
+ </ul> 
+</div>
+   <!-- パンクズエリア end --> 
+   <!-- メイン start --> 
+   <div id="content"> <!-- 左側の欄 start --> 
+ <aside id="aside_left"> 
+  <div class="prev"> 
+   <div class="side_menu"> 
+    <div class="related_wrapper_gr"> 
+     <div class="related_gr"> 
+      <h2 class="related_ttl">　調査のご案内</h2> 
+      <p><strong><a href="/data/kokusei/2025/gaiyou.html">調査の概要</a></strong><br> −国勢調査のしくみ</p> 
+      <p><a href="https://www.e-stat.go.jp/stat-search?page=1&amp;toukei=00200521"><strong>統計表一覧</strong><img alt="e-Stat" height="24" width="83" src="/data/img/headicon.gif"></a><br> −国勢調査全体のデータはこちら（過去のデータを含む）</p> <!--<p><a href="https://www.e-stat.go.jp/stat-search/files?page=1&amp;layout=datalist&amp;toukei=00200521&amp;tstat=000001049104&amp;cycle=0&amp;tclass1=000001049105&amp;tclass2val=0"><strong>都道府県・市区町村別の<br>
+主な結果</strong><img alt="e-Stat" height="24" pid="15563" src="/data/img/headicon.gif" width="83"></a></p>
+
+<p><strong><a href="/data/kokusei/2020/kekka/pub-data.html" pid="718826">国勢調査結果を用いた<br>
+広報物等</a></strong></p>--> 
+      <p><strong><a href="https://www.e-stat.go.jp/release-calendar/statistics/00200521">公表予定</a></strong><br> <a href="/data/kokusei/2025/pdf/schedule.pdf">集計体系はこちら（PDF：159KB）</a></p> 
+      <p><strong><a href="/data/kokusei/2025/qa.html">調査の実施に関するQ&amp;A</a></strong></p> 
+      <p><strong><a href="/data/kokusei/toiawase.html">問い合わせ先</a></strong></p> 
+     </div> 
+    </div> 
+    <div class="related_wrapper_or"> 
+     <div class="related_or">
+       &nbsp; 
+     </div> 
+    </div> 
+   </div> 
+  </div> 
+ </aside> <!-- 左側の欄 end --><!-- メイン start --> 
+ <main class="main" id="right_main"> 
+  <div class="prev"> 
+   <article> 
+    <section id="section"> 
+     <article> 
+      <p class="skip" id="honbun">ここから本文です。</p> 
+     </article> 
+     <article> <!-- 本文エリアここから --> 
+      <h1>令和7年国勢調査　調査の結果</h1> <!-- インデックス リストユニットここまで --> 
+      <h2><a id="kekkagai" name="kekkagai">調査の結果</a></h2> <!-- インデックス リストユニットここから --><!-- href="http://www.e-stat.go.jp/SG1/estat/NewList.do?tid=000001039448 -->&nbsp; 
+      <br> 
+      <br> <!-- タブ切替えここから ----------------------------------> 
+      <div class="tab-wrap"> <!-- 基本集計 --> 
+       <input checked class="tab-switch" id="page1" name="TAB" type="radio"><label class="tab-label" for="page1">基本集計</label> 
+       <div class="tab-content"> <!-- 人口等基本集計のコンテンツここから --> 
+        <table border="1" class="datatable"> 
+         <tbody> 
+          <tr> 
+           <th scope="col" style="width: 20%;">集計区分</th> 
+           <th scope="col" style="width: 23%;">集計内容</th> 
+           <th scope="col" style="width: 41%;">概要等</th> 
+           <th scope="col" style="width: 15%;">公表時期</th> 
+          </tr> 
+          <tr> 
+           <td><span class="txt_big"><span class="txt_green"><strong>人口等基本集計</strong></span></span><br> <a href="https://www.e-stat.go.jp/stat-search/files?page=1&amp;layout=datalist&amp;lid=000001491012"><img alt="e-Stat" height="24" width="83" src="/data/img/headicon.gif"></a></td> 
+           <td align="center"><strong>人口、世帯、住居に関する結果及び外国人、高齢者世帯、母子・父子世帯、親子の同居等</strong>に関する結果</td> 
+           <td align="center"><a href="/data/kokusei/2025/kekka/pdf/summary_01.pdf">結果の要約（PDF：554KB）</a><br> <a href="/data/kokusei/2025/kekka/pdf/outline_01.pdf">結果の概要（PDF：1,494KB）</a></td> 
+           <td align="center">令和8年<br> 9月29日</td> 
+          </tr> 
+          <tr> 
+           <td><span class="txt_big"><span class="txt_green"><strong>就業状態等基本集計</strong></span></span><br> <!--<a href="https://www.e-stat.go.jp/stat-search/files?page=1&amp;layout=datalist&amp;lid=000001292758"><img alt="e-Stat" height="24" pid="15563" src="/data/img/headicon.gif" width="83"></a></td>--></td> 
+           <td align="center"><strong>人口の労働力状態、夫婦、子供のいる世帯等の産業・職業大分類別構成等</strong>に関する結果</td> 
+           <td align="center">−<!--<a href="/data/kokusei/2020/kekka/pdf/summary_02.pdf" pid="698118">結果の要約（PDF：293KB）</a><br>
+			<a href="/data/kokusei/2020/kekka/pdf/outline_02.pdf" pid="698119">結果の概要（PDF：817KB）</a>--></td> 
+           <td align="center">令和9年<br> 3月まで</td> 
+          </tr> 
+         </tbody> 
+        </table> 
+        <p><span style="color: rgb(238, 0, 0);"><strong>統計表をご覧になりたい方は集計区分の<img alt="e-Stat" height="24" width="83" src="/data/img/headicon.gif">をクリック</strong></span>してください。</p> 
+        <h3>参考表</h3> 
+        <ul> 
+         <li><a href="https://www.e-stat.go.jp/stat-search/files?page=1&amp;layout=datalist&amp;lid=000001491131">不詳補完値（参考表）に関する解説及び参考資料<img alt="e-Stat" height="24" width="83" src="/data/img/headicon.gif"></a></li> 
+         <li>令和7年国勢調査に関する不詳補完値 
+          <ul> 
+           <li><a href="https://www.e-stat.go.jp/stat-search/files?page=1&amp;layout=datalist&amp;lid=000001491031">人口等基本集計<img alt="e-Stat" height="24" width="83" src="/data/img/headicon.gif"></a></li> 
+          </ul> </li> 
+         <li>令和2年国勢調査に関する不詳補完値（遡及集計） 
+          <ul> 
+           <li><a href="https://www.e-stat.go.jp/stat-search/files?page=1&amp;layout=datalist&amp;lid=000001466285">人口等基本集計<img alt="e-Stat" height="24" width="83" src="/data/img/headicon.gif"></a></li> 
+          </ul> </li> 
+        </ul> 
+        <h3>調査結果を表した地図</h3> 
+        <div class="section"> 
+         <p>　国勢調査の結果を地図上に表したものを、総務省統計局ホームページでも一部を利用することができます。</p> 
+         <ul> 
+          <li><a href="/data/chiri/map/index_2.html#kaku">日本統計地図</a><br> 日本統計地図は、国勢調査の結果による市区町村別の主要な指標（人口増減率等）を掲載した地図です。</li> 
+         </ul> 
+         <p><span style="color: rgb(238, 0, 0);"><strong>　※人口集中地区境界図は令和9年3月の公表を予定しております。</strong></span></p> <!--<ul>
+	<li><a href="/data/chiri/map/index_2.html#c_koku" pid="320244">国勢調査 人口集中地区境界図</a></li>
+</ul>--> 
+         <p><strong>　調査結果を表した地図に関連する各種資料についてのお問い合わせ先などについては、以下のページを<br> 　ご覧ください。</strong></p> 
+         <ul> 
+          <li><a href="/data/kokusei/2025/kekka/pdf/ug_02.pdf#page=2">令和7年国勢調査　調査結果の利用案内　−ユーザーズガイド−（PDF：166KB）</a></li> 
+         </ul> 
+        </div> <!-- 人口等基本集計のコンテンツここまで --> 
+       </div> <!-- 抽出詳細集計 --> 
+       <input class="tab-switch" id="page2" name="TAB" type="radio"><label class="tab-label" for="page2">抽出詳細集計</label> 
+       <div class="tab-content"> <!-- 抽出詳細集計のコンテンツここから --> 
+        <table border="1" class="datatable"> 
+         <tbody> 
+          <tr> 
+           <th scope="col" style="width: 24%;">集計区分</th> 
+           <th scope="col" style="width: 24%;">集計内容</th> 
+           <th scope="col" style="width: 30%;">概要等</th> 
+           <th scope="col" style="width: 21%;">公表時期</th> 
+          </tr> 
+          <tr> 
+           <td><span class="txt_big"><span class="txt_green"><strong>抽出詳細集計</strong></span></span><br> <!--<a href="https://www.e-stat.go.jp/stat-search/files?page=1&amp;layout=datalist&amp;lid=000001306456"><img alt="e-Stat" height="24" pid="15563" src="/data/img/headicon.gif" width="83"></a></td>--></td> 
+           <td align="center"><strong>就業者の産業・職業小分類別構成等</strong>に関する詳細な結果</td> 
+           <td align="center">−</td> 
+           <td align="center">令和9年<br> 11月まで</td> 
+          </tr> 
+         </tbody> 
+        </table> <!--<p><span style="color: rgb(238, 0, 0);"><strong>統計表をご覧になりたい方は集計区分の<img alt="e-Stat" height="24" pid="15563" src="/data/img/headicon.gif" width="83">をクリック</strong></span>してください。</p>--><!-- 抽出詳細集計のコンテンツここまで --> 
+       </div> <!-- 従業地，通学地集計 --> 
+       <input class="tab-switch" id="page3" name="TAB" type="radio"><label class="tab-label" for="page3">従業地・通学地集計</label> 
+       <div class="tab-content"> <!-- 従業地，通学地集計のコンテンツここから --> 
+        <table border="1" class="datatable"> 
+         <tbody> 
+          <tr> 
+           <th scope="col" style="width: 24%;">集計区分</th> 
+           <th scope="col" style="width: 24%;">集計内容</th> 
+           <th scope="col" style="width: 35%;">概要等</th> 
+           <th scope="col" style="width: 16%;">公表時期</th> 
+          </tr> 
+          <tr> 
+           <td><span class="txt_big"><span class="txt_green"><strong>従業地・通学地による人口・就業状態等集計</strong></span></span><br> <!--<a href="https://www.e-stat.go.jp/stat-search/files?page=1&amp;layout=datalist&amp;lid=000001296018"><img alt="e-Stat" height="24" pid="15563" src="/data/img/headicon.gif" width="83"></a></td>--></td> 
+           <td align="center"><strong>従業地・通学地による人口の基本的構成及び就業者の産業・職業大分類別構成等</strong>に関する結果</td> 
+           <td align="center">−<!--<a href="/data/kokusei/2020/kekka/pdf/summary_04.pdf" pid="699061">結果の要約（PDF：526KB）</a><br>
+			<a href="/data/kokusei/2020/kekka/pdf/outline_04.pdf" pid="699062">結果の概要（PDF：5,227KB）</a>--></td> 
+           <td align="center">令和9年<br> 5月まで</td> 
+          </tr> 
+         </tbody> 
+        </table> <!--<p><span style="color: rgb(238, 0, 0);"><strong>統計表をご覧になりたい方は集計区分の<img alt="e-Stat" height="24" pid="15563" src="/data/img/headicon.gif" width="83">をクリック</strong></span>してください。</p>--><!--<h3>参考表</h3>
+
+<ul>
+	<li><a href="https://www.e-stat.go.jp/stat-search/files?page=1&amp;layout=datalist&amp;lid=000001283576">不詳補完結果（参考表）に関する解説及び参考資料<img alt="e-Stat" height="24" pid="15563" src="/data/img/headicon.gif" width="83"></a></li>
+	<li><a href="https://www.e-stat.go.jp/stat-search/files?page=1&amp;layout=datalist&amp;lid=000001283420">令和２年国勢調査に関する不詳補完結果<img alt="e-Stat" height="24" pid="15563" src="/data/img/headicon.gif" width="83"></a></li>
+	<li><a href="https://www.e-stat.go.jp/stat-search/files?page=1&amp;layout=datalist&amp;toukei=00200521&amp;tstat=000001136464&amp;cycle=0&amp;tclass1=000001154387&amp;tclass2=000001159627&amp;tclass3val=0">平成27年国勢調査に関する不詳補完結果（遡及集計）<img alt="e-Stat" height="24" pid="15563" src="/data/img/headicon.gif" width="83"></a></li>
+</ul>--><!-- 従業地，通学地集計のコンテンツここまで --> 
+       </div> <!-- 人口移動集計 --> 
+       <input class="tab-switch" id="page4" name="TAB" type="radio"><label class="tab-label" for="page4">人口移動集計</label> 
+       <div class="tab-content"> <!-- 人口移動集計のコンテンツここから --> 
+        <table border="1" class="datatable"> 
+         <tbody> 
+          <tr> 
+           <th scope="col" style="width: 22%;">集計区分</th> 
+           <th scope="col" style="width: 23%;">集計内容</th> 
+           <th scope="col" style="width: 37%;">概要等</th> 
+           <th scope="col" style="width: 17%;">公表時期</th> 
+          </tr> 
+          <tr> 
+           <td><span class="txt_big"><span class="txt_green"><strong>移動人口の男女・年齢等集計</strong></span></span><br> <a href="https://www.e-stat.go.jp/stat-search/files?page=1&amp;layout=datalist&amp;lid=000001496972"><img alt="e-Stat" height="24" width="83" src="/data/img/headicon.gif"></a></td> 
+           <td align="center"><strong>人口の転出入状況等</strong>に関する結果</td> 
+           <td align="center"><a href="/data/kokusei/2025/kekka/pdf/outline_05.pdf">結果の概要（PDF：753KB）</a></td> 
+           <td align="center">令和8年<br> 12月18日</td> 
+          </tr> 
+          <tr> 
+           <td><span class="txt_big"><span class="txt_green"><strong>移動人口の就業状態等集計</strong></span></span><br> <!--<a href="https://www.e-stat.go.jp/stat-search/files?page=1&amp;layout=datalist&amp;lid=000001300221"><img alt="e-Stat" height="24" pid="15563" src="/data/img/headicon.gif" width="83"></a>--></td> 
+           <td align="center"><strong>移動人口の労働力状態、産業・職業大分類構成等</strong>に関する結果</td> 
+           <td align="center">−</td> 
+           <td align="center">令和9年<br> 6月まで</td> 
+          </tr> 
+         </tbody> 
+        </table> 
+        <p><span style="color: rgb(238, 0, 0);"><strong>統計表をご覧になりたい方は集計区分の<img alt="e-Stat" height="24" width="83" src="/data/img/headicon.gif">をクリック</strong></span>してください。</p> 
+        <h3>参考表</h3> 
+        <ul> 
+         <li><a href="https://www.e-stat.go.jp/stat-search/files?page=1&amp;layout=datalist&amp;lid=000001491131">不詳補完値（参考表）に関する解説及び参考資料<img alt="e-Stat" height="24" width="83" src="/data/img/headicon.gif"></a></li> 
+         <li>令和7年国勢調査に関する不詳補完値 
+          <ul> 
+           <li><a href="https://www.e-stat.go.jp/stat-search/files?page=1&amp;layout=datalist&amp;lid=000001496990">移動人口の男女・年齢等集計<img alt="e-Stat" height="24" width="83" src="/data/img/headicon.gif"></a></li> 
+          </ul> </li> 
+         <li>令和2年国勢調査に関する不詳補完値（遡及集計） 
+          <ul> 
+           <li><a href="https://www.e-stat.go.jp/stat-search/files?page=1&amp;layout=datalist&amp;lid=000001466288">移動人口の男女・年齢等集計<img alt="e-Stat" height="24" width="83" src="/data/img/headicon.gif"></a></li> 
+          </ul> </li> 
+        </ul> <!-- 人口移動集計のコンテンツここまで --> 
+       </div> <!-- 小地域集計 --> 
+       <input class="tab-switch" id="page5" name="TAB" type="radio"><label class="tab-label" for="page5">小地域集計</label> 
+       <div class="tab-content"> <!-- 小地域集計のコンテンツここから --> 
+        <table border="1" class="datatable"> 
+         <tbody> 
+          <tr> 
+           <th scope="col" style="width: 22%;">集計区分</th> 
+           <th scope="col" style="width: 24%;">集計内容</th> 
+           <th scope="col" style="width: 30%;">概要等</th> 
+           <th scope="col" style="width: 23%;">公表時期</th> 
+          </tr> 
+          <tr> 
+           <td><span class="txt_big"><span class="txt_green"><strong>人口等基本集計に関する集計</strong></span></span><br> <a href="https://www.e-stat.go.jp/stat-search/files?page=1&amp;toukei=00200521&amp;tstat=000001230925&amp;tclass1=000001230926&amp;tclass2=000001250569"><img alt="e-Stat" height="24" width="83" src="/data/img/headicon.gif"></a></td> 
+           <td align="center"><strong>人口、世帯、住居等</strong>に関する基本的な事項の結果</td> 
+           <td align="center">−</td> 
+           <td colspan="1" scope="row" style="text-align: center;">令和8年<br> 12月1日</td> 
+          </tr> 
+          <tr> 
+           <td><span class="txt_big"><span class="txt_green"><strong>就業状態等基本集計に関する集計</strong></span></span><br> <!--<a href="https://www.e-stat.go.jp/stat-search/files?page=1&amp;toukei=00200521&amp;tstat=000001136464&amp;cycle=0&amp;tclass1=000001136472"><img alt="e-Stat" height="24" pid="15563" src="/data/img/headicon.gif" width="83"></a>--></td> 
+           <td align="center"><strong>人口の労働力状態及び就業者の産業・職業大分類別構成等</strong>に関する基本的な事項の結果</td> 
+           <td align="center">−</td> <!--<td align="center">令和4年<br>
+			7月6日</td>--> 
+           <td colspan="1" rowspan="2" scope="row">各集計区分の公表後、順次公表</td> 
+          </tr> 
+          <tr> 
+           <td><span class="txt_big"><span class="txt_green"><strong>従業地・通学地による人口・就業状態等集計に関する集計</strong></span></span><br> <!--<a href="https://www.e-stat.go.jp/stat-search/files?page=1&amp;toukei=00200521&amp;tstat=000001136464&amp;cycle=0&amp;tclass1=000001136472"><img alt="e-Stat" height="24" pid="15563" src="/data/img/headicon.gif" width="83"></a>--></td> 
+           <td align="center"><strong>常住地による従業地・通学地等</strong>に関する基本的な事項の結果</td> 
+           <td align="center">−</td> <!--<td align="center">令和4年<br>
+			8月31日</td>--> 
+          </tr> 
+          <tr> 
+           <td><span class="txt_big"><span class="txt_green"><strong>移動人口の男女・年齢等集計に関する集計</strong></span></span><br> <!--<a href="https://www.e-stat.go.jp/stat-search/files?page=1&amp;toukei=00200521&amp;tstat=000001136464&amp;cycle=0&amp;tclass1=000001136472"><img alt="e-Stat" height="24" pid="15563" src="/data/img/headicon.gif" width="83"></a>--></td> 
+           <td align="center"><strong>5年前の常住地等</strong>に関する基本的な事項の結果</td> 
+           <td align="center">−</td> 
+           <td align="center">令和9年<br> 1月22日</td> 
+          </tr> 
+         </tbody> 
+        </table> 
+        <p><span style="color: rgb(238, 0, 0);"><strong>統計表をご覧になりたい方は集計区分の<img alt="e-Stat" height="24" width="83" src="/data/img/headicon.gif">をクリック</strong></span>してください。</p> 
+        <h3>参考表</h3> 
+        <ul> 
+         <li><a href="https://www.e-stat.go.jp/stat-search/files?page=1&amp;layout=datalist&amp;lid=000001491131">不詳補完値（参考表）に関する解説及び参考資料<img alt="e-Stat" height="24" width="83" src="/data/img/headicon.gif"></a></li> 
+         <li>令和7年国勢調査に関する不詳補完値 
+          <ul> 
+           <li><a href="https://www.e-stat.go.jp/stat-search/files?page=1&amp;toukei=00200521&amp;tstat=000001230925&amp;tclass1=000001230928&amp;tclass2=000001244578&amp;tclass3=000001250617">小地域集計<img alt="e-Stat" height="24" width="83" src="/data/img/headicon.gif"></a></li> 
+          </ul> </li> 
+        </ul> <!--<p><span style="color: rgb(238, 0, 0);"><strong>統計表をご覧になりたい方は集計区分の<img alt="e-Stat" height="24" pid="15563" src="/data/img/headicon.gif" width="83">をクリック</strong></span>してください。</p>--><!-- 小地域集計のコンテンツここまで --> 
+       </div> <!-- 速報集計 --> 
+       <input class="tab-switch" id="page6" name="TAB" type="radio"><label class="tab-label" for="page6">速報集計</label> 
+       <div class="tab-content"> <!-- 速報集計のコンテンツここから --> 
+        <table border="1" class="datatable"> 
+         <tbody> 
+          <tr> 
+           <th scope="col" style="width: 20%;">集計区分</th> 
+           <th scope="col" style="width: 23%;">集計内容</th> 
+           <th scope="col" style="width: 44%;">概要等</th> 
+           <th scope="col" style="width: 12%;">公表時期</th> 
+          </tr> 
+          <tr> 
+           <td><span class="txt_big"><span class="txt_green"><strong>人口速報集計</strong></span></span><br> <a href="https://www.e-stat.go.jp/stat-search/files?page=1&amp;layout=datalist&amp;lid=000001482693"><img alt="e-Stat" height="24" width="83" src="/data/img/headicon.gif"></a></td> 
+           <td align="center"><strong>男女別人口及び世帯数</strong>の早期提供</td> 
+           <td align="center"><a href="/data/kokusei/2025/kekka/pdf/summary.pdf">結果の要約（PDF：471KB）</a><br> <a href="/data/kokusei/2025/kekka/pdf/outline.pdf">結果の概要（PDF：686KB）</a></td> 
+           <td align="center">令和8年<br> 5月29日</td> 
+          </tr> 
+         </tbody> 
+        </table> 
+        <p><span style="color: rgb(238, 0, 0);"><strong>統計表をご覧になりたい方は集計区分の<img alt="e-Stat" height="24" width="83" src="/data/img/headicon.gif">をクリック</strong></span>してください。</p> 
+        <h3>参考表</h3> 
+        <ul> 
+         <li><a href="https://www.e-stat.go.jp/stat-search/files?page=1&amp;layout=datalist&amp;lid=000001482832">令和7年10月1日現在の外国人人口を推計した結果<img alt="e-Stat" height="24" width="83" src="/data/img/headicon.gif"></a></li> 
+        </ul> <!--<h3>調査結果を表した地図</h3>
+
+<p>　国勢調査の結果を地図上に表したものを、総務省統計局ホームページでも一部を利用することができます。</p>
+
+<ul>
+	<li><a href="/data/chiri/map/index_2.html#sokuho" pid="320244">日本統計地図</a><br>
+	日本統計地図は、国勢調査の結果による市区町村別の主要な指標（人口増減率等）を掲載した地図です。</li>
+</ul>
+
+<p><strong>　調査結果を表した地図に関連する各種資料についてのお問い合わせ先などについては、以下のページを<br>
+　ご覧ください。</strong></p>
+
+<ul>
+	<li><a href="/data/kokusei/2025/kekka/pdf/ug_02.pdf#page=2" pid="778307">令和7年国勢調査　調査結果の利用案内　−ユーザーズガイド−（PDF：166KB）</a></li>
+</ul>--><!-- 速報集計のコンテンツここまで --> 
+       </div> 
+      </div> <!-- タブ切替えここまで ----------------------------->&nbsp;&nbsp; 
+      <h2>結果表の利用に関する参考資料</h2> 
+      <p><a href="/data/kokusei/2025/kekka/sankou.html">統計表のみかたや用語の解説はこちら</a></p> 
+      <h2>結果に関するQ＆A</h2> <a href="/data/kokusei/2025/kekka/qa.html">調査結果についてよくある質問はこちら</a> 
+      <h2>利用上の注意（結果を引用・転載する際の注意もこちら）</h2> <a href="/data/kokusei/2025/kekka/chuui-riyou.html">利用上の注意及び結果を引用・転載する際の注意について掲載しています。</a> 
+      <h2>過去の調査結果・時系列データ</h2> <!-- インデックス リストユニットここから --> 
+      <ul> 
+       <li><a title="令和2年に実施した国勢調査のホームページです。" href="/data/kokusei/2020/kekka.html">令和2年国勢調査のトップページへ</a></li> 
+       <li><a title="平成27年に実施した国勢調査のホームページです。" href="/data/kokusei/2015/kekka.html">平成27年国勢調査のトップページへ</a></li> 
+       <li><a title="平成22年に実施した国勢調査のホームページです。" href="/data/kokusei/2010/index.html">平成22年国勢調査のトップページへ</a></li> 
+       <li><a title="平成17年に実施した国勢調査のホームページです。" href="/data/kokusei/2005/index.html">平成17年国勢調査のトップページへ</a></li> 
+       <li><a title="平成12年に実施した国勢調査のホームページです。" href="/data/kokusei/2000/index.html">平成12年国勢調査のトップページへ</a></li> 
+       <li><a href="https://www.e-stat.go.jp/stat-search?page=1&amp;toukei=00200521">大正9年国勢調査〜最新結果まで<img alt="e-Stat" height="24" width="83" src="/data/img/headicon.gif"></a><br> &nbsp;大正9年から昭和55年までは報告書のPDFデータです。<br> &nbsp;昭和60年から平成7年までは、データベース形式のみです。</li> 
+       <li><a href="https://www.e-stat.go.jp/stat-search/files?page=1&amp;toukei=00200521&amp;tstat=000001011777">時系列データ<img alt="e-Stat" height="24" width="83" src="/data/img/headicon.gif"></a><br> &nbsp;&nbsp;&nbsp;&nbsp;より長期の時系列データは&nbsp;&nbsp;<a href="/data/nenkan/index2.html">日本統計年鑑</a>の「人口・世帯」へ</li> 
+       <li><a title="平成22年分類区分によって遡って集計した結果です。" href="/data/kokusei/2010/sokyu.html">平成22年分類区分による産業分類、職業分類、家族類型等を遡り集計した結果</a><br> &nbsp;平成22年国勢調査の分類区分による遡及集計結果の時系列比較に際しては、こちらをご利用ください。</li> 
+      </ul> <!--人口等基本集計の際に復活させる。リンクは未更新
+<h3>令和7年国勢調査の全集計結果</h3>
+
+<p><a href="https://www.e-stat.go.jp/stat-search/files?page=1&amp;toukei=00200521&amp;tstat=000001136464">令和7年国勢調査の全ての集計区分はこちら<img alt="e-Stat" height="24" pid="15563" src="/data/img/headicon.gif" width="83"></a></p>--> 
+      <p><img alt="e-Stat" height="24" width="83" src="/data/img/headicon.gif">の項目は、<a href="https://www.e-stat.go.jp/">政府統計の総合窓口「e-Stat」</a>掲載の統計表です。</p> 
+     </article> 
+    </section> 
+   </article> 
+  </div> <!-- インデックス リストユニットここまで --> <!-- 本文エリアここまで --> <!-- 本文エリアここまで --> 
+  <article> 
+   <p class="backhome"><a href="/data/kokusei/2025/index.html"><img alt="バック" height="40" width="40" src="/img/b_botan.gif"></a> <a href="/index.html"><img alt="ホーム" height="40" width="40" src="/img/h_botan.gif"></a></p> <!-- プラグインエリアここから --> 
+   <div class="plugin"> 
+    <p class="plugin_img"><a href="http://www.adobe.com/jp/products/acrobat/readstep2.html"><img alt="Adobe Readerのダウンロードページへ" height="33" width="112" src="/shared/images/shared/get_reader.gif"></a></p> 
+    <p>PDF形式のファイルをご覧いただく場合には、Adobe Readerが必要です。Adobe Readerをお持ちでない方は、バナーのリンク先から無料ダウンロードしてください。</p> 
+   </div> <!-- プラグインエリアここまで --> 
+   <p class="pnavi"><a href="#header">ページの先頭へ戻る</a></p> <!-- 関連情報エリアここまで --> 
+  </article> 
+ </main> 
+</div> <!-- メイン end -->
+   <!-- メイン end --> 
+  </div> 
+  </div> 
+  <!-- フッタ start --> 
+  <footer> 
+   <div> 
+    <small><span>〒162-8668 東京都新宿区若松町19番1号</span> <span>電話 03-5273-2020（代表）</span><br><span>&copy;1996 総務省（法人番号2000012020001）統計局</span></small> 
+    <ul id="footer_nav"> 
+     <li><a href="/info/guide/7-1.html">所在地・交通案内</a></li> 
+     <li><a href="/info/riyou.html">サイトの利用について</a></li> 
+    </ul> 
+   </div> 
+  </footer> 
+  <!-- フッタ end --> 
+   
+    
+    
+ </body>
+</html>

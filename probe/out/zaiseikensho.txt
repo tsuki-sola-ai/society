@@ -1,5 +1,3 @@
-
-
 <!--
 
 -->
@@ -10,24 +8,24 @@
 <meta http-equiv="X-UA-Compatible" content="IE=EmulateIE11">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="format-detection" content="telephone=no">
-<meta name="description" content="">
-<meta name="keywords" content="">
-<meta property="og:title" content="令和８年版過労死等防止対策白書">
+<meta name="description" content="将来の公的年金の財政見通し（財政検証）について紹介しています。">
+<meta name="keywords" content="厚生労働省,Ministry of Health, Labour and Welfare,mhlw,健康,医療,子ども,子育て,福祉,介護,雇用,労働,年金,戦没者遺族,研究事業,国際関係,社会保障">
+<meta property="og:title" content="将来の公的年金の財政見通し（財政検証）">
 <meta property="og:type" content="website">
-<meta property="og:url" content="https://www.mhlw.go.jp/stf/wp/hakusyo/karoushi/26/index.html">
+<meta property="og:url" content="https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/nenkin/nenkin/zaisei-kensyo/index.html">
 <meta property="og:image" content="https://www.mhlw.go.jp/common/img/img_ogp.jpg">
 <meta property="og:site_name" content="厚生労働省">
-<meta property="og:description" content="">
+<meta property="og:description" content="将来の公的年金の財政見通し（財政検証）について紹介しています。">
 <meta property="fb:app_id" content="">
-<title>令和８年版過労死等防止対策白書｜厚生労働省</title>
-<link rel="canonical" href="https://www.mhlw.go.jp/stf/wp/hakusyo/karoushi/26/index.html">
+<title>将来の公的年金の財政見通し（財政検証） ｜厚生労働省</title>
+<link rel="canonical" href="https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/nenkin/nenkin/zaisei-kensyo/index.html">
 <link rel="stylesheet" href="/common/css/app.css">
 <link rel="stylesheet" href="/common/css/acn.css">
 
 
 
 </head>
-<body class="t-mhlw nav05">
+<body class="t-mhlw nav03">
 <!--
 
 -->
@@ -522,14 +520,20 @@
 <a href="/index.html" itemprop="item"><span itemprop="name">ホーム</span></a>
 <meta itemprop="position" content="1"><span>&gt;</span></li>
 <li itemprop="itemListElement" itemscope="" itemtype="http://schema.org/ListItem">
-<a href="/toukei_hakusho/index.html" itemprop="item"><span itemprop="name">統計情報・白書</span></a>
+<a href="/stf/seisakunitsuite/index.html" itemprop="item"><span itemprop="name">政策について</span></a>
 <meta itemprop="position" content="2"><span>&gt;</span></li>
 <li itemprop="itemListElement" itemscope="" itemtype="http://schema.org/ListItem">
-<a href="https://www.mhlw.go.jp/toukei_hakusho/hakusho/" itemprop="item"><span itemprop="name">白書、年次報告書</span></a>
+<a href="/stf/seisakunitsuite/bunya/index.html" itemprop="item"><span itemprop="name">分野別の政策一覧</span></a>
 <meta itemprop="position" content="3"><span>&gt;</span></li>
 <li itemprop="itemListElement" itemscope="" itemtype="http://schema.org/ListItem">
-<span itemprop="name" aria-current="page">令和８年版過労死等防止対策白書</span>
-<meta itemprop="position" content="4"></li>
+<a href="/stf/seisakunitsuite/bunya/nenkin/index.html" itemprop="item"><span itemprop="name">年金</span></a>
+<meta itemprop="position" content="4"><span>&gt;</span></li>
+<li itemprop="itemListElement" itemscope="" itemtype="http://schema.org/ListItem">
+<a href="/stf/seisakunitsuite/bunya/nenkin/nenkin/index.html" itemprop="item"><span itemprop="name">年金・日本年金機構関係</span></a>
+<meta itemprop="position" content="5"><span>&gt;</span></li>
+<li itemprop="itemListElement" itemscope="" itemtype="http://schema.org/ListItem">
+<span itemprop="name" aria-current="page">将来の公的年金の財政見通し（財政検証）</span>
+<meta itemprop="position" content="6"></li>
 <!-- /.m-navBreadcrumb --></ol>
 <!-- /.l-contentHead__inner --></div>
 <!-- /.l-contentHead --></div>
@@ -539,58 +543,211 @@
 <div class="l-contentMain">
 
 <div class="m-hdgLv1">
-	<h1 class="m-hdgLv1__hdg">令和８年版過労死等防止対策白書</h1>
+<h1 class="m-hdgLv1__hdg--icon"><span class="m-hdgLv1__icon">年金</span><span class="m-hdgLv1__text">将来の公的年金の財政見通し（財政検証）</span></h1>
+</div>
+
+<nav class="m-navAnc">
+<ul>
+<li><a href="#h2_free1" class="m-link--downAnchor js-scroll" data-id="#h2_free1">令和６（2024）年財政検証の資料</a></li>
+<li><a href="#h2_free3" class="m-link--downAnchor js-scroll" data-id="#h2_free3">令和６（2024）年財政検証結果（詳細版）</a></li>
+<li><a href="#h2_free4" class="m-link--downAnchor js-scroll" data-id="#h2_free4">年金財政の仕組みを視覚的に理解できるショート動画・資料</a></li>
+<li><a href="#h2_free5" class="m-link--downAnchor js-scroll" data-id="#h2_free5">令和元年以前の財政検証等について</a></li>
+<li><a href="#h2_free6" class="m-link--downAnchor js-scroll" data-id="#h2_free6">各国の年金財政見通し</a></li>
+<li><a href="#h2_4" class="m-link--downAnchor js-scroll" data-id="#h2_4">施策に関連のサイト</a></li>
+</ul>
+<!-- /.m-navAnc --></nav>
+
+
+
+
+<div class="m-grid"><div class="m-grid__col1">公的年金制度は長期的な制度であるため、社会・経済の変化を踏まえ、適切な年金数理に基づいて、長期的な年金財政の健全性を定期的に検証することは、公的年金の財政運営にとって不可欠なものです。このため、厚生年金保険法及び国民年金法の規定により、少なくとも５年ごとに、国民年金及び厚生年金の財政の現況及び見通しの作成、いわゆる財政検証を実施しています。<br />
+令和６（2024）年の財政検証については、第16回社会保障審議会年金部会（令和６（2024）年７月３日）において「令和６（2024）年財政検証結果」、「オプション試算結果」及び「財政検証関連資料」を公表しました。</div></div>
+
+
+
+
+
+
+
+
+
+<div class="m-hdgLv2" id="h2_free1">
+<h2 class="m-hdgLv2__hdg">令和６（2024）年財政検証の資料</h2>
+</div>
+
+<div class="m-grid">
+<div class="m-grid__col1"><div class="m-hdgLv3">
+	<h3 class="m-hdgLv3__hdg">年金部会に提出した資料</h3>
+</div>
+
+<ul class="m-listLink">
+	<li><a data-icon="pdf" target="_blank" href="/content/001270476.pdf">令和６（2024）年財政検証結果の概要［1.7MB］</a></li>
+	<li>&#160;&#160;<a href="/content/001270476.pdf"><img alt="" src="/content/001269470.png" /></a></li>
+	<li>&#160;</li>
+</ul>
+
+<div class="m-grid" data-sp="col1">
+	<div class="m-grid__col2">
+		<ul class="m-listLink">
+			<li><a data-icon="pdf" target="_blank" href="/content/001270530.pdf">国民年金及び厚生年金に係る財政の現況及び見通し－令和６（2024）年財政検証結果－［3.2MB］</a></li>
+			<li>&#160;&#160;<a href="/content/001270530.pdf"><img alt="" src="/content/001269474.png" /></a></li>
+			<li>&#160;</li>
+		</ul>
 	</div>
 
-
-
-<div class="m-hdgLv2" id="h2_1">
-	<h2 class="m-hdgLv2__hdg">全体版</h2>
+	<div class="m-grid__col2">
+		<ul class="m-listLink">
+			<li><a data-icon="pdf" target="_blank" href="/content/001270532.pdf">国民年金及び厚生年金に係る財政の現況及び見通し（詳細結果）－令和６（2024）年財政検証詳細結果（財政見通し等）－［997KB］</a></li>
+			<li>&#160;&#160;<a href="/content/001270532.pdf"><img alt="" src="/content/001269476.png" /></a></li>
+			<li>&#160;</li>
+		</ul>
+	</div>
 </div>
 
-<div class="m-grid">
-	<div class="m-grid__col1"><a data-icon="pdf" target="_blank" href="/content/11200000/001758975.pdf">全体版［20.5MB］</a></div>
+<div class="m-grid" data-sp="col1">
+	<div class="m-grid__col2">
+		<ul class="m-listLink">
+			<li><a data-icon="pdf" target="_blank" href="/content/001270533.pdf">国民年金及び厚生年金に係る財政の現況及び見通しの関連試算－令和６（2024）年オプション試算結果－［3.0MB］</a></li>
+			<li>&#160;&#160;<a href="/content/001270533.pdf"><img alt="" src="/content/001269495.png" /></a></li>
+			<li>&#160;</li>
+		</ul>
+	</div>
+
+	<div class="m-grid__col2">
+		<ul class="m-listLink">
+			<li><a data-icon="pdf" target="_blank" href="/content/001270534.pdf">国民年金及び厚生年金に係る財政の現況及び見通しの関連試算（詳細結果）－令和６（2024）年オプション試算詳細結果（財政見通し等）－［1.2MB］</a></li>
+			<li>&#160;&#160;<a href="/content/001270534.pdf"><img alt="" src="/content/001269497.png" /></a></li>
+			<li>&#160;</li>
+		</ul>
+	</div>
 </div>
 
+<div class="m-grid" data-sp="col1">
+	<div class="m-grid__col2">
+		<ul class="m-listLink">
+			<li><a data-icon="pdf" target="_blank" href="/content/001299208.pdf">令和６（2024）年財政検証関連資料①［11.3MB］</a></li>
+			<li>&#160;&#160;<a href="/content/001299208.pdf"><img alt="" src="/content/001269500.png" /></a></li>
+			<li>
+				<h4 style="margin: 0px 0px 0.1em; padding: 0px;  box-sizing: border-box; font-weight: normal; color: rgb(46, 49, 54); clear: both; line-height: 1.572; font-family: &quot;ＭＳ Ｐゴシック&quot;, メイリオ, Meiryo, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, sans-serif;">※P.30の内容に一部誤りがあり修正しました。(令和６年９月４日)</h4>
+			</li>
+		</ul>
+	</div>
 
+	<div class="m-grid__col2">
+		<ul class="m-listLink">
+			<li><a data-icon="pdf" target="_blank" href="/content/001270498.pdf">令和６（2024）年財政検証関連資料②－年金額の分布推計－［2.6MB］</a></li>
+			<li>&#160;&#160;<a href="/content/001270498.pdf"><img alt="" src="/content/001269501.png" /></a></li>
+		</ul>
+	</div>
+</div>
+<br />
+<span style="color: rgb(34, 34, 34);  background-color: rgb(255, 255, 255);">審議会委員名簿</span><br style="color: rgb(34, 34, 34); " />
+<span style="color: rgb(34, 34, 34);  background-color: rgb(255, 255, 255);">　▷</span><a data-icon="pdf" target="_blank" href="/content/001269466.pdf" style="">社会保障審議会年金部会委員名簿［104KB］</a><br style="color: rgb(34, 34, 34); " />
+<span style="color: rgb(34, 34, 34);  background-color: rgb(255, 255, 255);">　▷</span><a data-icon="pdf" target="_blank" href="/content/001270699.pdf">年金財政における経済前提に関する専門委員会委員名簿［105KB］</a>
 
-
-
-
-
-
-
-
-
-<div class="m-hdgLv2" id="h2_2">
-	<h2 class="m-hdgLv2__hdg">分割版</h2>
+<div class="m-hdgLv3">
+	<ul class="m-listLink">
+	</ul>
 </div>
 
-<div class="m-grid">
-	<div class="m-grid__col1"><ul class="m-listLink">
-	<li><a data-icon="pdf" target="_blank" href="/content/11200000/001757392.pdf">表紙・目次・和暦・西暦早見表・はじめに［1.4MB］</a></li>
-	<li><a data-icon="pdf" target="_blank" href="/content/11200000/001758976.pdf">第１章［8.2MB］</a></li>
-	<li><a data-icon="pdf" target="_blank" href="/content/11200000/001758977.pdf">第２章［13.7MB］</a></li>
+<div class="m-hdgLv3">
+	<h3 class="m-hdgLv3__hdg">その他の資料</h3>
+</div>
+※財政検証詳細結果等を閲覧される際には、ご使用のパソコンにダウンロードの上、圧縮ファイルを解凍してご覧いただきますようお願いいたします。
+
+<ul class="m-listLink">
+	<li><a href="/content/001286770.zip">財政検証詳細結果等１（Zipファイル）［ZIP形式：28,286KB］</a></li>
+	<li>　※前提や財政検証結果（財政見通し等）</li>
+	<li><a href="/content/001286771.zip">財政検証詳細結果等２（Zipファイル）［ZIP形式：37,319KB］</a></li>
+	<li>　※オプション試算の結果（財政見通し等）</li>
+	<li><a href="/content/001270447.zip">財政検証詳細結果等３（Zipファイル）［ZIP形式：371KB］</a></li>
+	<li>　※関連資料及び分布推計の結果</li>
+	<li><a href="/content/001365945.zip">財政検証詳細結果等４（Zipファイル）&#160; [ZIP形式：14,645KB]</a></li>
+	<li>　※基礎データ（分布推計に用いた個人単位のデータなど一部のデータを除く）及び推計プログラム</li>
 </ul></div>
 </div>
+<p class="m-txtS--right"><a href="#top" class="m-link--upAnchor js-scroll" data-id="#top">ページの先頭へ戻る</a></p>
 
 
-
-
-
-
-
-
-
-
-
-<div class="m-hdgLv2" id="h2_3">
-	<h2 class="m-hdgLv2__hdg">概要版</h2>
+<div class="m-hdgLv2" id="h2_free3">
+<h2 class="m-hdgLv2__hdg">令和６（2024）年財政検証結果（詳細版）</h2>
 </div>
 
 <div class="m-grid">
-	<div class="m-grid__col1"><a data-icon="pdf" target="_blank" href="/content/11200000/001757395.pdf">概要版［2.1MB］</a></div>
+<div class="m-grid__col1"><p>令和６（2024）年財政検証の詳細を公にするものとして、計算方法や結果の見方等をとりまとめた「令和６（2024）年財政検証結果レポート」を公表しています。レポートの全体版は以下のリンク先のページからご覧ください。</p>
+
+<p><a class="m-link" href="/stf/seisakunitsuite/bunya/nenkin/nenkin/zaisei-kensyo/R6suuri_report.html" style=" background-color: rgb(255, 255, 255);">令和６（2024）年財政検証結果レポート</a></p>
+
+<p>概要版はこちらからも閲覧・ダウンロードできます。</p>
+
+<p class="m-txtM">・日本語<br />
+	<a data-icon="pdf" target="_blank" class="m-link" data-icon="pdf" href="/content/12500000/2024report1.pdf" style="margin-left: 1em;" target="_blank">令和６（2024）年財政検証、オプション試算及び年金額の分布推計の概要［3.5MB］</a></p>
+
+<p class="m-txtM">・English<br />
+	<a data-icon="pdf" target="_blank" class="m-link" data-icon="pdf" href="/content/2024_Actuarial_Valuation.pdf" style="margin-left: 1em;" target="_blank">Outline of 2024 Actuarial Valuation, Reform Options, and Pension Distribution Projections［2.9MB］</a></p></div>
 </div>
+<p class="m-txtS--right"><a href="#top" class="m-link--upAnchor js-scroll" data-id="#top">ページの先頭へ戻る</a></p>
+
+<div class="m-hdgLv2" id="h2_free4">
+<h2 class="m-hdgLv2__hdg">年金財政の仕組みを視覚的に理解できるショート動画・資料</h2>
+</div>
+
+<div class="m-grid">
+<div class="m-grid__col1"><div class="m-gridImg">
+	<div class="m-grid__col1"><span style="color: rgb(34, 34, 34);  background-color: rgb(255, 255, 255);">○ショート動画</span><span style="color: rgb(34, 34, 34);  background-color: rgb(255, 255, 255);">（YouTube厚生労働省公式チャンネル）</span><br />
+		<br />
+		　<a href="https://www.youtube.com/shorts/tiJz6n8zZPw" style=""><img alt="" src="/content/001347562.png" style="width: 25px;" />公的年金制度の財政の枠組み</a><img alt="別ウィンドウで開く" class="m-icnExternal" src="https://www.mhlw.go.jp/common/img/icn_external.svg" style="cursor: default; color: rgb(34, 34, 34);  background-color: rgb(255, 255, 255);" /><br />
+		　<a href="https://www.youtube.com/shorts/BdRlhNtm4lo" style=""><img alt="" src="/content/001347562.png" style="width: 25px;" />マクロ経済スライドの仕組み</a><img alt="別ウィンドウで開く" class="m-icnExternal" src="https://www.mhlw.go.jp/common/img/icn_external.svg" style="cursor: default; color: rgb(34, 34, 34);  background-color: rgb(255, 255, 255);" /><br />
+		<br style="color: rgb(34, 34, 34); " />
+		&#160; &#160;&#160;<iframe allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen="" frameborder="0" height="209.5" referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube.com/embed/tiJz6n8zZPw" title="公的年金制度の財政の枠組み　#shorts" width="117.75"></iframe><span style="color: rgb(34, 34, 34);  background-color: rgb(255, 255, 255);">&#160; &#160;</span><iframe allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen="" frameborder="0" height="209.5" referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube.com/embed/BdRlhNtm4lo" title="マクロ経済スライドの仕組み　#shorts" width="117.75"></iframe><span style="color: rgb(34, 34, 34);  background-color: rgb(255, 255, 255);">&#160;</span><br style="color: rgb(34, 34, 34); " />
+		<br />
+		　<a href="https://www.youtube.com/shorts/5LyzjZFtQxQ"><img alt="" src="/content/001347562.png" style="width: 25px;" />所得代替率の改善</a><img alt="アイコン：　外部へのリンク" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAA0AAAALCAYAAACksgdhAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAACxSURBVChTY/wPBAxQ8PTZC4alKzaCaWxARVmBwdPNnoEBpAkGJk1b8P/S5etQHia4fef+/4aWCf+ZoIaAwZ27Dxh0dTSgPEwAsund+w8MTCCndPXNhAoTB5jWbdwJcScJgImQk7ABFD8JCQrgDDkQuHzlBoO0lAQDC5QPBtER/gxz5q8EexYbAAWEg605A0NecQM0QIkHTMQ4CT10GUERBkoF+JxkbqLPYGZqABVhYAAAGeGdYkLjJmYAAAAASUVORK5CYII=" style="cursor: default; color: rgb(34, 34, 34);  background-color: rgb(255, 255, 255);" /><br style="color: rgb(34, 34, 34); " />
+		　<a href="https://www.youtube.com/shorts/tPC5ffwlcic"><img alt="" src="/content/001347562.png" style="width: 25px;" />働く人の増加（実績と見通し）</a><img alt="アイコン：　外部へのリンク" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAA0AAAALCAYAAACksgdhAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAACxSURBVChTY/wPBAxQ8PTZC4alKzaCaWxARVmBwdPNnoEBpAkGJk1b8P/S5etQHia4fef+/4aWCf+ZoIaAwZ27Dxh0dTSgPEwAsund+w8MTCCndPXNhAoTB5jWbdwJcScJgImQk7ABFD8JCQrgDDkQuHzlBoO0lAQDC5QPBtER/gxz5q8EexYbAAWEg605A0NecQM0QIkHTMQ4CT10GUERBkoF+JxkbqLPYGZqABVhYAAAGeGdYkLjJmYAAAAASUVORK5CYII=" style="cursor: default; color: rgb(34, 34, 34);  background-color: rgb(255, 255, 255);" /><br style="color: rgb(34, 34, 34); " />
+		　<a href="https://www.youtube.com/shorts/FbWY3CrlEeY"><img alt="" src="/content/001347562.png" style="width: 25px;" />将来の平均年金額の変化</a><img alt="アイコン：　外部へのリンク" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAA0AAAALCAYAAACksgdhAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAACxSURBVChTY/wPBAxQ8PTZC4alKzaCaWxARVmBwdPNnoEBpAkGJk1b8P/S5etQHia4fef+/4aWCf+ZoIaAwZ27Dxh0dTSgPEwAsund+w8MTCCndPXNhAoTB5jWbdwJcScJgImQk7ABFD8JCQrgDDkQuHzlBoO0lAQDC5QPBtER/gxz5q8EexYbAAWEg605A0NecQM0QIkHTMQ4CT10GUERBkoF+JxkbqLPYGZqABVhYAAAGeGdYkLjJmYAAAAASUVORK5CYII=" style="cursor: default; color: rgb(34, 34, 34);  background-color: rgb(255, 255, 255);" /><br style="color: rgb(34, 34, 34); " />
+		　<a href="https://www.youtube.com/shorts/0IdVqVQCrBs"><img alt="" src="/content/001347562.png" style="width: 25px;" />今後の課題（基礎年金水準の低下）</a><img alt="アイコン：　外部へのリンク" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAA0AAAALCAYAAACksgdhAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAACxSURBVChTY/wPBAxQ8PTZC4alKzaCaWxARVmBwdPNnoEBpAkGJk1b8P/S5etQHia4fef+/4aWCf+ZoIaAwZ27Dxh0dTSgPEwAsund+w8MTCCndPXNhAoTB5jWbdwJcScJgImQk7ABFD8JCQrgDDkQuHzlBoO0lAQDC5QPBtER/gxz5q8EexYbAAWEg605A0NecQM0QIkHTMQ4CT10GUERBkoF+JxkbqLPYGZqABVhYAAAGeGdYkLjJmYAAAAASUVORK5CYII=" style="cursor: default; color: rgb(34, 34, 34);  background-color: rgb(255, 255, 255);" /><br style="color: rgb(34, 34, 34); " />
+		<span style="color: rgb(34, 34, 34);  background-color: rgb(255, 255, 255);">&#160;</span><br style="color: rgb(34, 34, 34); " />
+		<span style="color: rgb(34, 34, 34);  background-color: rgb(255, 255, 255);">&#160; &#160;&#160;</span><iframe allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen="" frameborder="0" height="217" referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube.com/embed/5LyzjZFtQxQ" title="所得代替率の改善　#shorts" width="122"></iframe><span style="color: rgb(34, 34, 34);  background-color: rgb(255, 255, 255);">&#160;</span><iframe allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen="" frameborder="0" height="217" referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube.com/embed/tPC5ffwlcic" title="働く人の増加（実績と見通し）　#shorts" width="122"></iframe><span style="color: rgb(34, 34, 34);  background-color: rgb(255, 255, 255);">&#160;</span><iframe allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen="" frameborder="0" height="217" referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube.com/embed/FbWY3CrlEeY" title="将来の平均年金額の変化　#shorts" width="122"></iframe><span style="color: rgb(34, 34, 34);  background-color: rgb(255, 255, 255);">&#160;</span><iframe allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen="" frameborder="0" height="217" referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube.com/embed/0IdVqVQCrBs" title="今後の課題（基礎年金水準の低下）　#shorts" width="122"></iframe><span style="color: rgb(34, 34, 34);  background-color: rgb(255, 255, 255);">&#160;</span><br />
+		<br style="color: rgb(34, 34, 34); " />
+		<span style="color: rgb(34, 34, 34);  background-color: rgb(255, 255, 255);">○パワーポイント資料</span></div>
+
+	<div class="m-grid" data-sp="col1" style="margin-left: 1em;">
+		<div class="m-grid__col2"><a data-icon="ppt" target="_blank" href="/content/001268276.pptx">資料①［2.6MB］</a><br style="color: rgb(34, 34, 34); " />
+			<a href="/content/001268278.pptx"><img alt="" src="/content/001267905.png" style="cursor: default;" /></a></div>
+
+		<div class="m-grid__col2"><a data-icon="ppt" target="_blank" href="/content/001345124.pptx">資料②［3.8MB］</a><br />
+			<a href="/content/001345126.pptx"><img alt="" src="/content/001345125.png" style="width: 320px;" /></a></div>
+	</div>
+</div></div>
+</div>
+<p class="m-txtS--right"><a href="#top" class="m-link--upAnchor js-scroll" data-id="#top">ページの先頭へ戻る</a></p>
+
+<div class="m-hdgLv2" id="h2_free5">
+<h2 class="m-hdgLv2__hdg">令和元年以前の財政検証等について</h2>
+</div>
+
+<div class="m-grid">
+<div class="m-grid__col1"><ul class="m-listLink" style="color: rgb(34, 34, 34); ">
+	<li><a href="https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/nenkin/nenkin/zaisei-kensyo/R1zaisei_kensyo.html">令和元年財政検証結果等について</a></li>
+	<li><a href="https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/nenkin/nenkin/zaisei-kensyo/h26zaisei_kensyo.html">平成26年財政検証結果等について</a></li>
+	<li><a href="/stf/seisakunitsuite/bunya/nenkin/nenkin/zaisei-kensyo/h21zaisei_kensyo.html">平成21年財政検証結果等について</a></li>
+	<li><a href="/topics/nenkin/zaisei/zaisei/">平成16年財政再計算結果等について</a></li>
+</ul>
+</div>
+</div>
+<p class="m-txtS--right"><a href="#top" class="m-link--upAnchor js-scroll" data-id="#top">ページの先頭へ戻る</a></p>
+
+<div class="m-hdgLv2" id="h2_free6">
+<h2 class="m-hdgLv2__hdg">各国の年金財政見通し</h2>
+</div>
+
+<div class="m-grid">
+<div class="m-grid__col1"><a class="m-link" href="/stf/seisakunitsuite/bunya/nenkin/nenkin/zaisei/index.html" style=" background-color: rgb(255, 255, 255);">各国の年金財政見通し</a></div>
+</div>
+<p class="m-txtS--right"><a href="#top" class="m-link--upAnchor js-scroll" data-id="#top">ページの先頭へ戻る</a></p>
+
+
+
+
 
 
 
@@ -603,24 +760,36 @@
 
 
 <div class="m-hdgLv2" id="h2_4">
-	<h2 class="m-hdgLv2__hdg">参考資料</h2>
+<h2 class="m-hdgLv2__hdg">施策に関連のサイト</h2>
 </div>
+
+<div class="m-listImageBannerNav">
+<ul class="m-listImageBanner__list">
+<li>
+<a href="/nenkinkenshou/index.html" class="m-listImageBanner__content">
+<span class="m-listImageBanner__text">いっしょに検証！公的年金 イラスト・マンガで解説</span>
+<span class="m-listImageBanner__fig"><img src="/content/000179249.jpg" alt=""></span>
+</a>
+</li>
+<!-- /.m-listImageBanner__list --></ul>
+<!-- /.m-listImageBanner --></div>
+
+
 
 <div class="m-grid">
-	<div class="m-grid__col1"><a data-icon="pdf" target="_blank" href="/content/11200000/001757515.pdf">参考資料［4.5MB］</a></div>
+<div class="m-grid__col1"><div class="m-boxWideInfo" data-type="other">
+	<p class="m-box__ttl">照会先</p>
+
+	<address>
+		<p>厚生労働省年金局数理課</p>
+
+		<p>（代表）03-5253-1111</p>
+
+		<p>（内線）3355</p>
+	</address>
 </div>
-
-
-
-
-
-
-
-
-
-
-
-
+</div>
+</div>
 
 <div class="m-boxReader">
 <a href="https://get.adobe.com/jp/reader/" target="_blank">
@@ -637,14 +806,43 @@
 -->
 <div class="l-contentSub">
 <nav class="m-navLocal">
-<h2 class="m-navLocal__hdg"><a href="/toukei_hakusho/index.html">統計情報・白書</a></h2>
+<h2 class="m-navLocal__hdg"><a href="/stf/seisakunitsuite/index.html">政策について</a></h2>
 <ul class="m-navLocal__layer3rd">
-<li><a href="https://www.mhlw.go.jp/toukei_hakusho/toukei/">各種統計調査</a></li>
-<li><a href="https://www.mhlw.go.jp/toukei_hakusho/hakusho/" class="is-current">白書、年次報告書</a>
+<li><a href="/stf/seisakunitsuite/bunya/index.html" class="is-current">分野別の政策一覧</a>
+<ul class="m-navLocal__layer4th">
+<li><a href="/stf/seisakunitsuite/bunya/kenkou_iryou/index.html">健康・医療</a></li>
+<li><a href="/stf/seisakunitsuite/bunya/hukushi_kaigo/index.html">福祉・介護</a></li>
+<li><a href="/stf/seisakunitsuite/bunya/koyou_roudou/index.html">雇用・労働</a></li>
+<li><a href="/stf/seisakunitsuite/bunya/nenkin/index.html" class="is-current">年金</a>
+<ul class="m-navLocal__layer5th">
+<li><a href="/stf/seisakunitsuite/bunya/nenkin/nenkin/index.html" class="is-current" aria-current="page">年金・日本年金機構関係</a></li>
+<!-- /.m-navLocal__layer5th --></ul>
 </li>
-<li><a href="/stf/toukei/goriyou/chousahyo.html">調査票情報を利用したい方へ</a></li>
+<li><a href="/stf/seisakunitsuite/bunya/hokabunya/index.html">他分野の取り組み</a></li>
+<!-- /.m-navLocal__layer4th --></ul>
+</li>
+<li><a href="/stf/seisakunitsuite/soshiki/index.html">組織別の政策一覧</a></li>
+<li><a href="/seisakunitsuite/joseikin_shoureikin/index.html">各種助成金・奨励金等の制度</a></li>
+<li><a href="/stf/shingi/indexshingi.html">審議会・研究会等</a></li>
+<li><a href="https://www.mhlw.go.jp/seisakunitsuite/kaigiroku/">国会会議録</a></li>
+<li><a href="https://www.mhlw.go.jp/seisakunitsuite/yosan/">予算および決算・税制の概要</a></li>
+<li><a href="https://www.mhlw.go.jp/seisakunitsuite/seisakuhyouka/">政策評価・独法評価</a></li>
 <!-- /.m-navLocal__layer3rd --></ul>
 <!-- /.m-navLocal --></nav>
+
+<div class="m-hdgLv2--sub">
+	<h2 class="m-hdgLv2--sub__hdg">介護・高齢者福祉関連の政策情報</h2>
+</div>
+
+<ul class="m-listLink">
+	<li><a href="/stf/seisakunitsuite/bunya/hukushi_kaigo/shougaishahukushi/" class="m-link">障害者福祉</a></li>
+	<li><a href="/stf/seisakunitsuite/bunya/hukushi_kaigo/seikatsuhogo/" class="m-link">生活保護・福祉一般</a></li>
+	<li><a href="/stf/seisakunitsuite/bunya/kodomo/kodomo_kosodate/" class="m-link">子ども・子育て支援</a></li>
+	<li><a href="/stf/seisakunitsuite/bunya/kodomo/shokuba_kosodate/" class="m-link">職場における子育て支援</a></li>
+	<li><a href="/stf/seisakunitsuite/bunya/koyou_roudou/part_haken/" class="m-link">非正規雇用（有期・パート・派遣労働）</a></li>
+</ul>
+
+
 
 
 

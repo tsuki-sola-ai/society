@@ -1,7 +1,6 @@
-
-
 <!--
-
+<?xml version="1.0" encoding="UTF-8"?>
+<?ra-page viewport="auto" image-convert="no" g="SP" ?>
 -->
 <!DOCTYPE html>
 <html lang="ja" class="is-nojs">
@@ -10,17 +9,17 @@
 <meta http-equiv="X-UA-Compatible" content="IE=EmulateIE11">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="format-detection" content="telephone=no">
-<meta name="description" content="過労死等防止対策白書について紹介しています。">
+<meta name="description" content="高額療養費制度を利用される皆さまへについて紹介しています。">
 <meta name="keywords" content="厚生労働省,Ministry of Health, Labour and Welfare,mhlw,健康,医療,子ども,子育て,福祉,介護,雇用,労働,年金,戦没者遺族,研究事業,国際関係,社会保障">
-<meta property="og:title" content="過労死等防止対策白書">
+<meta property="og:title" content="高額療養費制度を利用される皆さまへ">
 <meta property="og:type" content="website">
-<meta property="og:url" content="https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000138529.html">
+<meta property="og:url" content="https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/iryouhoken/juuyou/kougakuiryou/index.html">
 <meta property="og:image" content="https://www.mhlw.go.jp/common/img/img_ogp.jpg">
 <meta property="og:site_name" content="厚生労働省">
-<meta property="og:description" content="過労死等防止対策白書について紹介しています。">
+<meta property="og:description" content="高額療養費制度を利用される皆さまへについて紹介しています。">
 <meta property="fb:app_id" content="">
-<title>過労死等防止対策白書 ｜厚生労働省</title>
-<link rel="canonical" href="https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000138529.html">
+<title>高額療養費制度を利用される皆さまへ ｜厚生労働省</title>
+<link rel="canonical" href="https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/iryouhoken/juuyou/kougakuiryou/index.html">
 <link rel="stylesheet" href="/common/css/app.css">
 <link rel="stylesheet" href="/common/css/acn.css">
 
@@ -29,15 +28,17 @@
 </head>
 <body class="t-mhlw nav03">
 <!--
-
+<?ra g="!MB" line="*"?>
 -->
 <noscript>
 <p>このページではJavaScriptを使用しています。JavaScriptを有効にしてください。</p>
 </noscript>
-<!---->
+<!--
+<?ra break?>
+-->
 <div class="l-wrapper" id="top">
 <!--
-
+<?ra g="!MB" line="*"?>
 -->
 <header class="l-header">
 <div class="l-headerMain renewsize">
@@ -510,10 +511,12 @@
 <div class="m-headerGnav__close--sp"><button type="button" class="m-headerGnav__close--sp__button"><span>閉じる</span></button></div>
 <!-- /.l-headerGnav --></nav>
 <!-- /.l-header --></header>
-<!---->
+<!--
+<?ra break?>
+-->
 <main class="l-content" id="content">
 <!--
-
+<?ra g="!MB" line="*"?>
 -->
 <div class="l-contentHead">
 <div class="l-contentHead__inner">
@@ -528,154 +531,43 @@
 <a href="/stf/seisakunitsuite/bunya/index.html" itemprop="item"><span itemprop="name">分野別の政策一覧</span></a>
 <meta itemprop="position" content="3"><span>&gt;</span></li>
 <li itemprop="itemListElement" itemscope="" itemtype="http://schema.org/ListItem">
-<a href="/stf/seisakunitsuite/bunya/koyou_roudou/index.html" itemprop="item"><span itemprop="name">雇用・労働</span></a>
+<a href="/stf/seisakunitsuite/bunya/kenkou_iryou/index.html" itemprop="item"><span itemprop="name">健康・医療</span></a>
 <meta itemprop="position" content="4"><span>&gt;</span></li>
 <li itemprop="itemListElement" itemscope="" itemtype="http://schema.org/ListItem">
-<a href="/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/index.html" itemprop="item"><span itemprop="name">労働基準</span></a>
+<a href="/stf/seisakunitsuite/bunya/kenkou_iryou/iryouhoken/index.html" itemprop="item"><span itemprop="name">医療保険</span></a>
 <meta itemprop="position" content="5"><span>&gt;</span></li>
 <li itemprop="itemListElement" itemscope="" itemtype="http://schema.org/ListItem">
-<a href="/stf/seisakunitsuite/bunya/0000053725.html" itemprop="item"><span itemprop="name">過労死等防止対策</span></a>
-<meta itemprop="position" content="6"><span>&gt;</span></li>
-<li itemprop="itemListElement" itemscope="" itemtype="http://schema.org/ListItem">
-<span itemprop="name" aria-current="page">過労死等防止対策白書</span>
-<meta itemprop="position" content="7"></li>
+<span itemprop="name" aria-current="page">高額療養費制度を利用される皆さまへ</span>
+<meta itemprop="position" content="6"></li>
 <!-- /.m-navBreadcrumb --></ol>
 <!-- /.l-contentHead__inner --></div>
 <!-- /.l-contentHead --></div>
-<!---->
+<!--
+<?ra break?>
+-->
 <div class="l-contentBody">
 <div class="l-contentBody__inner">
 <div class="l-contentMain">
 
 <div class="m-hdgLv1">
-	<h1 class="m-hdgLv1__hdg">過労死等防止対策白書</h1>
-	</div>
-
-<div class="m-grid">
-	<div class="m-grid__col1"><p class="m-txtM">過労死等防止対策推進法（平成26年法律第100号）第６条に基づき、国会に毎年報告を行う年次報告書で、過労死等の概要や政府が過労死等の防止のために講じた施策の状況を取りまとめたものです。</p>
-</div>
+<h1 class="m-hdgLv1__hdg--icon"><span class="m-hdgLv1__icon">健康・医療</span><span class="m-hdgLv1__text">高額療養費制度を利用される皆さまへ</span></h1>
 </div>
 
-
-<div class="m-hdgLv2" id="h2_1">
-	<h2 class="m-hdgLv2__hdg">令和８年版過労死等防止対策白書</h2>
-</div>
-
-<div class="m-grid">
-	<div class="m-grid__col1"><div class="m-hdgLv3">&#160;
-	<h4 class="m-hdgLv4__hdg"><a href="https://www.mhlw.go.jp/stf/wp/hakusyo/karoushi/26/index.html">令和８年版過労死等防止対策白書</a></h4>
-</div>
-</div>
-</div>
+<nav class="m-navAnc">
+<ul>
+<li><a href="#h2_free1" class="m-link--downAnchor js-scroll" data-id="#h2_free1">高額療養費制度について</a></li>
+<li><a href="#h2_free2" class="m-link--downAnchor js-scroll" data-id="#h2_free2">令和８年８月・令和９年８月からの高額療養費制度の見直しの内容について</a></li>
+<li><a href="#h2_free3" class="m-link--downAnchor js-scroll" data-id="#h2_free3">過去の高額療養費制度の見直しの内容について</a></li>
+<li><a href="#h2_free4" class="m-link--downAnchor js-scroll" data-id="#h2_free4">お問い合わせ先</a></li>
+<li><a href="#h2_free5" class="m-link--downAnchor js-scroll" data-id="#h2_free5">その他のお知らせ</a></li>
+</ul>
+<!-- /.m-navAnc --></nav>
 
 
 
 
-
-
-
-
-
-
-
-<div class="m-hdgLv2" id="h2_2">
-	<h2 class="m-hdgLv2__hdg">令和７年版過労死等防止対策白書</h2>
-</div>
-
-<div class="m-grid">
-	<div class="m-grid__col1"><div class="m-hdgLv3">&#160;
-	<h4 class="m-hdgLv4__hdg"><a href="https://www.mhlw.go.jp/stf/wp/hakusyo/karoushi/25/index.html">令和７年版過労死等防止対策白書</a></h4>
-</div>
-</div>
-</div>
-
-
-
-
-
-
-
-
-
-
-
-<div class="m-hdgLv2" id="h2_3">
-	<h2 class="m-hdgLv2__hdg">令和６年版過労死等防止対策白書</h2>
-</div>
-
-<div class="m-grid">
-	<div class="m-grid__col1"><div class="m-hdgLv3">&#160;
-	<h4 class="m-hdgLv4__hdg"><a href="https://www.mhlw.go.jp/stf/wp/hakusyo/karoushi/24/index.html">令和６年版過労死等防止対策白書</a></h4>
-</div>
-</div>
-</div>
-
-
-
-
-
-
-
-
-
-
-
-<div class="m-hdgLv2" id="h2_4">
-	<h2 class="m-hdgLv2__hdg">令和５年版過労死等防止対策白書</h2>
-</div>
-
-<div class="m-grid">
-	<div class="m-grid__col1"><div class="m-hdgLv3">&#160;
-	<h4 class="m-hdgLv4__hdg"><a href="https://www.mhlw.go.jp/stf/wp/hakusyo/karoushi/23/index.html">令和５年版過労死等防止対策白書</a></h4>
-</div>
-</div>
-</div>
-
-
-
-
-
-
-
-
-
-
-
-<div class="m-hdgLv2" id="h2_5">
-	<h2 class="m-hdgLv2__hdg">令和４年版過労死等防止対策白書</h2>
-</div>
-
-<div class="m-grid">
-	<div class="m-grid__col1"><div class="m-hdgLv3">&#160;
-	<h4 class="m-hdgLv4__hdg"><a href="https://www.mhlw.go.jp/stf/wp/hakusyo/karoushi/22/index.html">令和４年版過労死等防止対策白書</a></h4>
-</div>
-</div>
-</div>
-
-
-
-
-
-
-
-
-
-
-
-<div class="m-hdgLv2" id="h2_6">
-	<h2 class="m-hdgLv2__hdg">令和３年版過労死等防止対策白書</h2>
-</div>
-
-<div class="m-grid">
-	<div class="m-grid__col1"><div class="m-hdgLv3">&#160;
-	<h4 class="m-hdgLv4__hdg"><a href="https://www.mhlw.go.jp/stf/wp/hakusyo/karoushi/21/index.html">令和３年版過労死等防止対策白書（「本体、概要」のページ）</a></h4>
-	&#160;&#160;
-
-	<ul class="m-listLink">
-		<li><a data-icon="pdf" target="_blank" href="/content/001758362.pdf">骨子［2.4MB］</a></li>
-	</ul>
+<div class="m-grid"><div class="m-grid__col1"><div class="m-txt--right"><span style="color: rgb(46, 49, 54); font-family: &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, メイリオ, Meiryo, &quot;ＭＳ Ｐゴシック&quot;, &quot;MS PGothic&quot;, sans-serif; ">更新日：2026年12月22日</span></div>
 </div></div>
-</div>
 
 
 
@@ -685,144 +577,163 @@
 
 
 
-
-
-<div class="m-hdgLv2" id="h2_7">
-	<h2 class="m-hdgLv2__hdg">令和２年版過労死等防止対策白書</h2>
+<div class="m-hdgLv2" id="h2_free1">
+<h2 class="m-hdgLv2__hdg">高額療養費制度について</h2>
 </div>
 
 <div class="m-grid">
-	<div class="m-grid__col1"><div class="m-hdgLv3">&#160;
-	<h4 class="m-hdgLv4__hdg"><a href="https://www.mhlw.go.jp/wp/hakusyo/karoushi/20/index.html">令和２年版過労死等防止対策白書（「本体、概要」のページ）</a></h4>
-	&#160;&#160;
+<div class="m-grid__col1"><div>家計に対する医療費の自己負担が過重なものとならないよう、医療機関や薬局の窓口で支払う医療費が上限額を超えた場合、その超えた額を支給する「高額療養費制度」（こうがくりょうようひせいど）があります。</div>
 
-	<ul class="m-listLink">
-		<li><a data-icon="pdf" target="_blank" data-icon="pdf" href="/content/000689328.pdf" target="_blank">骨子［853KB］</a></li>
-	</ul>
-</div></div>
+<p class="m-txtM">上限額は、年齢や所得に応じて定められており、例えば、令和８年８月からの制度においては、70歳未満・年収約370万円～約510万円の方であれば、医療費100万円の治療を受けた場合、自己負担は約9.3万円まで抑えられます。<br />
+	<br />
+	また、長期にわたって療養を受けられる方には、負担を更に軽減する仕組み（※）も設けられています。<br />
+	（※）直近12か月の間に高額療養費に該当した月が３か月以上ある場合は、４か月目以降は自己負担限度額が更に軽減される「多数回該当」という仕組みがあります。<br />
+	<br />
+	さらに、令和８年７月までの制度では、月単位の上限額となっていますが、令和８年８月からは新たに年単位の上限額を設ける「年間上限」が設けられ、長期療養者などの負担が更に軽減されるケースもあります。<br />
+	<br />
+	<img alt="" src="/content/001725282.jpg" /><br />
+	<img alt="" src="/content/001725283.jpg" /></p></div>
 </div>
+<p class="m-txtS--right"><a href="#top" class="m-link--upAnchor js-scroll" data-id="#top">ページの先頭へ戻る</a></p>
 
-
-
-
-
-
-
-
-
-
-
-<div class="m-hdgLv2" id="h2_8">
-	<h2 class="m-hdgLv2__hdg">令和元年版過労死等防止対策白書</h2>
+<div class="m-hdgLv2" id="h2_free2">
+<h2 class="m-hdgLv2__hdg">令和８年８月・令和９年８月からの高額療養費制度の見直しの内容について</h2>
 </div>
 
 <div class="m-grid">
-	<div class="m-grid__col1"><div class="m-hdgLv3">&#160;
-	<h4 class="m-hdgLv4__hdg"><a href="https://www.mhlw.go.jp/wp/hakusyo/karoushi/19/index.html">令和元年版過労死等防止対策白書（「本体、概要」のページ）</a></h4>
-	&#160;&#160;
+<div class="m-grid__col1"><p class="m-txtM">今回の高額療養費制度の見直しでは、制度全体の持続可能性の確保の観点から、<br />
+	<em><em>低所得の方の負担に配慮しつつ、主に療養期間が短期の方に追加のご負担をお願いする</em></em>一方で、<br />
+	<em><em>「多数回該当」</em><span style="font-weight: bold;">の金額を維持</span></em>（※１）した上で、<em><em>新たに「年間上限」を設ける</em></em>（※２）とともに、<br />
+	<em><em>年収200万円未満の方の「多数回該当」の金額を引き下げる</em></em>など、<br />
+	<strong class="m-txt--notice"><em>長期療養者や低所得者へのセーフティネット機能を強化</em></strong>しています。<br />
+	<br />
+	具体的には、<br />
+	・令和８年８月からは、低所得者の負担に配慮しつつ、一人当たり医療費の伸びに応じて月額負担上限額を見直すとともに、<br />
+	・令和９年８月からは、応能負担という観点に基づき、所得区分をよりきめ細かいものとするため、現在の限度額から著しく増加することがないよう配慮しつつ、所得区分の細分化を行う<br />
+	こととしています。<br />
+	<br />
+	その際、長期療養者への配慮の観点から、「多数回該当」の金額を維持するとともに、長期にわたり治療を継続されている方がご不安に感じる「将来の医療費負担」に見通しを立てやすくなるよう、新たに年単位の上限額（「年間上限」）を設けます。（令和８年８月から）<br />
+	<br />
+	また、低所得者への配慮の観点から、「年収200万円未満の課税世帯」の多数回該当の金額を引き下げます（▲同25％）。（令和９年８月から）</p>
 
-	<ul class="m-listLink">
-		<li><a data-icon="pdf" target="_blank" data-icon="pdf" href="/content/000553598.pdf" target="_blank">骨子［1.7MB］</a></li>
-	</ul>
-</div></div>
+<p class="m-txtM"><br />
+	（※１）　「多数回該当」とは、直近12か月の間に高額療養費に該当した月が３か月以上ある場合は、４か月目以降は自己負担限度額が更に軽減される仕組みです。今回の見直しでは、長期に継続して治療を受けられている方の経済的負担を増加させないために、「多数回該当」の金額を据え置くこととしています。<br />
+	（※２）　月ごとの自己負担額が積み上がっても、年間の上限額に達した後は、それ以上の医療費については、保険者から還付を受けることができます。（年間とは、８月から翌年７月までを指します。）</p>
+<br />
+<img alt="" src="/content/12400000/001671140.jpg" /><br />
+<br />
+〇　今回の見直しの内容については以下よりご確認いただけます。<br />
+　<a data-icon="pdf" target="_blank" href="/content/001726232.pdf">高額療養費制度の見直しについて（令和８年８月診療分から）［1.1MB］</a><br />
+〇　高額療養費制度に関する参考資料はこちらをご参照ください。<br />
+　<a data-icon="pdf" target="_blank" href="/content/001729632.pdf">高額療養費制度に関する参考資料［1.6MB］</a><br />
+〇　今回の見直しにあたっての議論の経過はこちらからご覧いただけます。<br />
+　<a href="https://www.mhlw.go.jp/stf/shingi/other-hoken_474087_00004.html">高額療養費制度の在り方に関する専門委員会における議論の経過</a><br />
+〇 　リーフレットもご用意しておりますので、周知等にご活用ください。<br />
+　<a data-icon="pdf" target="_blank" href="/content/001725284.pdf">高額療養費制度の見直しについて（リーフレット）［6.6MB］</a>&nbsp; 　<a href="/content/001725284.pdf"><img alt="" src="/content/001725285.jpg" /></a></div>
 </div>
+<p class="m-txtS--right"><a href="#top" class="m-link--upAnchor js-scroll" data-id="#top">ページの先頭へ戻る</a></p>
 
-
-
-
-
-
-
-
-
-
-
-<div class="m-hdgLv2" id="h2_9">
-	<h2 class="m-hdgLv2__hdg">平成30年版過労死等防止対策白書</h2>
-</div>
-
-<div class="m-grid">
-	<div class="m-grid__col1"><div class="m-hdgLv3">&#160;
-	<h4 class="m-hdgLv4__hdg"><a href="https://www.mhlw.go.jp/wp/hakusyo/karoushi/18/index.html">平成30年版過労死等防止対策白書（「本体、概要」のページ）</a></h4>
-	&#160;&#160;
-
-	<ul class="m-listLink">
-		<li><a data-icon="pdf" target="_blank" data-icon="pdf" href="/content/000376304.pdf">骨子［2.0MB］</a></li>
-	</ul>
-</div></div>
-</div>
-
-
-
-
-
-
-
-
-
-
-
-<div class="m-hdgLv2" id="h2_10">
-	<h2 class="m-hdgLv2__hdg">平成29年版過労死等防止対策白書</h2>
+<div class="m-hdgLv2" id="h2_free3">
+<h2 class="m-hdgLv2__hdg">過去の高額療養費制度の見直しの内容について</h2>
 </div>
 
 <div class="m-grid">
-	<div class="m-grid__col1"><div class="m-hdgLv3">&#160;
-	<h4 class="m-hdgLv4__hdg"><a href="https://www.mhlw.go.jp/wp/hakusyo/karoushi/17/index.html">平成29年版過労死等防止対策白書（「本体、概要」のページ）</a></h4>
-	&#160;&#160;
+<div class="m-grid__col1"><p class="m-txtM" style="">過去の高額療養費制度の見直しについては、以下の資料をご覧ください。</p>
 
-	<ul class="m-listLink">
-		<li><a data-icon="pdf" target="_blank" href="/content/001758385.pdf">骨子［659KB］</a></li>
-	</ul>
-</div></div>
+<p class="m-txtM" style="">（平成30年8月～）<br />
+	<a data-icon="pdf" href="/file/06-Seisakujouhou-12400000-Hokenkyoku/0000209855.pdf" target="_blank">高額療養費制度の見直しについて（見直し概要）［PDF形式：529KB］</a><br />
+	<a data-icon="pdf" href="/file/06-Seisakujouhou-12400000-Hokenkyoku/0000209856.pdf" target="_blank">高額療養費制度の見直しについて（ポスター）［PDF形式：705KB］</a><br />
+	<a data-icon="pdf" href="/file/06-Seisakujouhou-12400000-Hokenkyoku/0000209857.pdf" target="_blank">高額療養費制度の見直しについて（リーフレット）［PDF形式：897KB］</a><br />
+	<a data-icon="pdf" target="_blank" data-icon="pdf" href="/content/000333280.pdf" target="_blank">高額療養費制度を利用される皆さまへ（平成30年８月診療分から）［PDF形式：669KB］［669KB］</a></p>
+
+<p class="m-txtM" style="">（平成29年８月～）<br />
+	<a data-icon="pdf" href="/file/06-Seisakujouhou-12400000-Hokenkyoku/0000209863.pdf" target="_blank">高額療養費制度の見直しについて（見直し概要）［PDF形式：529KB］</a><br />
+	<a data-icon="pdf" href="/file/06-Seisakujouhou-12400000-Hokenkyoku/0000171931.pdf" target="_blank">高額療養費制度の見直しについて（ポスター）［PDF形式：705KB］</a><br />
+	<a data-icon="pdf" href="/file/06-Seisakujouhou-12400000-Hokenkyoku/0000158766.pdf" target="_blank">高額療養費制度の見直しについて（リーフレット）［PDF形式：897KB］</a><br />
+	<a data-icon="pdf" target="_blank" data-icon="pdf" href="/content/000333277.pdf" target="_blank">高額療養費制度を利用される皆さまへ（平成29年８月から平成30年７月診療分まで）［PDF形式：662KB］［662KB］</a><br />
+	<a data-icon="pdf" target="_blank" data-icon="pdf" href="/content/000333276.pdf" target="_blank">高額療養費制度を利用される皆さまへ（平成29年７月診療分まで）［PDF形式：666KB］［666KB］</a></p>
+
+<p class="m-txtM">（平成24年４月～）<br />
+	　平成24年４月１日からは、入院診療だけでなく、外来診療についても、「限度額適用認定証（認定証）」などを提示すれば、月ごとの上限額を超える分を窓口で支払う必要はなくなりました。<br />
+	　この取扱いを受けるには、マイナ保険証をご利用いただくか、事前に「限度額適用認定証（認定証）」を入手していただく必要があります。「限度額適用認定証（認定証）」の交付手続きについては、ご加入の健康保険組合、協会けんぽ、または市町村（国民健康保険・後期高齢者医療制度）などにお問い合わせ下さい。<br />
+	<a data-icon="pdf" href="/file/06-Seisakujouhou-12400000-Hokenkyoku/0000158088.pdf" target="_blank">高額な外来診療を受ける皆さまへ（概要）［PDF形式：324KB］</a><br />
+	<a data-icon="pdf" href="/file/06-Seisakujouhou-12400000-Hokenkyoku/0000158089.pdf" target="_blank">高額療養費の外来現物給付化（Ｑ＆Ａ）≪被用者保険にご加入の方≫【第2版：平成24年2月16日】［PDF形式：194KB］</a><br />
+	<a data-icon="pdf" href="/file/06-Seisakujouhou-12400000-Hokenkyoku/0000158090.pdf" target="_blank">高額療養費の外来現物給付化（Ｑ＆Ａ）≪国民健康保険・後期高齢者医療制度にご加入の方≫【第2版：平成24年2月16日】［PDF形式：178KB］</a></p></div>
 </div>
+<p class="m-txtS--right"><a href="#top" class="m-link--upAnchor js-scroll" data-id="#top">ページの先頭へ戻る</a></p>
 
-
-
-
-
-
-
-
-
-
-
-<div class="m-hdgLv2" id="h2_11">
-	<h2 class="m-hdgLv2__hdg">平成28年版過労死等防止対策白書</h2>
+<div class="m-hdgLv2" id="h2_free4">
+<h2 class="m-hdgLv2__hdg">お問い合わせ先</h2>
 </div>
 
 <div class="m-grid">
-	<div class="m-grid__col1"><div class="m-hdgLv3">&#160;
-	<h4 class="m-hdgLv4__hdg"><a href="https://www.mhlw.go.jp/wp/hakusyo/karoushi/16/index.html">平成28年版過労死等防止対策白書（「本体、概要」のページ）</a></h4>
-	&#160;&#160;
+<div class="m-grid__col1"><p class="m-txtM">高額療養費制度についてのお問い合わせ先は、どの医療保険制度に加入しているかで変わります。<br />
+	まずは、ご加入の保険者名をご確認ください。<br />
+	今般の制度見直しに関するご質問は、厚生労働省コールセンターにおいても承っております。<br />
+	<br />
+	<img alt="" src="/content/001726231.png" /><br />
+	<br />
+	＜ご加入の保険者の確認方法＞<br />
+	マイナ保険証の利用登録がお済みの方はマイナポータルにて、お済みでない方は「資格確認書」にてご確認ください。<br />
+	<a href="https://digital-gov.note.jp/n/nc062fa9cb623">マイナポータルでマイナ保険証（医療保険）の資格情報を確認・取得する方法｜デジタル庁</a><br />
+	・「○○健康保険組合」、「全国健康保険協会」、「○○共済組合」と書かれている方<br />
+	&rarr;　記載されている保険者までお問い合わせ下さい。<br />
+	・「○○国民健康保険組合」と書かれている方<br />
+	&rarr;　記載されている国民健康保険組合までお問い合わせ下さい。<br />
+	・市区町村名が書かれている方<br />
+	&rarr;　記載されている市区町村の国民健康保険の窓口までお問い合わせ下さい。<br />
+	・「○○後期高齢者医療広域連合」と書かれている方<br />
+	&rarr;　記載されている後期高齢者医療広域連合までお問い合わせ下さい。後期高齢者医療広域連合の連絡先は、<a data-icon="pdf" href="/file/06-Seisakujouhou-12400000-Hokenkyoku/0000198168.pdf" target="_blank">後期高齢者医療広域連合の連絡先（高額療養費関係）［PDF形式：89KB］</a>を参照して下さい。</p></div>
+</div>
+<p class="m-txtS--right"><a href="#top" class="m-link--upAnchor js-scroll" data-id="#top">ページの先頭へ戻る</a></p>
 
-	<ul class="m-listLink">
-		<li><a data-icon="pdf" target="_blank" href="/content/001758387.pdf">骨子［407KB］</a></li>
-	</ul>
+<div class="m-hdgLv2" id="h2_free5">
+<h2 class="m-hdgLv2__hdg">その他のお知らせ</h2>
 </div>
 
-<div class="m-boxWideInfo" data-type="other">
-	<p class="m-box__ttl">照会先</p>
+<div class="m-grid">
+<div class="m-grid__col1">＜健康保険関係＞<br />
+○<span style="font-family: &quot;Segoe UI&quot;; ">療養・育児・介護と仕事を両立する方の標準報酬月額の特例措置について</span><br />
+　令和９年１月から、療養、育児又は介護と仕事を両立するために勤務時間の短縮等を行い、報酬が大幅に減少した方について、保険料や高額療養費制度の自己負担限度額の算定の基礎となる標準報酬月額について、特例的な取扱いを開始する予定です。<br />
+<br />
+<a data-icon="pdf" target="_blank" href="/content/001784990.pdf">【通知】「療養、育児又は介護により報酬が急減した者についての健康保険法及び厚生年金保険法の標準報酬月額の保険者算定の特例について」の一部改正について［3.2MB］</a><br />
+<a data-icon="pdf" target="_blank" href="/content/001784412.pdf">【事務連絡】​療養、育児又は介護により報酬が急減した者についての健康保険法及び厚生年金保険法の標準報酬月額の保険者算定の特例に係るＱ＆Ａ（第２版）について［368KB］</a></div>
+</div>
+<p class="m-txtS--right"><a href="#top" class="m-link--upAnchor js-scroll" data-id="#top">ページの先頭へ戻る</a></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="m-grid">
+<div class="m-grid__col1"><div class="m-boxWideInfo" data-type="other">
+	<p class="m-box__ttl">厚生労働省の連絡先</p>
 
 	<address>
-		<p>労働基準局総務課過労死等防止対策推進室</p>
+		<p>連絡先　03-5253-1111（代表）</p>
 
-		<p>03-5253-1111（内線　5583、5526）</p>
+		<p>担当課　後期高齢者医療に関すること　保険局　高齢者医療課<br />
+			　　　　国民健康保険に関すること　保険局　国民健康保険課<br />
+			　　　　健康保険組合、全国健康保険協会、共済組合に関すること　保険局　保険課</p>
 	</address>
-</div></div>
 </div>
-
-
-
-
-
-
-
-
-
-
-
-
+</div>
+</div>
 
 <div class="m-boxReader">
 <a href="https://get.adobe.com/jp/reader/" target="_blank">
@@ -835,7 +746,7 @@
 <!-- /.m-boxReader --></div>
 <!-- /.l-contentMain --></div>
 <!--
-
+<?ra g="!MB" line="*"?>
 -->
 <div class="l-contentSub">
 <nav class="m-navLocal">
@@ -843,20 +754,19 @@
 <ul class="m-navLocal__layer3rd">
 <li><a href="/stf/seisakunitsuite/bunya/index.html" class="is-current">分野別の政策一覧</a>
 <ul class="m-navLocal__layer4th">
-<li><a href="/stf/seisakunitsuite/bunya/kenkou_iryou/index.html">健康・医療</a></li>
-<li><a href="/stf/seisakunitsuite/bunya/hukushi_kaigo/index.html">福祉・介護</a></li>
-<li><a href="/stf/seisakunitsuite/bunya/koyou_roudou/index.html" class="is-current">雇用・労働</a>
+<li><a href="/stf/seisakunitsuite/bunya/kenkou_iryou/index.html" class="is-current">健康・医療</a>
 <ul class="m-navLocal__layer5th">
-<li><a href="/stf/seisakunitsuite/bunya/koyou_roudou/koyou/index.html">雇用</a></li>
-<li><a href="/stf/seisakunitsuite/bunya/koyou_roudou/jinzaikaihatsu/index.html">人材開発</a></li>
-<li><a href="/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/index.html" class="is-current" aria-current="page">労働基準</a></li>
-<li><a href="/stf/seisakunitsuite/bunya/koyou_roudou/koyoukintou/index.html">雇用環境・均等</a></li>
-<li><a href="/stf/seisakunitsuite/bunya/koyou_roudou/part_haken/index.html">非正規雇用（有期・パート・派遣労働）</a></li>
-<li><a href="/stf/seisakunitsuite/bunya/koyou_roudou/roudouseisaku/index.html">労使関係</a></li>
-<li><a href="/stf/seisakunitsuite/bunya/koyou_roudou/roudouzenpan/index.html">労働政策全般</a></li>
-<li><a href="/stf/seisakunitsuite/bunya/koyou_roudou/soudanmadogutitou/index.html">相談窓口等</a></li>
+<li><a href="/stf/seisakunitsuite/bunya/kenkou_iryou/kenkou/index.html">健康</a></li>
+<li><a href="/stf/seisakunitsuite/bunya/kenkou_iryou/shokuhin/index.html">食品</a></li>
+<li><a href="/stf/seisakunitsuite/bunya/kenkou_iryou/iryou/index.html">医療</a></li>
+<li><a href="/stf/seisakunitsuite/bunya/kenkou_iryou/iryouhoken/index.html" class="is-current" aria-current="page">医療保険</a></li>
+<li><a href="/stf/seisakunitsuite/bunya/kenkou_iryou/iyakuhin/index.html">医薬品・医療機器</a></li>
+<li><a href="/stf/seisakunitsuite/bunya/0000099450.html">生活衛生</a></li>
+<li><a href="/stf/seisakunitsuite/bunya/kenkou_iryou/kenkou/suido/index.html">水道</a></li>
 <!-- /.m-navLocal__layer5th --></ul>
 </li>
+<li><a href="/stf/seisakunitsuite/bunya/hukushi_kaigo/index.html">福祉・介護</a></li>
+<li><a href="/stf/seisakunitsuite/bunya/koyou_roudou/index.html">雇用・労働</a></li>
 <li><a href="/stf/seisakunitsuite/bunya/nenkin/index.html">年金</a></li>
 <li><a href="/stf/seisakunitsuite/bunya/hokabunya/index.html">他分野の取り組み</a></li>
 <!-- /.m-navLocal__layer4th --></ul>
@@ -888,12 +798,14 @@
 
 
 <!-- /.l-contentSub --></div>
-<!---->
+<!--
+<?ra break?>
+-->
 <!-- /.l-contentBody__inner --></div>
 <!-- /.l-contentBody --></div>
 <!-- /.l-content --></main>
 <!--
-
+<?ra g="!MB" line="*"?>
 -->
 <footer class="l-footer">
 <div class="l-footerPagetop">
@@ -1086,7 +998,9 @@
 <!-- /.l-footerInfo --></div>
 <!-- /.l-footer --></footer>
 
-<!---->
+<!--
+<?ra break?>
+-->
 <!-- /.l-wrapper --></div>
 
 

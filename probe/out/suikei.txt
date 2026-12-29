@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+
+
+
+
+
+<meta name="Author" content="Digital Innovation City Association">
+<meta content="Copyright (C) Digital Innovation City Association All rights reserved." name="copyright">
+<title>日本の世帯数の将来推計(全国推計)　令和6(2024)年推計｜国立社会保障・人口問題研究所</title>
+<meta name="description" content="国立社会保障・人口問題研究所">
+<meta name="keywords" content="国立社会保障・人口問題研究所">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+
+<link rel="icon" type="image/x-icon" href="../../../favicon.ico">
+<link rel="shortcut icon" type="image/x-icon" href="../../../favicon.ico">
+<link rel="icon" type="image/vnd.microsoft.icon" href="../../../favicon.ico">
+<link rel="shortcut icon" type="image/vnd.microsoft.icon" href="../../../favicon.ico">
+
+<meta property="og:locale" content="ja_JP">
+<meta property="og:site_name" content="国立社会保障・人口問題研究所">
+<meta property="og:title" content="日本の世帯数の将来推計(全国推計)　令和6(2024)年推計">
+<meta property="og:description" content="国立社会保障・人口問題研究所">
+<meta property="og:url" content="https://www.ipss.go.jp/pp-ajsetai/j/HPRJ2024/t-page.asp">
+<meta property="og:image" content="https://www.ipss.go.jp/images/common/ogp.png">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="日本の世帯数の将来推計(全国推計)　令和6(2024)年推計">
+<meta name="twitter:description" content="国立社会保障・人口問題研究所">
+
+
+<link rel="stylesheet" type="text/css" href="../../../css/new_style_entry.css" media="tv,screen,print">
+
+<link rel="stylesheet" type="text/css" href="../../../css/top.css" media="tv,screen,print">
+
+<link rel="stylesheet" type="text/css" href="../../../css/contents.css" media="tv,screen,print">
+
+
+
+
+<link rel="stylesheet" type="text/css" href="../../../app/slider/slick.css" media="tv,screen,print">
+<link rel="stylesheet" type="text/css" href="../../../app/slider/slick-theme.css" media="tv,screen,print">
+
+
+
+
+
+
+
+
+</head>
+<body id="toppage">
+<!-- 音声ブラウザ用のショートカットです -->
+<div id="toAnchors">
+<p>ページ内を移動するためのリンクです。</p>
+<ul>
+<li><a href="#global-nav">グローバルナビゲーションへ</a></li>
+<li><a href="#mainimg-area">本文へ</a></li>
+<li><a href="#footer">サイト情報へ</a></li>
+</ul>
+</div>
+<!-- end toAnchors -->
+<header id="site-header" class="l-header">
+    <div id="header-area" class="l-headerInner">
+    <h1 class="l-headerLogo"><a href="../../../index.asp" title="国立社会保障・人口問題研究所" tabindex="1"><img src="../../../images/common/head_logo.png" alt="国立社会保障・人口問題研究所"></a></h1>
+    <input id="nav-input" type="checkbox" class="nav-unshown" name="nav-unshown">
+    <label id="nav-open" for="nav-input" class="l-headerSpButton"><span></span></label>
+    <nav id="global-nav-area" class="l-globalNav">
+    <ul id="global-nav" class="l-globalNavList">
+    <li><a href="../../../pr-ad/j/jap/" title="研究所についてページへ移動" tabindex="2">研究所について</a></li>
+    <li><a href="../../../site-ad/index_Japanese/ResearchEnterprise.html" title="研究事業ページへ移動" tabindex="2">研究事業</a></li>
+    <li><a href="../../../pr-ad/j/soshiki/members.asp" title="スタッフページへ移動" tabindex="3">スタッフ</a></li>
+    <li><a href="../../../site-ad/index_Japanese/syuppan.html" title="刊行物ページへ移動" tabindex="4">刊行物</a></li>
+    <li><a href="../../../tosho/tosho-front.asp" title="図書室ページへ移動" tabindex="5">図書室</a></li>
+    <li><a href="../../../site-ad/index_Japanese/koseiseisaku.html" title="セミナーページへ移動" tabindex="6">セミナー</a></li>
+    </ul>
+    </nav>
+    <nav id="util-nav-area" class="l-nav">
+    <div class="l-navGroup">
+      <dl class="l-navFontSizeGroup">
+        <dt>文字サイズ</dt>
+        <dd class="button-area">
+          <button data-size="normal" class="js-navFontButton l-navFontSizeButton is-active">標準</button>
+          <button data-size="large" class="js-navFontButton l-navFontSizeButton">拡大</button>
+          <button data-size="extra-large" class="js-navFontButton l-navFontSizeButton">特大</button>
+        </dd>
+      </dl>
+      <form method="get" action="https://www.google.co.jp/search" title="サイト内を検索します">
+      <input type="text" name="q" size="31" maxlength="255" value="" placeholder="検索">
+      <input type="hidden" name="sitesearch" value="ipss.go.jp" id="ipss-site">
+      <input type="hidden" name="oe" value="utf-8">
+      <input type="hidden" name="hl" value="ja">
+      <input type="submit" name="btnG" value="">
+      </form>
+    </div>
+    <ul id="util-nav" class="l-navList">
+    <li class="l-navListItem"><a href="../../../pr-ad/j/saiyou/saiyoutop.asp" title="採用情報ページへ移動" tabindex="8">採用情報</a></li>
+    <li class="l-navListItem"><a href="../../../pr-ad/j/tyoutatu/tyoutatu.htm" title="調達情報ページへ移動" tabindex="9">調達情報</a></li>
+    <li class="l-navListItem"><a href="../../../pr-ad/j/info-j/map.html" title="アクセスページへ移動" tabindex="10">アクセス</a></li>
+    <li class="l-navListItem"><a href="../../../mail/sendmail/mail.html" title="お問い合わせページへ移動" tabindex="11">お問い合わせ</a></li>
+    <li class="l-navLanguageWrap">
+      <div id="msta_langArea">
+        <span class="icon-area">
+          <img src="../../../images/common/icon_language.svg" alt="">
+        </span>
+        <select>
+          <option>Language</option>
+          <option id="msta_lang_ja">日本語</option>
+          <option id="msta_lang_en">English</option>
+          <option id="msta_lang_zh">簡体字</option>
+          <option id="msta_lang_tw">繁体字</option>
+          <option id="msta_lang_ko">Korean</option>
+          <option id="msta_lang_fr">Français</option>
+          <option id="msta_lang_pt">Portugues</option>
+          <option id="msta_lang_id">Indonesia</option>
+          <option id="msta_lang_vi">Vieng Viet</option>
+          <option id="msta_lang_ne">Nepali</option>
+          <option id="msta_lang_my">Myanma</option>
+          <option id="msta_lang_ar">Arabic</option>
+        </select>
+      </div>
+      
+    </li>
+    </ul>
+    </nav>
+    </div>
+  </header>
+<!-- end header -->
+<main id="contents-area" class="contents-area">
+    <article>
+            <div class="page_title_area"><div class="page_title_area_inner">
+                <div class="cat">将来推計人口・世帯数</div>
+                <h1 class="page_title">日本の世帯数の将来推計(全国推計)　令和6(2024)年推計</h1>
+            </div></div>
+            <div class="breadcrumbs">
+                <ol class="breadcrumb__list">
+                    <li class="breadcrumb__item"><a href="../../../index.asp">ホーム</a></li>
+                            <li class="breadcrumb__item"><a href="../../../site-ad/index_Japanese/ResearchEnterprise.html">研究事業</a></li>
+                            <li class="breadcrumb__item"><a href="../../../syoushika/tohkei/Mainmenu.asp">将来推計人口・世帯数</a></li>
+                    <li class="breadcrumb__item"><span>日本の世帯数の将来推計(全国推計)　令和6(2024)年推計</span></li>
+                </ol>
+            </div>
+        <div class="contents-column ">
+            <div class="contents-column-main">
+                    <div class="section">
+
+<br>
+<P>国立社会保障・人口問題研究所はこのたび、令和６(2024)年推計の「日本の世帯数の将来推計（全国推計）」をまとめましたので公表します。</P>
+<P>この推計は５年ごとに実施しており、家族類型別(「単独」「夫婦のみ」「夫婦と子」「ひとり親と子」「その他」の５類型)にみた将来の世帯数を求めることを目的としています。</P>
+<P>今回は令和２(2020)年の国勢調査を基に、2020～50年の30年間について将来推計を行いました。</P>
+<P>この推計は、世帯主率法を用いています。</P>
+<b>推計方法の詳細については、<A href="houkoku/hprj2024_houkoku.pdf">報告書</a>をご参照ください。</b>
+<BR>
+<P>本推計に関する公表資料は下記の通りです。</P>
+<!------------------------------------------------------------>
+<BR>
+<P><b><big>1．公表時の資料（2024/4/12）</big></b></P>
+<P>・<A href="hprj2024_PR.pdf">プレスリリース（要旨）[PDF]</a>　(推計結果のポイント．A4サイズ．1ページ．)</P>
+<P>・<A href="hprj2024_gaiyo_20240412.pdf">概要[PDF]</a>　(推計手法ならびに結果を概説した資料．A4サイズ．本文50ページ．)</P>
+<P>・概要に掲載された表　[Excelファイル]
+<table class="table_basic" class="table_basic" border=1 cellspacing="0" cellpadding="5"><tr><td width="120" align="center" rowspan=10><A href="hprj2024_gaiyo_hyox_20240412_DL.xlsx">本文中の表<BR></a></td></tr>
+<tr><td>　表1．本推計と国勢調査の世帯の類型</td></tr>
+<tr><td>　表2．家族類型別一般世帯数及び割合の推移（1980～2050年）</td></tr>
+<tr><td>　表3．「その他の一般世帯」の内訳（1995年、2020年）</td></tr>
+<tr><td>　表4．世帯主65歳以上，75歳以上，85歳以上の家族類型別世帯数及び割合(2020～2050年)</td></tr>
+<tr><td>　表5．65歳以上、75歳以上、85歳以上の家族類型別世帯数の2050年の指数（2020年＝100）</td></tr>
+<tr><td>　表6．男女・年齢別にみた65歳以上人口の独居率(2020～2050年)</td></tr>
+<tr><td>　表7．男女・配偶関係別にみた65歳以上単独世帯数及び割合(2020～2050年)</td></tr>
+<tr><td>　表8．男女・年齢別にみた65歳以上人口の施設等の世帯人員割合(2020～2050年)</td></tr>
+<tr><td>　表9．男女・年齢別にみた未婚率(2020～2050年)</td></tr>
+<tr><td colspan=2>　<A href="hprj2024_gaiyo_kekka1.xlsx">結果表1．世帯の家族類型別一般世帯数，平均世帯人員</a></td></tr>
+<tr><td colspan=2>　<A href="hprj2024_gaiyo_kekka2.xlsx">結果表2．世帯の家族類型・世帯主の男女・5歳階級別一般世帯数及び割合</a></td></tr>
+<tr><td colspan=2>　<A href="hprj2024_gaiyo_kekka3.xlsx">結果表3．男女・5歳階級別所属世帯規模別人口</a></td></tr>
+<tr><td colspan=2>　<A href="hprj2024_gaiyo_siryou1.xlsx">資料表1．男女・5歳階級別配偶関係別人口</a></td></tr>
+<tr><td colspan=2>　<A href="hprj2024_gaiyo_siryou2.xlsx">資料表2．過去に公表された全国世帯数将来推計一覧</a></td></tr>
+</table>
+<BR>
+<BR>
+<P><b><big>2．報告書（2025/4/1）</big></b></P>
+<P>『日本の世帯数の将来推計(全国推計)　令和2(2020)年～令和32(2050)年　令和6(2024年)年推計』<BR>
+　[A4,107+iiページ]</P>
+<table class="table_basic" class="table_basic" border="1" cellspacing="0" cellpadding="5">
+<TR>
+<TD>一括ファイル</TD><TD colspan="2"><A href="houkoku/hprj2024_houkoku.pdf">報告書(全文)[PDF]</A>　(本文,結果表,仮定値表すべてを含む)</TD>
+</TR>
+
+<TR>
+<TD rowspan="4">個別ファイル</TD>
+</TR>
+<TR>
+<TD colspan="2"><A href="houkoku/hprj2024_houkoku_honbun.pdf">報告書(本文)[PDF]</A>
+</TR>
+<TR>
+<TD>結果表<BR>[Excel(xlsx)]</TD>
+<TD>
+<A href="houkoku/hprj2024_houkoku_kekka1.xlsx">結果表1.</A>　世帯の家族類型別一般世帯数，一般世帯人員，平均世帯人員
+<BR>
+<A href="houkoku/hprj2024_houkoku_kekka2.xlsx">結果表2.</A>　世帯主の男女・5歳階級別家族類型別一般世帯数及び割合
+<BR>
+<A href="houkoku/hprj2024_houkoku_kekka3.xlsx">結果表3.</A>　世帯の家族類型別にみた世帯主の男女5歳階級別配偶関係別一般世帯数及び割合
+<BR>
+<A href="houkoku/hprj2024_houkoku_kekka4.xlsx">結果表4.</A>　男女・年齢5歳階級別配偶関係別人口
+<BR>
+<A href="houkoku/hprj2024_houkoku_kekka5.xlsx">結果表5.</A>　男女・年齢5歳階級別一般世帯人員，施設世帯人員
+<BR>
+<A href="houkoku/hprj2024_houkoku_kekka6.xlsx">結果表6.</A>　男女・年齢5歳階級別所属世帯規模別人口
+<BR>
+</TD>
+</TR>
+<TR>
+<TD>仮定値表<BR>[Excel(xlsx)]</TD>
+<TD>
+<A href="houkoku/hprj2024_houkoku_katei_1.xlsx">仮定値表1.</A>　男女・5歳階級別一般世帯人員における家族類型別世帯主率
+<BR>
+<A href="houkoku/hprj2024_houkoku_katei_2.xlsx">仮定値表2.</A>　世帯の家族類型別にみた男女・5歳階級別年次別一般世帯人員における世帯主率
+<BR>
+<A href="houkoku/hprj2024_houkoku_katei_3.xlsx">仮定値表3.</A>　男女・5歳階級別人口における施設等世帯人員割合
+<BR>
+</TD>
+</TR>
+
+</TABLE>
+<!------------------------------------------------------------>
+<BR>
+<BR>
+<br>
+<h3>アクセスの多いEXCELデータはこちら</h3>
+<p>〇この推計では、世帯はどのように分類されているのですか？<br>
+　　　⇒<a href="hprj2024_gaiyo_hyox_20240412_DL.xlsx">表1．本推計と国勢調査の世帯の類型(1枚目シート)</a></p>
+<p>〇単独世帯数の年次推移はどこを見ればよいですか？<br>
+　　　⇒<a href="hprj2024_gaiyo_hyox_20240412_DL.xlsx">表2　家族類型別一般世帯数及び割合の推移(2枚目シート)</a></p>
+<p>〇全国の65歳以上の方の一人暮らし世帯数はどこを見ればよいですか？<br>
+　　　⇒<a href="hprj2024_gaiyo_hyox_20240412_DL.xlsx">表4. 世帯主65歳以上，75歳以上，85歳以上の家族類型別世帯数及び割合（2020～2050年）(4枚目シート)</a></p>
+</br>
+<h3>よくあるご質問</h3>
+<p>Q：国勢調査以降の最新の世帯数データはどこにありますか。<br>
+　　　[都道府県・市区町村別世帯数]　⇒<a href="https://www.e-stat.go.jp/stat-search?page=1&toukei=00200241&bunya_l=02">住民基本台帳に基づく人口、人口動態及び世帯数調査</a>(政府統計の総合窓口e-Statホームページへ移動します)</p>
+<p>Q：各都道府県・市区町村の過去の世帯数データはどこにありますか。<br>
+　　　⇒<a href="https://www.e-stat.go.jp/stat-search?page=1&toukei=00200521&bunya_l=02">国勢調査</a>(政府統計の総合窓口e-Statホームページへ移動します)</p>
+</div>
+<table class="table_basic" class="table_basic"><tr>
+<td><br>
+<div class="acrobat">
+    <div>
+        ※PDF形式のファイルをみるためにはアドビリーダー(Adobe Reader)というソフトが必要です。<br>
+        アドビリーダーは無料で配布されていますので、必要な方は<a href="http://www.adobe.co.jp/product/acrobat/readstep.html">配布元サイト</a>からダウンロードしてください。
+    </div>
+    <div>
+        <a href="http://www.adobe.co.jp/product/acrobat/readstep.html"><img src="../../../ps-katei/j/NSFJ7/a/get_adobe_reader.png" align="right" alt="get_adobe_reader" ></a>
+    </div>
+</div>
+</td>
+</tr>
+</table>
+</p>
+<BR>
+<BR>
+<BR>
+<BR>
+<div class="signature"><span class="signature-title">お問い合わせ先</span>
+<span class="signature-subtitle-1">国立社会保障・人口問題研究所</span>
+<span class="signature-subtitle-2">担当：人口構造研究部</span>
+<span class="signature-subtitle-3">電話 03-3595-2984(代表) </span>
+<div class="signature-contact"><div>電子メールによるご質問は下記までお寄せください。<a href="../../../mail/sendmail/mail.html">お問い合わせフォームへ</a></div><div>資料の閲覧・配布について下記までお問い合わせください。<a href="../../../tosho/tosho-front.asp">図書室へ</a></div></div></div>
+</div>
+            </div><!--/.contents-column-main-->
+            </div><!--/.contents-column-->
+    </article>
+</main>
+<footer id="footer" class="l-footer">
+    <div class="l-footerInner">
+        <nav class="l-footerNav">
+            <div class="l-footerNavColumn">
+                <div class="js-accordion">
+                    <div class="l-footerNavTitleLinkWrap">
+                        <a href="../../../pr-ad/j/jap/" class="l-footerNavTitleLink">研究所について</a>
+                        <button class="c-accordion-button js-accordion-button"></button>
+                    </div>
+                    <div class="c-accordion-body js-accordion-body">
+                        <ul class="l-footerNavList c-accordion-content">
+                                    <li><a href="../../../pr-ad/j/jap/index.html">所長あいさつ</a></li>
+                                    <li><a href="../../../pr-ad/j/jap/03.html">組織・所掌</a></li>
+                                    <li><a href="../../../overview.html">事業概要</a></li>
+                                    <li><a href="../../../pr-ad/j/jap/02.html">沿革・歴史館</a></li>
+                                    <li><a href="../../../pr-ad/j/saiyou/saiyoutop.asp">採用情報</a></li>
+                                    <li><a href="../../../pr-ad/j/tyoutatu/tyoutatu.htm">調達情報</a></li>
+                                    <li><a href="../../../pr-ad/j/tyoutatu/jyouhokoukai.html">情報公開</a></li>
+                                    <li><a href="../../../pr-ad/j/soshiki/ipss_j2024.pdf" target="_blank">社人研パンフレット</a></li>
+                                    <li><a href="../../../site-ad/index_Japanese/BusinessAnnualReport.html">研究所年報</a></li>
+                                    <li><a href="../../../pr-ad/j/info-j/map.html">アクセスマップ</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="l-footerNavColumn">
+                <div class="js-accordion">
+                    <div class="l-footerNavTitleLinkWrap">
+                        <a href="../../../site-ad/index_Japanese/ResearchEnterprise.html" class="l-footerNavTitleLink">研究事業</a>
+                        <button class="c-accordion-button js-accordion-button"></button>
+                    </div>
+                    <div class="c-accordion-body js-accordion-body">
+                        <ul class="l-footerNavList c-accordion-content">
+                                    <li><a href="../../../site-ad/index_Japanese/ResearchEnterprise/research_area/">研究領域</a></li>
+                                    <li><a href="../../../syoushika/tohkei/Mainmenu.asp">将来推計人口・世帯数</a></li>
+                                    <li><a href="../../../site-ad/index_Japanese/security.html">社会保障費用統計</a></li>
+                                    <li><a href="../../../site-ad/index_Japanese/cyousa.html">社会保障・人口問題基本調査</a></li>
+                                    <li><a href="../../../syoushika/tohkei/Popular/Popular2024.asp">人口統計資料集（2024年版）</a></li>
+                                    <li><a href="../../../p-toukei/JMD/index.asp">日本版死亡データベース</a></li>
+                                    <li><a href="../../../projects/NTA/index.html">国民移転勘定（NTA）</a></li>
+                                    <li><a href="../../../projects/j/index.asp">研究プロジェクト</a></li>
+                                    <li><a href="../../../international/j/index.asp">国際連携</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="l-footerNavColumn">
+                <div class="js-accordion">
+                    <div class="l-footerNavTitleLinkWrap">
+                        <a href="../../../site-ad/index_Japanese/syuppan.html" class="l-footerNavTitleLink">刊行物</a>
+                        <button class="c-accordion-button js-accordion-button"></button>
+                    </div>
+                    <div class="c-accordion-body js-accordion-body">
+                        <ul class="l-footerNavList c-accordion-content">
+                                    <li><a href="../../../syoushika/bunken/sakuin/kikanshi/sakuin1.htm">社会保障研究</a></li>
+                                    <li><a href="../../../syoushika/bunken/sakuin/jinko/jsakuin1.htm">人口問題研究</a></li>
+                                    <li><a href="../../../publication/j/shiryou/cyokenshiryou.html">調査研究報告資料</a></li>
+                                    <li><a href="../../../publication/j/shiryou/jinkokenshiryou.html">人口問題研究資料</a></li>
+                                    <li><a href="../../../publication/j/shiryou/syonaishiryou.html">所内研究報告</a></li>
+                                    <li><a href="../../../publication/j/WP/WPj.asp">ワーキングペーパーシリーズ</a></li>
+                                    <li><a href="../../../publication/j/DP/DP.asp">ディスカッションペーパーシリーズ</a></li>
+                                    <li><a href="../../../site-ad/index_Japanese/research_series.html">研究叢書</a></li>
+                                    <li><a href="../../../site-ad/index_Japanese/syuppan_past.html">過去の刊行物</a></li>
+                                    <li><a href="https://ipss.repo.nii.ac.jp/" target="_blank">社人研リポジトリ</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="l-footerNavColumn">
+                <div class="l-footerNavTitleLinkWrap u-my-0"><a href="../../../pr-ad/j/soshiki/members.asp" class="l-footerNavTitleLink">スタッフ</a></div>
+                <div class="l-footerNavTitleLinkWrap u-my-0"><a href="../../../tosho/tosho-front.asp" class="l-footerNavTitleLink">図書室</a></div>
+                <div class="js-accordion">
+                    <div class="l-footerNavTitleLinkWrap">
+                        <a href="../../../site-ad/index_Japanese/koseiseisaku.html" class="l-footerNavTitleLink">セミナー</a>
+                        <button class="c-accordion-button js-accordion-button"></button>
+                    </div>
+                    <div class="c-accordion-body js-accordion-body">
+                        <ul class="l-footerNavList c-accordion-content">
+                            <li>
+                                <a href="../../../site-ad/index_Japanese/koseiseisaku.html">厚生政策セミナー</a>
+                            </li>
+                            <li>
+                                <a href="../../../site-ad/index_Japanese/koseiseisaku.html#lecture">特別講演会</a>
+                            </li>
+                            <li>
+                                <a href="../../../site-ad/index_Japanese/koseiseisaku.html#openSeminar">公開セミナー</a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </nav>
+        <div class="l-footerLinks">
+        <ul class="l-footerLinks__list">
+        <li><a href="../../../site-ad/link/wpf3.asp" title="リンク集ページへ移動">リンク集</a></li>
+        <li><a href="../../../site-ad/link/anlink.html" title="サイトご利用にあたってページへ移動">サイトご利用にあたって</a></li>
+        <li><a href="../../../index-e.asp" title="英語版ページへ移動">Archived English website</a></li>
+        </ul>
+        </div>
+    </div>
+    <div id="footer-sign-area">
+    <div class="inner">
+    <h2><a href="../../../index.asp" title="国立社会保障・人口問題研究所"><img src="../../../images/common/logo_w.svg" alt="国立社会保障・人口問題研究所"></a></h2>
+    <address>〒100-0011 東京都千代田区内幸町2-2-3 日比谷国際ビル6F</address>
+    <small>Copyright c National Institute of Population and Social Security Research (IPSS).　All Rights Reserved.</small>
+    </div>
+    </div>
+</footer>
+<div id="totop" class="l-footerTotop js-pageTopButton">
+<a href="#" title="ページの先頭へ戻る"></a>
+</div>
+</body>
+</html>

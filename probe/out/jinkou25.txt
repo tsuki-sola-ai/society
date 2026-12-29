@@ -6,8 +6,8 @@
 <meta http-equiv="content-script-type" content="text/javascript" />
 <meta name="copyright" content="Copyright c Ministry of Health, Labour and Welfare, All Rights reserved." />
 <meta http-equiv="X-UA-Compatible" content="IE=EmulateIE11" />
-<title>令和６年（2024）人口動態統計（確定数）の概況｜厚生労働省</title>
-<meta name="description" content="令和６年（2024）人口動態統計（確定数）の概況について紹介しています。" />
+<title>令和７（2025）年人口動態統計（確定数）の概況｜厚生労働省</title>
+<meta name="description" content="令和７（2025）年人口動態統計（確定数）の概況について紹介しています。" />
 <meta name="keywords" content="人口動態統計,政策,厚生労働省,Ministry of Health, Labour and Welfare,mhlw,健康,医療,子ども,子育て,福祉,介護,雇用,労働,年金,戦没者遺族,研究事業,国際関係,社会保障" />
 <link type="text/css" href="/common/styles/import.css" rel="stylesheet" media="all" />
 
@@ -77,23 +77,18 @@
 <a href="/toukei/itiran/index.html">厚生労働統計一覧</a> &gt; 
 <a href="/toukei/list/81-1.html">人口動態調査</a> &gt; 
 <a href="/toukei/list/81-1a.html">結果の概要</a> &gt; 
-令和６年（2024）人口動態統計（確定数）の概況</p>
-<div id="pageTitle">令和６年（2024）人口動態統計（確定数）の概況</div>
+令和７（2025）年人口動態統計（確定数）の概況</p>
+<div id="pageTitle">令和７（2025）年人口動態統計（確定数）の概況</div>
 
 <div id="contents"><div id="contentsInner">
 <!-- ====== #contents start ================================================================================== -->
 
 <div class="section">
 <div class="prt-topContents"><div class="topContents-inner"><div class="topContents-inner">
-<p class="al-right">令和７年９月16日</p>
-<!-- /.prt-topContents --></div></div></div>
-<!-- /.section --></div>
-
-<div class="section">
-<div class="prt-topContents"><div class="topContents-inner"><div class="topContents-inner">
 <ul>
 <li><a class="ico-down" href="#pdf">概況の全体を見たい場合は、PDFファイルのダウンロードはこちらから の「概況」をご覧ください。</a></li>
 </ul>
+<p class="al-right">令和８年11月27日</p>
 <!-- /.prt-topContents --></div></div></div>
 <!-- /.section --></div>
 
@@ -101,34 +96,57 @@
 <div class="heading-lv2"><div class="inner"><div class="inner">
 <h2>調査の概要</h2>
 <!-- /.heading-lv2 --></div></div></div>
-<p><a href="dl/01_cho.pdf" class="ico-pdf" target="_blank">調査の概要</a>&nbsp;[143KB]</p>
+<p><a href="dl/01_cho.pdf" class="ico-pdf" target="_blank">調査の概要</a>&nbsp;[120KB]&nbsp;</p>
 <!-- /.section --></div>
 
 <div class="section">
 <div class="heading-lv2"><div class="inner"><div class="inner">
 <h2>結果の概要</h2>
 <!-- /.heading-lv2 --></div></div></div>
-<p><a href="dl/02_kek.pdf" class="ico-pdf" target="_blank">結果の概要</a>&nbsp;[62KB]</p>
+<p><a href="dl/02_kek.pdf" class="ico-pdf" target="_blank">結果の概要</a>&nbsp;[54KB]&nbsp;</p>
 <!-- /.section --></div>
 
 <div class="section">
 <div class="heading-lv2"><div class="inner"><div class="inner">
 <h2>統計表</h2>
 <!-- /.heading-lv2 --></div></div></div>
-	<ul class="li-katakanaA">
-	<li style="padding-left:5em;"><dfn class="kana">第1表</dfn>	<a href="dl/03_h1.pdf" class="ico-pdf" target="_blank">人口動態総覧</a>&nbsp;[356KB]</li>
-	<li style="padding-left:5em;"><dfn class="kana">第2表</dfn>	<a href="dl/04_h2.pdf" class="ico-pdf" target="_blank">人口動態総覧の年次推移</a>&nbsp;[1,407KB]</li>
-	<li style="padding-left:5em;"><dfn class="kana">第3表</dfn>	<a href="dl/05_h3.pdf" class="ico-pdf" target="_blank">人口動態総覧（率）の年次推移</a>&nbsp;[2,059KB]</li>
-	<li style="padding-left:5em;"><dfn class="kana">第4表</dfn>	<a href="dl/06_h4.pdf" class="ico-pdf" target="_blank">人口動態総覧，都道府県（特別区−指定都市再掲）別</a>&nbsp;[1,311KB]</li>
-	<li style="padding-left:5em;"><dfn class="kana">第5表</dfn>	<a href="dl/07_h5.pdf" class="ico-pdf" target="_blank">人口動態総覧（率），都道府県（特別区−指定都市再掲）別</a>&nbsp;[1,024KB]</li>
-	<li style="padding-left:5em;"><dfn class="kana">第6表</dfn>	<a href="dl/08_h6.pdf" class="ico-pdf" target="_blank">母の年齢（５歳階級）・出生順位別にみた出生数</a>&nbsp;[49KB]</li>
-	<li style="padding-left:5em;"><dfn class="kana">第7表</dfn>	<a href="dl/09_h7.pdf" class="ico-pdf" target="_blank">母の年齢（５歳階級）・出生順位別にみた合計特殊出生率（内訳）</a>&nbsp;[45KB]</li>
-	<li style="padding-left:5em;"><dfn class="kana">第8表</dfn>	<a href="dl/10_h8.pdf" class="ico-pdf" target="_blank"><u>性別にみた死因順位（第10位まで）別死亡数・死亡率（人口10万対）・構成割合</u></a>&nbsp;[62KB]</li>
-	<li style="padding-left:5em;"><dfn class="kana">第9表</dfn>	<a href="dl/11_h9.pdf" class="ico-pdf" target="_blank"><u>死因簡単分類別にみた性別死亡数・死亡率（人口10万対）</u></a>&nbsp;[132KB]</li>
-	<li style="padding-left:5em;"><dfn class="kana">別表</dfn>	<a href="dl/12_betu.pdf" class="ico-pdf" target="_blank"><u>日本における外国人の人口動態、外国における日本人の人口動態、前年以前発生分の人口動態</u></a>&nbsp;[456KB]</li>
-	<li style="padding-left:5em;"><dfn class="kana">人口</dfn>	<a href="dl/13_jin.pdf" class="ico-pdf" target="_blank"><u>諸率の算出に用いた人口</u></a>&nbsp;[98KB]</li>
-	</ul>
-    
+<p><a href="dl/03_toukeihyoR07.pdf" class="ico-pdf" target="_blank">統計表</a>&nbsp;[657KB]&nbsp;</p>
+<table>
+<tr>
+<td>第１表</td><td>　人口動態総覧</td>
+</tr>
+<tr>
+<td>第２表</td><td>　人口動態総覧の年次推移</td>
+</tr>
+<tr>
+<td>第３表</td><td>　人口動態総覧（率）の年次推移</td>
+</tr>
+<tr>
+<td>第４表</td><td>　人口動態総覧，都道府県（特別区−指定都市再掲）別</td>
+</tr>
+<tr>
+<td>第５表</td><td>　人口動態総覧（率），都道府県（特別区−指定都市再掲）別</td>
+</tr>
+<tr>
+<td>第６表</td><td>　母の年齢（５歳階級）･ 出生順位別にみた出生数</td>
+</tr>
+<tr>
+<td>第７表</td><td>　母の年齢（５歳階級）･ 出生順位別にみた合計特殊出生率（内訳）</td>
+</tr>
+<tr>
+<td>第８表</td><td>　性別にみた死因順位（第10位まで）別死亡数・死亡率（人口10万対）・構成割合</td>
+</tr>
+<tr>
+<td>第９表</td><td>　死因簡単分類別にみた性別死亡数・死亡率（人口10万対）</td>
+</tr>
+<tr>
+<td>別表</td><td>　日本における外国人の人口動態、外国における日本人の人口動態、<br />
+　前年以前発生分の人口動態</td>
+</tr>
+<tr>
+<td>人口</td><td>　諸率の算出に用いた人口</td>
+</tr>
+</table>
 <!-- /.section --></div>
 
 <div class="section" id="pdf">
@@ -136,27 +154,34 @@
 <h2>PDFファイルのダウンロードはこちらから</h2>
 <!-- /.heading-lv2 --></div></div></div>
 <p>
-<a href="dl/14_houdouR06.pdf" class="ico-pdf ml10" target="_blank">報道発表資料</a>&nbsp;[101KB]<br />
-<a href="dl/15_gaikyouR06.pdf" class="ico-pdf ml10" target="_blank">概況</a>&nbsp;[7,391KB]<br /></p>
+令和8年9月30日公表<br />
+<a href="dl/04_houdouR07.pdf" class="ico-pdf ml10" target="_blank">報道発表資料</a>&nbsp;[109KB]<br />
+<a href="dl/05_gaikyouR07.pdf" class="ico-pdf ml10" target="_blank">概況</a>&nbsp;[909KB]</p>
+<p>
+令和8年11月27日公表<br />
+※令和8年9月30日公表の内容に、都道府県別や年齢階級別等の人口動態諸率を追加した全体版<br />
+<a href="dl/06_gaikyoR07.pdf" class="ico-pdf ml10" target="_blank">概況</a>&nbsp;[1,028KB]&nbsp;</p>
 <!-- /.section --></div>
 
 <div class="section">
 <div class="heading-lv2"><div class="inner"><div class="inner">
 <h2>Excelファイルのダウンロードはこちらから</h2>
 <!-- /.heading-lv2 --></div></div></div>
-<p class="mt15 mb0"><a href="xls/16_hyoR06.xlsx" class="ico-excel">統計表</a>&nbsp;[187KB]</p>
+<p class="mt15 mb0"><a href="xls/07_hyoR07.xlsx" class="ico-excel">統計表</a>&nbsp;[176KB]&nbsp;</p>
 <!-- /.section --></div>
 
 <div class="section">
 <div class="heading-lv2"><div class="inner"><div class="inner">
 <h2>参考資料</h2>
 <!-- /.heading-lv2 --></div></div></div>
-<p class="mt15 mb0"><a href="xls/19_R06zu_kakutei.xlsx" class="ico-excel">年次推移グラフ（出生・死亡・婚姻及び離婚）</a>&nbsp;[125KB]</p>
-<p class="mt15 mb0"><a href="xls/17_sankouR06.xlsx" class="ico-excel">参考表（都道府県別順位）</a>&nbsp;[69KB]</p>
-<p class="mt15 mb0"><a href="dl/18_tfrR06.pdf" class="ico-pdf" target="_blank">合計特殊出生率について</a>&nbsp;[225KB]<br>
-（期間合計特殊出生率とコーホート合計特殊出生率、出生数の動向と（期間）合計特殊出生率の動向の関係の解説）</p>
-<p class="mt15"><a href="/toukei/saikin/hw/jinkou/tokusyu/chuuhisyu24/index.html" class="ico-link">中皮腫による死亡数</a></p>
-<p><a href="/toukei/saikin/hw/jinkou/tokusyu/necchusho24/index.html" class="ico-link">熱中症による死亡数</a></p>
+
+<p class="mt15"><a href="xls/08_R07zu_kakutei.xlsx" class="ico-excel">年次推移グラフ（出生・死亡・婚姻及び離婚）</a>&nbsp;[110KB]&nbsp;</p>
+<p><a href="xls/09_sankouR07.xlsx" class="ico-excel">参考表（都道府県別順位）</a>&nbsp;[73KB]&nbsp;</p>
+<p><a href="dl/10_tfrR07.pdf" class="ico-pdf" target="blank">合計特殊出生率について</a>&nbsp;[219KB]（期間合計特殊出生率とコーホート合計特殊出生率、出生数の動向と（期間）合計特殊出生率の動向の関係の解説）&nbsp;</p>
+
+
+<p class="mt15"><a href="/toukei/saikin/hw/jinkou/tokusyu/chuuhisyu25/index.html" class="ico-link">中皮腫による死亡数</a></p>
+<p><a href="/toukei/saikin/hw/jinkou/tokusyu/necchusho25/index.html" class="ico-link">熱中症による死亡数</a></p>
 <p><a href="/toukei/saikin/hw/jinkou/syuyoutoukei.html" class="ico-link">人口動態統計年報（確定数） 主要統計表 の対応表</a></p>
 <!-- /.section --></div>
 
@@ -165,8 +190,8 @@
 <h2>詳細な統計表はこちらから</h2>
 <!-- /.heading-lv2 --></div></div></div>
 <p>年齢別の死因順位や都道府県別の統計表など、詳細な統計表をご覧になりたい場合は、以下のリンク先（e-Stat）の統計表をご参照ください。</p>
-<p><a href="http://www.e-stat.go.jp/stat-search/files?page=1&toukei=00450011&tstat=000001028897" target="_blank" class="ico-blank">政府統計の総合窓口（e-Stat）へ移動します</a><img src="images/e-stat.gif"><br>
-↑こちらに掲載している統計表の一覧・検索の仕方は、<a href="xls/R06_itiran.xlsx" class="ico-excel">統計表一覧</a> [810KB] を参照してください。</p>
+<p><a href="https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00450011&tstat=000001028897" target="_blank" class="ico-blank">政府統計の総合窓口（e-Stat）へ移動します</a><img src="images/e-stat.gif"><br>
+↑こちらに掲載している統計表の一覧・検索の仕方は、<a href="xls/R07_itiran.xlsx" class="ico-excel">統計表一覧</a> [806KB] を参照してください。</p>
 <!-- /.section --></div>
 
 <div class="section">
@@ -225,7 +250,7 @@
 <a href="/toukei/itiran/index.html">厚生労働統計一覧</a> &gt; 
 <a href="/toukei/list/81-1.html">人口動態調査</a> &gt; 
 <a href="/toukei/list/81-1a.html">結果の概要</a> &gt; 
-令和６年（2024）人口動態統計（確定数）の概況</p>
+令和７（2025）年人口動態統計（確定数）の概況</p>
 <!-- /#main --></div></div>
 
 <div id="pageTop">

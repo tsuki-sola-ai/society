@@ -9,25 +9,25 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="format-detection" content="telephone=no">
   <meta name="copyright" content="Copyright (C) 財務省 Ministry of Finance, The Japanese Government" />
-  <meta name="description" content="財政関係パンフレット・教材" />
-  <meta name="keywords" content="財政関係パンフレット、教材" />
-  <meta name="date" content="2026-10-30" scheme="year-month-day" />
+  <meta name="description" content="負担率に関する資料" />
+  <meta name="keywords" content="負担率に関する資料" />
+  <meta name="date" content="2026-07-07" />
 
   <!-- og -->
-  <meta property="og:title" content="財政関係パンフレット・教材 : 財務省" />
+  <meta property="og:title" content="負担率に関する資料 : 財務省" />
   <meta property="og:type" content="article" />
-  <meta property="og:url" content="https://www.mof.go.jp/policy/budget/fiscal_condition/related_data/index.html" />
+  <meta property="og:url" content="https://www.mof.go.jp/tax_policy/summary/condition/a04.htm" />
   <meta property="og:image" content="https://www.mof.go.jp/common/images/og_img.png" />
   <meta property="og:site_name" content="財務省" />
   <meta property="fb:app_id" content="253099528071523" />
-  <title>財政関係パンフレット・教材 : 財務省</title>
+  <title>負担率に関する資料 : 財務省</title>
 
   <!-- icon -->
   <link rel="shortcut icon" href="/favicon.ico">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 
   <!-- seo -->
-  <link rel="canonical" href="https://www.mof.go.jp/policy/budget/fiscal_condition/related_data/index.html">
+  <link rel="canonical" href="https://www.mof.go.jp/tax_policy/summary/condition/a04.htm">
 
   <!-- stylesheet -->
   <link rel="stylesheet" href="/common/css/base.css">
@@ -182,11 +182,11 @@
             <ul>
 
               
-              <li><a href="../../../../index.htm">トップページ</a> </li><li> <a href="../../../index.html">財務省の政策</a> </li><li> <a href="../../index.html">予算・決算</a> </li><li> <a href="../index.html">わが国の財政状況</a> </li><li> 財政関係パンフレット・教材</li>
+              <li><a href="../../../index.htm">トップページ</a> </li><li> <a href="../../index.html">税制</a> </li><li> <a href="../index.html">わが国の税制の概要</a> </li><li> <a href="./index.htm">わが国の税制・財政の現状全般</a> </li><li> 負担率に関する資料</li>
 
             </ul>
           </nav>
-          <h1 id="skipmain" class="heading-lv1">財政関係パンフレット・教材</h1>
+          <h1 id="skipmain" class="heading-lv1">負担率に関する資料</h1>
         </div>
       </header>
       <div class="content">
@@ -199,7 +199,8 @@
                 
                 <!-- //Load Facebook SDK for JavaScript -->
                 <!-- Your like button code -->
-                <div class="fb-like" data-href="https://www.mof.go.jp/policy/budget/fiscal_condition/related_data/index.html"
+                <div class="fb-like"
+                  data-href="https://www.mof.go.jp/tax_policy/summary/condition/a04.htm"
                   data-width="" data-layout="button_count" data-action="like" data-size="small" data-share="false">
                 </div>
                 <!-- //Your like button code -->
@@ -211,58 +212,141 @@
               </li>
             </ul>
             
+            
+            
           </div>
 
-          <!-- 自由入力ブロック -->
-          <div class="unique-block">
-            <div class="clmBox1">
-<h3 class="decoA3"><span style="font-size: 100%;">日本の財政関係資料（令和８年１０月）</span></h3>
-<p><a href="https://www.mof.go.jp/policy/budget/fiscal_condition/related_data/202610.html"><img src="./202610_hyoushi.jpg" alt="202610_hyoushi.jpg" width="147" height="209"></a><br><a title="過去の日本の財政関係資料のページを開く" href="./panfindex.html"><span style="color: #0066cc;">＞＞過去の日本の財政関係資料</span><span style="font-size: 100%;"><br></span></a></p>
+          <!-- 注目情報一覧ブロック -->
+          <section class="topics">
+            <!-- 自由入力ブロック -->
+            <div class="singleBlock clearfix"><div class="singleBlock clearfix">
+<div class="anchorNavi">
+<p><a href="#a01">国民負担率（対国民所得比）の推移</a>&nbsp;|&nbsp; <a href="#a02">国民負担率及び租税負担率の推移（対国民所得比）</a>&nbsp;|&nbsp; <a href="#a03">諸外国における国民負担率（対国民所得比）の内訳の比較</a>&nbsp;|&nbsp; <a href="#a04">諸外国における国民負担率（対国民所得比）の内訳の比較（北欧諸国との比較）</a>&nbsp;|&nbsp; <a href="#a05">国民負担率の国際比較（OECD加盟35ヵ国）</a>&nbsp;|&nbsp; <a href="#a06">OECD 加盟国（34ヵ国）における租税負担率（対国民所得比）の比較</a></p>
 </div>
-<div class="clmBox2">
-<h3 class="decoA3"><span style="font-size: 100%;">これからの日本のために財政を考える</span></h3>
-<p><a href="./202610_kanryaku.pdf"><img src="./202610_hyoushi_k.jpg" alt="202610_hyoushi_k.jpg" width="147" height="209">(PDF:4971KB)<img alt="" src="/common/images/icon_pdf.gif" /></a><a href="./correction.html"></a></p>
-</div>
-<div class="clmBox1">
-<h3 class="decoA3"><span style="font-size: 100%;">【財政学習教材】日本の「財政」を考えよう</span></h3>
-<p><a href="./202604_zaisei.pdf"><img src="./202604_hyoushi_z.jpg" alt="202604_hyoushi_z.jpg" width="164" height="231" style="border: black 1px solid; border-width: 1px;">(PDF:2949KB)<img alt="" src="/common/images/icon_pdf.gif" /></a></p>
-</div>
-<div class="clmBox2">
-<h3 class="decoA3"><span style="font-size: 100%;">【財政学習動画】日本の「財政」を考えよう</span></h3>
-<div class="imgtxtBlockL clearfix">
-<p class="floatleft"><a href="https://www.youtube.com/watch?v=Lur6vVTDpL4" title="https://www.youtube.com/watch?v=Lur6vVTDpL4"><img alt="zaisei_douga.jpg" src="./zaisei_douga.jpg" width="200" height="150" style="border: black 1px solid; border-width: 1px;"></a>&nbsp;</p>
-<p>&nbsp;</p>
-</div>
-</div>
-<div style="clear: both;"></div>
-<div class="clmBox1">
-<h3 class="decoA3"><span style="font-size: 100%;"><a id="future"></a>より良い未来のために、今できることを考えよう　　</span></h3>
-<p><a href="./202503_fd.pdf"><img src="./202503_hyoushi_fd.jpg" alt="202503_hyoushi_fd.jpg" width="212" height="150" style="border: black 1px solid; border-width: 1px;">(PDF:2650KB)<img alt="" src="/common/images/icon_pdf.gif" /></a>&nbsp;</p>
-<h3 class="decoA3"><span style="font-size: 100%;">「国の財務書類」のポイント<br></span></h3>
-<p>&nbsp;<a href="../../report/public_finance_fact_sheet/fy2024/national/point.renketu.pdf"><img src="./202603_hyoushi_p.png" alt="202603_hyoushi_p.png" width="160" height="229" style="border: black 1px solid; border-width: 1px;">(PDF:2272KB)<img alt="" src="/common/images/icon_pdf.gif" /></a></p>
-</div>
-<div class="clmBox2">
-<h3 class="decoA3"><span style="font-size: 100%;">「国の財務書類」からみる財政<br></span></h3>
-<p>&nbsp;<a href="../../report/public_finance_fact_sheet/fy2024/national/pamphlet.pptx"><img src="./202603_hyoushi.p.png" alt="202603_hyoushi.p.png" width="212" height="150" style="border: black 1px solid; border-width: 1px;"></a></p>
-<h3 class="decoA3"><span style="font-size: 100%;">「国の財務書類」のダッシュボード<br></span></h3>
-<p>&nbsp;<a href="https://app.powerbi.com/view?r=eyJrIjoiMzA5NDVkMGMtZjc1MC00YzIzLWI3NDYtOWIxZGNjZjkzMGU4IiwidCI6IjY0YTYzNTIxLWEwZTItNDlhYy1hOTRiLTMzMDk2MzQyMjczOCJ9"><img src="./202603_hyoushi_d.png" alt="202603_hyoushi_d.png" width="212" height="150" style="border: black 1px solid; border-width: 1px;"></a></p>
-<p>&nbsp;</p>
-<p>&nbsp;</p>
-<p></p>
-<p><a href="./haifu.html">&raquo;財政に関する資料をお届けします</a><br><br><a href="https://www.mof.go.jp/public_relations/zaisei_kyouiku/koushi_haken/index.html"></a><a href="./haifu.html">&raquo;</a><a href="https://www.mof.go.jp/public_relations/zaisei_kyouiku/koushi_haken/index.html">講師派遣のご案内 : 財務省</a></p>
-<address><a href="https://www.mof.go.jp/public_relations/zaisei_kyouiku/koushi_haken/index.html"></a><br><br><br><br><br></address></div>
-          </div>
-          <!-- // 自由入力ブロック -->
-
-          <!-- 関連リンクブロック -->
+<br class="clmclear"><br class="clmclear"><!-- /singleBlock --></div>
+<a id="a01" name="a01"></a>
+            <br class="clmclear" /><!-- /singleBlock --></div>
+          </section>
+          <!-- // 注目情報一覧ブロック -->
           
-          <!-- 関連リンクブロック -->
+		  <section class="content-section">
+          <!-- シングルブロック１ -->
+          <h2 class="heading-lv2 -link"><a href="./019.pdf">国民負担率（対国民所得比）の推移</a></h2><div class="singleBlock clearfix">
+<div class="flameLine1">　「国民負担率」は、租税負担及び社会保障負担を合わせた義務的な公的負担の国民所得に対する比率です。「財政赤字を含む国民負担率」は、これに将来世代の潜在的な負担として財政赤字を加えたものです。</div>
+<div id="main-base" style="font-size: 90%;">
+<div style="text-align: left;"><img style="border: 0px;" alt="国民負担率の推移" src="./019.gif" width="755" height="432"><br><br></div>
+<p style="margin-left: 5em; text-indent: -5em;"><span style="font-size: 100%;">（注） １．令和６年度までは実績、令和７年度は実績見込み、令和８年度は見通しである。</span></p>
+<div>
+<p style="margin-left: 3em; text-indent: 0em;"><span style="font-size: 100%;">２．財政赤字の計数は、国及び地方の財政収支の赤字であり、一時的な特殊要因を除いた数値。</span></p>
+<p style="margin-left: 3em; text-indent: 2em;"><span style="font-size: 100%;">具体的には、平成10年度は国鉄長期債務の一般会計承継、平成20年度は日本高速道路保有・債務返済機構債務の一般会計承継、</span></p>
+<p style="margin-left: 3em; text-indent: 2em;"><span style="font-size: 100%;">平成23年度は日本高速道路保有・債務返済機構の一般会計への国庫納付を除いている。</span></p>
+<p style="margin-left: 3em; text-indent: 0em;"><span style="font-size: 100%;">３．平成６年度以降は08SNA、昭和55年度以降は93SNA、昭和54年度以前は68SNAに基づく計数である。</span></p>
+<p style="margin-left: 3em; text-indent: 2em;"><span style="font-size: 100%;">ただし、租税負担の計数は租税収入ベースであり、SNAベースとは異なる。</span><a id="a02" name="a02"></a></p>
+</div>
+</div>
+          <br class="clmclear" /><!-- /singleBlock --></div>
 
-          <!-- 問い合わせ先情報ブロック -->
+          <!-- シングルブロック２ -->
+          <h2 class="heading-lv2 -link"><a href="./241a.pdf">国民負担率及び租税負担率の推移（対国民所得比）</a></h2><div class="singleBlock clearfix">
+
+<div class="flameLine1">
+<div class="indent">○　 「国民負担率」は、租税負担及び社会保障負担を合わせた義務的な公的負担の国民所得に対する比率で表されます。</div>
+<div class="indent">○　 「財政赤字を含む国民負担率」は、これに将来世代の潜在的な負担として財政赤字を加えた額の比率で表され、「潜在的国民負担率」と呼ぶこともあります。</div>
+<div class="indent">○　 個人所得課税、法人所得課税、消費課税、資産課税等は租税負担率の内訳です。</div>
+</div>
+<div id="main-base">
+<div class="a-left"><img style="border-width: 0px; border-color: initial; border-image: initial; margin-top: 10px; margin-bottom: 10px;" alt="国民負担率及び租税負担率の推移（対国民所得比）" src="./241a.gif" width="755" height=""></div>
+<div id="main-base" style="font-size: 100%;">
+<div style="text-align: left;">
+<div class="indent10"><span style="font-size: 90%;">（注１）令和６年度までは実績、令和７年度は実績見込み、令和８年度は見通しである</span></div>
+<div class="indent10"><span style="font-size: 90%;">（注２）平成６年度以降は08ＳＮＡ、昭和55年度以降は93ＳＮＡ、昭和54年度以前は68ＳＮＡに基づく計数である。<br>ただし、租税負担の計数は租税収入ベースであり、ＳＮＡベースとは異なる。</span></div>
+<div class="indent10"><span style="font-size: 90%;">（注３）国税は特別会計及び日本専売公社納付金を含む。地方法人特別税及び特別法人事業税は国税に含めている。</span></div>
+<div class="indent10"><span style="font-size: 90%;">（注４）財政赤字の計数は、国及び地方の財政収支の赤字であり、一時的な特殊要因を除いた数値。具体的には、平成10年度は国鉄長期債務の一般会計承継、平成20年度は日本高速道路保有・債務返済機構債務の一般会計承継、平成23年度は日本高速道路保有・債務返済機構の一般会計への国庫納付を除いている。</span></div>
+</div>
+</div>
+<a id="a03" name="a03"></a></div>
+          <br class="clmclear" /><!-- /singleBlock --></div>
+
+          <!-- シングルブロック３ -->
+          <h2 class="heading-lv2 -link"><a href="./016.pdf">諸外国における国民負担率（対国民所得比）の内訳の比較</a></h2><div class="singleBlock clearfix">
+<div><img style="border-width: 0px;" alt="016.gif" src="./016.gif" width="716" height=""><br><br></div>
+<div id="main-base" style="font-size: 100%;">
+<div style="text-align: left;">
+<div class="indent10"><span style="font-size: 90%;">（注１）日本は令和５年度（2023年度）実績。諸外国は、OECD &ldquo;Revenue Statistics &rdquo;、同 &ldquo;National Accounts &rdquo;及び米国商務省経済分析局資料による（2026年１月取得）。</span></div>
+<div class="indent10"><span style="font-size: 90%;">（注２）租税負担率は、国税及び地方税の合計の数値。所得課税には、利子、配当及びキャピタルゲインに対する課税が含まれる。資産課税等には、資産課税及びその他の課税が含まれる。</span></div>
+<div class="indent10"><span style="font-size: 90%;">（注３）老年人口比率は、日本は総務省「人口推計」、諸外国は国際連合 "World Population Prospects 2024"による。</span></div>
+<div class="indent10"><span style="font-size: 90%;">（注４）四捨五⼊の関係上、各項⽬の計数の和が合計値と⼀致しないことがある。</span></div>
+</div>
+</div>
+<a id="a04" name="a04"></a>
+          <br class="clmclear" /><!-- /singleBlock --></div>
+
+          <!-- シングルブロック４ -->
+          <h2 class="heading-lv2 -link"><a href="./020_2.pdf">諸外国における国民負担率（対国民所得比）の内訳の比較（北欧諸国との比較）</a></h2><div class="singleBlock clearfix"><div style="text-align: left;"><img style="border-width: 0px; border-color: initial; border-image: initial;" alt="020_2.gif" src="./020_2.gif" width="755" height=""><br><br></div>
+<div class="indent10"><span style="font-size: 90%;">（注１）日本は令和５年度（2023年度）実績。諸外国は、OECD &ldquo;Revenue Statistics &rdquo;及び同 &ldquo;National Accounts &rdquo;による（2026年１月取得）。ノルウェーについては、2023年の国民所得の計数が取得できないため、参考として2022年の数値を記載している。</span></div>
+<div class="indent10"><span style="font-size: 90%;">（注２）租税負担率は、国税及び地方税の合計の数値。所得課税には、利子、配当及びキャピタルゲインに対する課税が含まれる。資産課税等には、資産課税及びその他の課税が含まれる。</span></div>
+<div class="indent10"><span style="font-size: 90%;">（注３）老年人口比率は、日本は総務省「人口推計」、諸外国は国際連合 "World Population Prospects 2024"による。</span></div>
+<div class="indent10"><span style="font-size: 90%;">（注４）四捨五入の関係上、各項目の計数の和が合計値と一致しないことがある。</span></div>
+<a id="a05" name="a05"></a>
+          <br class="clmclear" /><!-- /singleBlock --></div>
+
+          <!-- シングルブロック５ -->
+          <h2 class="heading-lv2 -link"><a href="/tax_policy/summary/condition/238.pdf">国民負担率の国際比較（OECD加盟35ヵ国）</a></h2><div class="singleBlock clearfix">
+<div id="main-base" style="font-size: 90%;">
+<div style="text-align: left;"><img style="border-width: 0px; border-color: initial; border-image: initial; margin-top: 20px; margin-bottom: 20px;" alt="国民負担率（対国民所得比）の国際比較（OECD加盟34カ国）" src="./238.gif" width="755" height="488"><br><br></div>
+<p style="margin-left: 4em; text-indent: -4em;">（注１） OECD加盟国38カ国中35カ国。オーストラリアについては社会保障負担、コロンビア及びアイスランドについては国民所得の計数が取得できないため掲載していない。</p>
+<p style="margin-left: 4em; text-indent: -4em;">（注２）括弧内の数字は、対GDP比の国民負担率。</p>
+<p style="margin-left: 4em; text-indent: -4em;">（出典）日本：内閣府「国民経済計算」等諸外国：OECD &ldquo;National Accounts&rdquo;、&ldquo;Revenue Statistics&rdquo;、アメリカ商務省経済分析局</p>
+<a id="a06" name="a06"></a></div>
+          <br class="clmclear" /><!-- /singleBlock --></div>
+
+          <!-- シングルブロック６ -->
+          <h2 class="heading-lv2 -link"><a href="./017.pdf">OECD 加盟国（34ヵ国）における租税負担率（対国民所得比）の比較</a></h2><div class="singleBlock clearfix">
+<div id="main-base" style="font-size: 90%;">
+<div style="text-align: left;"><img style="border-width: 0px; border-color: initial; border-image: initial; margin-top: 20px; margin-bottom: 20px;" alt="017.gif" src="./017.gif" width="755" height=""><br><br></div>
+<p style="margin-left: 4em; text-indent: -4em;">（注１）日本は令和５年度（2023年度）実績。諸外国は、OECD &ldquo;Revenue Statistics&rdquo; 、同 &ldquo;National Accounts &rdquo;及び米国商務省経済分析局資料により、2023年の計数を使用。確定値が取得できない国については、推計による暫定値を使用。</p>
+<p style="margin-left: 4em; text-indent: -4em;">（注２）租税負担率は、国税及び地方税の合計の数値。所得課税には、利子、配当及びキャピタルゲインに対する課税が含まれる。</p>
+<p style="margin-left: 4em; text-indent: -4em;">（注３）OECD加盟国38か国中34か国。コロンビア、アイスランド、ノルウェー、トルコについては、2023年の国民所得の計数が取得できないため掲載していない。</p>
+</div>
+          <br class="clmclear" /><!-- /singleBlock --></div>
+
           
-          <!-- //問い合わせ先情報ブロック -->
 
-          <!-- sidemenu -->
+          
+
+          
+
+          
+
+          
+
+          
+
+          
+
+          
+
+          
+
+          
+
+          
+
+          
+
+          
+
+          
+          </section>
+          <section class="content-section">
+          
+          </section>
+          <section class="content-section">
+          
+          </section>
+
+
+          
           
           <!-- //sidemenu-->
           
@@ -274,7 +358,6 @@
     </main>
     <!-- /.main -->
     <!-- footer -->
-
     <footer class="footer" id="footer">
 <div class="pagetop js-pagetop"><a title="このページのトップへ" href="#contents"></a></div>
 <div class="footer-upper">
@@ -313,7 +396,6 @@
 </div>
 </div>
 </footer>
-
     <!-- /.footer -->
   </div>
   <!-- /.container -->
