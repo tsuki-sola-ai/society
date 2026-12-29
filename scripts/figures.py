@@ -43,12 +43,12 @@ def compute(obs, sources):
     v["taiki_move"] = "減った" if diff < 0 else "増えた"
     v["taiki_text"] = f"{v['taiki']:,}人まで減った" if diff < 0 else f"{v['taiki']:,}人。前の年より{diff:,}人増えたが、いちばん多い時の約{v['taiki'] / peak * 10:.0f}割"
     v["tokyo_floor"] = int(v["tokyo"])
-    # 出典の時点と住所。as_台帳のid、y_(西暦)、r_(令和)、url_ で使える
+    # 出典の時点と住所。as_台帳のid、y_(西暦)、p_(前の年)、r_(令和)、url_ で使える
     for i, src in sources.items():
         y = re.search(r"\d{4}", src.get("period", ""))
         v.update({f"as_{i}": src["as_of"], f"url_{i}": src["url"]})
         if y:
-            v.update({f"y_{i}": y[0], f"r_{i}": str(int(y[0]) - 2018)})
+            v.update({f"y_{i}": y[0], f"r_{i}": str(int(y[0]) - 2018), f"p_{i}": str(int(y[0]) - 1)})
     v["Yb"] = last(obs, "ktyosa.elderly.savings_avg")[0]      # 貯蓄と貧困率のある、3年ごとの大規模調査の年
     v["yb"] = v["Yb"][2:]
     return v

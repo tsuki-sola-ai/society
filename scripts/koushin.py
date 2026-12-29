@@ -183,7 +183,10 @@ class Run:
         s.update(period=ed["period"], as_of=ed["as_of"] or f"{self.today.year}年{self.today.month}月に確認", checked=self.today.isoformat(), next=next_due(src, self.today))
         if "compute" not in src.get("look", {}):
             s["url"] = url
-        was, now = figures.compute(self.obs, self.sources), figures.compute(obs, sources)
+        try:
+            was, now = figures.compute(self.obs, self.sources), figures.compute(obs, sources)
+        except KeyError as e:                       # 同じ年の別の統計が、まだ入っていない
+            return self.ask("claude", src, [f"計算に使う別の数字がまだない: {e}"], url=url)
         why = gate(changes, was, now, obs)
         if release and why:                          # 確かめ終わった数字。文章が古い結論のままなら、まだ出さない
             broken = [text for (_, text), ok in conclusions.judge(now).items() if not ok]
