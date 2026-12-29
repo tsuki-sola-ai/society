@@ -1,2 +1,20 @@
-karoshi_hakusho {'main': 'https://www.mhlw.go.jp/content/11200000/001757395.pdf'} 2025年 [('roudou.over60h', '2025', 7.7, '7.7'), ('karoshi.seishin', 'FY2025', 1082, '1082')] []
-seitou {'main': 'https://www.soumu.go.jp/main_content/001067570.pdf'} 2026年分 [('seitou.jimin_share', '2026', 48.72, '48.72'), ('seitou.jimin_sen_yen', '2026', 15363496, '15363496')] []
+## scripts/koushin.py 0
+- 被保護者調査(1年の平均): 2025年度 を反映(増えた 1、直された 0)
+- 厚生年金保険・国民年金事業の概況: 令和7年度末 を反映(増えた 128、直された 0)
+- 就労条件総合調査(有給休暇の取得率): 2025年 を反映(増えた 1、直された 0)
+- 保育所等関連状況取りまとめ: 確認待ち: 増えたか減ったかの向きが変わる: 「減った」→「増えた」
+- 無担保の借り入れが5件以上ある人(信用情報の統計): 2026年11月 を反映(増えた 8、直された 0)
+- 国民生活基礎調査(所得の分布 第21表): Claude が読む: 公表ページに新しいものが出た: 令和7年国民生活基礎調査
+- 法人企業統計調査(年次別): Claude が読む: 公表ページに新しいものが出た: 令和7年度(PDF:6866KB) https://www.mof.go.jp/pri/reference/ssc/results/r7.pdf
+## scripts/koushin.py 0
+新しい版はなかった
+## scripts/validate.py 0
+検算OK
+## scripts/build.py --check 0
+データベースとページの数字は一致
+## scripts/koushin.py --release all 0
+- 保育所等関連状況取りまとめ: 2026年4月 を反映(増えた 1、直された 0)
+## scripts/validate.py 0
+検算OK
+## scripts/build.py --check 0
+データベースとページの数字は一致
