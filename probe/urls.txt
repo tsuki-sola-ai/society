@@ -1,0 +1,41 @@
+hihogo10 https://www.mhlw.go.jp/toukei/saikin/hw/hihogosya/m2026/dl/10-01.pdf 1-3
+nenkin_page https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000106808_1.html
+nenkin https://www.mhlw.go.jp/content/001778802.pdf 1-40
+kakei https://www.stat.go.jp/data/kakei/2025np/pdf/summary.pdf 1-30
+kakei_next https://www.stat.go.jp/data/kakei/2026np/pdf/summary.pdf 1-1
+ktyosa03 https://www.mhlw.go.jp/toukei/saikin/hw/k-tyosa/k-tyosa25/dl/03.pdf 1-20
+ktyosa02 https://www.mhlw.go.jp/toukei/saikin/hw/k-tyosa/k-tyosa25/dl/02.pdf 1-20
+ktyosa14 https://www.mhlw.go.jp/toukei/saikin/hw/k-tyosa/k-tyosa25/dl/14.pdf 1-40
+ktyosa_next https://www.mhlw.go.jp/toukei/saikin/hw/k-tyosa/k-tyosa26/index.html
+gpif_page https://www.gpif.go.jp/operation/last-years-results.html
+gpif https://www.gpif.go.jp/about/gpif2025_4Q_0703_jp.pdf 1-60
+shushi_page https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000128082_00001.html
+shushi https://www.mhlw.go.jp/content/12500000/001720885.pdf 1-6
+kaitei https://www.nenkin.go.jp/tokusetsu/nenkingakutou_kaitei.html
+kijun_page https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/hukushi_kaigo/seikatsuhogo/seikatuhogo/index.html
+kijun https://www.mhlw.go.jp/content/001152601.pdf 1-3
+futan https://www.mof.go.jp/policy/budget/topics/futanritsu/sy202603a.pdf 1-3
+futan_kokusai https://www.mof.go.jp/tax_policy/summary/condition/016.pdf 1-2
+futan_page https://www.mof.go.jp/tax_policy/summary/condition/a04.htm
+zaisei https://www.mof.go.jp/policy/budget/fiscal_condition/related_data/202610_01.pdf 1-30
+jinkou https://www.mhlw.go.jp/toukei/saikin/hw/jinkou/kakutei25/dl/10_tfrR07.pdf 1-3
+roudou https://www.jil.go.jp/kokunai/statistics/shuyo/0206.html
+idou https://www.stat.go.jp/data/idou/2025np/jissu/pdf/2025all.pdf 1-12
+houjin https://www.mof.go.jp/pri/reference/ssc/results/r7.pdf 7-9
+kyuka https://www.mhlw.go.jp/toukei/itiran/roudou/jikan/syurou/26/dl/gaikyou.pdf 1-12
+karoshi_page https://www.mhlw.go.jp/toukei_hakusho/hakusho/karoushi/
+karoshi https://www.mhlw.go.jp/content/11200000/001757395.pdf 1-10
+rousai_page https://www.mhlw.go.jp/stf/newpage_04738.html
+rousai https://www.mhlw.go.jp/content/11200000/001758976.pdf 1-10
+taiki https://www.cfa.go.jp/policies/hoiku/torimatome/r8
+taiki_next https://www.cfa.go.jp/policies/hoiku/torimatome/r9
+seitou_page https://www.soumu.go.jp/senkyo/seiji_s/data_seitou/
+seitou https://www.soumu.go.jp/main_content/001067570.pdf 1-3
+kyushoku https://www.mext.go.jp/a_menu/sports/syokuiku/kyu-lighten.html
+tajusaimu https://www.fsa.go.jp/policy/kashikin/tajusaimukondankai/20261028/siryou2.pdf 1-12
+hashi https://www.mlit.go.jp/road/sisaku/yobohozen/yobohozen_maint_r07.html
+estat https://api.e-stat.go.jp/rest/3.0/app/json/getStatsList?statsCode=00450061
+wage https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/kaigi/dai21/shiryou1.pdf 1-1
+oecd https://oecdbetterlifeindex.org/countries/japan
+sangiin https://www.sangiin.go.jp/japanese/touhyoulist/touhyoulist.html
+senkyo https://www.soumu.go.jp/senkyo/senkyo_s/data/shugiin/ichiran.html
