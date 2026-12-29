@@ -211,7 +211,7 @@ def k_tyosa(get):
     for m in re.finditer(r"(?m)^(?:'(\d\d)|(20\d\d))\( ?(?:令和)?(?:元|\d+)\) (.*)$", house):
         yy = int(m[2]) if m[2] else (2000 if int(m[1]) < 80 else 1900) + int(m[1])
         cells = re.findall(r"\d{1,2} \d{3}|\d+\.\d+|\d+", m[3])
-        if len(cells) == 11 and " " in cells[7] and yy >= 2007:   # 世帯数の表。割合の表は小数なので除く
+        if len(cells) == 12 and " " in cells[7] and yy >= 2007:   # 世帯数の表。割合の表は小数なので除く
             hh.setdefault(yy, n(cells[7]))
     if y not in hh:
         raise ValueError("その年の高齢者世帯数がない")
