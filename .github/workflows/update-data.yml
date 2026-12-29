@@ -26,6 +26,7 @@ jobs:
     timeout-minutes: 20
     env:
       GH_TOKEN: ${{ github.token }}
+      TZ: Asia/Tokyo
     steps:
       - uses: actions/checkout@v4
         with:
