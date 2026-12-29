@@ -2,42 +2,83 @@ name: データ更新
 
 on:
   schedule:
-    - cron: "17 3 8 * *" # 毎月8日 12:17 JST
+    - cron: "17 3 * * 1" # 毎週月曜 12:17 JST
   workflow_dispatch:
-    inputs:
-      backfill:
-        description: "過去何か月分を遡って蓄積するか(0なら最新月のみ)"
-        default: "0"
+  push:
+    branches: ["claude/suuji-*"] # Claude が読んだ数字
+  issue_comment:
+    types: [created] # 持ち主の「公開」
 
 permissions:
   contents: write
+  issues: write
+
+concurrency:
+  group: data
+  cancel-in-progress: false
 
 jobs:
   update:
+    if: >-
+      github.event_name != 'issue_comment' ||
+      (github.event.comment.user.login == github.repository_owner && startsWith(github.event.comment.body, '公開') && contains(github.event.issue.labels.*.name, 'kakunin'))
     runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      GH_TOKEN: ${{ github.token }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
       - run: pip install requests pdfplumber
-      - name: 解析部分の自己テスト
-        run: python scripts/fetch_hihogosya.py --selftest
-      - name: 過去分を遡って蓄積
-        if: ${{ github.event_name == 'workflow_dispatch' && inputs.backfill != '0' }}
-        run: python scripts/fetch_hihogosya.py --backfill "${{ inputs.backfill }}"
-      - name: 被保護者調査を取得
-        run: python scripts/fetch_hihogosya.py
-      - name: 検算
-        run: python scripts/validate.py
-      - name: 変更があればコミット
+      - name: Claude が読んだ数字を受け取る
+        if: github.event_name == 'push'
+        env:
+          BRANCH: ${{ github.ref_name }}
         run: |
-          if git diff --quiet -- data; then
-            echo "変更なし"
-            exit 0
+          # 決めた置き場所のほかを変えていたら、受け取らずに失敗で終わる
+          git diff --name-only "origin/main...origin/$BRANCH" > /tmp/files
+          if grep -vE '^(data/inbox/[a-z0-9_-]+\.json|data/(claims|houritsu|michinori|seiken|thresholds|reserve)\.json|scripts/[a-z_]+\.py|tests/fixtures/[A-Za-z0-9_.-]+\.txt|([a-z]+/)*index\.html)$' /tmp/files; then
+            echo "上のファイルは受け取れない"; exit 1
           fi
+          xargs -d '\n' git checkout "origin/$BRANCH" -- < /tmp/files
+      - name: 試験
+        run: python scripts/test_koushin.py
+      - name: 更新
+        env:
+          EVENT: ${{ github.event_name }}
+        run: |
+          case "$EVENT" in
+            push) python scripts/koushin.py --inbox ;;
+            issue_comment) python scripts/koushin.py --release all ;;
+            *) python scripts/koushin.py ;;
+          esac
+      - name: 検算
+        run: python scripts/validate.py && python scripts/build.py --check
+      - name: 変更があれば反映
+        run: |
+          git add -A data scripts tests '*.html'
+          if git diff --cached --quiet; then echo "変更なし"; exit 0; fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data
-          git commit -m "データ更新: 被保護者調査 $(date -u +%Y-%m-%d)"
-          git push
+          git commit -m "データ更新 $(TZ=Asia/Tokyo date +%Y-%m-%d)"
+          git push origin HEAD:main || { git pull --rebase origin main && python scripts/validate.py && python scripts/build.py --check && git push origin HEAD:main; }
+      - name: 受け取った枝を片付ける
+        if: github.event_name == 'push'
+        env:
+          BRANCH: ${{ github.ref_name }}
+        run: git push origin --delete "$BRANCH"
+      - name: 残った仕事を知らせる
+        run: python scripts/notify.py
+      - name: 40日続けて失敗したときだけ知らせる # ふだんの失敗は、月1回の Claude が直す
+        if: failure()
+        run: |
+          last=$(git log -1 --format=%ct origin/main -- data/sources.json)
+          [ $(( $(date +%s) - last )) -gt 3456000 ] || exit 0
+          gh api "repos/$GITHUB_REPOSITORY/issues?state=open&labels=shippai" --jq length | grep -qx 0 || exit 0
+          gh api "repos/$GITHUB_REPOSITORY/issues" -f title="データ更新が40日止まっています" -f "labels[]=shippai" -f "assignees[]=$GITHUB_REPOSITORY_OWNER" \
+            -f body="サイトには前の数字が残っています。記録: $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"

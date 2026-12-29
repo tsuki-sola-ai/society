@@ -18,3 +18,6 @@ document.querySelectorAll('[data-views]').forEach((el) => {
     el.hidden = false;
   });
 });
+
+// 「いつの数字か」の表示も、ここから全ページに付ける
+(() => { const s = document.createElement('script'); s.src = new URL('asof.js', document.currentScript.src); document.body.append(s); })();

@@ -13,7 +13,8 @@
         "method": "自動",
         "data": "生活保護を受けている高齢者世帯数、被保護世帯に占める割合、うち単身世帯数",
         "file": "data/observations.csv",
-        "indicator": "hihogo.elderly_households"
+        "indicator": "hihogo.elderly_households",
+        "source_id": "hihogo"
       },
       {
         "name": "家計調査(家計収支編)",
@@ -23,7 +24,8 @@
         "method": "手動",
         "data": "65歳以上の単身無職世帯の、費目ごとの1か月の支出と、税金・社会保険料",
         "file": "data/kakei.json",
-        "as_of": "2025年平均"
+        "as_of": "2025年平均",
+        "source_id": "kakei_chosa"
       },
       {
         "name": "住宅・土地統計調査",
@@ -33,7 +35,8 @@
         "method": "手動",
         "data": "高齢者のいる世帯と高齢単身世帯の、持ち家と借家の割合",
         "file": "data/supports.json",
-        "as_of": "2023年"
+        "as_of": "2023年10月",
+        "source_id": "jutaku"
       },
       {
         "name": "国民生活基礎調査",
@@ -43,7 +46,8 @@
         "method": "手動",
         "data": "高齢者世帯の所得の内訳、年金だけで暮らす世帯の割合、貯蓄、生活意識",
         "file": "data/supports.json",
-        "as_of": "2025年調査"
+        "as_of": "2025年調査",
+        "source_id": "k_tyosa"
       },
       {
         "name": "厚生年金保険・国民年金事業の概況",
@@ -53,7 +57,8 @@
         "method": "手動",
         "data": "年金月額階級別の受給権者数と平均年金月額(基礎年金のみ、厚生年金)",
         "file": "data/pension.json",
-        "as_of": "令和6年度末"
+        "as_of": "令和6年度末",
+        "source_id": "nenkin_gaikyo"
       },
       {
         "name": "生活保護の基準額(生活扶助と住宅扶助)",
@@ -63,7 +68,8 @@
         "method": "手動",
         "data": "高齢者単身世帯(68歳)の生活扶助基準額の例と、住宅扶助の限度額(東京23区、地方の例)",
         "file": "data/thresholds.json",
-        "as_of": "令和8年10月"
+        "as_of": "令和8年10月",
+        "source_id": "hogo_kijun"
       },
       {
         "name": "推計や事例(論文、報道、書籍で確認したもの)",
@@ -73,7 +79,8 @@
         "method": "手動",
         "data": "年金を受けている被保護高齢者の割合、保護の申請件数と開始世帯数、京都市の相談件数と申請件数、保護基準未満の世帯に対する受給世帯の割合",
         "file": "data/reach.json",
-        "as_of": "項目ごとに異なる"
+        "as_of": "項目ごとに異なる",
+        "source_id": "nenkin_jirei"
       },
       {
         "name": "将来推計(世帯数、年金額の分布)",
@@ -83,7 +90,11 @@
         "method": "手動",
         "data": "65歳以上の単独世帯数と未婚者の割合の推計、1974年度生まれの年金額の分布の推計",
         "file": "data/outlook.json",
-        "as_of": "2024年公表の推計"
+        "as_of": "2024年公表の推計",
+        "source_id": [
+          "shorai_suikei",
+          "zaisei_kensho"
+        ]
       },
       {
         "name": "住宅・土地統計調査(第96-2表、第124-2-2表)",
@@ -93,7 +104,8 @@
         "method": "手動",
         "data": "65歳以上の単身で借家に住む世帯の1か月当たり家賃。公営、UR・公社、民営の別(全国)と、地域別の平均",
         "file": "data/rent.json",
-        "as_of": "2023年10月"
+        "as_of": "2023年10月",
+        "source_id": "jutaku"
       },
       {
         "name": "国民生活基礎調査(高齢者世帯数)と被保護者調査の確定値",
@@ -103,7 +115,11 @@
         "method": "手動",
         "data": "高齢者世帯の総数と、保護を受ける高齢者世帯数の年度平均(割合の計算用)",
         "file": "data/hogo_rate.json",
-        "as_of": "2025年調査"
+        "as_of": "2025年調査",
+        "source_id": [
+          "k_tyosa",
+          "hihogo_nendo"
+        ]
       },
       {
         "name": "家計調査 単身世帯 用途分類(年齢階級別)",
@@ -113,7 +129,8 @@
         "method": "手動",
         "data": "65歳以上の単身世帯の設備修繕・維持、持家率、家賃地代(持ち家の修繕費の計算用)",
         "file": "data/own_home.json",
-        "as_of": "2025年"
+        "as_of": "2025年",
+        "source_id": "kakei_tanshin"
       },
       {
         "name": "住宅・土地統計調査(第112-1-2表、第124-1-2表)",
@@ -123,7 +140,8 @@
         "method": "手動",
         "data": "民営借家で6〜12畳未満の住宅の家賃と、65歳以上単身の借家の家賃(47都道府県と21大都市)。地域ごとのページ用",
         "file": "data/rent_area.json",
-        "as_of": "2023年10月"
+        "as_of": "2023年10月",
+        "source_id": "jutaku"
       }
     ],
     "conclusion": "基礎年金だけでは暮らせません。持ち家でも月に約10万円足りず、厚生年金の平均でも賃貸だと足りなくなります。"
@@ -143,7 +161,11 @@
         "method": "手動",
         "data": "高齢者世帯の所得金額階級別の分布、貧困率、生活意識、貯蓄のある世帯の割合",
         "file": "data/hogo_gap.json",
-        "as_of": "2024年調査(所得は2023年)、概況は2025年調査"
+        "as_of": "2024年調査(所得は2023年)、概況は2025年調査",
+        "source_id": [
+          "k_tyosa_shotoku",
+          "k_tyosa"
+        ]
       },
       {
         "name": "国民生活基礎調査(高齢者世帯数)と被保護者調査の確定値",
@@ -153,7 +175,11 @@
         "method": "手動",
         "data": "高齢者世帯の総数と、保護を受ける高齢者世帯数",
         "file": "data/hogo_rate.json",
-        "as_of": "2025年調査"
+        "as_of": "2025年調査",
+        "source_id": [
+          "k_tyosa",
+          "hihogo_nendo"
+        ]
       }
     ]
   },
@@ -172,7 +198,8 @@
         "method": "手動",
         "data": "年度末の運用資産額と年度ごとの収益額(2001年度以降)、累積収益",
         "file": "data/reserve.json",
-        "as_of": "2025年度"
+        "as_of": "2025年度",
+        "source_id": "gpif"
       },
       {
         "name": "公的年金の単年度収支状況",
@@ -182,7 +209,8 @@
         "method": "手動",
         "data": "保険料、国庫・公経済負担、運用損益、給付費、年度末積立金",
         "file": "data/reserve.json",
-        "as_of": "令和6年度"
+        "as_of": "令和6年度",
+        "source_id": "nenkin_shushi"
       },
       {
         "name": "財政検証(財政見通し)",
@@ -192,7 +220,8 @@
         "method": "手動",
         "data": "ケース別の積立金の見通し、今後約100年の財源の内訳、所得代替率の見通し",
         "file": "data/reserve.json",
-        "as_of": "2024年財政検証"
+        "as_of": "2024年財政検証",
+        "source_id": "zaisei_kensho"
       },
       {
         "name": "厚生労働白書 資料編、年金額の改定",
@@ -202,7 +231,8 @@
         "method": "手動",
         "data": "基礎年金の満額、年金額と年金生活者支援給付金の改定率",
         "file": "data/reserve.json",
-        "as_of": "2026年度"
+        "as_of": "令和8年度",
+        "source_id": "nenkin_kaitei"
       }
     ]
   },
@@ -221,7 +251,8 @@
         "method": "手動",
         "data": "党派別の得票率と当選人数、投票率",
         "file": "data/seiken.json",
-        "as_of": "2026年2月8日"
+        "as_of": "2026年2月8日",
+        "source_id": "senkyo"
       },
       {
         "name": "国政選挙の年代別投票率",
@@ -231,7 +262,8 @@
         "method": "手動",
         "data": "年代別の投票率",
         "file": "data/seiken.json",
-        "as_of": "第51回衆院選"
+        "as_of": "第51回衆院選",
+        "source_id": "senkyo_nendai"
       },
       {
         "name": "政党交付金の交付決定",
@@ -241,7 +273,8 @@
         "method": "手動",
         "data": "党ごとの交付額",
         "file": "data/seiken.json",
-        "as_of": "2026年分"
+        "as_of": "2026年分",
+        "source_id": "seitou"
       }
     ]
   },
@@ -260,7 +293,8 @@
         "method": "手動",
         "data": "1991年からの実質賃金(主要7か国)",
         "file": "data/seiseki.json",
-        "as_of": "2020年"
+        "as_of": "2020年",
+        "source_id": "chingin"
       },
       {
         "name": "国民負担率の国際比較",
@@ -270,7 +304,8 @@
         "method": "手動",
         "data": "税と社会保険料の負担の割合",
         "file": "data/seiseki.json",
-        "as_of": "2023年"
+        "as_of": "2023年",
+        "source_id": "futan_kokusai"
       },
       {
         "name": "日本の財政関係資料",
@@ -280,7 +315,8 @@
         "method": "手動",
         "data": "国の借金の国際比較",
         "file": "data/seiseki.json",
-        "as_of": "2024年"
+        "as_of": "2024年",
+        "source_id": "zaisei_kankei"
       },
       {
         "name": "より良い暮らし指標(日本)",
@@ -290,7 +326,8 @@
         "method": "手動",
         "data": "所得、仕事、学力、環境、生活満足などの日本とOECD平均",
         "file": "data/seiseki.json",
-        "as_of": "項目ごとに異なる"
+        "as_of": "項目ごとに異なる",
+        "source_id": "oecd"
       },
       {
         "name": "国民生活基礎調査",
@@ -300,7 +337,11 @@
         "method": "手動",
         "data": "生活が苦しい世帯の割合、貧困率、子どもの貧困率",
         "file": "data/seiseki.json",
-        "as_of": "2025年調査"
+        "as_of": "2025年調査",
+        "source_id": [
+          "k_tyosa",
+          "ktyosa_tedori"
+        ]
       },
       {
         "name": "若年層の実質可処分所得の超長期推計",
@@ -310,7 +351,8 @@
         "method": "手動",
         "data": "20〜34歳の独身フルタイムの手取りの推移(本文で使用)",
         "file": "data/seiseki.json",
-        "as_of": "2024年"
+        "as_of": "2024年",
+        "source_id": "daiwa"
       },
       {
         "name": "人口動態統計(確定数)",
@@ -320,7 +362,8 @@
         "method": "手動",
         "data": "合計特殊出生率と出生数(本文で使用)",
         "file": "data/seiseki.json",
-        "as_of": "2025年"
+        "as_of": "2025年",
+        "source_id": "jinkou"
       },
       {
         "name": "国民負担率の推移",
@@ -330,7 +373,8 @@
         "method": "手動",
         "data": "1980年からの税と社会保険料の負担",
         "file": "data/seiseki.json",
-        "as_of": "2024年度"
+        "as_of": "2024年度",
+        "source_id": "futan"
       },
       {
         "name": "労働力調査(長期の失業率)",
@@ -340,7 +384,8 @@
         "method": "手動",
         "data": "1980年からの完全失業率",
         "file": "data/seiseki.json",
-        "as_of": "2025年"
+        "as_of": "2025年",
+        "source_id": "roudou"
       }
     ]
   },
@@ -359,7 +404,8 @@
         "method": "手動",
         "data": "法案ごとの賛成と反対",
         "file": "data/houritsu.json",
-        "as_of": "2018年まで"
+        "as_of": "2006〜2018年の採決",
+        "source_id": "sangiin"
       },
       {
         "name": "国民生活基礎調査、過労死等の概況ほか",
@@ -369,7 +415,15 @@
         "method": "手動",
         "data": "法律の目的に対応する数字",
         "file": "data/houritsu.json",
-        "as_of": "項目ごとに異なる"
+        "as_of": "項目ごとに異なる",
+        "source_id": [
+          "k_tyosa",
+          "karoshi_hakusho",
+          "kyuka",
+          "jicc",
+          "houjin",
+          "jumin_ido"
+        ]
       }
     ]
   },
@@ -388,7 +442,8 @@
         "method": "手動",
         "data": "国の支援の対象と金額",
         "file": "data/michinori.json",
-        "as_of": "2026年4月"
+        "as_of": "2026年4月から",
+        "source_id": "kyushoku"
       },
       {
         "name": "保育所等関連状況取りまとめ",
@@ -398,7 +453,8 @@
         "method": "手動",
         "data": "待機児童数の推移",
         "file": "data/michinori.json",
-        "as_of": "2025年4月"
+        "as_of": "2025年4月",
+        "source_id": "taiki"
       },
       {
         "name": "高額療養費制度の見直し",
@@ -408,7 +464,8 @@
         "method": "手動",
         "data": "見直しの経緯と患者団体の参加",
         "file": "data/michinori.json",
-        "as_of": "2025年12月"
+        "as_of": "2026年8月",
+        "source_id": "kougaku"
       },
       {
         "name": "実例の経緯(議会資料、報道)",
@@ -418,7 +475,8 @@
         "method": "手動",
         "data": "陳情や署名の時期と結果",
         "file": "data/michinori.json",
-        "as_of": "項目ごとに異なる"
+        "as_of": "項目ごとに異なる",
+        "source_id": "michinori_jirei"
       },
       {
         "name": "給食費と給食の中身(報道)",
@@ -428,7 +486,8 @@
         "method": "手動",
         "data": "国の額を超える自治体の割合、献立の変化",
         "file": "seiken/michinori/index.html",
-        "as_of": "2026年6月"
+        "as_of": "2026年6月",
+        "source_id": "kyushoku_hodo"
       }
     ]
   },
@@ -447,7 +506,8 @@
         "method": "手動",
         "data": "早く直すべき橋、トンネルなどの数と、都道府県別の橋の判定と修繕の状況",
         "file": "data/rokyuka.json",
-        "as_of": "2025年度末"
+        "as_of": "2025年度末",
+        "source_id": "road"
       },
       {
         "name": "道路メンテナンス年報 判定区分Ⅳの施設リスト",
@@ -457,7 +517,8 @@
         "method": "手動",
         "data": "緊急の判定でまだ直し終えていない橋と、管理する市町村",
         "file": "data/rokyuka_map.json",
-        "as_of": "2026年3月末"
+        "as_of": "2025年度末",
+        "source_id": "road"
       },
       {
         "name": "全国自治体のインフラメンテナンス見える化について",
@@ -467,7 +528,8 @@
         "method": "手動",
         "data": "人口規模別の橋、道路、職員、修繕の完了率",
         "file": "data/rokyuka.json",
-        "as_of": "2022〜2024年度"
+        "as_of": "2022〜2024年度",
+        "source_id": "infra_mieruka"
       },
       {
         "name": "国勢調査 人口等基本集計",
@@ -477,7 +539,8 @@
         "method": "手動",
         "data": "都道府県別の人口と増減率",
         "file": "data/rokyuka.json",
-        "as_of": "2025年10月"
+        "as_of": "2025年10月",
+        "source_id": "kokusei"
       },
       {
         "name": "水道事業の現状等",
@@ -487,7 +550,8 @@
         "method": "手動",
         "data": "都道府県別の水道管の長さ、古い水道管、取り替えの割合",
         "file": "data/rokyuka.json",
-        "as_of": "2023年度"
+        "as_of": "2023年度",
+        "source_id": "suidou"
       },
       {
         "name": "下水道事業の老朽化対策等",
@@ -497,7 +561,8 @@
         "method": "手動",
         "data": "都道府県別の古い下水道管の割合",
         "file": "data/rokyuka.json",
-        "as_of": "2023年度"
+        "as_of": "2023年度",
+        "source_id": "gesui"
       },
       {
         "name": "将来の維持管理・更新費の推計",
@@ -507,7 +572,8 @@
         "method": "手動",
         "data": "12分野の30年間の費用",
         "file": "data/rokyuka.json",
-        "as_of": "2018年11月"
+        "as_of": "2018年11月",
+        "source_id": "infra_cost"
       },
       {
         "name": "社会資本の老朽化の現状と将来",
@@ -517,7 +583,8 @@
         "method": "手動",
         "data": "施設ごとの、50年以上たつ割合と見込み",
         "file": "data/rokyuka.json",
-        "as_of": "2025年3月"
+        "as_of": "2025年3月",
+        "source_id": "infra50"
       },
       {
         "name": "財政状況資料集(施設類型別ストック情報)",
@@ -527,7 +594,8 @@
         "method": "手動",
         "data": "市町村の施設の減価償却率の全国平均",
         "file": "data/rokyuka.json",
-        "as_of": "2023年度"
+        "as_of": "2023年度",
+        "source_id": "zaisei_stock"
       },
       {
         "name": "学校施設の個別施設計画の調査",
@@ -537,7 +605,8 @@
         "method": "手動",
         "data": "建て替えと改修の計画の進み具合",
         "file": "data/rokyuka.json",
-        "as_of": "2025年8月公表"
+        "as_of": "2025年8月公表",
+        "source_id": "gakkou"
       },
       {
         "name": "水道の民間委託と、海外の町の例(各団体の資料、報道)",
@@ -547,7 +616,8 @@
         "method": "手動",
         "data": "更新の費用の分担、結果、費用",
         "file": "rokyuka/hoka/index.html",
-        "as_of": "項目ごとに異なる"
+        "as_of": "項目ごとに異なる",
+        "source_id": "rokyuka_jirei"
       },
       {
         "name": "道路施設の集約・撤去ガイドライン",
@@ -557,7 +627,8 @@
         "method": "手動",
         "data": "橋の撤去で住民と合意した例",
         "file": "rokyuka/jitsurei/index.html",
-        "as_of": "2026年3月"
+        "as_of": "2026年3月",
+        "source_id": "tekkyo"
       },
       {
         "name": "地方財政白書ビジュアル版",
@@ -567,7 +638,8 @@
         "method": "手動",
         "data": "町村の収入に占める税と地方交付税の割合",
         "file": "rokyuka/index.html",
-        "as_of": "2024年度"
+        "as_of": "2024年度",
+        "source_id": "chihou_zaisei"
       },
       {
         "name": "秋田県管理道路の見直し(社説)",
@@ -577,7 +649,8 @@
         "method": "手動",
         "data": "廃止や手入れの縮小を検討する道路と橋",
         "file": "rokyuka/jitsurei/index.html",
-        "as_of": "2026年7月"
+        "as_of": "2026年7月",
+        "source_id": "rokyuka_jirei"
       },
       {
         "name": "予算執行調査 道路メンテナンス事業補助制度",
@@ -587,7 +660,8 @@
         "method": "手動",
         "data": "橋の撤去が進まない理由と、点検で新しい技術を使った自治体の割合",
         "file": "rokyuka/index.html",
-        "as_of": "2024年度"
+        "as_of": "2024年度",
+        "source_id": "yosan_shikko"
       },
       {
         "name": "社会資本の長寿命化計画における維持管理・更新について",
@@ -597,7 +671,8 @@
         "method": "手動",
         "data": "直す計画の進み具合と、進まない理由",
         "file": "rokyuka/index.html",
-        "as_of": "2013年度末"
+        "as_of": "2013年度末",
+        "source_id": "kaikei_choju"
       }
     ]
   },
@@ -616,7 +691,8 @@
         "method": "手動",
         "data": "取り組みの時期、結果、費用",
         "file": "rokyuka/jitsurei/index.html",
-        "as_of": "項目ごとに異なる"
+        "as_of": "項目ごとに異なる",
+        "source_id": "rokyuka_jirei"
       },
       {
         "name": "国道の状態の報告書(Netzzustandsbericht)",
@@ -626,7 +702,8 @@
         "method": "手動",
         "data": "国道の橋などの状態と維持費",
         "file": "rokyuka/jitsurei/index.html",
-        "as_of": "2025年末"
+        "as_of": "2025年末",
+        "source_id": "swiss_kokudo"
       },
       {
         "name": "Statewide Results",
@@ -636,7 +713,8 @@
         "method": "手動",
         "data": "状態の悪い州の橋の数",
         "file": "rokyuka/jitsurei/index.html",
-        "as_of": "2026年11月更新"
+        "as_of": "2026年11月更新",
+        "source_id": "penn_hashi"
       },
       {
         "name": "地方自治体の長期計画と更新費の監査",
@@ -646,7 +724,8 @@
         "method": "手動",
         "data": "30年計画のお金の書き方と、取り替えの費用",
         "file": "rokyuka/jitsurei/index.html",
-        "as_of": "2022年度まで"
+        "as_of": "2022年度まで",
+        "source_id": "nz_kansa"
       },
       {
         "name": "インフラの維持費の不足",
@@ -656,7 +735,8 @@
         "method": "手動",
         "data": "国の道路の維持費の不足額",
         "file": "rokyuka/jitsurei/index.html",
-        "as_of": "2025年5月"
+        "as_of": "2025年5月",
+        "source_id": "nl_kaikei"
       }
     ]
   }

@@ -1,0 +1,531 @@
+<!DOCTYPE HTML>
+<html lang="ja" prefix="og: http://ogp.me/ns# article: http://ogp.me/ns/article#">
+<head>
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<meta charset="UTF-8">
+<meta name="Author" content="Japan Pension Service">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<link rel="shortcut icon" href="/favicon.ico">
+<link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
+<meta property="og:title" content="令和8年4月分からの年金額等について">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://www.nenkin.go.jp/oshirase/taisetu/kojin/2026/202604/0401.html">
+<meta property="og:image" content="https://www.nenkin.go.jp/images/ogp-logo.png">
+<meta property="og:description" content="">
+
+
+
+<title>令和8年4月分からの年金額等について｜日本年金機構</title>
+<link rel="stylesheet" media="all" href="/css/2020_lightbox.css">
+<link rel="stylesheet" media="all" href="/css/2025_style.wysiwyg.css">
+<link rel="stylesheet" media="all" href="/css/2025_style.tableconverter.css">
+<link rel="stylesheet" media="all" href="/css/2025_style_parts.css">
+<link rel="stylesheet" class="sp_css" href="/css/2025_style_smph.css" media="screen and (max-width: 768px)">
+<link rel="stylesheet" class="pc_css" href="/css/2025_style_pc.css" media="screen and (min-width: 769px), print">
+<link rel="stylesheet" type="text/css" media="print" href="/css/2025_style_print.css">
+
+
+
+
+
+</head>
+<body id="base">
+
+<div id="basebg">
+<noscript>
+<p class="jsmessage">日本年金機構ホームページではJavaScriptを使用しています。JavaScriptの使用を有効にしていない場合は、一部の機能が正確に動作しない恐れがあります。<br>お手数ですがJavaScriptの使用を有効にしてください。</p>
+</noscript>
+<div class="blockjump txtno-display"><a id="PTOP">このページの先頭です</a></div>
+<p class="blockskip"><a href="#CONT" class="skip">メニューを飛ばして本文へ</a></p>
+<div id="baseall">
+<!-- ===▽  SP NAVI  ▽=== -->
+<div class="sp_head_wp pc-none">
+<div class="sp_headin">
+<div id="header_logo"><a href="/index.html"><img src="/images/titlelogo.png" width="180" height="40" alt="日本年金機構 Japan Pension Service"></a></div>
+
+<div class="menu_btn_wp pc-none">
+<button class="button_container" id="toggle01" type="button">
+<span class="menu-trigger menu_btn01"><img alt="" src="/images/2025_smph_search.png"></span>
+<span class="menu_btn01_text" id="toggle01_text">サイト内検索</span></button>
+<button class="button_container" id="toggle02" type="button">
+<span class="sp_menu_icon menu_btn02"><img src="/images/2025_smph_chatbot.png" alt=""></span>
+<span class="menu_btn02_text" id="toggle02_text">チャット<br>ボット</span></button>
+<button class="button_container" id="toggle03" type="button">
+<span class="menu-trigger menu_btn03"><img alt="" src="/images/2025_smph_gmenu.png"></span>
+<span class="menu_btn03_text" id="toggle03_text">メニュー</span></button>
+</div>
+</div>
+
+<div id="sp_kensaku_menu"><div class="search-area">
+<form action="//www.google.com/cse" name="cse-search-box01" id="cse-search-box01" role="search">
+<input type="hidden" name="cx" value="017195973908334352974:7ey5fiy0xwe">
+<input type="hidden" name="ie" value="UTF-8">
+<input name="q" id="q01" class="search" placeholder="Googleカスタム検索">
+<input type="submit" name="sa" value="検索" class="searchBtn">
+</form>
+</div></div>
+<div id="sp_chat_menu">
+<img src="/images/spacer.gif" alt="" width="1" height="1">
+</div>
+
+<!-- ▽▽スマホメニュー：グローバルナビ中身▽▽ -->
+<div id="sp_gnavi_menu">
+<div class="smph_in_gnavi_wp">
+<ul class="smph_in_gnavi">
+<li class="smph_menu_btn"><a href="/service/index.html">年金の制度・手続き</a><button class="sp_gnava_open"><img src="/images/2025_smph_gnabi_open.png" alt="開く"></button>
+<div class="open_menu">
+    <ul>
+        <li><a href="/service/kokunen/index.html">国民年金</a></li>
+        <li><a href="/service/kounen/index.html">厚生年金保険</a></li>
+        <li><a href="/service/jukyu/index.html">年金の受け取り</a></li>
+        <li><a href="/service/riyoushabetsu/index.html">利用者別ガイド</a></li>
+        <li><a href="/service/seidozenpan/index.html">年金制度全般</a></li>
+        <li><a href="/service/nenkinkiroku/index.html">年金記録に関する取り組み</a></li>
+        <li><a href="/service/shaho-kyotei/index.html">社会保障協定</a></li>
+        <li><a href="/service/tokuteiginou/index.html">「特定技能」にかかる社会保険関係の書類交付</a></li>
+        <li><a href="/service/learn/index.html">年金について学ぼう</a></li>
+        <li><a href="/service/pamphlet/index.html">パンフレット</a></li>
+        <li><a href="/service/doga/index.html">動画</a></li>
+        <li><a href="/service/yougo/index.html">年金用語集</a></li>
+        <li><a href="/service/scenebetsu/index.html">シーンから探す</a></li>
+    </ul>
+</div>
+</li>
+<li class="smph_menu_btn"><a href="/shinsei/index.html">様式のダウンロード</a><button class="sp_gnava_open"><img src="/images/2025_smph_gnabi_open.png" alt="開く"></button>
+<div class="open_menu">
+    <ul>
+        <li><a href="/shinsei/kokunen/index.html">申請・届出様式（国民年金）</a></li>
+        <li><a href="/shinsei/kounen/index.html">申請・届出様式（健康保険・厚生年金保険）</a></li>
+        <li><a href="/shinsei/jukyu/index.html">申請・届出様式（年金等の受け取り）</a></li>
+        <li><a href="/shinsei/kiroku/index.html">申請・届出様式（年金記録の照会、訂正請求）</a></li>
+        <li><a href="/shinsei/kyotei/index.html">申請・届出様式（社会保障協定）</a></li>
+        <li><a href="/shinsei/sonota/index.html">申請・届出様式（「特定技能」にかかる書類交付）</a></li>
+        <li><a href="/shinsei/nenkiniin/index.html">申請・届出様式（年金委員）</a></li>
+        <li class="online_link"><a href="/denshibenri_kojin/index.html">オンラインで手続きする（個人の方）</a></li>
+        <li class="online_link"><a href="/denshibenri/index.html">オンラインで手続きする（事業所の方）</a></li>
+
+    </ul>
+</div>
+</li>
+<li class="smph_menu_btn"><a href="/section/index.html">ご相談・Q&amp;A</a><button class="sp_gnava_open"><img src="/images/2025_smph_gnabi_open.png" alt="開く"></button>
+<div class="open_menu">
+    <ul>
+        <li><a href="/section/faq/index.html">Q&amp;Aから探す</a></li>
+        <li><a href="/service/seidozenpan/chatbot.html">チャットボットで調べる</a></li>
+        <li><a href="/section/index.html">相談・手続き窓口</a></li>
+    </ul>
+</div>
+</li>
+<li class="smph_menu_btn"><a href="/info/index.html">日本年金機構について</a><button class="sp_gnava_open"><img src="/images/2025_smph_gnabi_open.png" alt="開く"></button>
+<div class="open_menu">
+    <ul>
+        <li><a href="/info/message.html">理事長のごあいさつ</a></li>
+        <li><a href="/info/kihonjoho/index.html">基本情報</a></li>
+        <li><a href="/info/houshin/index.html">各種方針</a></li>
+        <li><a href="/info/torikumi/index.html">日本年金機構の取り組み</a></li>
+        <li><a href="/info/annual/index.html">アニュアルレポート</a></li>
+        <li><a href="/info/kokaitokei/index.html">情報公開・統計情報</a></li>
+        <li><a href="/info/goiken/index.html">ご意見・ご要望、法令等違反通報</a></li>
+        <li><a href="/info/aboutweb/index.html">日本年金機構ホームページについて</a></li>
+        <li><a href="/info/kaiji.html">法人文書・個人情報の開示</a></li>
+        <li><a href="/info/press/index.html">プレスリリース</a></li>
+        <li><a href="/info/chotatu/index.html">調達情報</a></li>
+        <li><a href="/info/recruit/index.html">採用情報</a></li>
+        <li><a href="/info/koji/index.html">公示送達情報</a></li>
+    </ul>
+</div>
+</li>
+</ul>
+
+<ul class="sp_navilist">
+<li><a href="/sitemap.html">サイトマップ</a></li>
+<li lang="en"><a href="/international/index.html">language</a></li>
+</ul>
+</div>
+</div>
+<!-- △△スマホメニュー：グローバルナビ中身△△ -->
+</div>
+<!-- ===△  SP NAVI  △=== -->
+<nav aria-label="メインメニュー" class="smph_gnavi_wp pc-none">
+<ul class="smph_gnavi">
+<li><a href="/service/index.html">年金の制度・<br>手続き</a></li>
+<li><a href="/shinsei/index.html">様式の<br>ダウンロード</a></li>
+<li><a href="/section/index.html">ご相談・Q&amp;A</a></li>
+<li><a href="/info/index.html">日本年金機構<br>について</a></li>
+</ul>
+</nav>
+<div id="headbgall">
+<!-- ======================▼header▼===================== -->
+<header class="header" role="banner">
+<div class="header_wp">
+
+<!-- ===▽  PC  ▽=== -->
+<div class="pchead_wp sp-none">
+<div class="navilist_wp_in">
+<p class="zoomsight_txt"><a href="/info/aboutweb/yomiage.html">音声読み上げ</a></p>
+<div class="navilist">
+  <p class="navilist_txt">文字の大きさ</p>
+  <a href="javascript:void(0)" onclick="return ChgFontSize(&#039;normal&#039;);" class="navi_on">標準</a>
+  <a href="javascript:void(0)" onclick="return ChgFontSize(&#039;big&#039;);">大</a>
+  <a href="javascript:void(0)" onclick="return ChgFontSize(&#039;oversized&#039;);">特大</a>
+</div>
+<p class="navi_link"><a href="/sitemap.html">サイトマップ</a></p>
+</div>
+
+<div class="pchead_wp_in">
+<div class="head_box">
+<div class="logo_wp">
+<div class="logo"><a href="/index.html"><img src="/images/titlelogo.png" width="270" height="60" alt="日本年金機構 Japan Pension Service"></a></div>
+<!-- ↓google search↓ -->
+<div class="h0search">
+<div id="head_search" class="search-wp"><div class="search-area">
+<form action="//www.google.com/cse" name="cse-search-box" id="cse-search-box" role="search">
+<input type="hidden" name="cx" value="017195973908334352974:7ey5fiy0xwe">
+<input type="hidden" name="ie" value="UTF-8">
+<input name="q" id="q" class="search" placeholder="Googleカスタム検索">
+<input type="submit" name="sa" value="検索" class="searchBtn">
+</form>
+</div></div>
+</div>
+<!-- ↑google search↑ -->
+</div>
+<ul class="head_link_list">
+<li lang="en"><a href="/international/index.html"><img src="/images/2025_head-icon01.png" alt="" width="52" height="42"><span>language</span></a></li>
+<li><button id="chatBot_toggle" type="button" class="chatbot_btn_pc"><img src="/images/2025_head-icon02.png" alt="" width="50" height="37"><span>チャットボット</span></button>
+<div class="chatBot_inner" id="chat_menu">
+<img src="/images/spacer.gif" alt="" width="1" height="1">
+</div></li>
+</ul>
+</div>
+</div><!-- /pchead_wp_in -->
+
+<!-- ▽グロナビ▽ -->
+<nav aria-label="メインメニュー" class="gnavi_wp sp-none">
+<ul class="gnavi" id="gnv">
+<li class="gnavi_list parent"><a href="/service/index.html" class="gnavi_toggle"><span class="gnavi_txt">年金の制度・手続き</span></a>
+<div class="sub gnavi01" id="gnavi01">
+<p class="gnavi_sub_title"><a href="/service/index.html" class="gnavi_toggle">年金の制度・手続き</a></p>
+<ul class="gnavi_btn">
+<li><a href="/service/kokunen/index.html"><img src="/images/2025_gnavi_icon01.png" alt="" width="50"><span>国民年金​</span></a></li>
+<li><a href="/service/kounen/index.html"><img src="/images/2025_gnavi_icon01.png" alt="" width="50"><span>厚生年金保険</span></a></li>
+<li><a href="/service/jukyu/index.html"><img src="/images/2025_gnavi_icon02.png" alt="" width="45"><span>年金の受け取り​</span></a></li>
+</ul>
+
+<div class="gnavi01_box_wp">
+<div class="gnavi01_box01">
+<p class="gnavi_subbox_title">分類から探す​</p>
+<ul>
+<li><a href="/service/riyoushabetsu/index.html">利用者別ガイド</a></li>
+<li><a href="/service/seidozenpan/index.html">年金制度全般</a></li>
+<li><a href="/service/nenkinkiroku/index.html">年金記録に関する取り組み</a></li>
+<li><a href="/service/shaho-kyotei/index.html">社会保障協定</a></li>
+<li><a href="/service/tokuteiginou/index.html">「特定技能」にかかる社会保険関係の書類交付</a></li>
+<li><a href="/service/learn/index.html">年金について学ぼう</a></li>
+<li><a href="/service/pamphlet/index.html">パンフレット</a></li>
+<li><a href="/service/doga/index.html">動画</a></li>
+<li><a href="/service/yougo/index.html">年金用語集​</a></li>
+</ul>
+</div>
+<div class="gnavi01_box02">
+<p class="gnavi_subbox_title">シーンから探す</p>
+<ul>
+<li><a href="/service/scenebetsu/hatachi.html">20歳になったとき</a></li>
+<li><a href="/service/scenebetsu/shushoku.html">就職・転職・退職</a></li>
+<li><a href="/service/scenebetsu/kekkon.html">結婚・離婚・出産・育児</a></li>
+<li><a href="/service/scenebetsu/kaigai.html">海外転出入・海外在住の皆さま</a></li>
+<li><a href="/service/scenebetsu/rourei.html">老齢年金の手続き</a></li>
+<li><a href="/service/riyoushabetsu/disability/index.html">障害のある方</a></li>
+<li><a href="/service/scenebetsu/shibou.html">身近な方が亡くなったとき</a></li>
+<li><a href="/service/scenebetsu/hisai.html">被災したとき</a></li>
+</ul>
+</div>
+</div>
+<p class="gnavi_tojiru"><a href="javascript:void(0)" class="return_button">メニューを閉じる</a></p>
+</div>
+</li>
+
+<li class="gnavi_list parent"><a href="/shinsei/index.html" class="gnavi_toggle"><span class="gnavi_txt">様式のダウンロード</span></a>
+<div class="sub gnavi02" id="gnavi02">
+<div class="gnavi02_box_wp">
+<div class="gnavi02_box01">
+<p class="gnavi_sub_title"><a href="/shinsei/index.html" class="gnavi_toggle">様式のダウンロード</a></p>
+<ul>
+<li><a href="/shinsei/kokunen/index.html">国民年金</a></li>
+<li><a href="/shinsei/kounen/index.html">健康保険・厚生年金保険</a></li>
+<li><a href="/shinsei/jukyu/index.html">年金等の受け取り</a></li>
+<li><a href="/shinsei/kiroku/index.html">年金記録の照会、訂正請求</a></li>
+<li><a href="/shinsei/kyotei/index.html">社会保障協定</a></li>
+<li><a href="/shinsei/sonota/index.html">特定技能</a></li>
+<li><a href="/shinsei/nenkiniin/index.html">年金委員</a></li>
+</ul>
+</div>
+<div class="gnavi02_box02">
+<p class="gnavi02_box02_title">オンラインでも手続きできます​</p>
+
+<ul class="gnavi_btn">
+<li><a href="/denshibenri_kojin/index.html"><img src="/images/2025_gnavi_icon03.png" alt="" width="58"><span>オンラインで手続きする<br>（個人の方）</span></a></li>
+<li><a href="/denshibenri/index.html"><img src="/images/2025_gnavi_icon04.png" alt="" width="58"><span>オンラインで手続きする<br>（事業所の方）</span></a></li>
+</ul>
+</div>
+</div>
+<p class="gnavi_tojiru"><a href="javascript:void(0)" class="return_button">メニューを閉じる</a></p>
+</div></li>
+
+<li class="gnavi_list parent"><a href="/section/index.html" class="gnavi_toggle"><span class="gnavi_txt">ご相談・Q&amp;A</span></a>
+<div class="sub" id="gnavi03">
+<p class="gnavi_sub_title"><a href="/section/index.html" class="gnavi_toggle">ご相談・Q&amp;A</a></p>
+<div class="gnavi03_box_wp">
+<ul class="gnavi_btn">
+<li><a href="/section/faq/index.html"><img src="/images/2025_gnavi_icon05.png" alt="" height="60"><span>Q&amp;Aから探す</span></a></li>
+<li><a class="chat_start_banner99" href="javascript:void(0)"><img src="/images/2025_gnavi_icon06.png" alt="" width="55"><span>チャットボットで調べる</span></a><span class="gnavi03_box_sub">日本年金機構が管理している外部（富士通株式会社）のサービスに移行します。</span></li>
+<li><a href="/section/index.html"><img src="/images/2025_gnavi_icon07.png" alt="" width="52"><span>相談・手続き窓口</span></a></li>
+</ul>
+</div>
+<p class="gnavi_tojiru"><a href="javascript:void(0)" class="return_button">メニューを閉じる</a></p>
+</div></li>
+
+<li class="gnavi_list parent"><a href="/info/index.html" class="gnavi_toggle"><span class="gnavi_txt">日本年金機構について</span></a>
+<div class="sub" id="gnavi04">
+<p class="gnavi_sub_title"><a href="/info/index.html" class="gnavi_toggle">日本年金機構について</a></p>
+<ul class="sub-menu">
+<li><a href="/info/message.html">理事長のごあいさつ​</a></li>
+<li><a href="/info/kihonjoho/index.html">基本情報​</a></li>
+<li><a href="/info/houshin/index.html">各種方針​</a></li>
+<li><a href="/info/torikumi/index.html">日本年金機構の取り組み​</a></li>
+<li><a href="/info/annual/index.html">アニュアルレポート​</a></li>
+<li><a href="/info/kokaitokei/index.html">情報公開・統計情報​</a></li>
+<li><a href="/info/goiken/index.html">ご意見・ご要望、法令等違反通報​</a></li>
+<li><a href="/info/aboutweb/index.html">日本年金機構ホームページについて</a></li>
+<li><a href="/info/kaiji.html">法人文書・個人情報の開示​</a></li>
+<li><a href="/info/press/index.html">プレスリリース​</a></li>
+<li><a href="/info/chotatu/index.html">調達情報​</a></li>
+<li><a href="/info/recruit/index.html">採用情報​</a></li>
+<li><a href="/info/koji/index.html">公示送達情報​</a></li>
+</ul>
+<p class="gnavi_tojiru"><a href="javascript:void(0)" class="return_button">メニューを閉じる</a></p>
+</div>
+</li>
+</ul>
+</nav>
+<!-- △グロナビ△ -->
+</div><!--/pchead_wp-->
+<!-- ===△  PC  △=== -->
+</div>
+</header>
+<!-- ======================▲header▲===================== -->
+</div><!-- /div headbgall -->
+<hr>
+<nav aria-label="現在位置" class="pankuzu-bg">
+<div class="pankuzu">
+<ol class="clearfix">
+<li><a href="/index.html">トップページ</a></li>
+<li><a href="../../../../index.html">お知らせ</a></li>
+<li><a href="../../../index.html">大切なお知らせ</a></li>
+<li><a href="../../index.html">大切なお知らせ（個人の方）</a></li>
+<li><a href="../index.html">大切なお知らせ 2026年</a></li>
+<li><a href="./index.html">4月</a></li>
+<li class="pk-thispage">令和8年4月分からの年金額等について</li>
+</ol>
+</div>
+</nav>
+<hr>
+<div class="blockjump txtno-display"><a id="CONT">本文ここから</a></div>
+<div class="wrap">
+<main role="main">
+
+
+
+
+<article role="article">
+
+
+
+
+
+<div class="h1bg"><div><h1>令和8年4月分からの年金額等について</h1></div></div>
+
+
+
+
+
+<div class="main_inner">
+
+
+
+
+
+
+<div class="basic_info_wp">
+<p class="page_number">ページID：170010010-485-950-955</p>
+<p class="update">更新日：2026年4月1日</p>
+<button type="button" class="insatsu_btn_link sp-none" onclick="window.print();">印刷</button>
+</div>
+
+
+
+
+<div class="h2bg"><div><h2 id="cmsnenkin">令和8年4月分（6月15日（月曜）支払分）からの年金額</h2></div></div>
+<div class="wysiwyg_wp"><p>法律の規定により、令和8年度は令和7年度から、国民年金（基礎年金）が1.9％の引き上げ、厚生年金（報酬比例部分）が2.0％の引き上げとなります。<br>なお、令和8年5月分以降の年金額が全額支給停止となる方などは、5月15日（金曜）にお支払いします。</p></div>
+<div class="t-box2">
+<table style="width:95%" class="table01">
+  <caption>令和8年度の年金額の例（昭和31年4月2日以後生まれの方の場合）</caption>
+  <tr>
+    <th scope="col">&nbsp;</th>
+    <th class="center" scope="col">令和8年度（月額）</th>
+    <th class="center" scope="col">令和7年度（月額）</th>
+  </tr>
+  <tr>
+    <th scope="row">国民年金（老齢基礎年金（満額））※1</th>
+    <td class="right">70,608円</td>
+    <td class="right">69,308円</td>
+  </tr>
+  <tr>
+    <th scope="row">厚生年金（夫婦2人分の老齢基礎年金を含む標準的な年金額）※2</th>
+    <td class="right">237,279円</td>
+    <td class="right">232,784円</td>
+  </tr>
+</table><br>
+<div class="wysiwyg_wp txtCaption"><p>※1 令和8年度の昭和31年4月1日以前生まれの方の老齢基礎年金（満額）は、月額70,408円です。<br>※2 平均的な収入（平均標準報酬（賞与含む月額換算）45.5万円）で40年間就業した場合に受け取り始める年金（老齢厚生年金と2人分の老齢基礎年金（満額））の給付水準です。</p></div>
+</div>
+<div class="h2bg"><div><h2 id="cmskyufukin">年金生活者支援給付金の支給金額</h2></div></div>
+<div class="wysiwyg_wp"><p>年金生活者支援給付金の給付基準額は、物価の変動に応じて、毎年度改定を行う仕組みとなっており、令和8年度は令和7年度から3.2％の増額改定となります。<br>また、老齢年金生活者支援給付金の支給金額は、<a href="/service/yougo/hagyo/hokenryomenjo.html" class="innerLink">国民年金保険料免除期間を有する場合</a>に、老齢基礎年金額の引き上げに伴う改定（増額）も行われます。</p></div>
+<div class="t-box2">
+<table style="width:95%" class="table01">
+  <caption>支援給付金の給付基準額</caption>
+  <tr>
+    <th class="top" style="width: 50%" scope="col"><br></th>
+    <th class="center top" scope="col"><p>令和8年度（月額）</p></th>
+    <th class="center top" scope="col"><p>令和7年度（月額）</p></th>
+  </tr>
+  <tr>
+    <th style="width: 50%" scope="row"><p>老齢年金生活者支援給付金</p></th>
+    <td class="top"><p style="text-align: right">5,620円※1</p> </td>
+    <td class="top"><p style="text-align: right">5,450円※1</p> </td>
+  </tr>
+  <tr>
+    <th style="width: 50%" scope="row"><p>障害年金生活者支援給付金</p></th>
+    <td class="top"><p style="text-align: right">1級　7,025円※2</p> <p style="text-align: right">2級　5,620円※2</p> </td>
+    <td class="top"><p style="text-align: right">1級　6,813円※2</p> <p style="text-align: right">2級　5,450円※2</p> </td>
+  </tr>
+  <tr>
+    <th style="width: 50%" scope="row"><p>遺族年金生活者支援給付金</p></th>
+    <td class="top"><p style="text-align: right">5,620円※3</p> </td>
+    <td class="top"><p style="text-align: right">5,450円※3</p> </td>
+  </tr>
+</table>
+<div class="wysiwyg_wp txtCaption"><p><br>※1　基準額であり、実際の金額は保険料納付済期間や保険料免除期間等に応じて算出されますので、支給金額は3.2％の増額とならない場合があります。算出方法は「<a href="/service/jukyu/seido/sonota-kyufu/shienkyufukin/rourei.html" class="innerLink">老齢（補足的老齢）年金生活者支援給付金の概要</a>」をご参照ください。<br>※2　障害年金の等級に応じて給付基準額が異なります。<br>※3　2人以上の子が遺族基礎年金を受け取っている場合は、5,620円を子の人数で割った金額をそれぞれにお支払いします。</p></div>
+</div>
+
+
+
+<div class="kanren_wp">
+<div class="kanren_title">
+<h2><span>関連情報</span></h2>
+</div>
+<div class="kanren_con">
+<p class="innerLink"><a class="innerLink" href="/service/jukyu/seido/sonota-kyufu/shienkyufukin/20190805.html">年金生活者支援給付金のお知らせ</a></p>
+<p class="innerLink"><a class="innerLink" href="/service/jukyu/seido/roureinenkin/zaishoku/20150401-01.html">在職老齢年金の計算方法</a></p>
+<p class="innerLink"><a class="innerLink" href="/section/faq/jukyu/seido/kyotsu/gakukaitei/index.html">年金Q&amp;A　（年金額の改定）</a></p>
+
+
+</div>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+</div>
+
+
+
+
+
+
+</article>
+
+
+
+
+
+
+
+
+
+
+
+<hr>
+</main>
+</div><!-- wrap -->
+
+<!-- ============================▼年金のことをしらべる▼============================ -->
+<div class="foot_menu_shiraberu">
+<h2 class="foot_menu_shiraberu_title">年金のことをしらべる</h2>
+<ul>
+<li><a href="/service/riyoushabetsu/index.html">利用者別ガイド</a></li>
+<li><a href="/service/scenebetsu/index.html">シーン別ガイド</a></li>
+<li><a href="/denshibenri_kojin/n_net/index.html">ねんきんネット</a></li>
+<li><a href="/service/yougo/index.html">年金用語集</a></li>
+<li><a href="/service/pamphlet/index.html">パンフレット</a></li>
+<li><a href="/service/seidozenpan/20150601.html">通知書の見方を調べる</a></li>
+</ul>
+</div>
+<!-- ============================▲年金のことをしらべる▲============================ -->
+<footer role="contentinfo">
+<ul class="footlist">
+<li><a href="/info/aboutweb/aboutsite.html">このサイトについて</a></li>
+<li><a href="/info/aboutweb/kojinjoho.html">個人情報の保護について</a></li>
+<li><a href="/info/aboutweb/kanren/kanren.html">関連サイト</a></li>
+</ul>
+<div class="foot_wp">
+<div class="foot_in_wp">
+<div class="foot_in_l">
+<div class="foot_logo">
+<h2><img src="/images/foot_logo.png" alt="日本年金機構" width="206" height="45"></h2>
+<p>法人番号4011305001653</p>
+</div>
+<address><span>〒168-8505</span><span>東京都杉並区高井戸西3-5-24</span></address>
+<ul class="foot_link_btn">
+<li><a href="/info/kihonjoho/adress.html">所在地・連絡先</a></li>
+<li><a href="/info/recruit/index.html">採用情報</a></li>
+<li><a href="/info/aboutweb/tw-policy.html">公式SNS</a></li>
+</ul>
+</div>
+<div class="foot_in_r">
+<p class="foot_bnr"><a href="/info/goiken/index.html"><img src="/images/2020_foot_bnr01.png" alt="お客様の声を大切にしています　ご意見や法令等違反通報はこちら"></a></p>
+</div>
+<div class="page-top"><a href="#PTOP"><img src="/images/2025_foot_pagetop.png" alt="ページ先頭へ" width="69"></a></div>
+</div>
+
+<div class="copyright_wp">
+<div class="copyright_in">
+<div class="f0copy" lang="en"><small>Copyright &copy; Japan Pension Service All Rights Reserved.</small></div>
+<div class="switchBtn">
+<button type="button" id="swPc" class="pc-none">PC版を表示</button>
+<button type="button" id="swSp" class="btnAcv sp-none">スマートフォン版を表示</button>
+</div><!--/.switchBtn-->
+</div>
+</div>
+
+</div><!-- /div foot_wp-->
+</footer>
+</div><!-- /baseall -->
+</div><!-- /basebg -->
+
+
+
+
+
+
+<!-- User Insight PCDF Code Start :  -->
+
+<!-- User Insight PCDF Code End :  -->
+
+</body>
+</html>

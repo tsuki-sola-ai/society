@@ -160,7 +160,7 @@ loadReserve().then((d) => {
     since: h[0].fy, real: d.latest.real_pct_since2001,
     kiso0y: d.kiso_full.rows[0].fy, kiso0: d.kiso_full.rows[0].yen.toLocaleString('ja-JP'),
     kiso1y: d.kiso_full.rows.at(-1).fy, kiso1: d.kiso_full.rows.at(-1).yen.toLocaleString('ja-JP'),
-    raise: d.kiso_full.raise_2026_pct, support: d.kiso_full.support_raise_2026_pct,
+    raise: d.kiso_full.raise_pct, support: d.kiso_full.support_raise_pct,
     rep_now: d.replacement.now, rep_low: d.replacement.cases.find((c) => c.id === 'low').rate, zero_after: d.replacement.zero_after
   };
   document.querySelectorAll('[data-n]').forEach((e) => { e.textContent = n[e.dataset.n]; });

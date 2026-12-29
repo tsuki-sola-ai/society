@@ -393,8 +393,8 @@
     "yen": 70608
    }
   ],
-  "raise_2026_pct": 1.9,
-  "support_raise_2026_pct": 3.2,
+  "raise_pct": 1.9,
+  "support_raise_pct": 3.2,
   "source": {
    "name": "令和8年版 厚生労働白書 資料編",
    "url": "https://www.mhlw.go.jp/wp/hakusyo/kousei/26-2/dl/11.pdf"
