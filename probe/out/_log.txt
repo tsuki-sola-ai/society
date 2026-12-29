@@ -1,3 +1,3 @@
-jicc24	200	application/pdf	732043	Mon, 19 May 2025 08:25:47 GMT	https://bucketeer-f4059c47-4409-4145-8d01-0770b258d15b.s3.amazonaws.com/a065i0000085VxNAAU/2024年度%20統計データ.pdf
-jicc25	200	application/pdf	730980	Wed, 20 May 2026 07:30:18 GMT	https://bucketeer-f4059c47-4409-4145-8d01-0770b258d15b.s3.amazonaws.com/a065i0000085VxNAAU/2025年4月～%20各種統計情報推移.pdf
+jicc24	200	pdf	732043	Mon, 19 May 2025 08:25:47 GMT	https://bucketeer-f4059c47-4409-4145-8d01-0770b258d15b.s3.amazonaws.com/a065i0000085VxNAAU/2024年度%20統計データ.pdf
+jicc25	200	pdf	730980	Wed, 20 May 2026 07:30:18 GMT	https://bucketeer-f4059c47-4409-4145-8d01-0770b258d15b.s3.amazonaws.com/a065i0000085VxNAAU/2025年4月～%20各種統計情報推移.pdf
 houjin_nendo	200	text/html; charset=utf-8	149999	None	https://www.e-stat.go.jp/stat-search/files?page=1&layout=datalist&toukei=00350600&tstat=000001047744&cycle=8&tclass1=000001049372&tclass2val=0
