@@ -1,0 +1,16 @@
+name: 回数の読み取りを調べる(作業用の枝だけ)
+on:
+  push:
+    branches: ["claude/kaisuu-shiraberu"]
+jobs:
+  t:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - run: |
+          B=https://tsuki-sola.goatcounter.com/counter
+          echo "--- 1回ずつ、2秒おき"
+          for p in TOTAL %2Fsociety %2Fsociety%2Fnenkin %2Fsociety%2Fhogo %2Fsociety%2Fseiken; do
+            curl -sS -m 20 -w ' [%{http_code} %{remote_ip} h%{http_version}]\n' "$B/$p.json" 2>&1 | cut -c1-200; sleep 2; done
+          echo "--- ひとつの接続で"
+          curl -sSv -m 60 --rate 30/m "$B/TOTAL.json" "$B/%2Fsociety%2Fhogo.json" "$B/%2Fsociety%2Fseiken.json" "$B/%2Fsociety%2Ftsumitate.json" 2>&1 | grep -vi "^[{}*] \[\|cert\|TLS hand" | cut -c1-200 | head -90
