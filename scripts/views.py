@@ -28,11 +28,17 @@ def paths(root=ROOT):
 
 def fetch(path):
     url = COUNTER + urllib.parse.quote(path, safe="") + ".json"
-    try:
-        with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": "society-views/1.0"}), timeout=30) as r:
-            return r.status, r.read().decode("utf-8")
-    except urllib.error.HTTPError as e:
-        return e.code, e.read().decode("utf-8", "replace")
+    for wait in (5, 20, 60, None):          # 回線が切れただけなら、間を空けて読み直す
+        try:
+            with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": "society-views/1.0"}), timeout=30) as r:
+                return r.status, r.read().decode("utf-8")
+        except urllib.error.HTTPError as e:
+            return e.code, e.read().decode("utf-8", "replace")
+        except OSError as e:
+            if wait is None:
+                raise
+            print(f"{path}: {e}。{wait}秒後に読み直す")
+            time.sleep(wait)
 
 
 def count(status, body):
