@@ -7,7 +7,7 @@
 <meta name="description" content="町の大きさ別、都道府県別の橋と水道の数字、費用の推計、分からなかったことをまとめます。">
 <link rel="stylesheet" href="../../assets/base.css">
 <link rel="stylesheet" href="../../assets/lines.css">
-<link rel="stylesheet" href="../../assets/rokyuka.css?v=2">
+<link rel="stylesheet" href="../../assets/rokyuka.css?v=3">
 </head>
 <body>
 <main>
@@ -36,7 +36,7 @@
       <li><strong>傷み始め:</strong> 国の「予防保全段階」。325,708橋です。支障はないものの、手入れが望ましい橋です。</li>
     </ul>
     <p><strong>「10年以内」に当たる区分は、国の点検にありません。</strong>近い数字として、「傷み始め」と「問題なし」の橋を直さずにいると、5年で約3%が「5年以内」か「すぐ」に進みました。建ててから50年を過ぎた橋では約6%です。</p>
-    <p class="muted">「すぐ」のうち、地図に点で示したのは473です。県が管理する7は、市町村が分からないため、県の数にだけ入れました。緊急と判定された橋の全体は597で、直し終えた橋も入ります。</p>
+    <p class="muted">「すぐ」の480のうち、市町村が分かるのは473です。県が管理する7は、市町村が分からないため、県の数にだけ入れました。緊急と判定された橋の全体は597で、直し終えた橋も入ります。</p>
   </section>
 
   <section id="taisho">
@@ -154,7 +154,7 @@
     <ul class="do">
       <li>橋の点検と修繕: 国土交通省 <a href="https://www.mlit.go.jp/road/sisaku/yobohozen/yobohozen_maint_r07.html">道路メンテナンス年報(2025年度)</a>と、同じページの都道府県別の表</li>
       <li>「すぐ」の橋の一覧: 同じ<a href="https://www.mlit.go.jp/road/sisaku/yobohozen/pdf/r07/r07_08maint.pdf">年報の本文</a>116〜141ページ(5年後の変化は14ページ)</li>
-      <li>地図の形: 国土地理院「地球地図日本」を<a href="https://github.com/dataofjapan/land">変換したデータ</a>を簡略化。市役所と町村役場の位置: <a href="https://github.com/code4fukui/localgovjp">localgovjp</a></li>
+      <li>地図の形: 国土地理院「地球地図日本」を<a href="https://github.com/dataofjapan/land">変換したデータ</a>を簡略化</li>
       <li>町の大きさ別: 国土交通省 <a href="https://www.mlit.go.jp/sogoseisaku/maintenance/_pdf/gunmane_kentou_keikaku07_03.pdf">全国自治体のインフラメンテナンス見える化について</a></li>
       <li>人口: 総務省統計局 <a href="https://www.stat.go.jp/data/kokusei/2025/kekka/pdf/outline_01.pdf">2025年国勢調査 人口等基本集計</a></li>
       <li>水道(都道府県別): 総務省 <a href="https://www.soumu.go.jp/main_content/001022598.pdf">水道事業の現状等(2025年7月)</a></li>
@@ -191,7 +191,7 @@
 </main>
 <script src="../../assets/views.js"></script>
 <script src="../../assets/lines.js"></script>
-<script src="../../assets/rokyuka.js?v=2"></script>
+<script src="../../assets/rokyuka.js?v=3"></script>
 <script>
 fetch('../../data/rokyuka.json').then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); }).then((d) => rokyuka(document, d))
   .catch((e) => { console.error(e); document.querySelectorAll('[id^="z-"]').forEach((b) => { if (!b.childNodes.length) b.textContent = 'データを読み込めませんでした。'; }); });

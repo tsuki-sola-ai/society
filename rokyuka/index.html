@@ -7,7 +7,7 @@
 <meta name="description" content="早く直すべき橋やトンネルの数、これからの見込み、1人で支える量、海外の人口が減った町の成功と失敗を、公開データで確かめます。">
 <link rel="stylesheet" href="../assets/base.css">
 <link rel="stylesheet" href="../assets/lines.css">
-<link rel="stylesheet" href="../assets/rokyuka.css?v=2">
+<link rel="stylesheet" href="../assets/rokyuka.css?v=3">
 </head>
 <body>
 <main>
@@ -49,8 +49,9 @@
 
   <section id="kensu">
     <h2>傷んだ橋は、どの県に多いか</h2>
-    <p>全国には約73万の橋があります。このうち都道府県と市区町村が管理する約66万橋を、点検で分かった傷みで4段階に分けました。段階を押すと、地図が変わります。</p>
+    <p>全国には約73万の橋があります。このうち都道府県と市区町村が管理する約66万橋を、点検で分かった傷みで4段階に分けました。4つの段階のどれかを押すと、地図の色が、その段階の橋の数に変わります。</p>
     <div id="z-japan"></div>
+    <p class="muted">橋そのものが多い県は、どの段階でも数が多くなります。危なさの順番ではありません。</p>
     <p>「5年以内」の橋がいちばん多いのは<span data-f="top_ken">長野県</span>の<span data-f="top_n">2,817</span>橋、次が<span data-f="second_ken">北海道</span>の<span data-f="second_n">2,720</span>橋です。上位の10道県に、全国の43%が集まっています。</p>
     <p class="asof"><span data-f="ken_at">2026年3月末</span>時点。</p>
     <p class="muted">県ごとの地図は、橋だけに絞りました。橋は5年に1回の点検の結果が、県ごとに毎年公表されているためです。50年以上たつ橋の県ごとの数は、公表された表が見つからなかったため、古さではなく傷みで分けています。<a href="hoka/">ほかの施設は、参考のページ</a>にまとめました。</p>
@@ -259,7 +260,7 @@
 </main>
 <script src="../assets/views.js"></script>
 <script src="../assets/lines.js"></script>
-<script src="../assets/rokyuka.js?v=2"></script>
+<script src="../assets/rokyuka.js?v=3"></script>
 <script>
 Promise.all(['rokyuka', 'rokyuka_map'].map((f) => fetch(`../data/${f}.json`).then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); }))).then(([d, map]) => rokyuka(document, { ...d, map }))
   .catch((e) => { console.error(e); document.querySelectorAll('[id^="z-"]').forEach((b) => { if (!b.childNodes.length) b.textContent = 'データを読み込めませんでした。'; }); });

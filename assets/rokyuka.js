@@ -5,16 +5,28 @@ const el = (tag, cls, ...kids) => { const e = document.createElement(tag); if (c
 const svgEl = (tag, attrs, text) => { const e = document.createElementNS(NS, tag); for (const k in attrs) e.setAttribute(k, attrs[k]); if (text != null) e.textContent = text; return e; };
 const width = (v, max) => { const i = el('i'); i.style.width = (v / max * 100) + '%'; return i; };
 const tint = [12, 28, 46, 68, 88];
-const paint = (e, step) => { e.style.background = `color-mix(in oklab, var(--c0) ${tint[step]}%, var(--bg))`; e.classList.toggle('d', step > 3); };
+const shade = (step, hue = 'c0') => `color-mix(in oklab, var(--${hue}) ${tint[step]}%, var(--bg))`;
+const paint = (e, step, hue) => { e.style.background = shade(step, hue); e.classList.toggle('d', step > 3); };
+const swatches = (m) => m.key.map((t, i) => { const s = el('i'); paint(s, i, m.hue); return el('span', '', s, t); });
+// 選んだ県のすぐ近くに、名前と数字を出す。stage は position:relative の枠、at は県の形かマス
+const placeTip = (stage, tip, at, name, ...lines) => {
+  tip.replaceChildren(el('b', '', name), ...lines.map((t) => el('span', '', t))); tip.hidden = false;
+  const s = stage.getBoundingClientRect(), a = at.getBoundingClientRect(), w = tip.offsetWidth, h = tip.offsetHeight, mid = a.left - s.left + a.width / 2;
+  const above = a.top - s.top - h - 8, below = a.bottom - s.top + 8;
+  tip.style.left = Math.max(0, Math.min(mid - w / 2, s.width - w)) + 'px';
+  tip.style.top = (above >= 0 || below + h > s.height ? Math.max(0, above) : below) + 'px';
+};
+const onResize = (box, f) => { let w = box.clientWidth; window.addEventListener('resize', () => { if (box.clientWidth && box.clientWidth !== w) { w = box.clientWidth; f(); } }); };
+const HOW = '県に触れるか押すと、枠がついて、すぐ近くに数字が出ます。';
 
 // 1人当たりや割合は、元の数から計算する
 const left = (k) => (k.need - k.started) / k.pop * 1e4;
 const start = (k) => k.started / k.need * 100;
 const metrics = {
-  change: { name: '人口の減り方', of: (k) => k.change, cut: [-1, -3, -5, -7], up: false, key: ['1%未満の減り、または増加', '1〜3%減った', '3〜5%減った', '5〜7%減った', '7%以上減った'] },
-  left: { name: '手つかずの橋(1万人当たり)', of: left, cut: [0.5, 1.5, 3, 5], up: true, key: ['0.5橋未満', '0.5〜1.5橋', '1.5〜3橋', '3〜5橋', '5橋以上'] },
-  start: { name: '修繕に着手した割合', of: start, cut: [80, 70, 60, 50], up: false, key: ['80%以上', '70〜80%', '60〜70%', '50〜60%', '50%未満'] },
-  pipe: { name: '40年を超えた水道管', of: (k) => k.pipe_old, cut: [18, 22, 26, 30], up: true, key: ['18%未満', '18〜22%', '22〜26%', '26〜30%', '30%以上'] },
+  change: { name: '人口の減り方', how: '色が濃い県ほど、人口が大きく減っています。', say: (k) => `5年で${Math.abs(k.change).toFixed(1)}%${k.change > 0 ? '増えた' : '減った'}`, of: (k) => k.change, cut: [-1, -3, -5, -7], up: false, key: ['1%未満の減り、または増加', '1〜3%減った', '3〜5%減った', '5〜7%減った', '7%以上減った'] },
+  left: { name: '手つかずの橋(1万人当たり)', how: '色が濃い県ほど、手つかずの橋が多い県です。', say: (k) => `1万人当たり${left(k).toFixed(1)}橋`, of: left, cut: [0.5, 1.5, 3, 5], up: true, key: ['0.5橋未満', '0.5〜1.5橋', '1.5〜3橋', '3〜5橋', '5橋以上'] },
+  start: { name: '修繕に着手した割合', how: '色が濃い県ほど、着手が進んでいない県です。', say: (k) => `着手 ${start(k).toFixed(0)}%`, of: start, cut: [80, 70, 60, 50], up: false, key: ['80%以上', '70〜80%', '60〜70%', '50〜60%', '50%未満'] },
+  pipe: { name: '40年を超えた水道管', how: '色が濃い県ほど、古い水道管の割合が高い県です。', say: (k) => `古い管 ${k.pipe_old.toFixed(1)}%`, of: (k) => k.pipe_old, cut: [18, 22, 26, 30], up: true, key: ['18%未満', '18〜22%', '22〜26%', '26〜30%', '30%以上'] },
 };
 const stepOf = (m, v) => m.cut.filter((c) => (m.up ? v >= c : m === metrics.start ? v < c : v <= c)).length;
 
@@ -30,31 +42,37 @@ const drawMap = (box, m, ken, pick) => {
     b.addEventListener('click', () => pick(k.name)); b.addEventListener('pointerenter', (e) => { if (e.pointerType === 'mouse') pick(k.name); });
     grid.append(b);
   });
-  box.replaceChildren(el('h3', '', m.name), grid);
-};
-
-const urgency = {
-  now: { of: () => 0, dots: true, note: '点の大きさは、すぐに手を打つべき橋の数です。点は市役所や町村役場の位置で、橋の位置ではありません。' },
-  soon: { of: (k) => k.soon, cut: [300, 700, 1200, 2000], dots: true, key: ['300橋未満', '300〜700橋', '700〜1,200橋', '1,200〜2,000橋', '2,000橋以上'], note: '色は「5年以内」の橋の数、黒い点は「すぐ」の橋です。点は市役所や町村役場の位置で、橋の位置ではありません。' },
-  later: { of: (k) => k.later, cut: [3000, 6000, 9000, 12000], dots: false, key: ['3千橋未満', '3千〜6千橋', '6千〜9千橋', '9千〜1万2千橋', '1万2千橋以上'], note: '色は「傷み始め」の橋の数です。' },
+  const tip = el('div', 'maptip'); tip.hidden = true; grid.append(tip);
+  box.point = (name) => { const b = grid.querySelector(`[data-k="${name}"]`); placeTip(grid, tip, b, name, m.say(ken.find((k) => k.name === name))); };
+  box.replaceChildren(el('h3', '', m.name), el('p', 'how', m.how), grid);
 };
 
 // 県の形の地図。色で見る数字を、押して切り替える
 const per = (v, k, n) => v / k.pop * n;
-const prefMap = (box, d, id, modes, first, start, label) => {
+const prefMap = (box, d, o) => {
   if (!d.map) return;
-  const [W, H] = d.map.size, tabs = el('div', 'tabs'), key = el('div', 'keyrow'), note = el('p', 'muted'), read = el('p', 'read'), sel = el('select'), lab = el('label', '', '都道府県を選ぶ ');
-  read.setAttribute('aria-live', 'polite'); lab.htmlFor = sel.id = id;
-  const svg = svgEl('svg', { viewBox: `0 0 ${W} ${H}`, class: 'japan', role: 'img', 'aria-label': label + '県ごとの数字は、下の選択で読めます。' }), shape = {};
-  let now = start, view = first;
-  const pick = (n) => { now = n; sel.value = n; edge.setAttribute('d', d.map.shapes[n]); const k = d.ken.find((x) => x.name === n), m = modes[view], order = [...d.ken].sort((a, b) => m.of(b) - m.of(a)); read.replaceChildren(el('strong', '', n), `: ${m.text(k)} 多いほうから${order.indexOf(k) + 1}番目です。`); };
-  d.ken.forEach((k) => { const s = svgEl('path', { d: d.map.shapes[k.name] }); s.addEventListener('click', () => pick(k.name)); s.addEventListener('pointerenter', (e) => { if (e.pointerType === 'mouse') pick(k.name); }); shape[k.name] = s; svg.append(s); const o = el('option', '', k.name); o.value = k.name; sel.append(o); });
+  const [W, H] = d.map.size, modes = o.modes, choices = o.levels ? el('div', 'levels') : el('div', 'tabs'), how = el('p', 'how'), stage = el('div', 'stage'), tip = el('div', 'maptip'), key = el('div', 'keyrow'), note = el('p', 'muted'), read = el('p', 'read'), sel = el('select'), lab = el('label', '', '都道府県の名前でも選べます ');
+  read.setAttribute('aria-live', 'polite'); lab.htmlFor = sel.id = o.id;
+  const svg = svgEl('svg', { viewBox: `0 0 ${W} ${H}`, class: 'japan', role: 'img', 'aria-label': o.label + '県ごとの数字は、下の選択で読めます。' }), shape = {};
+  let now = o.start, view = o.first;
+  const pick = (n) => {
+    now = n; sel.value = n; edge.setAttribute('d', d.map.shapes[n]);
+    const k = d.ken.find((x) => x.name === n), m = modes[view], v = m.of(k), at = `多いほうから${1 + d.ken.filter((x) => m.of(x) > v).length}番目`;
+    placeTip(stage, tip, shape[n], n, m.say(k), at);
+    read.replaceChildren(el('strong', '', n), ': ' + (o.text ? o.text(k) : `${m.text(k)} ${at}です。`));
+  };
+  d.ken.forEach((k) => { const s = svgEl('path', { d: d.map.shapes[k.name] }); s.addEventListener('click', () => pick(k.name)); s.addEventListener('pointerenter', (e) => { if (e.pointerType === 'mouse') pick(k.name); }); shape[k.name] = s; svg.append(s); const p = el('option', '', k.name); p.value = k.name; sel.append(p); });
   const edge = svgEl('path', { class: 'edge' }); svg.append(edge, svgEl('path', { d: `M4 ${d.map.inset[1]}H${d.map.inset[0]}V6`, class: 'inset' }));
-  const show = (v) => { view = v; const m = modes[v]; tabs.querySelectorAll('button').forEach((b) => b.setAttribute('aria-pressed', b.dataset.v === v)); d.ken.forEach((k) => { shape[k.name].style.fill = `color-mix(in oklab, var(--c0) ${tint[m.cut.filter((c) => m.of(k) >= c).length]}%, var(--bg))`; }); key.replaceChildren(...m.key.map((t, i) => { const s = el('i'); paint(s, i); return el('span', '', s, t); })); note.textContent = m.note; pick(now); };
-  for (const v in modes) { const b = el('button', '', modes[v].name); b.type = 'button'; b.dataset.v = v; b.addEventListener('click', () => show(v)); tabs.append(b); }
-  sel.addEventListener('change', () => pick(sel.value)); lab.append(sel);
+  const show = (v) => {
+    view = v; const m = modes[v];
+    choices.querySelectorAll('button').forEach((b) => b.setAttribute('aria-pressed', b.dataset.v === v));
+    d.ken.forEach((k) => { shape[k.name].style.fill = shade(m.cut.filter((c) => m.of(k) >= c).length, m.hue); });
+    how.textContent = m.how + HOW; key.replaceChildren(...swatches(m)); note.textContent = m.note || ''; note.hidden = !m.note; pick(now);
+  };
+  for (const v in modes) { const b = el('button', o.levels ? 'level' : '', ...(o.levels ? o.levels(modes[v]) : [modes[v].name])); b.type = 'button'; b.dataset.v = v; b.addEventListener('click', () => show(v)); choices.append(b); }
+  sel.addEventListener('change', () => pick(sel.value)); lab.append(sel); stage.append(svg, tip);
   box.style.cssText = 'display:flex;flex-direction:column;gap:12px';
-  box.append(tabs, svg, key, note, el('div', 'pick', lab), read); show(first);
+  box.append(choices, how, stage, key, note, el('div', 'pick', lab), read); show(o.first); onResize(stage, () => pick(now));
 };
 const rankList = (title, rows, cls) => { const top = rows[0][1]; return el('div', 'rank ' + cls, el('h3', '', title), ...rows.map(([n, v, t]) => el('div', 'r', el('span', '', n), el('span', 'b', width(v, top)), el('b', '', t)))); };
 
@@ -66,10 +84,10 @@ const parts = {
   },
   future(box, d) { lineChart(box, d.lines.future); },
   per(box, d) {
-    prefMap(box, d, 'ken-per', {
-      all: { name: '橋の数', of: (k) => per(k.bridges, k, 1e3), cut: [3, 6, 9, 13], key: ['3橋未満', '3〜6橋', '6〜9橋', '9〜13橋', '13橋以上'], note: '人口千人当たりの橋の数です。', text: (k) => `人口千人当たり${per(k.bridges, k, 1e3).toFixed(1)}橋。` },
-      soon: { name: '5年以内に直す橋', of: (k) => per(k.soon, k, 1e4), cut: [2, 4, 7, 11], key: ['2橋未満', '2〜4橋', '4〜7橋', '7〜11橋', '11橋以上'], note: '人口1万人当たりの「5年以内」の橋の数です。', text: (k) => `人口1万人当たり${per(k.soon, k, 1e4).toFixed(1)}橋。` },
-    }, 'all', '島根県', '日本地図。1人当たりの橋の数は、中国、四国、九州の北部、東北などで多く、東京、神奈川、大阪で少ない。');
+    prefMap(box, d, { id: 'ken-per', first: 'all', start: '島根県', label: '日本地図。1人当たりの橋の数は、中国、四国、九州の北部、東北などで多く、東京、神奈川、大阪で少ない。', modes: {
+      all: { name: '橋の数', of: (k) => per(k.bridges, k, 1e3), cut: [3, 6, 9, 13], key: ['3橋未満', '3〜6橋', '6〜9橋', '9〜13橋', '13橋以上'], how: '色が濃い県ほど、1人で支える橋が多い県です。', note: '人口千人当たりの橋の数です。', say: (k) => `千人当たり${per(k.bridges, k, 1e3).toFixed(1)}橋`, text: (k) => `人口千人当たり${per(k.bridges, k, 1e3).toFixed(1)}橋。` },
+      soon: { name: '5年以内に直す橋', of: (k) => per(k.soon, k, 1e4), cut: [2, 4, 7, 11], key: ['2橋未満', '2〜4橋', '4〜7橋', '7〜11橋', '11橋以上'], how: '色が濃い県ほど、5年以内に直す橋の1人分が多い県です。', note: '人口1万人当たりの「5年以内」の橋の数です。', say: (k) => `1万人当たり${per(k.soon, k, 1e4).toFixed(1)}橋`, text: (k) => `人口1万人当たり${per(k.soon, k, 1e4).toFixed(1)}橋。` },
+    } });
   },
   rank(box, d) {
     const top = (f, s) => [...d.ken].sort((a, b) => f(b) - f(a)).slice(0, 7).map((k) => [k.short, f(k), s(f(k))]);
@@ -77,54 +95,33 @@ const parts = {
     box.append(rankList('数が多い県', top((k) => k.soon, (v) => v.toLocaleString() + '橋'), ''), rankList('1万人当たりで多い県', top((k) => per(k.soon, k, 1e4), (v) => v.toFixed(1) + '橋'), 's1'));
   },
   pipes(box, d) {
-    prefMap(box, d, 'ken-pipes', {
-      each: { name: '1人当たりの水道管', of: (k) => per(k.pipe_km, k, 1e3), cut: [4, 6, 8, 10], key: ['4m未満', '4〜6m', '6〜8m', '8〜10m', '10m以上'], note: '水道管の長さを人口で割りました。', text: (k) => `水道管は1人当たり${per(k.pipe_km, k, 1e3).toFixed(1)}m。` },
-      old: { name: '古い水道管の長さ', of: (k) => k.pipe_km * k.pipe_old / 100, cut: [2000, 3000, 4500, 7000], key: ['2千km未満', '2千〜3千km', '3千〜4千5百km', '4千5百〜7千km', '7千km以上'], note: '40年を超えた水道管の長さです。管の長さに、古い管の割合をかけて計算しました。', text: (k) => `40年を超えた水道管は約${(Math.round(k.pipe_km * k.pipe_old / 1e4) * 100).toLocaleString()}km(${k.pipe_old.toFixed(1)}%)。` },
-      sewer: { name: '古い下水道管の割合', of: (k) => k.sewer_old, cut: [2, 4, 7, 10], key: ['2%未満', '2〜4%', '4〜7%', '7〜10%', '10%以上'], note: '50年を超えた下水道管の割合です。県ごとの長さは、公表された資料で確かめられませんでした。', text: (k) => `50年を超えた下水道管は${k.sewer_old < .1 && k.sewer_old > 0 ? '0.1%未満' : k.sewer_old.toFixed(1) + '%'}。` },
-    }, 'each', '島根県', '日本地図。1人当たりの水道管は、島根、岩手、鹿児島、秋田、長野などで長く、東京、大阪、神奈川で短い。古い下水道管の割合は、大阪と東京で高い。');
+    prefMap(box, d, { id: 'ken-pipes', first: 'each', start: '島根県', label: '日本地図。1人当たりの水道管は、島根、岩手、鹿児島、秋田、長野などで長く、東京、大阪、神奈川で短い。古い下水道管の割合は、大阪と東京で高い。', modes: {
+      each: { name: '1人当たりの水道管', of: (k) => per(k.pipe_km, k, 1e3), cut: [4, 6, 8, 10], key: ['4m未満', '4〜6m', '6〜8m', '8〜10m', '10m以上'], how: '色が濃い県ほど、1人で支える水道管が長い県です。', note: '水道管の長さを人口で割りました。', say: (k) => `1人当たり${per(k.pipe_km, k, 1e3).toFixed(1)}m`, text: (k) => `水道管は1人当たり${per(k.pipe_km, k, 1e3).toFixed(1)}m。` },
+      old: { name: '古い水道管の長さ', of: (k) => k.pipe_km * k.pipe_old / 100, cut: [2000, 3000, 4500, 7000], key: ['2千km未満', '2千〜3千km', '3千〜4千5百km', '4千5百〜7千km', '7千km以上'], how: '色が濃い県ほど、古い水道管が長い県です。', say: (k) => `約${(Math.round(k.pipe_km * k.pipe_old / 1e4) * 100).toLocaleString()}km`, note: '40年を超えた水道管の長さです。管の長さに、古い管の割合をかけて計算しました。', text: (k) => `40年を超えた水道管は約${(Math.round(k.pipe_km * k.pipe_old / 1e4) * 100).toLocaleString()}km(${k.pipe_old.toFixed(1)}%)。` },
+      sewer: { name: '古い下水道管の割合', of: (k) => k.sewer_old, cut: [2, 4, 7, 10], key: ['2%未満', '2〜4%', '4〜7%', '7〜10%', '10%以上'], how: '色が濃い県ほど、古い下水道管の割合が高い県です。', say: (k) => `古い管 ${k.sewer_old < .1 && k.sewer_old > 0 ? '0.1%未満' : k.sewer_old.toFixed(1) + '%'}`, note: '50年を超えた下水道管の割合です。県ごとの長さは、公表された資料で確かめられませんでした。', text: (k) => `50年を超えた下水道管は${k.sewer_old < .1 && k.sewer_old > 0 ? '0.1%未満' : k.sewer_old.toFixed(1) + '%'}。` },
+    } });
   },
   japan(box, d) {
     if (!d.map) return;
-    const M = d.map, [W, H] = M.size, sum = (f) => d.ken.reduce((t, k) => t + f(k), 0), total = sum((k) => k.bridges);
-    const urgentIn = (n) => M.urgent.filter((u) => u[0] === n).reduce((t, u) => t + u[2], 0) + (M.urgent_pref[n] || 0);
-    const count = (n) => n < 10000 ? n.toLocaleString() + '橋' : '約' + (Math.round(n / 1000) / 10).toFixed(1).replace('.0', '') + '万橋';
-    const levels = [
-      ['now', 'すぐ', '危険、または使えない。多くは通行止め', M.urgent.reduce((t, u) => t + u[2], 0) + Object.values(M.urgent_pref).reduce((a, b) => a + b, 0)],
-      ['soon', '5年以内', '次の点検までに直す目安', sum((k) => k.soon)],
-      ['later', '傷み始め', '今は使える。早めに手入れしたい', sum((k) => k.later)],
-      ['', '問題なし', '今のところ、傷みは支障なし', sum((k) => k.fine)],
-    ];
-    const list = el('div', 'levels'), key = el('div', 'keyrow'), note = el('p', 'muted'), read = el('p', 'read'), sel = el('select'), lab = el('label', '', '都道府県を選ぶ ');
-    read.setAttribute('aria-live', 'polite'); lab.htmlFor = sel.id = 'ken-japan';
-    const svg = svgEl('svg', { viewBox: `0 0 ${W} ${H}`, class: 'japan', role: 'img', 'aria-label': '日本地図。直すべき橋は全国にあり、長野、北海道、新潟、福島、岡山などで数が多い。県ごとの数字は、下の選択で読めます。' });
-    const shape = {}; let now = '長野県', view = 'soon';
-    d.ken.forEach((k) => { const p = svgEl('path', { d: M.shapes[k.name] }); p.addEventListener('click', () => pick(k.name)); p.addEventListener('pointerenter', (e) => { if (e.pointerType === 'mouse') pick(k.name); }); shape[k.name] = p; svg.append(p); });
-    const edge = svgEl('path', { class: 'edge' }), dots = svgEl('g', { class: 'dots' }); svg.append(edge, svgEl('path', { d: `M4 ${M.inset[1]}H${M.inset[0]}V6`, class: 'inset' }), dots);
-    [...M.urgent].sort((a, b) => b[2] - a[2]).forEach(([p, n, c, x, y]) => dots.append(svgEl('circle', { cx: x, cy: y, r: (2.3 * Math.sqrt(c)).toFixed(1) })));
-    const pick = (n) => {
-      now = n; sel.value = n; edge.setAttribute('d', M.shapes[n]);
-      const k = d.ken.find((x) => x.name === n), u = M.urgent.filter((x) => x[0] === n).sort((a, b) => b[2] - a[2]), c = urgentIn(n);
-      const where = u.slice(0, 5).map((x) => x[1] + x[2]).join('、') + (u.length > 5 ? 'など' : '');
-      read.replaceChildren(el('strong', '', n), `: すぐ ${c}橋、5年以内 ${k.soon.toLocaleString()}橋(${(k.soon / k.bridges * 100).toFixed(1)}%)、傷み始め ${k.later.toLocaleString()}橋(${(k.later / k.bridges * 100).toFixed(0)}%)。${where ? '「すぐ」の橋がある所: ' + where + '。' : ''}`);
+    const M = d.map, sum = (f) => d.ken.reduce((t, k) => t + f(k), 0), total = sum((k) => k.bridges), num = (n) => n.toLocaleString() + '橋';
+    const urgent = {}; M.urgent.forEach(([p, , c]) => { urgent[p] = (urgent[p] || 0) + c; }); for (const p in M.urgent_pref) urgent[p] = (urgent[p] || 0) + M.urgent_pref[p];
+    const count = (n) => n < 10000 ? num(n) : '約' + (Math.round(n / 1000) / 10).toFixed(1).replace('.0', '') + '万橋';
+    const stage = (name, text, of, cut, key, hue) => ({ name, text, of, cut, key, hue, say: (k) => `${name} ${num(of(k))}`, how: hue ? `青が濃い県ほど、「${name}」の橋が多い県です。` : `色が濃い県ほど、「${name}」の橋が多い県です。` });
+    const modes = {
+      now: stage('すぐ', '危険、または使えない。多くは通行止め', (k) => urgent[k.name] || 0, [1, 5, 10, 20], ['なし', '1〜4橋', '5〜9橋', '10〜19橋', '20橋以上']),
+      soon: stage('5年以内', '次の点検までに直す目安', (k) => k.soon, [300, 700, 1200, 2000], ['300橋未満', '300〜700橋', '700〜1,200橋', '1,200〜2,000橋', '2,000橋以上']),
+      later: stage('傷み始め', '今は使える。早めに手入れしたい', (k) => k.later, [3000, 6000, 9000, 12000], ['3千橋未満', '3千〜6千橋', '6千〜9千橋', '9千〜1万2千橋', '1万2千橋以上']),
+      fine: stage('問題なし', '今のところ、傷みは支障なし', (k) => k.fine, [2500, 4500, 7000, 10000], ['2千5百橋未満', '2千5百〜4千5百橋', '4千5百〜7千橋', '7千〜1万橋', '1万橋以上'], 'c1'),
     };
-    const show = (v) => {
-      view = v; const m = urgency[v];
-      list.querySelectorAll('button').forEach((b) => b.setAttribute('aria-pressed', b.dataset.v === v));
-      d.ken.forEach((k) => { const s = m.cut ? tint[m.cut.filter((c) => m.of(k) >= c).length] : 0; shape[k.name].style.fill = m.cut ? `color-mix(in oklab, var(--c0) ${s}%, var(--bg))` : 'var(--line)'; });
-      dots.style.display = m.dots ? '' : 'none'; dots.classList.toggle('hot', v === 'now');
-      key.replaceChildren(...(m.key || []).map((t, i) => { const s = el('i'); paint(s, i); return el('span', '', s, t); }), ...(m.dots ? [el('span', '', el('i', 'pt' + (v === 'now' ? ' hot' : '')), '「すぐ」の橋')] : []));
-      note.textContent = m.note; pick(now);
-    };
-    levels.forEach(([v, name, text, n]) => {
-      const b = el(v ? 'button' : 'div', 'level', el('b', '', name), el('span', 'n', count(n)), el('span', 'bar', width(n, total)), el('span', 'tx', text));
-      if (v) { b.type = 'button'; b.dataset.v = v; b.addEventListener('click', () => show(v)); }
-      list.append(b);
+    modes.fine.note = 'この段階だけは、直さなくてよい橋です。取り違えないように、青で示しています。';
+    prefMap(box, d, {
+      id: 'ken-japan', first: 'soon', start: '長野県', modes, label: '日本地図。直すべき橋は全国にあり、長野、北海道、新潟、福島、岡山などで数が多い。',
+      levels: (m) => { const n = sum(m.of), bar = el('span', 'bar', width(n, total)); if (m.hue) bar.firstChild.style.background = `var(--${m.hue})`; return [el('b', '', m.name), el('span', 'n', count(n)), bar, el('span', 'tx', m.text)]; },
+      text: (k) => {
+        const u = M.urgent.filter((x) => x[0] === k.name).sort((a, b) => b[2] - a[2]), pc = (n, i) => `(${(n / k.bridges * 100).toFixed(i)}%)`;
+        return `すぐ ${num(urgent[k.name] || 0)}、5年以内 ${num(k.soon)}${pc(k.soon, 1)}、傷み始め ${num(k.later)}${pc(k.later, 0)}、問題なし ${num(k.fine)}${pc(k.fine, 0)}。${u.length ? '「すぐ」の橋がある所: ' + u.slice(0, 5).map((x) => x[1] + x[2]).join('、') + (u.length > 5 ? 'など' : '') + '。' : ''}`;
+      },
     });
-    d.ken.forEach((k) => { const o = el('option', '', k.name); o.value = k.name; sel.append(o); });
-    sel.addEventListener('change', () => pick(sel.value)); lab.append(sel);
-    box.style.cssText = 'display:flex;flex-direction:column;gap:12px';
-    box.append(list, svg, key, note, el('div', 'pick', lab), read);
-    show(view);
   },
   kinds(box, d) {
     box.className = 'two';
@@ -156,7 +153,7 @@ const parts = {
     const pick = (name) => {
       now = name; sel.value = name;
       const k = d.ken.find((x) => x.name === name);
-      box.querySelectorAll('.grid button').forEach((b) => b.classList.toggle('on', b.dataset.k === name));
+      box.querySelectorAll('.grid button').forEach((b) => b.classList.toggle('on', b.dataset.k === name)); [one, two].forEach((m) => m.point(name));
       read.replaceChildren(el('strong', '', name), `: 人口は5年で${Math.abs(k.change).toFixed(1)}%${k.change > 0 ? '増えました' : '減りました'}。早めの修繕が必要とされた橋${k.need.toLocaleString()}のうち、着手は${start(k).toFixed(0)}%です。手つかずの橋は、1万人当たり${left(k).toFixed(1)}橋です。40年を超えた水道管は${k.pipe_old.toFixed(1)}%です。`);
     };
     d.ken.forEach((k) => { const o = el('option', '', k.name); o.value = k.name; sel.append(o); });
@@ -164,9 +161,9 @@ const parts = {
     const show = (v) => { view = v; tabs.querySelectorAll('button').forEach((b) => b.setAttribute('aria-pressed', b.dataset.v === v)); drawMap(two, metrics[v], d.ken, pick); pick(now); };
     ['left', 'start', 'pipe'].forEach((v) => { const b = el('button', '', metrics[v].name); b.type = 'button'; b.dataset.v = v; b.addEventListener('click', () => show(v)); tabs.append(b); });
     drawMap(one, metrics.change, d.ken, pick);
-    box.append(el('p', 'muted', '人口の地図と並べるもの'), tabs, el('div', 'maps', one, two), el('div', 'pick', lab), read);
+    box.append(el('p', 'muted', HOW + '右の地図に出すものを選べます。狭い画面では下の地図です。'), tabs, el('div', 'maps', one, two), el('div', 'pick', lab), read);
     box.style.cssText = 'display:flex;flex-direction:column;gap:12px';
-    show(view);
+    show(view); onResize(box, () => pick(now));
   },
   scatter(box, d) {
     const names = ['秋田', '埼玉', '長崎', '岐阜', '東京', '高知', '兵庫'];

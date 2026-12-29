@@ -87,20 +87,14 @@ button.level:focus-visible{outline:2px solid var(--c1);outline-offset:2px}
 .level .n{font-size:16px;font-weight:600;font-variant-numeric:tabular-nums}
 .level .bar{height:12px}
 .level .bar i{display:block;height:100%;min-width:2px;border-radius:0 4px 4px 0;background:var(--c0)}
-div.level .bar i{background:var(--muted)}
 .level .tx{grid-column:1/-1;font-size:14px;color:var(--muted)}
 .japan{display:block;width:100%;height:auto;touch-action:manipulation}
 .japan path{stroke:var(--bg);stroke-width:.8;stroke-linejoin:round;cursor:pointer}
 .japan .edge{fill:none;stroke:var(--fg);stroke-width:2;pointer-events:none}
 .japan .inset{fill:none;stroke:var(--line);stroke-width:1.5;pointer-events:none}
-.dots{pointer-events:none}
-.dots circle{fill:var(--fg);stroke:var(--bg);stroke-width:.8}
-.dots.hot circle{fill:var(--c0)}
 .keyrow{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:13px;line-height:1.6}
 .keyrow span{display:flex;align-items:center;gap:6px}
 .keyrow i{width:14px;height:14px;border-radius:3px;flex:none}
-.keyrow .pt{width:9px;height:9px;border-radius:50%;background:var(--fg)}
-.keyrow .pt.hot{background:var(--c0)}
 /* 起きた事故 */
 .acc{list-style:none;margin:0;padding:0;display:flex;flex-direction:column}
 .acc li{display:grid;grid-template-columns:6.4em minmax(0,1fr);gap:4px 14px;padding:12px 0;border-top:1px solid var(--line)}
@@ -141,3 +135,9 @@ div.level .bar i{background:var(--muted)}
 .kabe span{font-size:14px;color:var(--muted)}
 .kabe b{font-size:26px;line-height:1.4}
 .kabe p{font-size:14px;line-height:1.6;margin:0}
+/* 地図の見方と、選んだ県のすぐ近くに出す数字 */
+.how{font-size:15px;line-height:1.7;margin:0}
+.stage{position:relative}
+.maptip{position:absolute;left:0;top:0;z-index:2;width:max-content;background:var(--fg);color:var(--bg);border-radius:6px;padding:5px 10px;font-size:14px;line-height:1.5;pointer-events:none}
+.maptip[hidden]{display:none}
+.maptip b,.maptip span{display:block;white-space:nowrap}
