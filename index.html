@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>暮らしの疑問を、公的統計で確かめる</title>
 <meta name="description" content="暮らしの中の素朴な疑問を、公的統計の数字で確かめるサイト。">
-<link rel="stylesheet" href="assets/base.css">
+<link rel="stylesheet" href="assets/base.css?v=2">
 </head>
 <body>
 <main>
@@ -20,9 +20,9 @@
   <footer><a href="kanri/">データの管理状況</a> ・ データと取得コードは <a href="https://github.com/tsuki-sola-ai/society">GitHub</a> で公開しています。<br>見られた回数の集計には GoatCounter を使っています。クッキーは使わず、個人を特定できる情報は集めていません。広告などを止めるブラウザーで見た分は、回数に入らないことがあります。</footer>
 </main>
 
-<script src="assets/views.js"></script>
+<script src="assets/views.js?v=2"></script>
 <script>
-fetch('data/questions.json').then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); }).then((questions) => {
+fetch('data/questions.json', { cache: 'no-cache' }).then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); }).then((questions) => {
   const make = (tag, cls, text) => { const e = document.createElement(tag); e.className = cls; e.textContent = text; return e; };
   const card = (q) => {
     const li = document.createElement('li');

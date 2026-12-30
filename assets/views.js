@@ -1,7 +1,7 @@
 // 見られた回数の表示。数字は scripts/views.py が1日1回 GoatCounter から取り、data/views.json に保存したもの。
 // 見る人のブラウザーは GoatCounter に数字を取りに行かない。ファイルを読めないときは何も出さない。
 const VIEWS_BASE = document.currentScript.src;
-const views = fetch(new URL('../data/views.json', VIEWS_BASE)).then((r) => (r.ok ? r.json() : null)).catch(() => null);
+const views = fetch(new URL('../data/views.json', VIEWS_BASE), { cache: 'no-cache' }).then((r) => (r.ok ? r.json() : null)).catch(() => null);
 
 // ページの番地は末尾のスラッシュを外した形(/society/nenkin)で入っている
 window.viewCount = (path) => views.then((d) => d && d.pages[path.replace(/(index\.html)?\/*$/, '').replace(/\/+$/, '')]);
