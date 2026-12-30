@@ -2,28 +2,58 @@
 const tedori = (root, d) => {
   const at = (id) => root.querySelector('#' + id), el = (tag, text, cls) => { const e = document.createElement(tag); if (text != null) e.textContent = text; if (cls) e.className = cls; return e; };
   const yen = (v) => Math.round(v).toLocaleString('ja-JP') + '円', signed = (v) => (v < 0 ? '−' : '+') + Math.abs(Math.round(v)).toLocaleString('ja-JP') + '円';
-  const picked = d.types.map((t) => ({ ...t.groups.find((g) => g.g === t.pick), id: t.id, name: t.name }));
-  const ITEMS = [['food', '食費'], ['home', '家賃や住まいの修理'], ['util', '電気、ガス、水道'], ['edu', '教育費'], ['med', '医療費'], ['move', '交通と通信'], ['other', 'そのほか(服、日用品、付き合いなど)'], ['loan', '住まいのローン返済']];
+  const man = (v) => (v < 0 ? '−' : '') + (Math.abs(v) / 1e4).toFixed(1), hh = (v) => '約' + (v / 1e4).toFixed(v < 1e6 ? 1 : 0).replace('.0', '') + '万';
+  const ITEMS = [['food', '食費'], ['util', '電気、ガス、水道'], ['edu', '教育費'], ['med', '医療費'], ['move', '交通と通信'], ['other', 'そのほか(服、日用品、付き合いなど)']];
+  // 住まいの行は、住まい方で変える。借りている人のローンのように、払う人がほとんどいない額を1行で出さない
+  const live = (p) => p.kind === 'loan' ? [['家の修理や保険など', p.home], ['住まいのローン返済', p.loan]] : [[{ rent: '家賃など', own: '家の修理や保険など', mix: '住まい(家賃、修理、ローンをならした額)' }[p.kind], p.home + p.loan]];
   const bars = at('t-left');
   if (bars) {
     // 1行ずつ開け閉めでき、すぐ下にその家庭の家計簿が出る。いくつでも同時に開けて比べられる
-    const min = Math.min(...picked.map((p) => p.left)), max = Math.max(...picked.map((p) => p.left)), pct = (v) => v / (max - min) * 100;
+    const min = Math.min(...d.books.map((p) => p.left)), max = Math.max(...d.books.map((p) => p.left)), pct = (v) => v / (max - min) * 100;
     const book = (p) => {
       const box = el('div', null, 'book'), dl = el('dl'), row = (a, b, cls) => dl.append(el('dt', a, cls), el('dd', b, cls));
+      p.inc.forEach(([k, v]) => row(k, yen(v)));
+      row('税と社会保険料', '−' + yen(p.tax));
       row('手取り(1か月)', yen(p.net), 'top');
-      ITEMS.filter(([k]) => p[k]).forEach(([k, label]) => row(label, '−' + yen(p[k])));
+      [ITEMS[0], ...live(p), ...ITEMS.slice(1)].map(([k, v]) => typeof v === 'number' ? [k, v] : [v, p[k]]).filter(([, v]) => v).forEach(([label, v]) => row(label, '−' + yen(v)));
       row(p.left < 0 ? '足りない額' : '残る額', signed(p.left), 'sum');
-      box.append(dl, el('p', '約' + Math.round(p.hh / 1e4) + '万世帯。答えたのは約' + p.n.toLocaleString() + '世帯です。', 'muted'));
+      box.append(dl);
+      if (p.note) box.append(el('p', p.note, 'note'));
+      box.append(el('p', hh(p.hh) + '世帯。答えたのは約' + p.n.toLocaleString() + '世帯です。', 'muted'));
       return box;
     };
-    bars.replaceChildren(...picked.map((p, n) => {
+    const out = [];
+    d.books.forEach((p, n) => {
+      if (!n || d.books[n - 1].group !== p.group) out.push(el('h3', p.group));
       const item = el('details'), head = el('summary'), name = el('strong', p.name), row = el('span', null, 'row'), track = el('span', null, 'track'), i = el('i', null, p.left < 0 ? 'minus' : '');
-      item.open = n === 0; name.append(el('small', p.band));
+      item.id = 'b-' + p.id; item.open = n === 0; name.append(el('small', p.band));
       track.style.setProperty('--zero', pct(-min) + '%');
       i.style.left = pct((p.left < 0 ? p.left : 0) - min) + '%'; i.style.width = pct(Math.abs(p.left)) + '%';
       row.append(name, el('b', signed(p.left))); track.append(i); head.append(row, track); item.append(head, book(p));
-      return item;
-    }));
+      out.push(item);
+    });
+    bars.replaceChildren(...out);
+    root.querySelectorAll('a[data-book]').forEach((a) => a.addEventListener('click', () => { at('b-' + a.dataset.book).open = true; }));
+  }
+  const pref = at('t-pref');
+  if (pref) {
+    // 47都道府県。はじめは上と下の5つと全国平均だけ見せ、押すと全部出る
+    const sort = at('p-sort'), all = at('p-all'), KEYS = [['net', '手取り'], ['spend', '支出'], ['loan', 'ローン'], ['left', '残る額']];
+    const draw = () => {
+      const key = sort.value, open = all.getAttribute('aria-expanded') === 'true', rows = key === 'north' ? d.pref : [...d.pref].sort((a, b) => b[key] - a[key]);
+      const thead = el('thead'), hr = el('tr'), body = el('tbody');
+      ['', '', ...KEYS.map(([, l]) => l)].forEach((h, n) => hr.append(el('th', h, n > 1 ? 'num' : '')));
+      const line = (r, no, cls) => { const tr = el('tr', null, cls); tr.append(el('td', no, 'num'), el('td', r.name), ...KEYS.map(([k]) => el('td', man(r[k]), 'num' + (k === key ? ' on' : '')))); body.append(tr); };
+      line(d.japan, '', 'mean');
+      rows.forEach((r, n) => {
+        if (open || n < 5 || n >= rows.length - 5) line(r, key === 'north' ? '' : n + 1);
+        else if (n === 5) { const tr = el('tr'), td = el('td', '間の' + (rows.length - 10) + '都道府県は、下のボタンで出ます', 'muted'); td.colSpan = 6; tr.append(td); body.append(tr); }
+      });
+      thead.append(hr); pref.replaceChildren(thead, body); all.textContent = open ? '上と下の5つだけにする' : '47都道府県を全部見る';
+    };
+    sort.addEventListener('change', draw);
+    all.addEventListener('click', () => { all.setAttribute('aria-expanded', String(all.getAttribute('aria-expanded') !== 'true')); draw(); });
+    draw();
   }
   const table = (id, head, rows) => {
     const t = at(id); if (!t) return;
@@ -32,7 +62,9 @@ const tedori = (root, d) => {
     rows.forEach((r) => { const x = el('tr'); r.forEach((c, n) => x.append(el('td', c, n ? 'num' + (/^−/.test(c) && /円$/.test(c) && t.dataset.sign ? ' minus' : '') : ''))); body.append(x); });
     thead.append(tr); t.classList.add('data'); t.replaceChildren(thead, body);
   };
-  table('k-book', ['', ...picked.map((p) => p.name + '、' + p.band)], [['手取り', (p) => yen(p.net)], ...ITEMS.map(([k, l]) => [l, (p) => p[k] == null ? '数字なし' : yen(p[k])]), ['残る額', (p) => signed(p.left)], ['答えた世帯', (p) => '約' + p.n.toLocaleString()]].map(([l, f]) => [l, ...picked.map(f)]));
+  const few = (n) => '約' + n.toLocaleString() + (n < 100 ? '(少ない)' : '');
+  table('k-homes', ['', '手取り', '住まい', 'うちローン返済', 'ほかの支出', '残る額', '世帯の数', '答えた世帯'], d.homes.map((h) => [h.who + '、' + h.live, yen(h.net), yen(h.home + h.loan), h.kind === 'loan' ? yen(h.loan) : 'なし', yen(h.spend - h.home), signed(h.left), hh(h.hh), few(h.n)]));
+  table('k-pref', ['', '手取り', '支出', 'ローン返済', '残る額', '答えた世帯'], [d.japan, ...d.pref].map((r) => [r.name, yen(r.net), yen(r.spend), yen(r.loan), signed(r.left), few(r.n)]));
   const box = at('k-groups');
   if (box) box.replaceChildren(...d.types.map((t) => {
     const w = el('div', null, 'scroll'), tb = el('table', null, 'data'), body = el('tbody'), head = el('thead'), hr = el('tr');
@@ -41,5 +73,4 @@ const tedori = (root, d) => {
     tb.append(head, body); w.append(el('h3', t.name), tb); return w;
   }));
   table('k-elderly', ['', '手取り', '支出', '差'], d.elderly.map(([n, a, b]) => [n, yen(a), yen(b), signed(a - b)]));
-  table('k-rent', ['', '世帯の数', '家賃や地代', '支出の全体'], d.rent.map(([a, b, hh, r, s]) => [a + '、' + b, '約' + Math.round(hh / 1e4) + '万', yen(r), yen(s)]));
 };

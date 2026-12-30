@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>手元に残るお金: くわしい数字</title>
-<meta name="description" content="年収ごとの残る額、家賃、調査の食い違い、制度と実例の弱点、分からなかったこと、出どころ。">
+<meta name="description" content="住まいと年収ごとの残る額、47都道府県の数字、調査の食い違い、制度と実例の弱点、分からなかったこと、出どころ。">
 <link rel="stylesheet" href="../../assets/base.css">
-<link rel="stylesheet" href="../../assets/tedori.css?v=2">
+<link rel="stylesheet" href="../../assets/tedori.css?v=3">
 </head>
 <body>
 <main>
@@ -27,10 +27,11 @@
     </ul>
   </section>
 
-  <section id="kakeibo">
-    <h2>5つの家計簿</h2>
-    <div class="scroll"><table id="k-book"></table></div>
-    <p class="muted">1か月、1世帯当たり。2024年10月と11月の平均です。「そのほか」は、支出の全体から上の項目を引いた残りで、教育費の数字がない世帯の分も含みます。</p>
+  <section id="sumai">
+    <h2>住まい別の、残る額</h2>
+    <p>家賃やローンは、払う人と払わない人の差が大きい費用です。全員の平均では、だれも払っていないような額になります。たとえば、年収が低い、働いていない一人暮らしのローン返済は平均で月504円ですが、実際にローンがある人の返済は月約3.8万円です(働いていない一人暮らし、答えたのは約50世帯)。</p>
+    <div class="scroll"><table id="k-homes"></table></div>
+    <p class="muted">1か月、1世帯当たり。2024年10月と11月、すべての年収の平均です。「住まい」は、家賃、修理、保険、ローン返済の合計です。公営住宅は、都道府県や市区町村の住宅です。2人以上の世帯の「民間の賃貸」と「公営住宅」は、統計で「住まいのローンなし」に分けられた世帯です。</p>
   </section>
 
   <section id="nenshu">
@@ -44,12 +45,6 @@
     <div class="scroll"><table id="k-elderly" data-sign="1"></table></div>
     <p class="muted">ローンの返済は引いていません。75歳以上の一人暮らしは、収入がほぼ同じで支出が少ないため、残る形になります。暮らしに余裕があるからか、使うのを控えているからかは、この数字では分かりません。</p>
     <p>毎月の調査をまとめた「家計調査」(2025年)では、65歳以上で働いていない一人暮らしの不足は月29,980円です。調べ方と時期が違うため、このページの数字とはそろいません。年金との引き算は<a href="../../nenkin/">年金だけで暮らせるのか</a>にあります。</p>
-  </section>
-
-  <section id="yachin">
-    <h2>家賃は、平均に隠れる</h2>
-    <div class="scroll"><table id="k-rent"></table></div>
-    <p class="muted">2024年10月と11月。借りている人だけの手取りは、この表にはありません。そのため、借りている人の残る額は出せませんでした。</p>
   </section>
 
   <section id="hitsuyou">
@@ -73,9 +68,16 @@
   </section>
 
   <section id="chiiki">
-    <h2>地域の比べ方</h2>
-    <p>国土交通省の資料は、2人以上で働く世帯のうち、年収が真ん中の2割を都道府県ごとに比べています。資料で確かめられたのは順位だけで、金額は載っていません。</p>
-    <p>順位は安定しません。食費や住まいなどを引いた残りで、東京都は2019年の資料では42位、2024年は16位です。そのため、「どの県が豊かか」は書かず、本文では東京の順位の変わり方だけを使いました。</p>
+    <h2>都道府県の比べ方</h2>
+    <p>本文の比べ方は、2人以上で働く世帯の手取りの平均から、支出の平均と住まいのローン返済の平均を引いたものです。東京都の残る額は3位です。</p>
+    <p>国土交通省の比べ方では、東京都の順位はもっと下がります。食費や住まいなどを引いた残りで16位、さらに通勤の時間もお金に直して引くと34位です。違いは3つあります。</p>
+    <ul class="do">
+      <li>年収が真ん中の2割だけを比べている。</li>
+      <li>持ち家の人も、借りた場合の家賃に直して引いている。</li>
+      <li>支出の全部ではなく、食費、住まい、光熱水道だけを引いている。</li>
+    </ul>
+    <p>この資料で確かめられたのは順位だけで、金額は載っていません。順位も安定せず、食費や住まいなどを引いた残りで、東京都は2019年の資料では42位でした。どちらの比べ方でも、「どの県が豊かか」までは言えません。</p>
+    <details><summary>47都道府県の数字(円)</summary><div class="scroll"><table id="k-pref"></table></div></details>
   </section>
 
   <section id="jirei">
@@ -100,7 +102,8 @@
   <section id="fumei">
     <h2>分からなかったこと</h2>
     <ul class="do">
-      <li>借りている人と持ち家の人を分けた、残る額。</li>
+      <li>子どもの数や年収と、住まいの両方で分けた、残る額。</li>
+      <li>都道府県ごとの、収入が低い世帯だけの残る額。</li>
       <li>足りない分を、貯金、家族の助け、借り入れのどれで補っているか。</li>
       <li>一人暮らしや、ひとり親の、都道府県ごとの残る額。</li>
       <li>足りない人のうち、使える制度を使っていない人の数。</li>
@@ -111,7 +114,7 @@
   <section id="shutten">
     <h2>出どころ</h2>
     <ul class="do">
-      <li>総務省「2024年全国家計構造調査」<a href="https://www.e-stat.go.jp/dbview?sid=0004039912">世帯の形と年収ごとの家計</a>、<a href="https://www.e-stat.go.jp/dbview?sid=0004039871">住まいごとの家計</a>、<a href="https://www.stat.go.jp/data/zenkokukakei/2024/pdf/gaiyou1219.pdf">家計の結果の概要</a>、<a href="https://www.stat.go.jp/data/zenkokukakei/2024/pdf/gaiyou0828.pdf">所得と資産の結果の概要</a></li>
+      <li>総務省「2024年全国家計構造調査」<a href="https://www.e-stat.go.jp/dbview?sid=0004039912">世帯の形と年収ごとの家計</a>、<a href="https://www.e-stat.go.jp/dbview?sid=0004039871">住まいごとの家計</a>、<a href="https://www.e-stat.go.jp/dbview?sid=0004039889">母子世帯の家計</a>、<a href="https://www.e-stat.go.jp/dbview?sid=0004039875">働いていない一人暮らしの収入の内訳</a>、<a href="https://www.e-stat.go.jp/dbview?sid=0004039817">都道府県ごとの家計</a>、<a href="https://www.stat.go.jp/data/zenkokukakei/2024/pdf/gaiyou1219.pdf">家計の結果の概要</a>、<a href="https://www.stat.go.jp/data/zenkokukakei/2024/pdf/gaiyou0828.pdf">所得と資産の結果の概要</a></li>
       <li>厚生労働省「国民生活基礎調査」(2025年)<a href="https://www.mhlw.go.jp/toukei/saikin/hw/k-tyosa/k-tyosa25/dl/14.pdf">結果の概況</a></li>
       <li>総務省「家計調査」(2025年)<a href="https://www.stat.go.jp/data/kakei/2025np/pdf/summary.pdf">結果の概要</a></li>
       <li>厚生労働省「毎月勤労統計調査」<a href="https://www.mhlw.go.jp/toukei/itiran/roudou/monthly/r08/2610r/2610r.html">2026年10月分の確報</a></li>
@@ -125,7 +128,7 @@
   <footer><a href="../">まとめのページへ戻る</a> ・ <a href="../../kanri/">データの管理状況</a><span data-views="page" hidden> ・ 閲覧 <b></b>回</span></footer>
 </main>
 <script src="../../assets/views.js"></script>
-<script src="../../assets/tedori.js?v=2"></script>
+<script src="../../assets/tedori.js?v=3"></script>
 <script>
 fetch('../../data/tedori.json').then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); }).then((d) => tedori(document, d))
   .catch((e) => { console.error(e); document.getElementById('k-groups').textContent = 'データを読み込めませんでした。'; });
