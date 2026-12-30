@@ -63,7 +63,7 @@ const tedori = (root, d) => {
     thead.append(tr); t.classList.add('data'); t.replaceChildren(thead, body);
   };
   const few = (n) => '約' + n.toLocaleString() + (n < 100 ? '(少ない)' : '');
-  table('k-homes', ['', '手取り', '住まい', 'うちローン返済', 'ほかの支出', '残る額', '世帯の数', '答えた世帯'], d.homes.map((h) => [h.who + '、' + h.live, yen(h.net), yen(h.home + h.loan), h.kind === 'loan' ? yen(h.loan) : 'なし', yen(h.spend - h.home), signed(h.left), hh(h.hh), few(h.n)]));
+  table('k-homes', ['', '残る額', '手取り', '住まい', 'うちローン返済', 'ほかの支出', '世帯の数', '答えた世帯'], d.homes.map((h) => [h.who + '、' + h.live, signed(h.left), yen(h.net), yen(h.home + h.loan), h.kind === 'loan' ? yen(h.loan) : 'なし', yen(h.spend - h.home), hh(h.hh), few(h.n)]));
   table('k-pref', ['', '手取り', '支出', 'ローン返済', '残る額', '答えた世帯'], [d.japan, ...d.pref].map((r) => [r.name, yen(r.net), yen(r.spend), yen(r.loan), signed(r.left), few(r.n)]));
   const box = at('k-groups');
   if (box) box.replaceChildren(...d.types.map((t) => {
