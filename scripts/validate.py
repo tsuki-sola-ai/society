@@ -225,6 +225,23 @@ check(facts["max_per"] == f"{per[-1]:.1f}" and facts["min_per"] == f"{per[0]:.1f
 check(facts["bridge_share"] == str(round(bridge["of"] / (bridge["early"] + bridge["urgent"]))) and facts["tunnel_share"] == str(round(tunnel["of"] / (tunnel["early"] + tunnel["urgent"]))), "rokyuka: 何分の1かが文章と違う")
 check(facts["now50"] == str(rokyuka["kinds"][0]["now"]) and facts["y2040"] == str(rokyuka["kinds"][0]["y2040"]), "rokyuka: 50年以上の橋の割合が文章と違う")
 
+# 手元に残るお金: 引き算が合い、文章の結論(足りないのは働いていない一人暮らし、働く世帯の平均は残る)が今の数字で成り立つこと
+tedori = load("tedori.json")
+tt = {t["id"]: t for t in tedori["types"]}
+tg = lambda i, g: next(x for x in tt[i]["groups"] if x["g"] == g)
+for t in tedori["types"]:
+    for x in t["groups"]:
+        check(x["net"] - x["spend"] - x["loan"] == x["left"] and abs(x["income"] - x["tax"] - x["net"]) <= 2, f"tedori: {t['id']} の引き算が合わない")
+        check(sum(x[k] or 0 for k in ("food", "home", "util", "med", "move", "edu", "other")) == x["spend"], f"tedori: {t['id']} の費目の合計が支出と合わない")
+    check(t["pick"] == next(x["g"] for x in t["groups"] if x["g"] and x["n"] >= 100), f"tedori: {t['id']} の選び方が説明と違う")
+check(all(tg(i, 0)["left"] > 0 for i in tt if i != "nowork1") and tg("nowork1", 0)["left"] < 0, "tedori: 「働く世帯は平均では残り、働いていない一人暮らしは足りない」が成り立たない")
+low = tg("nowork1", 1)
+check((round(low["left"] / -1e4, 1), round(low["left"] * -12 / 1e4), round(low["hh"] / 1e4), round(low["hh"] / tedori["all_households"] * 100)) == (1.9, 23, 537, 10), "tedori: 足りない額か世帯の数が文章と違う")
+check(round(tedori["boshi"]["left"] / 1e4, 1) == 6.0 and tedori["boshi"]["net"] - tedori["boshi"]["spend"] == tedori["boshi"]["left"], "tedori: 母子世帯の残る額が文章と違う")
+
+old = [(net, spend) for _, net, spend in tedori["elderly"][1:]]
+check([round((a - b) / 1e3) for a, b in old] == [-30, 7] and round((old[0][1] - old[1][1]) / 1e3) == 34 and abs(old[0][0] / old[1][0] - 1) < 0.05, "tedori: 高齢の一人暮らしの年齢ごとの差が文章と違う")
+
 # 問いの台帳: 一覧と管理ページの元になる。ページとデータファイルが実在すること
 ROOT = DATA.parent
 questions = load("questions.json")

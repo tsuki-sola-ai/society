@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>手元に残るお金: くわしい数字</title>
+<meta name="description" content="年収ごとの残る額、家賃、調査の食い違い、制度と実例の弱点、分からなかったこと、出どころ。">
+<link rel="stylesheet" href="../../assets/base.css">
+<link rel="stylesheet" href="../../assets/tedori.css">
+</head>
+<body>
+<main>
+  <header>
+    <nav class="muted"><a href="../">← 手取りから暮らしの費用を引くと、いくら残るのか</a></nav>
+    <h1>くわしい数字</h1>
+  </header>
+
+  <section id="chosa">
+    <h2>どの調査で比べたか</h2>
+    <p>引き算の数字は、総務省の「全国家計構造調査」(2024年)から取りました。<strong>同じ世帯の収入と支出の両方を調べている</strong>ので、別々の人の平均どうしを引かずに済みます。</p>
+    <ul class="do">
+      <li>10月と11月だけの調査です。ボーナスと、ほかの月に多い出費は入っていません。</li>
+      <li>支出は「実際に使った額」です。足りていたか、我慢したかは分かりません。</li>
+      <li>自営業などの世帯は、手取りの数字がないので入れていません。</li>
+      <li>ローンの返済は、統計では「支出」に入っていません。このページでは別に引きました。</li>
+      <li>「苦しい」の割合と貯金の割合は、厚生労働省の「国民生活基礎調査」(2025年)です。調べた世帯も時期も違います。</li>
+    </ul>
+  </section>
+
+  <section id="kakeibo">
+    <h2>5つの家計簿</h2>
+    <div class="scroll"><table id="k-book"></table></div>
+    <p class="muted">1か月、1世帯当たり。2024年10月と11月の平均です。「そのほか」は、支出の全体から上の項目を引いた残りで、教育費の数字がない世帯の分も含みます。</p>
+  </section>
+
+  <section id="nenshu">
+    <h2>年収ごとの、残る額</h2>
+    <p>働く世帯は、働く世帯の年収を低い順に5つに分けています。働いていない世帯は、すべての世帯を5つに分けた区切りです。答えた世帯が少ない行は、ぶれが大きくなります。</p>
+    <div id="k-groups" style="display:flex;flex-direction:column;gap:24px"></div>
+  </section>
+
+  <section id="koureisha">
+    <h2>高齢の世帯</h2>
+    <div class="scroll"><table id="k-elderly" data-sign="1"></table></div>
+    <p class="muted">ローンの返済は引いていません。75歳以上の一人暮らしは、収入がほぼ同じで支出が少ないため、残る形になります。暮らしに余裕があるからか、使うのを控えているからかは、この数字では分かりません。</p>
+    <p>毎月の調査をまとめた「家計調査」(2025年)では、65歳以上で働いていない一人暮らしの不足は月29,980円です。調べ方と時期が違うため、このページの数字とはそろいません。年金との引き算は<a href="../../nenkin/">年金だけで暮らせるのか</a>にあります。</p>
+  </section>
+
+  <section id="yachin">
+    <h2>家賃は、平均に隠れる</h2>
+    <div class="scroll"><table id="k-rent"></table></div>
+    <p class="muted">2024年10月と11月。借りている人だけの手取りは、この表にはありません。そのため、借りている人の残る額は出せませんでした。</p>
+  </section>
+
+  <section id="hitsuyou">
+    <h2>「必要な額」と比べると</h2>
+    <p>労働組合の全労連は、25歳の一人暮らしが普通に暮らすのに必要な額を試算しています。税などを除いた暮らしの費用は、2026年に計算し直した分で、東京都北区が月207,320円、高知市が212,753円です。家賃は東京のほうが2万円以上高いのに、合計はほとんど変わりません。</p>
+    <p>年収350万円より低い、働く一人暮らしの支出は月156,943円です。試算より約5万円少ない暮らしをしています。</p>
+    <p class="muted">賃上げを求める労働組合の試算です。国が出した「普通に暮らすのに必要な額」は、見つけられませんでした。国の最低限の基準は<a href="../../hogo/">生活保護のページ</a>にあります。年齢や住まいもそろっていないので、目安として見てください。</p>
+  </section>
+
+  <section id="hinkon">
+    <h2>貧困率が2つある</h2>
+    <div class="scroll"><table class="stack">
+      <thead><tr><th>だれ</th><th>総務省(2024年)</th><th>厚生労働省(2024年の所得)</th></tr></thead>
+      <tbody>
+        <tr><td>全体</td><td data-l="総務省">11.3%(2019年は11.2%)</td><td data-l="厚生労働省">15.0%</td></tr>
+        <tr><td>子ども</td><td data-l="総務省">8.3%(2019年は10.3%)</td><td data-l="厚生労働省">11.0%</td></tr>
+        <tr><td>大人1人と子どもの世帯</td><td data-l="総務省">48.9%</td><td data-l="厚生労働省">44.7%</td></tr>
+      </tbody>
+    </table></div>
+    <p class="muted">手取りを世帯の人数で調整し、真ん中の人の半分に届かない人の割合です。調べた世帯が違うため、数字が合いません。どちらでも、大人1人で子どもを育てる世帯は4割を超えます。</p>
+  </section>
+
+  <section id="chiiki">
+    <h2>地域の比べ方</h2>
+    <p>国土交通省の資料は、2人以上で働く世帯のうち、年収が真ん中の2割を都道府県ごとに比べています。資料で確かめられたのは順位だけで、金額は載っていません。</p>
+    <p>順位は安定しません。食費や住まいなどを引いた残りで、東京都は2019年の資料では42位、2024年は16位です。そのため、「どの県が豊かか」は書かず、本文では東京の順位の変わり方だけを使いました。</p>
+  </section>
+
+  <section id="jirei">
+    <h2>制度と実例、その弱点</h2>
+    <table class="stack">
+      <thead><tr><th>何を</th><th>分かっていること</th><th>弱点</th></tr></thead>
+      <tbody>
+        <tr><td>年金生活者支援給付金</td><td data-l="分かること">2026年度の基準は月5,620円。老齢の年金の分は約450万件(2025年3月)。</td><td data-l="弱点">同じ世帯の全員が住民税非課税で、年金などの収入が約83万円以下という条件がある。</td></tr>
+        <tr><td>児童扶養手当</td><td data-l="分かること">子ども1人で月48,050円まで。2人目からは11,350円まで足される。受給者は約78万人(2024年度末)。</td><td data-l="弱点">子ども1人なら、年収190万円を超えると減り、385万円で止まる(目安)。</td></tr>
+        <tr><td>法定養育費</td><td data-l="分かること">子ども1人につき月2万円。2026年4月1日から後の離婚が対象。</td><td data-l="弱点">それより前に離婚した人には使えない。相手に払う力がないと受け取れない。</td></tr>
+        <tr><td>明石市の養育費の支援</td><td data-l="分かること">市が1か月分を、子ども1人5万円まで立て替えた(2020年)。市が間に入ると、相手が自分から払った例が約3分の1あった。</td><td data-l="弱点">約300人分の見込みに、申し込みは23件、子ども32人分(2021年3月まで)。立て替えは1か月分だけ。</td></tr>
+        <tr><td>就業者負担軽減支援金</td><td data-l="分かること">2026年12月に法律が成立。2027年度から年1回。</td><td data-l="弱点">額と年収の条件は、これから政令で決まる。2027年度と2028年度は最大で年2.5万円ほどと報じられている。</td></tr>
+        <tr><td>住居確保給付金</td><td data-l="分かること">仕事を失った人などの家賃を、決まった期間だけ支える。新しい決定は、2020年度の13万8,342件から、2024年度は7,081件に減った。</td><td data-l="弱点">働いていて収入が低いままの人の、長い支えにはならない。</td></tr>
+        <tr><td>大学の授業料の支援</td><td data-l="分かること">子どもを3人以上扶養する世帯は、2025年度から年収の条件がない。そのほかは年収約380万円までが中心。</td><td data-l="弱点">子ども2人で年収690万円以上の家庭は、多くが対象の外になる。</td></tr>
+        <tr><td>イギリスの働く人への給付</td><td data-l="分かること">2000年代の給付の拡充と、仕事を探す条件を合わせて、働くひとり親が10万人以上増えた。</td><td data-l="弱点">増えた仕事の多くは短時間。給付を受けながら、低い賃金の仕事を続ける人が多い。</td></tr>
+        <tr><td>フィンランドの住宅手当</td><td data-l="分かること">手当を1ユーロ増やしても、家賃の上昇は約0.01ユーロだったという研究がある。</td><td data-l="弱点">2024年4月から手当を減らした。国の研究所は、2024年と2025年の給付の見直し全体で、低所得の人が約11万人増えると見積もった。</td></tr>
+      </tbody>
+    </table>
+    <p class="muted">外国の結果が、日本でも同じになるとは限りません。家賃や雇用の仕組みが違います。</p>
+  </section>
+
+  <section id="fumei">
+    <h2>分からなかったこと</h2>
+    <ul class="do">
+      <li>借りている人と持ち家の人を分けた、残る額。</li>
+      <li>足りない分を、貯金、家族の助け、借り入れのどれで補っているか。</li>
+      <li>一人暮らしや、ひとり親の、都道府県ごとの残る額。</li>
+      <li>足りない人のうち、使える制度を使っていない人の数。</li>
+      <li>日本の家賃の補助の総額。OECDの比較では、日本は「数字がない」とされています。</li>
+    </ul>
+  </section>
+
+  <section id="shutten">
+    <h2>出どころ</h2>
+    <ul class="do">
+      <li>総務省「2024年全国家計構造調査」<a href="https://www.e-stat.go.jp/dbview?sid=0004039912">世帯の形と年収ごとの家計</a>、<a href="https://www.e-stat.go.jp/dbview?sid=0004039871">住まいごとの家計</a>、<a href="https://www.stat.go.jp/data/zenkokukakei/2024/pdf/gaiyou1219.pdf">家計の結果の概要</a>、<a href="https://www.stat.go.jp/data/zenkokukakei/2024/pdf/gaiyou0828.pdf">所得と資産の結果の概要</a></li>
+      <li>厚生労働省「国民生活基礎調査」(2025年)<a href="https://www.mhlw.go.jp/toukei/saikin/hw/k-tyosa/k-tyosa25/dl/14.pdf">結果の概況</a></li>
+      <li>総務省「家計調査」(2025年)<a href="https://www.stat.go.jp/data/kakei/2025np/pdf/summary.pdf">結果の概要</a></li>
+      <li>厚生労働省「毎月勤労統計調査」<a href="https://www.mhlw.go.jp/toukei/itiran/roudou/monthly/r08/2610r/2610r.html">2026年10月分の確報</a></li>
+      <li>国土交通省<a href="https://www.mlit.go.jp/policy/shingikai/content/001979872.pdf">都道府県別の経済的豊かさ(国土審議会の資料、15ページ)</a>、<a href="https://www.mlit.go.jp/policy/shingikai/content/001845892.xlsx">2019年の同じ資料の元データ</a></li>
+      <li>制度: <a href="https://www.mhlw.go.jp/content/12500000/001757626.pdf">年金生活者支援給付金</a>、<a href="https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/0a870592-1814-4b21-bf56-16f06080c594/0f69b7f8/20260424_policies_hitori-oya_112.pdf">児童扶養手当</a>、<a href="https://www.gov-online.go.jp/article/202607/entry-11412.html">法定養育費</a>、<a href="https://www.moj.go.jp/content/001388754.pdf">養育費を受け取っている割合</a>、<a href="https://www.cas.go.jp/jp/seisaku/kokuminkaigi/contents/20260915/01_siryou1.pdf">就業者負担軽減支援金の大綱</a>、<a href="https://www.mhlw.go.jp/content/001521637.pdf">住居確保給付金の件数</a>、<a href="https://www.mext.go.jp/content/202604010-mxt_shuukyo03-100002595_1.pdf">高校の授業料の支援</a>、<a href="https://www.mext.go.jp/a_menu/koutou/hutankeigen/index.htm">大学の授業料の支援</a></li>
+      <li>実例: <a href="https://www.moj.go.jp/content/001349383.pdf">明石市</a>、<a href="https://ifs.org.uk/news/decades-benefit-reforms-have-pushed-more-people-work-very-often-part-time-low-paid-work-little">イギリス(財政研究所)</a>、<a href="https://webfs.oecd.org/Els-com/Affordable_Housing_Database/PH3-3-Recipients-payment-rates-housing-allowances.pdf">家賃の補助を受ける割合(OECD)</a>、<a href="https://www.doria.fi/bitstream/handle/10024/185961/vatt-working-papers-149-the-incidence-of-housing-allowances--quasi-experimental-evidence.pdf">フィンランドの家賃の研究</a>、<a href="https://www.kela.fi/news/cuts-in-general-housing-allowances-and-unemployment-benefits-will-impact-around-500-000-of-kela-s-customers-starting-from-1-april-2024">フィンランドの手当の見直し</a>、<a href="https://yle.fi/a/74-20256304">見直しの影響の見積もり(フィンランドの公共放送)</a></li>
+      <li>全労連<a href="https://www.zenroren.gr.jp/wordpress/wp-content/uploads/2026/07/202600706%E3%80%80%E5%85%A8%E5%8A%B4%E9%80%A3HP%E7%94%A8%E3%80%80%E6%9C%80%E4%BD%8E%E7%94%9F%E8%A8%88%E8%B2%BB%E8%AA%BF%E6%9F%BB%E7%B7%8F%E6%8B%AC%E8%A1%A8%EF%BC%88%E5%9F%BA%E6%9C%AC%EF%BC%89.pdf">最低生計費調査の一覧</a></li>
+    </ul>
+  </section>
+
+  <footer><a href="../">まとめのページへ戻る</a> ・ <a href="../../kanri/">データの管理状況</a><span data-views="page" hidden> ・ 閲覧 <b></b>回</span></footer>
+</main>
+<script src="../../assets/views.js"></script>
+<script src="../../assets/tedori.js"></script>
+<script>
+fetch('../../data/tedori.json').then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); }).then((d) => tedori(document, d))
+  .catch((e) => { console.error(e); document.getElementById('k-groups').textContent = 'データを読み込めませんでした。'; });
+</script>
+<script data-goatcounter="https://tsuki-sola.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>

@@ -240,6 +240,148 @@
     ]
   },
   {
+    "id": "tedori",
+    "category": "年金と暮らし",
+    "title": "手取りから暮らしの費用を引くと、いくら残るのか",
+    "conclusion": "働く世帯は、平均では残ります。はっきり足りないのは、働いていない一人暮らしです。",
+    "summary": "手取りから食費、住まい、教育費などを世帯の形ごとに引き算し、だれがいくら足りないのか、どこを変えられるのかをまとめました。",
+    "url": "tedori/",
+    "sources": [
+      {
+        "name": "全国家計構造調査",
+        "publisher": "総務省統計局",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0004039912",
+        "frequency": "5年に1回",
+        "method": "手動",
+        "data": "世帯の形と年収ごとの手取りと支出、家賃、貧困率",
+        "file": "data/tedori.json",
+        "as_of": "2024年10月と11月",
+        "source_id": "kakei_kouzou"
+      },
+      {
+        "name": "国民生活基礎調査の概況",
+        "publisher": "厚生労働省",
+        "url": "https://www.mhlw.go.jp/toukei/saikin/hw/k-tyosa/k-tyosa25/dl/03.pdf",
+        "frequency": "年1回(7月ごろ)",
+        "method": "手動",
+        "data": "生活が苦しいと答えた割合、貯金がない割合、貧困率",
+        "file": "tedori/index.html",
+        "as_of": "2025年調査",
+        "source_id": "k_tyosa"
+      },
+      {
+        "name": "家計調査(家計収支編) 結果の概要",
+        "publisher": "総務省統計局",
+        "url": "https://www.stat.go.jp/data/kakei/2025np/pdf/summary.pdf",
+        "frequency": "年1回(2月ごろ)",
+        "method": "手動",
+        "data": "高齢の一人暮らしの不足",
+        "file": "tedori/kuwashiku/index.html",
+        "as_of": "2025年平均",
+        "source_id": "kakei_chosa"
+      },
+      {
+        "name": "都道府県別の経済的豊かさ",
+        "publisher": "国土交通省",
+        "url": "https://www.mlit.go.jp/policy/shingikai/content/001979872.pdf",
+        "frequency": "5年に1回ほど",
+        "method": "手動",
+        "data": "東京都の順位",
+        "file": "tedori/index.html",
+        "as_of": "2024年",
+        "source_id": "yutakasa"
+      },
+      {
+        "name": "毎月勤労統計調査(実質賃金)",
+        "publisher": "厚生労働省",
+        "url": "https://www.mhlw.go.jp/toukei/itiran/roudou/monthly/r08/2610r/2610r.html",
+        "frequency": "毎月(年2回確かめる)",
+        "method": "手動",
+        "data": "物価の伸びを引いた賃金の動き",
+        "file": "tedori/index.html",
+        "as_of": "2026年10月",
+        "source_id": "maikin"
+      },
+      {
+        "name": "年金生活者支援給付金の概要",
+        "publisher": "厚生労働省",
+        "url": "https://www.mhlw.go.jp/content/12500000/001757626.pdf",
+        "frequency": "年1回(4月)",
+        "method": "手動",
+        "data": "給付の月額と条件",
+        "file": "tedori/index.html",
+        "as_of": "2026年度",
+        "source_id": "shien_kyufukin"
+      },
+      {
+        "name": "ひとり親家庭等の支援について(児童扶養手当)",
+        "publisher": "こども家庭庁",
+        "url": "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/0a870592-1814-4b21-bf56-16f06080c594/0f69b7f8/20260424_policies_hitori-oya_112.pdf",
+        "frequency": "年1回(4月)",
+        "method": "手動",
+        "data": "手当の月額と条件",
+        "file": "tedori/index.html",
+        "as_of": "2026年度",
+        "source_id": "fuyou_teate"
+      },
+      {
+        "name": "全国ひとり親世帯等調査(養育費)",
+        "publisher": "厚生労働省(法務省の資料)",
+        "url": "https://www.moj.go.jp/content/001388754.pdf",
+        "frequency": "5年に1回ほど",
+        "method": "手動",
+        "data": "養育費を受け取っている割合",
+        "file": "tedori/index.html",
+        "as_of": "2021年11月",
+        "source_id": "youikuhi"
+      },
+      {
+        "name": "就業者負担軽減支援金の導入に関する大綱",
+        "publisher": "内閣官房",
+        "url": "https://www.cas.go.jp/jp/seisaku/kokuminkaigi/contents/20260915/01_siryou1.pdf",
+        "frequency": "決まったとき",
+        "method": "手動",
+        "data": "新しい給付の対象と、残っている検討",
+        "file": "tedori/index.html",
+        "as_of": "2026年9月",
+        "source_id": "shugyo_shien"
+      },
+      {
+        "name": "住居確保給付金の支給実績",
+        "publisher": "厚生労働省",
+        "url": "https://www.mhlw.go.jp/content/001521637.pdf",
+        "frequency": "年1回",
+        "method": "手動",
+        "data": "家賃の給付の件数",
+        "file": "tedori/index.html",
+        "as_of": "2024年度",
+        "source_id": "jukyo_kakuho"
+      },
+      {
+        "name": "高校と大学の授業料の支援",
+        "publisher": "文部科学省",
+        "url": "https://www.mext.go.jp/content/202604010-mxt_shuukyo03-100002595_1.pdf",
+        "frequency": "年1回(4月)",
+        "method": "手動",
+        "data": "授業料の支援の条件",
+        "file": "tedori/index.html",
+        "as_of": "2026年度",
+        "source_id": "gakuhi_shien"
+      },
+      {
+        "name": "家賃、養育費、給付の実例と、必要な額の試算",
+        "publisher": "OECD、各国の機関、法務省、全労連",
+        "url": "https://webfs.oecd.org/Els-com/Affordable_Housing_Database/PH3-3-Recipients-payment-rates-housing-allowances.pdf",
+        "frequency": "不定期",
+        "method": "手動",
+        "data": "国内外の実例と、必要な額の試算",
+        "file": "tedori/kuwashiku/index.html",
+        "as_of": "項目ごとに異なる",
+        "source_id": "tedori_jirei"
+      }
+    ]
+  },
+  {
     "id": "seiken",
     "category": "政治と制度",
     "title": "暮らしが苦しい人が多いのに、なぜ政権は変わらないのか",
