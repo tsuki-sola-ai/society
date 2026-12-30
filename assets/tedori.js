@@ -4,27 +4,26 @@ const tedori = (root, d) => {
   const yen = (v) => Math.round(v).toLocaleString('ja-JP') + '円', signed = (v) => (v < 0 ? '−' : '+') + Math.abs(Math.round(v)).toLocaleString('ja-JP') + '円';
   const picked = d.types.map((t) => ({ ...t.groups.find((g) => g.g === t.pick), id: t.id, name: t.name }));
   const ITEMS = [['food', '食費'], ['home', '家賃や住まいの修理'], ['util', '電気、ガス、水道'], ['edu', '教育費'], ['med', '医療費'], ['move', '交通と通信'], ['other', 'そのほか(服、日用品、付き合いなど)'], ['loan', '住まいのローン返済']];
-  const bars = at('t-left'), book = at('t-book');
+  const bars = at('t-left');
   if (bars) {
-    const min = Math.min(...picked.map((p) => p.left)), max = Math.max(...picked.map((p) => p.left)), span = max - min, pct = (v) => v / span * 100;
-    const show = (p) => {
-      bars.querySelectorAll('button').forEach((b) => b.setAttribute('aria-pressed', b.dataset.id === p.id));
-      const dl = el('dl'), row = (a, b, cls) => dl.append(el('dt', a, cls), el('dd', b, cls));
+    // 1行ずつ開け閉めでき、すぐ下にその家庭の家計簿が出る。いくつでも同時に開けて比べられる
+    const min = Math.min(...picked.map((p) => p.left)), max = Math.max(...picked.map((p) => p.left)), pct = (v) => v / (max - min) * 100;
+    const book = (p) => {
+      const box = el('div', null, 'book'), dl = el('dl'), row = (a, b, cls) => dl.append(el('dt', a, cls), el('dd', b, cls));
       row('手取り(1か月)', yen(p.net), 'top');
       ITEMS.filter(([k]) => p[k]).forEach(([k, label]) => row(label, '−' + yen(p[k])));
       row(p.left < 0 ? '足りない額' : '残る額', signed(p.left), 'sum');
-      book.replaceChildren(el('h3', p.name + 'の家計簿'), dl, el('p', p.band + '。約' + (p.hh >= 1e6 ? Math.round(p.hh / 1e4) : (p.hh / 1e4).toFixed(0)) + '万世帯。答えたのは約' + p.n.toLocaleString() + '世帯です。', 'muted'));
+      box.append(dl, el('p', '約' + Math.round(p.hh / 1e4) + '万世帯。答えたのは約' + p.n.toLocaleString() + '世帯です。', 'muted'));
+      return box;
     };
-    bars.replaceChildren(...picked.map((p) => {
-      const b = el('button'), name = el('strong', p.name), track = el('span', null, 'track'), i = el('i', null, p.left < 0 ? 'minus' : '');
-      b.type = 'button'; b.dataset.id = p.id; name.append(el('small', p.band));
+    bars.replaceChildren(...picked.map((p, n) => {
+      const item = el('details'), head = el('summary'), name = el('strong', p.name), row = el('span', null, 'row'), track = el('span', null, 'track'), i = el('i', null, p.left < 0 ? 'minus' : '');
+      item.open = n === 0; name.append(el('small', p.band));
       track.style.setProperty('--zero', pct(-min) + '%');
       i.style.left = pct((p.left < 0 ? p.left : 0) - min) + '%'; i.style.width = pct(Math.abs(p.left)) + '%';
-      const row = el('span', null, 'row'); row.append(name, el('b', signed(p.left)));
-      track.append(i); b.append(row, track); b.onclick = () => show(p);
-      return b;
+      row.append(name, el('b', signed(p.left))); track.append(i); head.append(row, track); item.append(head, book(p));
+      return item;
     }));
-    show(picked[0]);
   }
   const table = (id, head, rows) => {
     const t = at(id); if (!t) return;

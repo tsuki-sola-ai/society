@@ -6,7 +6,7 @@
 <title>手取りから暮らしの費用を引くと、いくら残るのか</title>
 <meta name="description" content="手取りから食費、住まい、教育、医療などを引くと、だれにいくら残り、だれがいくら足りないのか。世帯の形と地域ごとに、公的統計で引き算します。">
 <link rel="stylesheet" href="../assets/base.css">
-<link rel="stylesheet" href="../assets/tedori.css">
+<link rel="stylesheet" href="../assets/tedori.css?v=2">
 </head>
 <body>
 <main>
@@ -27,9 +27,8 @@
 
   <section id="nokori">
     <h2>世帯の形ごとに、引き算してみる</h2>
-    <p>1か月の手取りから、暮らしの支出と住まいのローン返済を引きました。年収が低めの家庭どうしです。押すと家計簿が出ます。</p>
+    <p>1か月の手取りから、暮らしの支出と住まいのローン返済を引きました。年収が低めの家庭どうしです。押すと、すぐ下に家計簿が開きます。</p>
     <div class="left" id="t-left"></div>
-    <div class="book" id="t-book" aria-live="polite"></div>
     <p class="muted">2024年10月と11月の平均です。ボーナスの月は入っていないので、働く世帯の残りは少なめに出ます。年収が低いほうから見て、答えた世帯が100以上あるグループを選びました。ほかの年収の数字は<a href="kuwashiku/#nenshu">くわしい数字</a>にあります。</p>
   </section>
 
@@ -110,7 +109,7 @@
   <footer>出典は総務省「全国家計構造調査」、厚生労働省「国民生活基礎調査」などです。くわしくは<a href="kuwashiku/#shutten">出どころ</a>にあります。<br><a href="../">問いの一覧</a> ・ <a href="../kanri/">データの管理状況</a><span data-views="page" hidden> ・ 閲覧 <b></b>回</span></footer>
 </main>
 <script src="../assets/views.js"></script>
-<script src="../assets/tedori.js"></script>
+<script src="../assets/tedori.js?v=2"></script>
 <script>
 fetch('../data/tedori.json').then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); }).then((d) => tedori(document, d))
   .catch((e) => { console.error(e); document.getElementById('t-left').textContent = 'データを読み込めませんでした。'; });
