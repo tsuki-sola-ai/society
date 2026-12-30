@@ -15,8 +15,13 @@ footer{font-size:13px;color:var(--muted)}
 .list{display:flex;flex-direction:column;gap:12px;margin:0;padding:0;list-style:none}
 .item{display:block;background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:18px 20px;text-decoration:none}
 .item:hover{border-color:var(--c0)}
-.item h2{font-family:"Hiragino Mincho ProN","Noto Serif JP","Yu Mincho",serif;font-weight:400;font-size:22px}
+.item h3{font-family:"Hiragino Mincho ProN","Noto Serif JP","Yu Mincho",serif;font-weight:400;font-size:22px;line-height:1.5;margin:0}
 .item p{margin-top:6px}
+.groups{display:flex;flex-direction:column;gap:40px}
+.groups h2{border-bottom:2px solid var(--c0);padding-bottom:6px;margin-bottom:14px}
+.item.small{margin-left:20px;padding:12px 16px}
+.item.small h3{font-size:17px}
+.item.small p{margin-top:2px}
 .scroll{overflow-x:auto}
 table{border-collapse:collapse;width:100%;font-size:14px;line-height:1.6}
 th,td{text-align:left;vertical-align:top;padding:10px 12px;border-bottom:1px solid var(--line)}

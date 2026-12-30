@@ -15,9 +15,7 @@
     <p class="muted" data-views="TOTAL" hidden></p>
   </header>
 
-  <section>
-    <ul class="list" id="questions"><li class="muted">読み込み中…</li></ul>
-  </section>
+  <div class="groups" id="questions"><p class="muted">読み込み中…</p></div>
 
   <footer><a href="kanri/">データの管理状況</a> ・ データと取得コードは <a href="https://github.com/tsuki-sola-ai/society">GitHub</a> で公開しています。<br>見られた回数の集計には GoatCounter を使っています。クッキーは使わず、個人を特定できる情報は集めていません。広告などを止めるブラウザーで見た分は、回数に入らないことがあります。</footer>
 </main>
@@ -25,19 +23,27 @@
 <script src="assets/views.js"></script>
 <script>
 fetch('data/questions.json').then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); }).then((questions) => {
-  const list = document.getElementById('questions');
-  list.replaceChildren(...questions.map((q) => {
+  const make = (tag, cls, text) => { const e = document.createElement(tag); e.className = cls; e.textContent = text; return e; };
+  const card = (q) => {
     const li = document.createElement('li');
-    const a = document.createElement('a'); a.className = 'item'; a.href = q.url;
-    const h = document.createElement('h2'); h.textContent = q.title;
-    const p = document.createElement('p'); p.textContent = q.conclusion;
-    const v = document.createElement('p'); v.className = 'muted'; v.hidden = true;
-    a.append(h, p, v); li.append(a);
+    const a = make('a', q.detail ? 'item small' : 'item', ''); a.href = q.url;
+    const v = make('p', 'muted', ''); v.hidden = true;
+    a.append(make('h3', '', q.title), ...(q.detail ? [] : [make('p', '', q.conclusion)]), v); li.append(a);
     if (window.viewCount) window.viewCount(new URL(q.url, location.href).pathname).then((n) => { if (n != null) { v.textContent = '見られた回数 ' + n.toLocaleString() + '回'; v.hidden = false; } });
     return li;
+  };
+  // 分類は data/questions.json の category。初めて出てきた順に見出しを並べる。detail のページは、分類の中の下に小さく置く
+  const groups = new Map();
+  questions.forEach((q) => { const c = q.category || 'そのほか'; groups.set(c, [...(groups.get(c) || []), q]); });
+  document.getElementById('questions').replaceChildren(...[...groups].map(([name, qs]) => {
+    const section = document.createElement('section');
+    const ul = make('ul', 'list', '');
+    ul.append(...[...qs.filter((q) => !q.detail), ...qs.filter((q) => q.detail)].map(card));
+    section.append(make('h2', '', name), ul);
+    return section;
   }));
 }).catch(() => {
-  document.getElementById('questions').innerHTML = '<li class="muted">一覧を読み込めませんでした。</li>';
+  document.getElementById('questions').innerHTML = '<p class="muted">一覧を読み込めませんでした。</p>';
 });
 </script>
 <script data-goatcounter="https://tsuki-sola.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
