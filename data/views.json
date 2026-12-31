@@ -1,21 +1,23 @@
 {
- "asof": "2026-12-30T08:41+09:00",
- "total": 19,
+ "asof": "2026-12-31T10:45+09:00",
+ "total": 21,
  "pages": {
   "/society": 9,
   "/society/hogo": 1,
   "/society/nenkin": 4,
   "/society/nenkin/chiiki": 1,
   "/society/nenkin/kuwashiku": 0,
-  "/society/rokyuka": 1,
+  "/society/rokyuka": 2,
   "/society/rokyuka/hoka": 0,
   "/society/rokyuka/jitsurei": 0,
   "/society/rokyuka/kuwashiku": 0,
   "/society/seiken": 0,
-  "/society/seiken/houritsu": 0,
+  "/society/seiken/houritsu": 1,
   "/society/seiken/michinori": 0,
   "/society/seiken/seiseki": 0,
   "/society/seiken/shikumi": 0,
+  "/society/tedori": 0,
+  "/society/tedori/kuwashiku": 0,
   "/society/tsumitate": 3
  }
 }
