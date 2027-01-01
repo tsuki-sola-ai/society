@@ -6,7 +6,7 @@
 <title>手元に残るお金: くわしい数字</title>
 <meta name="description" content="住まいと年収ごとの残る額、47都道府県の数字、調査の食い違い、制度と実例の弱点、分からなかったこと、出どころ。">
 <link rel="stylesheet" href="../../assets/base.css">
-<link rel="stylesheet" href="../../assets/tedori.css?v=5">
+<link rel="stylesheet" href="../../assets/tedori.css?v=6">
 </head>
 <body>
 <main>
@@ -31,7 +31,7 @@
     <h2>住まい別の、残る額</h2>
     <p>家賃やローンは、払う人と払わない人の差が大きい費用です。全員の平均では、だれも払っていないような額になります。たとえば、年収が低い、働いていない一人暮らしのローン返済は平均で月504円ですが、実際にローンがある人の返済は月約3.8万円です(働いていない一人暮らし、答えたのは約50世帯)。</p>
     <div class="scroll"><table id="k-homes"></table></div>
-    <p class="muted">1か月、1世帯当たり。2024年10月と11月、すべての年収の平均です。「住まい」は、家賃、修理、保険、ローン返済の合計です。公営住宅は、都道府県や市区町村の住宅です。2人以上の世帯の「民間の賃貸」と「公営住宅」は、統計で「住まいのローンなし」に分けられた世帯です。</p>
+    <p class="muted">1か月、1世帯当たり。2024年10月と11月、すべての年収の平均です。「住まい」は、家賃、修理、保険、ローン返済の合計です。ローンを返済中ではない行にも、ローン返済の平均がわずかに入っています(5円から4,248円)。統計の「支出」(消費支出)にローン返済は入らないので、ここで足しました。公営住宅は、都道府県や市区町村の住宅です。2人以上の世帯の「民間の賃貸」と「公営住宅」は、統計で「住まいのローンなし」に分けられた世帯です。</p>
   </section>
 
   <section id="nenshu">
@@ -142,7 +142,7 @@
   <footer><a href="../">まとめのページへ戻る</a> ・ <a href="../../kanri/">データの管理状況</a><span data-views="page" hidden> ・ 閲覧 <b></b>回</span></footer>
 </main>
 <script src="../../assets/views.js"></script>
-<script src="../../assets/tedori.js?v=5"></script>
+<script src="../../assets/tedori.js?v=6"></script>
 <script>
 fetch('../../data/tedori.json').then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); }).then((d) => tedori(document, d))
   .catch((e) => { console.error(e); document.getElementById('k-groups').textContent = 'データを読み込めませんでした。'; });

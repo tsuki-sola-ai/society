@@ -5,19 +5,24 @@ const tedori = (root, d) => {
   const man = (v) => (v < 0 ? '−' : '') + (Math.abs(v) / 1e4).toFixed(1), hh = (v) => '約' + (v / 1e4).toFixed(v < 1e6 ? 1 : 0).replace('.0', '') + '万';
   const ITEMS = [['food', '食費'], ['util', '電気、ガス、水道'], ['edu', '教育費'], ['med', '医療費'], ['move', '交通と通信'], ['other', 'そのほか(服、日用品、付き合いなど)']];
   // 住まいの行は、住まい方で変える。借りている人のローンのように、払う人がほとんどいない額を1行で出さない
-  const live = (p) => p.kind === 'loan' ? [['家の修理や保険など', p.home], ['住まいのローン返済', p.loan]] : [[{ rent: '家賃など', own: '家の修理や保険など', mix: '住まい(家賃、修理、ローンをならした額)' }[p.kind], p.home + p.loan]];
+  const live = (p) => p.kind === 'loan' ? [['家の修理や保険など', p.home], ['住まいのローン返済', p.loan]] : [[{ rent: '家賃など', own: '家の修理や保険など', mix: '住まい(家賃、修理、ローン返済をならした額)' }[p.kind], p.home + p.loan]];
   const bars = at('t-left');
   if (bars) {
     // 1行ずつ開け閉めでき、すぐ下にその家庭の家計簿が出る。いくつでも同時に開けて比べられる
     const min = Math.min(...d.books.map((p) => p.left)), max = Math.max(...d.books.map((p) => p.left)), pct = (v) => v / (max - min) * 100;
     const book = (p) => {
-      const box = el('div', null, 'book'), dl = el('dl'), row = (a, b, cls) => dl.append(el('dt', a, cls), el('dd', b, cls));
-      p.inc.forEach(([k, v]) => row(k, yen(v)));
-      row('税と社会保険料', '−' + yen(p.tax));
-      row('手取り(1か月)', yen(p.net), 'top');
-      [ITEMS[0], ...live(p), ...ITEMS.slice(1)].map(([k, v]) => typeof v === 'number' ? [k, v] : [v, p[k]]).filter(([, v]) => v).forEach(([label, v]) => row(label, '−' + yen(v)));
-      row(p.left < 0 ? '足りない額' : '残る額', signed(p.left), 'sum');
-      box.append(dl);
+      // 収入、支出、差し引きに分ける。支出は、税と社会保険料、生活費、ローン返済で性質が違うので分けて出す。
+      // 生活費は金額の大きい順で、中身が混ざる「そのほか」だけ最後に置く
+      const box = el('div', null, 'book'), sum = (rows) => rows.reduce((t, [, v]) => t + v, 0);
+      const part = (title, rows, last, cls = 'top') => { const dl = el('dl'); rows.forEach(([k, v]) => dl.append(el('dt', k), el('dd', yen(v)))); if (last) dl.append(el('dt', last[0], cls), el('dd', last[1], cls)); box.append(el('h4', title), dl); };
+      const rest = ITEMS.at(-1), [home, loan] = live(p), cost = [home, ...ITEMS.slice(0, -1).map(([k, label]) => [label, p[k]])].filter(([, v]) => v).sort((x, y) => y[1] - x[1]).concat([[rest[1], p[rest[0]]]]);
+      const all = sum(p.inc), out = p.tax + sum(cost) + (loan ? loan[1] : 0), life = p.kind === 'mix' ? '生活費と住まいのローン返済' : '生活費';
+      part('収入(1か月)', p.inc, ['収入の合計', yen(all)]);
+      part('支出 1: 税と社会保険料', [['税と社会保険料', p.tax]], ['手取り(収入の合計 − 税と社会保険料)', yen(all - p.tax)]);
+      part('支出 2: ' + life + '(金額の大きい順)', cost, [life + 'の合計', yen(sum(cost))]);
+      if (loan) part('支出 3: 住まいのローン返済', [loan]);
+      part('差し引き', [['収入の合計', all]], null);
+      box.lastChild.append(el('dt', '支出の合計(1から' + (loan ? 3 : 2) + 'を足した額)'), el('dd', '−' + yen(out)), el('dt', p.left < 0 ? '足りない額' : '残る額', 'sum'), el('dd', signed(all - out), 'sum'));
       if (p.note) box.append(el('p', p.note, 'note'));
       box.append(el('p', hh(p.hh) + '世帯。答えたのは約' + p.n.toLocaleString() + '世帯です。', 'muted'));
       return box;

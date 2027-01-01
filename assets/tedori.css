@@ -35,6 +35,8 @@ ul.do{margin:0;padding-left:1.3em;display:flex;flex-direction:column;gap:10px}
 .book dt,.book dd{margin:0}
 .book dd{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
 .book .top{border-top:1px solid var(--line);padding-top:6px;margin-top:2px}
+.book h4{margin:10px 0 0;font-size:14px;color:var(--c1)}
+.book h4:first-child{margin-top:0}
 .book .note{font-size:14px;line-height:1.7}
 .book .top,.book .sum{font-weight:700}
 .book .sum{border-top:1px solid var(--line);padding-top:6px;margin-top:2px;font-size:17px}
