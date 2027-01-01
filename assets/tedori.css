@@ -47,8 +47,7 @@ ul.do{margin:0;padding-left:1.3em;display:flex;flex-direction:column;gap:10px}
 #t-shien tr:last-child td{font-weight:700}
 #t-pref{font-variant-numeric:tabular-nums}
 #t-pref th,#t-pref td{padding:7px 6px}
-#t-pref td:first-child{min-width:0;width:2.2em;color:var(--muted)}
-#t-pref td:nth-child(2){white-space:nowrap}
+#t-pref td:first-child{min-width:0;white-space:nowrap}
 #t-pref .on{font-weight:700}
 #t-pref .mean{background:var(--panel)}
 .but{list-style:none;margin:0;padding:0;border-bottom:1px solid var(--line)}

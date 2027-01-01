@@ -6,7 +6,7 @@
 <title>手元に残るお金: くわしい数字</title>
 <meta name="description" content="住まいと年収ごとの残る額、47都道府県の数字、調査の食い違い、制度と実例の弱点、分からなかったこと、出どころ。">
 <link rel="stylesheet" href="../../assets/base.css">
-<link rel="stylesheet" href="../../assets/tedori.css?v=8">
+<link rel="stylesheet" href="../../assets/tedori.css?v=9">
 </head>
 <body>
 <main>
@@ -16,22 +16,34 @@
   </header>
 
   <section id="chosa">
-    <h2>どの調査で比べたか</h2>
-    <p>引き算の数字は、総務省の「全国家計構造調査」(2024年)から取りました。<strong>同じ世帯の収入と支出の両方を調べている</strong>ので、別々の人の平均どうしを引かずに済みます。</p>
+    <h2>どう計算したか</h2>
+    <p>引き算の数字は、総務省の「全国家計構造調査」(2024年)から取りました。</p>
     <ul class="do">
-      <li>10月と11月だけの調査です。ボーナスと、ほかの月に多い出費は入っていません。</li>
+      <li><strong>収入、税、社会保険料:</strong> 2023年11月から2024年10月の1年分を、12で割りました。ボーナスも手当も入っています。税と社会保険料は、国が収入などから推計した額です。</li>
+      <li><strong>支出とローンの返済:</strong> 2024年10月と11月の家計簿の平均です。年末など、ほかの月に多い出費は入っていません。</li>
+      <li>収入と支出は同じ調査ですが、支出まで答えた世帯は、収入を答えた世帯の一部です。</li>
       <li>支出は「実際に使った額」です。足りていたか、我慢したかは分かりません。</li>
-      <li>自営業などの世帯は、手取りの数字がないので入れていません。</li>
-      <li>ローンの返済は、統計では「支出」に入っていません。このページでは別に引きました。</li>
       <li>「苦しい」の割合と貯金の割合は、厚生労働省の「国民生活基礎調査」(2025年)です。調べた世帯も時期も違います。</li>
     </ul>
+    <h3>計算のしかたを、2027年1月に変えました</h3>
+    <p>前は、収入も10月と11月の家計簿から取っていました。これには2つのゆがみがありました。ボーナスが入らず、働く世帯の収入が少なく出ます。反対に、2024年10月は児童手当が4か月分まとめて払われた月なので、子どものいる家庭の収入が多く出ます。</p>
+    <div class="scroll"><table class="data" id="k-change">
+      <thead><tr><th>1か月に残る額</th><th class="num wrap">前の計算</th><th class="num wrap">いまの計算</th></tr></thead>
+      <tbody>
+        <tr><td>働く母子世帯</td><td class="num">+5.4万円</td><td class="num">+1.2万円</td></tr>
+        <tr><td>65歳から74歳、働いていない一人暮らし</td><td class="num">−3.0万円</td><td class="num">−1.7万円</td></tr>
+        <tr><td>75歳以上、働いていない一人暮らし</td><td class="num">+0.7万円</td><td class="num">+1.0万円</td></tr>
+        <tr><td>働く一人暮らし、民間の賃貸</td><td class="num">+6.5万円</td><td class="num">+8.7万円</td></tr>
+      </tbody>
+    </table></div>
+    <p class="muted">前は、年齢や年収の違う人を混ぜた平均も「働いていない一人暮らし」などとして載せていました。65歳以上と65歳未満では年金の額が5倍ほど違うので、分けました。高齢の人の前の計算は、ローンの返済を引いていません。</p>
   </section>
 
   <section id="sumai">
-    <h2>住まい別の、残る額</h2>
-    <p>家賃やローンは、払う人と払わない人の差が大きい費用です。全員の平均では、だれも払っていないような額になります。たとえば、年収が低い、働いていない一人暮らしのローン返済は平均で月504円ですが、実際にローンがある人の返済は月約3.8万円です(働いていない一人暮らし、答えたのは約50世帯)。</p>
+    <h2>住まい別の、残る額(働く世帯)</h2>
+    <p>家賃やローンは、払う人と払わない人の差が大きい費用です。全員の平均では、だれも払っていないような額になるので、住まいで分けました。</p>
     <div class="scroll"><table id="k-homes"></table></div>
-    <p class="muted">1か月、1世帯当たり。2024年10月と11月、すべての年収の平均です。「住まい」は、家賃、修理、保険、ローン返済の合計です。ローンを返済中ではない行にも、ローン返済の平均がわずかに入っています(5円から4,248円)。統計の「支出」(消費支出)にローン返済は入らないので、ここで足しました。公営住宅は、都道府県や市区町村の住宅です。2人以上の世帯の「民間の賃貸」と「公営住宅」は、統計で「住まいのローンなし」に分けられた世帯です。</p>
+    <p class="muted">1か月、1世帯当たり。すべての年収の平均なので、収入の低い人に残る額はこれより少なくなります。「住まい」は、家賃、修理、保険、ローン返済の合計です。ローンを返済中ではない行にも、ローン返済の平均がわずかに入っています(0円から4,248円)。公営住宅は、都道府県や市区町村の住宅です。2人以上の世帯の「民間の賃貸」と「公営住宅」は、「住まいのローンなし」に分けられた世帯です。</p>
   </section>
 
   <section id="yachin">
@@ -42,15 +54,21 @@
 
   <section id="nenshu">
     <h2>年収ごとの、残る額</h2>
-    <p>働く世帯は、働く世帯の年収を低い順に5つに分けています。働いていない世帯は、すべての世帯を5つに分けた区切りです。答えた世帯が少ない行は、ぶれが大きくなります。</p>
+    <p>働く一人暮らしは、働く一人暮らしを含む働く世帯の年収を、低い順に5つに分けた区切りです。子どものいる家庭は、すべての世帯を5つに分けた区切りで、働いていない家庭も入ります。答えた世帯が100より少ない行は、ぶれが大きいので目安です。</p>
     <div id="k-groups" style="display:flex;flex-direction:column;gap:24px"></div>
+    <p class="muted">子どものいる家庭は、年収ごとのローン返済の数字が見つからず、引いていません。2人以上で働く世帯でローンを返している世帯の返済は、平均で月76,531円です。支出の表は年収の区切りが少し違います(259万円、400万円、577万円、850万円)。</p>
   </section>
 
   <section id="koureisha">
-    <h2>高齢の世帯</h2>
-    <div class="scroll"><table id="k-elderly" data-sign="1"></table></div>
-    <p class="muted">ローンの返済は引いていません。75歳以上の一人暮らしは、収入がほぼ同じで支出が少ないため、残る形になります。暮らしに余裕があるからか、使うのを控えているからかは、この数字では分かりません。</p>
-    <p>毎月の調査をまとめた「家計調査」(2025年)では、65歳以上で働いていない一人暮らしの不足は月29,980円です。調べ方と時期が違うため、このページの数字とはそろいません。年金との引き算は<a href="../../nenkin/">年金だけで暮らせるのか</a>にあります。</p>
+    <h2>働いていない一人暮らしを、年齢と住まいで分けると</h2>
+    <h3>年齢で分ける</h3>
+    <div class="scroll"><table id="k-ages" data-sign="1"></table></div>
+    <p>55歳から64歳の収入には、働いていたころの給料も入っています。いまの収入は、これより少ない人がいるはずです。55歳より下は、支出を答えた世帯が100より少ないので載せていません。</p>
+    <p>65歳未満の約135万世帯をまとめると、国の年金は月約2.6万円、手当などの給付は約3.3万円です。国の年金には、障害年金や遺族年金も入ります。受け取っている人と、受け取っていない人の割合は分かりません。</p>
+    <h3>65歳以上を、住まいで分ける</h3>
+    <div class="scroll"><table id="k-old" data-sign="1"></table></div>
+    <p class="muted">収入は、税と社会保険料を引く前の額です。食費や年金などの内訳を、年齢と住まいの両方で分けた表は見つかりませんでした。</p>
+    <p>毎月の調査をまとめた「家計調査」(2025年)では、65歳以上で働いていない一人暮らしの不足は月29,980円です。このページの計算では、65歳以上の平均はほぼ差し引き0円です。家計調査は毎月の家計簿、このページは1年分の収入を聞いた額で、個人年金などの扱いも違う可能性があります。どちらが実態に近いかは、決められません。年金との引き算は<a href="../../nenkin/">年金だけで暮らせるのか</a>にあります。</p>
   </section>
 
   <section id="shien">
@@ -60,7 +78,7 @@
       <li>生活保護を受けていると申告していない、家賃を払っている世帯(5,434世帯)に限ると、住まいの費用は一人暮らしで月46,384円、2人以上で51,793円です。</li>
       <li>4つの合計と収入を比べられたのは6,829世帯で、そのうち44.8%で合計が収入以上でした。</li>
       <li>平均では、収入は月107,292円、4つの合計は105,299円です。本文では、極端な世帯に引っぱられにくい真ん中の値(中央値)を使いました。</li>
-      <li>比べた食費は、別の調査の平均です。一人暮らしは家計調査(2025年)、母子世帯は全国家計構造調査(2024年10月と11月)で、外食も入っています。申告した食費に外食が入っているかは分かりません。</li>
+      <li>比べた食費は、全国家計構造調査(2024年10月と11月)の、年収が低い世帯の平均です。一人暮らしは、働く人(年収350万円より低い)で37,464円、働いていない人(259万円より低い)で41,173円です。ひとり親(259万円より低い)は49,578円です。外食も入っています。申告した食費に外食が入っているかは分かりません。</li>
       <li>発表の本文と表で、食費の数字が少し違います(一人暮らしは24,700円と24,685円)。このページは表の数字を使いました。</li>
     </ul>
   </section>
@@ -87,12 +105,11 @@
 
   <section id="chigai">
     <h2>ほかのページと数字が違う所</h2>
-    <p>このサイトのほかのページと見比べました。結論が食い違う所はありませんでした。数字が違うのは次の5つです。調べた人や時期が違いますが、差がどこから出たのかを、1つずつは分けられません。</p>
+    <p>このサイトのほかのページと見比べました。結論が食い違う所はありませんでした。数字が違うのは次の4つです。調べた人や時期が違いますが、差がどこから出たのかを、1つずつは分けられません。</p>
     <div class="scroll"><table class="data stack">
       <thead><tr><th>何の数字か</th><th>このページ</th><th>ほかのページ</th><th>違い</th></tr></thead>
       <tbody>
-        <tr><td>民間の賃貸の家賃</td><td data-l="このページ">月43,491円</td><td data-l="ほかのページ"><span>月50,847円(<a href="../../nenkin/kuwashiku/">年金</a>)</span></td><td data-l="違い">このページは、働いていない一人暮らしで、65歳以上は約6割(2024年、約420世帯)。年金のページは65歳以上だけ(2023年、別の調査)。どちらも、いま住んでいる人の額。</td></tr>
-        <tr><td>高齢の一人暮らしの過不足</td><td data-l="このページ">65歳から74歳は月約3.0万円の不足、75歳以上は月約7千円残る</td><td data-l="ほかのページ"><span>65歳以上で月29,980円の不足(<a href="../../nenkin/kuwashiku/">年金</a>)</span></td><td data-l="違い">このページは2024年の10月と11月。年金のページは、2025年の1年を通した家計調査。</td></tr>
+        <tr><td>高齢の一人暮らしの過不足</td><td data-l="このページ">65歳から74歳は月約1.7万円の不足、75歳以上は月約1.0万円残る(2024年)</td><td data-l="ほかのページ"><span>65歳以上で月29,980円の不足(<a href="../../nenkin/kuwashiku/">年金</a>、2025年)</span></td><td data-l="違い">このページは1年分の収入を聞いた調査。年金のページは毎月の家計簿の調査。</td></tr>
         <tr><td>子どもの貧困率</td><td data-l="このページ">8.3%</td><td data-l="ほかのページ"><span>11.0%(<a href="../../seiken/">政権</a>)</span></td><td data-l="違い">総務省の調査と、厚生労働省の調査。</td></tr>
         <tr><td>大人1人の世帯の貧困率</td><td data-l="このページ">48.9%</td><td data-l="ほかのページ"><span>44.7%(<a href="../../seiken/">政権</a>)</span></td><td data-l="違い">総務省の調査と、厚生労働省の調査。</td></tr>
         <tr><td>物価を引いた賃金</td><td data-l="このページ">2026年10月は0.7%増</td><td data-l="ほかのページ"><span>2025年まで4年続けて減(<a href="../../seiken/seiseki/">政権の成績</a>)</span></td><td data-l="違い">時期の違い。</td></tr>
@@ -102,15 +119,10 @@
 
   <section id="chiiki">
     <h2>都道府県の比べ方</h2>
-    <p>本文の比べ方は、2人以上で働く世帯の手取りの平均から、支出の平均と住まいのローン返済の平均を引いたものです。東京都の残る額は3位です。</p>
-    <p>国土交通省の比べ方では、東京都の順位はもっと下がります。食費や住まいなどを引いた残りで16位、さらに通勤の時間もお金に直して引くと34位です。違いは3つあります。</p>
-    <ul class="do">
-      <li>年収が真ん中の2割だけを比べている。</li>
-      <li>持ち家の人も、借りた場合の家賃に直して引いている。</li>
-      <li>支出の全部ではなく、食費、住まい、光熱水道だけを引いている。</li>
-    </ul>
-    <p>この資料で確かめられたのは順位だけで、金額は載っていません。順位も安定せず、食費や住まいなどを引いた残りで、東京都は2019年の資料では42位でした。どちらの比べ方でも、「どの県が豊かか」までは言えません。</p>
-    <details><summary>47都道府県の数字(円)</summary><div class="scroll"><table id="k-pref"></table></div></details>
+    <p>本文の順位は、国土交通省の資料です。年収が真ん中の2割の世帯だけを比べ、持ち家の人も借りた場合の家賃に直しています。</p>
+    <p>2人以上で働く世帯の<strong>全員の平均</strong>で比べると、順位は大きく変わります。手取りから、すべての支出とローンの返済を引いた額は、1位が東京都の月約24.2万円、47位が鹿児島県の約12.2万円です。全国の平均は約18.3万円です。収入の多い世帯が平均を引き上げるので、「ふつうの家庭に残る額」とは読めません。</p>
+    <p>国土交通省の順位も安定しません。食費や住まいなどを引いた残りで、東京都は2019年の資料では42位、2024年は16位でした。どちらの比べ方でも、「どの県が豊かか」までは言えません。</p>
+    <details><summary>全員の平均で比べた、47都道府県の金額</summary><div class="scroll"><table id="k-pref"></table></div><p class="muted">1か月の平均。収入は1年分を12で割り、支出は2024年10月と11月です。支出を答えたのは、1つの県で約190から870世帯です。</p></details>
   </section>
 
   <section id="jirei">
@@ -137,6 +149,8 @@
     <ul class="do">
       <li>「苦しい」と答えた世帯だけの、費目ごとの支出。</li>
       <li>子どもの数や年収と、住まいの両方で分けた、残る額。</li>
+      <li>年齢と住まいの両方で分けた、年金や食費などの内訳。</li>
+      <li>65歳未満で働いていない一人暮らしのうち、年金や手当を受け取っている人の割合と額。</li>
       <li>都道府県ごとの、収入が低い世帯だけの残る額。</li>
       <li>足りない分を、貯金、家族の助け、借り入れのどれで補っているか。</li>
       <li>一人暮らしや、ひとり親の、都道府県ごとの残る額。</li>
@@ -148,14 +162,15 @@
   <section id="shutten">
     <h2>出どころ</h2>
     <ul class="do">
-      <li>総務省「2024年全国家計構造調査」<a href="https://www.e-stat.go.jp/dbview?sid=0004039912">世帯の形と年収ごとの家計</a>、<a href="https://www.e-stat.go.jp/dbview?sid=0004039871">住まいごとの家計</a>、<a href="https://www.e-stat.go.jp/dbview?sid=0004039889">母子世帯の家計</a>、<a href="https://www.e-stat.go.jp/dbview?sid=0004039875">働いていない一人暮らしの収入の内訳</a>、<a href="https://www.e-stat.go.jp/dbview?sid=0004039817">都道府県ごとの家計</a>、<a href="https://www.stat.go.jp/data/zenkokukakei/2024/pdf/gaiyou1219.pdf">家計の結果の概要</a>、<a href="https://www.stat.go.jp/data/zenkokukakei/2024/pdf/gaiyou0828.pdf">所得と資産の結果の概要</a></li>
+      <li>総務省「2024年全国家計構造調査」<br>1年分の収入: <a href="https://www.e-stat.go.jp/dbview?sid=0004055980">年齢ごと</a>、<a href="https://www.e-stat.go.jp/dbview?sid=0004055999">子どものいる家庭の年収ごと</a>、<a href="https://www.e-stat.go.jp/dbview?sid=0004055960">一人暮らしの年収ごと</a>、<a href="https://www.e-stat.go.jp/dbview?sid=0004055965">母子世帯</a>、<a href="https://www.e-stat.go.jp/dbview?sid=0004055967">住まいごと</a>、<a href="https://www.e-stat.go.jp/dbview?sid=0004055952">都道府県ごと</a>、<a href="https://www.e-stat.go.jp/dbview?sid=0004068067">年齢と住まいの両方</a><br>支出: <a href="https://www.e-stat.go.jp/dbview?sid=0004039918">年齢ごと</a>、<a href="https://www.e-stat.go.jp/dbview?sid=0004039912">世帯の形と年収ごと</a>、<a href="https://www.e-stat.go.jp/dbview?sid=0004039889">母子世帯</a>、<a href="https://www.e-stat.go.jp/dbview?sid=0004039871">住まいごと</a>、<a href="https://www.e-stat.go.jp/dbview?sid=0004039817">都道府県ごと</a>、<a href="https://www.e-stat.go.jp/dbview?sid=0004068121">年齢と住まいの両方</a><br>概要: <a href="https://www.stat.go.jp/data/zenkokukakei/2024/pdf/gaiyou1219.pdf">家計</a>、<a href="https://www.stat.go.jp/data/zenkokukakei/2024/pdf/gaiyou0828.pdf">所得と資産</a></li>
+      <li>児童手当が払われる月<a href="https://www.city.hiroshima.lg.jp/living/kosodate/1021253/1025912/1031626.html">広島市の説明(2024年10月からの変更)</a></li>
       <li>厚生労働省「国民生活基礎調査」(2025年)<a href="https://www.mhlw.go.jp/toukei/saikin/hw/k-tyosa/k-tyosa25/dl/14.pdf">結果の概況</a></li>
-      <li>総務省「家計調査」(2025年)<a href="https://www.stat.go.jp/data/kakei/2025np/pdf/summary.pdf">結果の概要</a>、<a href="https://www.stat.go.jp/data/kakei/sokuhou/tsuki/pdf/fies_gaikyo2025.pdf">一人暮らしの食費</a></li>
+      <li>総務省「家計調査」(2025年)<a href="https://www.stat.go.jp/data/kakei/2025np/pdf/summary.pdf">結果の概要</a></li>
       <li>日本もったいない食品センター<a href="https://prtimes.com/main/html/rd/p/000000004.000136563.html">食料支援に申し込んだ世帯の家計(2026年12月29日の発表)</a></li>
       <li>アットホーム「賃貸マンション・アパートの募集家賃動向」<a href="https://www.athome.co.jp/corporate/news/data/market/chintai-yachin-202611/">2026年11月分(2026年12月18日の発表)</a></li>
       <li>総務省「住宅・土地統計調査」(2023年)<a href="https://www.e-stat.go.jp/dbview?sid=0004021478">一人暮らし向けの広さの部屋の家賃</a>、<a href="https://www.e-stat.go.jp/dbview?sid=0004021824">65歳以上の一人暮らしの家賃</a></li>
       <li>厚生労働省「毎月勤労統計調査」<a href="https://www.mhlw.go.jp/toukei/itiran/roudou/monthly/r08/2610r/2610r.html">2026年10月分の確報</a></li>
-      <li>国土交通省<a href="https://www.mlit.go.jp/policy/shingikai/content/001979872.pdf">都道府県別の経済的豊かさ(国土審議会の資料、15ページ)</a>、<a href="https://www.mlit.go.jp/policy/shingikai/content/001845892.xlsx">2019年の同じ資料の元データ</a></li>
+      <li>国土交通省<a href="https://www.mlit.go.jp/policy/shingikai/content/001979872.pdf">都道府県別の経済的豊かさ(国土審議会の資料、16ページ)</a>、<a href="https://www.mlit.go.jp/policy/shingikai/content/001845892.xlsx">2019年の同じ資料の元データ</a></li>
       <li>制度: <a href="https://www.mhlw.go.jp/content/12500000/001757626.pdf">年金生活者支援給付金</a>、<a href="https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/0a870592-1814-4b21-bf56-16f06080c594/0f69b7f8/20260424_policies_hitori-oya_112.pdf">児童扶養手当</a>、<a href="https://www.gov-online.go.jp/article/202607/entry-11412.html">法定養育費</a>、<a href="https://www.moj.go.jp/content/001388754.pdf">養育費を受け取っている割合</a>、<a href="https://www.cas.go.jp/jp/seisaku/kokuminkaigi/contents/20260915/01_siryou1.pdf">就業者負担軽減支援金の大綱</a>、<a href="https://www.mhlw.go.jp/content/001521637.pdf">住居確保給付金の件数</a>、<a href="https://www.mext.go.jp/content/202604010-mxt_shuukyo03-100002595_1.pdf">高校の授業料の支援</a>、<a href="https://www.mext.go.jp/a_menu/koutou/hutankeigen/index.htm">大学の授業料の支援</a></li>
       <li>実例: <a href="https://www.moj.go.jp/content/001349383.pdf">明石市</a>、<a href="https://ifs.org.uk/news/decades-benefit-reforms-have-pushed-more-people-work-very-often-part-time-low-paid-work-little">イギリス(財政研究所)</a>、<a href="https://webfs.oecd.org/Els-com/Affordable_Housing_Database/PH3-3-Recipients-payment-rates-housing-allowances.pdf">家賃の補助を受ける割合(OECD)</a>、<a href="https://www.doria.fi/bitstream/handle/10024/185961/vatt-working-papers-149-the-incidence-of-housing-allowances--quasi-experimental-evidence.pdf">フィンランドの家賃の研究</a>、<a href="https://www.kela.fi/news/cuts-in-general-housing-allowances-and-unemployment-benefits-will-impact-around-500-000-of-kela-s-customers-starting-from-1-april-2024">フィンランドの手当の見直し</a>、<a href="https://yle.fi/a/74-20256304">見直しの影響の見積もり(フィンランドの公共放送)</a></li>
       <li>全労連<a href="https://www.zenroren.gr.jp/wordpress/wp-content/uploads/2026/07/202600706%E3%80%80%E5%85%A8%E5%8A%B4%E9%80%A3HP%E7%94%A8%E3%80%80%E6%9C%80%E4%BD%8E%E7%94%9F%E8%A8%88%E8%B2%BB%E8%AA%BF%E6%9F%BB%E7%B7%8F%E6%8B%AC%E8%A1%A8%EF%BC%88%E5%9F%BA%E6%9C%AC%EF%BC%89.pdf">最低生計費調査の一覧</a></li>
@@ -165,7 +180,7 @@
   <footer><a href="../">まとめのページへ戻る</a> ・ <a href="../../kanri/">データの管理状況</a><span data-views="page" hidden> ・ 閲覧 <b></b>回</span></footer>
 </main>
 <script src="../../assets/views.js"></script>
-<script src="../../assets/tedori.js?v=8"></script>
+<script src="../../assets/tedori.js?v=9"></script>
 <script>
 fetch('../../data/tedori.json').then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); }).then((d) => tedori(document, d))
   .catch((e) => { console.error(e); document.getElementById('k-groups').textContent = 'データを読み込めませんでした。'; });

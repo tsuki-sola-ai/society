@@ -225,45 +225,45 @@ check(facts["max_per"] == f"{per[-1]:.1f}" and facts["min_per"] == f"{per[0]:.1f
 check(facts["bridge_share"] == str(round(bridge["of"] / (bridge["early"] + bridge["urgent"]))) and facts["tunnel_share"] == str(round(tunnel["of"] / (tunnel["early"] + tunnel["urgent"]))), "rokyuka: 何分の1かが文章と違う")
 check(facts["now50"] == str(rokyuka["kinds"][0]["now"]) and facts["y2040"] == str(rokyuka["kinds"][0]["y2040"]), "rokyuka: 50年以上の橋の割合が文章と違う")
 
-# 手元に残るお金: 引き算が合い、文章の結論(足りないのは働いていない一人暮らし、働く世帯の平均は残る)が今の数字で成り立つこと
+# 手元に残るお金: 引き算が合い、文章の結論(平均では残っても、年収の低いひとり親と、働いていない一人暮らしは足りない)が今の数字で成り立つこと
 tedori = load("tedori.json")
-tt = {t["id"]: t for t in tedori["types"]}
-tg = lambda i, g: next(x for x in tt[i]["groups"] if x["g"] == g)
-for t in tedori["types"]:
-    for x in t["groups"]:
-        check(x["net"] - x["spend"] - x["loan"] == x["left"] and abs(x["income"] - x["tax"] - x["net"]) <= 2, f"tedori: {t['id']} の引き算が合わない")
-        check(sum(x[k] or 0 for k in ("food", "home", "util", "med", "move", "edu", "other")) == x["spend"], f"tedori: {t['id']} の費目の合計が支出と合わない")
-    check(t["pick"] == next(x["g"] for x in t["groups"] if x["g"] and x["n"] >= 100), f"tedori: {t['id']} の選び方が説明と違う")
-check(all(tg(i, 0)["left"] > 0 for i in tt if i != "nowork1") and tg("nowork1", 0)["left"] < 0, "tedori: 「働く世帯は平均では残り、働いていない一人暮らしは足りない」が成り立たない")
-low = tg("nowork1", 1)
-check((round(low["left"] / -1e4, 1), round(low["left"] * -12 / 1e4), round(low["hh"] / 1e4), round(low["hh"] / tedori["all_households"] * 100)) == (1.9, 23, 537, 10), "tedori: 足りない額か世帯の数が文章と違う")
+man1 = lambda v: round(v / 1e4, 1)
+ITEM = ("food", "home", "util", "med", "move", "edu", "other")
 books = {b["id"]: b for b in tedori["books"]}
 for b in tedori["books"]:
-    check(sum(v for _, v in b["inc"]) - b["tax"] == b["net"] and all(v >= 0 for _, v in b["inc"]), f"tedori: 家計簿 {b['id']} の収入の内訳が手取りと合わない")
-    check(b["net"] - sum(b[k] or 0 for k in ("food", "home", "util", "med", "move", "edu", "other", "loan")) == b["left"] and b["n"] >= 100, f"tedori: 家計簿 {b['id']} の引き算か世帯の数が合わない")
-rent, bo = books["n-rent"], books["boshi"]
-check((round(rent["left"] / -1e4, 1), round(rent["hh"] / 1e4), round(rent["net"] / 1e4, 1), round((rent["home"] + rent["loan"]) / 1e4, 1), round(tg("nowork1", 0)["left"] / -1e4, 1)) == (4.2, 104, 10.3, 4.4, 1.8), "tedori: 民間の賃貸に住む、働いていない一人暮らしの数字が文章と違う")
-check((round(bo["left"] / 1e4, 1), round(bo["hh"] / tedori["boshi"]["all_hh"] * 10), round(dict(bo["inc"])["手当などの給付"] / 1e4, 1), round((bo["left"] - dict(bo["inc"])["手当などの給付"]) / 1e3)) == (5.4, 8, 4.9, 5), "tedori: 母子世帯の数字が文章と違う")
-check(round(dict(books["n-low"]["inc"])["年金"] / low["income"] * 100) == 85, "tedori: 年金の割合が文章と違う")
+    check(sum(v for _, v in b["inc"]) == b["income"] and b["income"] - b["tax"] == b["net"] and all(v > 0 for _, v in b["inc"]), f"tedori: 家計簿 {b['id']} の収入の内訳が合わない")
+    check(sum(b[k] or 0 for k in ITEM) == b["spend"] and b["net"] - b["spend"] - b["loan"] == b["left"] and min(b["n_inc"], b["n_sp"]) >= 100, f"tedori: 家計簿 {b['id']} の引き算か世帯の数が合わない")
+for t in tedori["types"]:
+    check(all(g["net"] - g["spend"] - g["loan"] == g["left"] for g in t["groups"]), f"tedori: {t['id']} の引き算が合わない")
+check(all(h["net"] - h["spend"] - h["loan"] == h["left"] > 0 for h in tedori["homes"]), "tedori: 働く世帯の住まい別の引き算が合わないか、平均が残らない")
+inc = lambda b, k: dict(books[b]["inc"]).get(k, 0)
+low, bo, o65, o75 = (books[k] for k in ("hitori", "boshi", "n-65", "n-75"))
+check((man1(low["left"]), round(low["hh"] / 1e4), round(low["hh"] / tedori["hitori_all"] * 10), man1(low["net"]), man1(inc("hitori", "手当などの給付")), man1(low["spend"]), man1(low["income"] - low["spend"])) == (-4.6, 17, 4, 11.6, 4.0, 16.2, -1.9), "tedori: 年収の低いひとり親の数字が文章と違う")
+check((man1(bo["left"]), man1(inc("boshi", "手当などの給付")), man1(bo["left"] - inc("boshi", "手当などの給付"))) == (1.2, 2.9, -1.7), "tedori: 働く母子世帯の数字が文章と違う")
+check((man1(o65["left"]), round(o65["hh"] / 1e4), man1(o75["left"]), man1(o65["spend"] - o75["spend"])) == (-1.7, 179, 1.0, 3.4), "tedori: 65歳以上の一人暮らしの数字が文章と違う")
+check((man1(books["w-low"]["left"]), man1(books["w-rent"]["left"]), man1(books["daigaku"]["left"])) == (1.2, 8.7, 7.7), "tedori: 働く一人暮らしか、大学生のいる家庭の数字が文章と違う")
+orent, opub, oown = tedori["old_homes"][:3]
+check(all(h["income"] - h["spend"] == h["left"] for h in tedori["old_homes"]) and orent["left"] < 0 < opub["left"] < oown["left"] and (round(orent["hh"] / 1e4), man1(orent["income"]), man1(orent["spend"])) == (61, 13.6, 13.8), "tedori: 65歳以上の住まい別の数字が文章と違う")
+yo, a55 = tedori["young"], tedori["ages"][0]
+check((round(yo["hh"] / 1e4), man1(yo["pen"]), man1(yo["tea"]), man1(yo["old_pen"]), man1(a55["net"] - a55["spend"])) == (135, 2.6, 3.3, 13.3, -3.6), "tedori: 65歳未満の、働いていない一人暮らしの数字が文章と違う")
+check([(a["net"] - a["spend"]) for a in tedori["ages"][1:]] == [o65["left"], o75["left"]], "tedori: 年齢別の表が家計簿と合わない")
+homes = {(h["who"], h["kind"]): h for h in tedori["homes"]}
+check((man1(homes["働く一人暮らし", "loan"]["loan"]), man1(homes["働く一人暮らし", "rent"]["home"]), man1(homes["2人以上で働く世帯", "loan"]["loan"])) == (6.4, 5.5, 7.7), "tedori: ローンか家賃が文章と違う")
 sh = tedori["shien"]
 for g in sh["groups"]:
     check(g["food"] + g["home"] + g["util"] + g["tel"] == g["total"], f"tedori: 食料支援の世帯({g['name']})の合計が合わない")
 solo, oya = sh["groups"]
-check((sh["n"], round(solo["food"] / 1e4, 1), round(solo["other_food"] / 1e4, 1), round(solo["food"] / solo["other_food"] * 100), round(oya["food"] / 1e4, 1), round(oya["other_food"] / 1e4, 1), round((1 - oya["food"] / oya["other_food"]) * 100), oya["other_food"] == bo["food"], sh["median_income"], sh["median_total"], round(sh["over"])) == (8487, 2.5, 4.9, 50, 3.8, 6.1, 37, True, 100000, 99000, 45), "tedori: 食料支援の世帯の数字が文章と違う")
+check((sh["n"], man1(solo["food"]), man1(solo["other_food"]), solo["other_food"] == books["w-low"]["food"], solo["food"] / solo["other_food"] < 0.7, man1(oya["food"]), man1(oya["other_food"]), oya["food"] / oya["other_food"] < 0.8, oya["other_food"] == low["food"], sh["median_income"], sh["median_total"], round(sh["over"])) == (8487, 2.5, 3.7, True, True, 3.8, 5.0, True, True, 100000, 99000, 45), "tedori: 食料支援の世帯の数字が文章と違う")
 ya = tedori["rent"]; ap = {r["name"]: r["apart"] for r in ya["rows"]}
-check((len(ap), min(ap.values()) > ya["now"], max(ap, key=ap.get), round(ap["東京23区"] / 1e4, 1), round(ya["now"] / 1e4, 1), round((rent["left"] + ya["now"] - ap["東京23区"]) / -1e4, 1)) == (13, True, "東京23区", 7.9, 4.3, 7.8) and ya["now"] <= rent["home"], "tedori: 募集中の家賃の数字が文章と違う")
+check((len(ap), sum(v > ya["now65"] for v in ap.values()), max(ap, key=ap.get), man1(ap["東京23区"]), man1(ya["now65"]), man1(ap["東京23区"] - ya["now65"])) == (13, 11, "東京23区", 7.9, 5.1, 2.8), "tedori: 募集中の家賃の数字が文章と違う")
 check(ya["now65"] == next(r for r in load("rent.json") if r["id"] == "national_private")["rent"] and all(r["live"] in (None, {a["name"]: a["private_small"] for a in area}.get(r["name"])) for r in ya["rows"]), "tedori: 年金のページの家賃と合わない")
-homes = {(h["who"], h["kind"]): h for h in tedori["homes"]}
-check((round(homes["働く一人暮らし", "loan"]["loan"] / 1e4, 1), round(homes["働いていない一人暮らし", "loan"]["loan"] / 1e4, 1), low["loan"], round((tg("work1", 0)["home"]) / 1e4, 1)) == (6.4, 3.8, 504, 3.5), "tedori: ローンか住まいの費用が文章と違う")
 pref = tedori["pref"]
-place = lambda key: [p["name"] for p in sorted(pref, key=lambda p: -p[key])]
-check(len(pref) == 47 and all(p["net"] - p["spend"] - p["loan"] == p["left"] for p in pref + [tedori["japan"]]), "tedori: 都道府県の数か引き算が合わない")
+check(len(pref) == 47 and all(p["net"] - p["spend"] - p["loan"] == p["left"] for p in pref + [tedori["japan"]]) and all(sorted(p[k] for p in pref) == list(range(1, 48)) for k in ("a", "b", "ab", "abc")), "tedori: 都道府県の数か引き算か順位が合わない")
+rank = lambda k: [p["name"] for p in sorted(pref, key=lambda p: p[k])]
 tokyo = next(p for p in pref if p["name"] == "東京都")
-check((place("left")[0], place("left")[-1], place("left").index("東京都"), place("net")[0], place("spend")[0]) == ("福井県", "長崎県", 2, "東京都", "東京都"), "tedori: 都道府県の順位が文章と違う")
-check([round(v / 1e4, 1) for v in (max(p["left"] for p in pref), min(p["left"] for p in pref), tokyo["net"], tokyo["left"])] == [15.4, 8.8, 55.3, 15.0] and (min(p["n"] for p in pref), max(p["n"] for p in pref)) == (190, 870), "tedori: 都道府県の金額が文章と違う")
-
-old = [(net, spend) for _, net, spend in tedori["elderly"][1:]]
-check([round((a - b) / 1e3) for a, b in old] == [-30, 7] and round((old[0][1] - old[1][1]) / 1e3) == 34 and abs(old[0][0] / old[1][0] - 1) < 0.05, "tedori: 高齢の一人暮らしの年齢ごとの差が文章と違う")
+check((tokyo["a"], tokyo["b"], tokyo["ab"], tokyo["abc"], rank("ab")[0], rank("ab")[-1]) == (1, 1, 16, 34, "広島県", "福岡県"), "tedori: 都道府県の順位が文章と違う")
+mean = sorted(pref, key=lambda p: -p["left"])
+check((mean[0]["name"], man1(mean[0]["left"]), mean[-1]["name"], man1(mean[-1]["left"]), man1(tedori["japan"]["left"]), min(p["n_sp"] for p in pref), max(p["n_sp"] for p in pref)) == ("東京都", 24.2, "鹿児島県", 12.2, 18.3, 190, 870), "tedori: 都道府県の平均の金額が文章と違う")
 
 # 問いの台帳: 一覧と管理ページの元になる。ページとデータファイルが実在すること
 ROOT = DATA.parent

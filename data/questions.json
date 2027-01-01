@@ -243,7 +243,7 @@
     "id": "tedori",
     "category": "年金と暮らし",
     "title": "手取りから暮らしの費用を引くと、いくら残るのか",
-    "conclusion": "働く世帯は、平均では残ります。はっきり足りないのは、働いていない一人暮らしで、民間の賃貸では月約4.2万円です。",
+    "conclusion": "平均では残っても、年収が低いひとり親の家庭は月約4.6万円足りません。働いていない一人暮らしも、65歳から74歳で月約1.7万円足りません。",
     "summary": "手取りから食費、住まい、教育費などを世帯の形ごとに引き算し、だれがいくら足りないのか、どこを変えられるのかをまとめました。",
     "url": "tedori/",
     "sources": [
@@ -253,9 +253,9 @@
         "url": "https://www.e-stat.go.jp/dbview?sid=0004039912",
         "frequency": "5年に1回",
         "method": "手動",
-        "data": "世帯の形、年収、住まい、都道府県ごとの手取りと支出、貧困率",
+        "data": "世帯の形、年齢、年収、住まい、都道府県ごとの手取りと支出、貧困率",
         "file": "data/tedori.json",
-        "as_of": "2024年10月と11月",
+        "as_of": "2023年11月から2024年11月",
         "source_id": "kakei_kouzou"
       },
       {
@@ -275,7 +275,7 @@
         "url": "https://www.stat.go.jp/data/kakei/2025np/pdf/summary.pdf",
         "frequency": "年1回(2月ごろ)",
         "method": "手動",
-        "data": "高齢の一人暮らしの不足、一人暮らしの食費の平均",
+        "data": "高齢の一人暮らしの不足",
         "file": "tedori/kuwashiku/index.html",
         "as_of": "2025年平均",
         "source_id": "kakei_chosa"
@@ -286,8 +286,8 @@
         "url": "https://www.mlit.go.jp/policy/shingikai/content/001979872.pdf",
         "frequency": "5年に1回ほど",
         "method": "手動",
-        "data": "東京都の順位",
-        "file": "tedori/index.html",
+        "data": "47都道府県の順位",
+        "file": "data/tedori.json",
         "as_of": "2024年",
         "source_id": "yutakasa"
       },
