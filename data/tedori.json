@@ -1643,6 +1643,36 @@
    "left": 103815
   }
  ],
+ "shien": {
+  "n": 8487,
+  "groups": [
+   {
+    "name": "一人暮らし",
+    "food": 24685,
+    "home": 41373,
+    "util": 14070,
+    "tel": 10722,
+    "total": 90850,
+    "other_food": 49321,
+    "other": "全国の一人暮らし"
+   },
+   {
+    "name": "ひとり親の家庭",
+    "food": 38250,
+    "home": 45527,
+    "util": 23029,
+    "tel": 14473,
+    "total": 121279,
+    "other_food": 60554,
+    "other": "働く母子世帯"
+   }
+  ],
+  "median_total": 99000,
+  "median_income": 100000,
+  "over": 44.8,
+  "over_n": 6829,
+  "hogo": 25.8
+ },
  "boshi": {
   "all_hh": 473937,
   "hard": 82.1,

@@ -72,5 +72,6 @@ const tedori = (root, d) => {
     t.groups.forEach((g) => { const tr = el('tr'); tr.append(el('td', g.band.replace('すべての年収の平均', '全体の平均').replace('年収', '')), el('td', signed(g.left), 'num' + (g.left < 0 ? ' minus' : '')), el('td', '約' + (g.hh / 1e4).toFixed(g.hh < 1e5 ? 1 : 0) + '万', 'num'), el('td', '約' + g.n.toLocaleString() + (g.n < 100 ? '(少ない)' : ''), 'num')); body.append(tr); });
     tb.append(head, body); w.append(el('h3', t.name), tb); return w;
   }));
+  if (d.shien) table('t-shien', ['', ...d.shien.groups.map((g) => g.name)], [['食費', 'food'], ['住まい', 'home'], ['電気、ガス、水道', 'util'], ['通信', 'tel'], ['4つの合計', 'total']].map(([l, k]) => [l, ...d.shien.groups.map((g) => yen(g[k]))]));
   table('k-elderly', ['', '手取り', '支出', '差'], d.elderly.map(([n, a, b]) => [n, yen(a), yen(b), signed(a - b)]));
 };

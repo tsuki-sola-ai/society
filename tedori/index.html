@@ -6,7 +6,7 @@
 <title>手取りから暮らしの費用を引くと、いくら残るのか</title>
 <meta name="description" content="手取りから食費、住まい、教育、医療などを引くと、だれにいくら残り、だれがいくら足りないのか。世帯の形と地域ごとに、公的統計で引き算します。">
 <link rel="stylesheet" href="../assets/base.css">
-<link rel="stylesheet" href="../assets/tedori.css?v=4">
+<link rel="stylesheet" href="../assets/tedori.css?v=5">
 </head>
 <body>
 <main>
@@ -51,6 +51,17 @@
       <li><strong>備えがない。</strong>貯金がない世帯は、母子世帯で21.8%、全世帯で10.7%です(2025年)。</li>
       <li><strong>家賃とローンが、平均に隠れる。</strong>働く一人暮らしの住まいの費用は、平均では月3.5万円です。どちらも払っていない人が混ざるからです。実際には、民間の賃貸に住む人は家賃を月5.5万円、ローンのある人は返済を月6.4万円払っています。</li>
     </ul>
+  </section>
+
+  <section id="shien">
+    <h2>暮らしが厳しい世帯は、何にいくら使っているか</h2>
+    <p>「苦しい」と答えた人だけの内訳は、見つかりませんでした。近いものとして、<strong>食料支援に申し込んだ8,487世帯</strong>の1か月の支出を見ます。「苦しい」と答えた人とは別の集まりで、日本全体を代表する数字でもありません。</p>
+    <div class="scroll"><table id="t-shien"></table></div>
+    <ul class="do">
+      <li><strong>食費が削られている:</strong> 一人暮らしの食費は月約2.5万円で、全国の一人暮らしの平均(約4.9万円、2025年)の半分です。ひとり親の家庭は約3.8万円で、上の家計簿の働く母子世帯(約6.1万円)より4割近く少ない額です。</li>
+      <li><strong>4つの費用だけで、収入がほぼなくなる:</strong> 多い順に並べた真ん中の値は、月の収入が10万円、4つの合計が9.9万円です。比べられた世帯の45%では、4つの合計が収入と同じか、それより多くなっています。</li>
+    </ul>
+    <p class="muted">支援をしている民間の団体(日本もったいない食品センター)が、2024年3月から2026年12月の申し込みをまとめた発表です。金額は本人の申告で、医療、教育、日用品、交通の費用は入っていません。4世帯に1世帯は生活保護を受けていて、家賃が0円と書いた世帯もあるため、住まいの平均は低めです。<a href="kuwashiku/#shien">くわしい説明</a></p>
   </section>
 
   <section id="chiiki">
@@ -106,10 +117,10 @@
     <p><a href="kuwashiku/">年収ごとの数字、調査の食い違い、分からなかったことを見る</a></p>
   </section>
 
-  <footer>出典は総務省「全国家計構造調査」、厚生労働省「国民生活基礎調査」などです。くわしくは<a href="kuwashiku/#shutten">出どころ</a>にあります。<br><a href="../">問いの一覧</a> ・ <a href="../kanri/">データの管理状況</a><span data-views="page" hidden> ・ 閲覧 <b></b>回</span></footer>
+  <footer>出典は総務省「全国家計構造調査」、厚生労働省「国民生活基礎調査」、日本もったいない食品センターの発表などです。くわしくは<a href="kuwashiku/#shutten">出どころ</a>にあります。<br><a href="../">問いの一覧</a> ・ <a href="../kanri/">データの管理状況</a><span data-views="page" hidden> ・ 閲覧 <b></b>回</span></footer>
 </main>
 <script src="../assets/views.js"></script>
-<script src="../assets/tedori.js?v=4"></script>
+<script src="../assets/tedori.js?v=5"></script>
 <script>
 fetch('../data/tedori.json').then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); }).then((d) => tedori(document, d))
   .catch((e) => { console.error(e); document.getElementById('t-left').textContent = 'データを読み込めませんでした。'; });

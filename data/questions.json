@@ -275,7 +275,7 @@
         "url": "https://www.stat.go.jp/data/kakei/2025np/pdf/summary.pdf",
         "frequency": "年1回(2月ごろ)",
         "method": "手動",
-        "data": "高齢の一人暮らしの不足",
+        "data": "高齢の一人暮らしの不足、一人暮らしの食費の平均",
         "file": "tedori/kuwashiku/index.html",
         "as_of": "2025年平均",
         "source_id": "kakei_chosa"
@@ -378,6 +378,17 @@
         "file": "tedori/kuwashiku/index.html",
         "as_of": "項目ごとに異なる",
         "source_id": "tedori_jirei"
+      },
+      {
+        "name": "食料支援に申し込んだ世帯の家計",
+        "publisher": "日本もったいない食品センター(NPO)",
+        "url": "https://prtimes.com/main/html/rd/p/000000004.000136563.html",
+        "frequency": "不定期",
+        "method": "手動",
+        "data": "食費、住まい、光熱、通信の支出と収入",
+        "file": "data/tedori.json",
+        "as_of": "2024年3月から2026年12月",
+        "source_id": "shokuryo_shien"
       }
     ]
   },

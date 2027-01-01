@@ -42,6 +42,7 @@ ul.do{margin:0;padding-left:1.3em;display:flex;flex-direction:column;gap:10px}
 .tools select,.more{font:inherit;font-size:15px;color:inherit;background:var(--panel);border:1px solid var(--line);border-radius:8px;min-height:44px;padding:0 14px}
 .more{cursor:pointer;align-self:flex-start}
 .more:hover,.tools select:hover{border-color:var(--c0)}
+#t-shien tr:last-child td{font-weight:700}
 #t-pref{font-variant-numeric:tabular-nums}
 #t-pref th,#t-pref td{padding:7px 6px}
 #t-pref td:first-child{min-width:0;width:2.2em;color:var(--muted)}

@@ -245,6 +245,11 @@ rent, bo = books["n-rent"], books["boshi"]
 check((round(rent["left"] / -1e4, 1), round(rent["hh"] / 1e4), round(rent["net"] / 1e4, 1), round((rent["home"] + rent["loan"]) / 1e4, 1), round(tg("nowork1", 0)["left"] / -1e4, 1)) == (4.2, 104, 10.3, 4.4, 1.8), "tedori: 民間の賃貸に住む、働いていない一人暮らしの数字が文章と違う")
 check((round(bo["left"] / 1e4, 1), round(bo["hh"] / tedori["boshi"]["all_hh"] * 10), round(dict(bo["inc"])["手当などの給付"] / 1e4, 1), round((bo["left"] - dict(bo["inc"])["手当などの給付"]) / 1e3)) == (5.4, 8, 4.9, 5), "tedori: 母子世帯の数字が文章と違う")
 check(round(dict(books["n-low"]["inc"])["年金"] / low["income"] * 100) == 85, "tedori: 年金の割合が文章と違う")
+sh = tedori["shien"]
+for g in sh["groups"]:
+    check(g["food"] + g["home"] + g["util"] + g["tel"] == g["total"], f"tedori: 食料支援の世帯({g['name']})の合計が合わない")
+solo, oya = sh["groups"]
+check((sh["n"], round(solo["food"] / 1e4, 1), round(solo["other_food"] / 1e4, 1), round(solo["food"] / solo["other_food"] * 100), round(oya["food"] / 1e4, 1), round(oya["other_food"] / 1e4, 1), round((1 - oya["food"] / oya["other_food"]) * 100), oya["other_food"] == bo["food"], sh["median_income"], sh["median_total"], round(sh["over"])) == (8487, 2.5, 4.9, 50, 3.8, 6.1, 37, True, 100000, 99000, 45), "tedori: 食料支援の世帯の数字が文章と違う")
 homes = {(h["who"], h["kind"]): h for h in tedori["homes"]}
 check((round(homes["働く一人暮らし", "loan"]["loan"] / 1e4, 1), round(homes["働いていない一人暮らし", "loan"]["loan"] / 1e4, 1), low["loan"], round((tg("work1", 0)["home"]) / 1e4, 1)) == (6.4, 3.8, 504, 3.5), "tedori: ローンか住まいの費用が文章と違う")
 pref = tedori["pref"]
