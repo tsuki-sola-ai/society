@@ -22,7 +22,7 @@ const tedori = (root, d) => {
       part('支出 2: ' + life + '(金額の大きい順)', cost, [life + 'の合計', yen(sum(cost))]);
       if (loan) part('支出 3: 住まいのローン返済', [loan]);
       part('差し引き', [['収入の合計', all]], null);
-      box.lastChild.append(el('dt', '支出の合計(1から' + (loan ? 3 : 2) + 'を足した額)'), el('dd', '−' + yen(out)), el('dt', p.left < 0 ? '足りない額' : '残る額', 'sum'), el('dd', signed(all - out), 'sum'));
+      box.lastChild.append(el('dt', '支出の合計(' + (loan ? '1と2と3' : '1と2') + 'を足した額)'), el('dd', '−' + yen(out)), el('dt', p.left < 0 ? '足りない額' : '残る額', 'sum'), el('dd', signed(all - out), 'sum'));
       if (p.note) box.append(el('p', p.note, 'note'));
       box.append(el('p', hh(p.hh) + '世帯。答えたのは約' + p.n.toLocaleString() + '世帯です。', 'muted'));
       return box;

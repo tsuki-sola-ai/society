@@ -6,7 +6,7 @@
 <title>手元に残るお金: くわしい数字</title>
 <meta name="description" content="住まいと年収ごとの残る額、47都道府県の数字、調査の食い違い、制度と実例の弱点、分からなかったこと、出どころ。">
 <link rel="stylesheet" href="../../assets/base.css">
-<link rel="stylesheet" href="../../assets/tedori.css?v=6">
+<link rel="stylesheet" href="../../assets/tedori.css?v=7">
 </head>
 <body>
 <main>
@@ -142,7 +142,7 @@
   <footer><a href="../">まとめのページへ戻る</a> ・ <a href="../../kanri/">データの管理状況</a><span data-views="page" hidden> ・ 閲覧 <b></b>回</span></footer>
 </main>
 <script src="../../assets/views.js"></script>
-<script src="../../assets/tedori.js?v=6"></script>
+<script src="../../assets/tedori.js?v=7"></script>
 <script>
 fetch('../../data/tedori.json').then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); }).then((d) => tedori(document, d))
   .catch((e) => { console.error(e); document.getElementById('k-groups').textContent = 'データを読み込めませんでした。'; });
