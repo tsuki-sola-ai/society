@@ -1,10 +1,10 @@
 {
- "asof": "2026-12-31T10:45+09:00",
- "total": 21,
+ "asof": "2027-01-01T10:56+09:00",
+ "total": 23,
  "pages": {
-  "/society": 9,
+  "/society": 10,
   "/society/hogo": 1,
-  "/society/nenkin": 4,
+  "/society/nenkin": 5,
   "/society/nenkin/chiiki": 1,
   "/society/nenkin/kuwashiku": 0,
   "/society/rokyuka": 2,
