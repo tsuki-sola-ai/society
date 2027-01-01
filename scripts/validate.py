@@ -250,6 +250,9 @@ for g in sh["groups"]:
     check(g["food"] + g["home"] + g["util"] + g["tel"] == g["total"], f"tedori: 食料支援の世帯({g['name']})の合計が合わない")
 solo, oya = sh["groups"]
 check((sh["n"], round(solo["food"] / 1e4, 1), round(solo["other_food"] / 1e4, 1), round(solo["food"] / solo["other_food"] * 100), round(oya["food"] / 1e4, 1), round(oya["other_food"] / 1e4, 1), round((1 - oya["food"] / oya["other_food"]) * 100), oya["other_food"] == bo["food"], sh["median_income"], sh["median_total"], round(sh["over"])) == (8487, 2.5, 4.9, 50, 3.8, 6.1, 37, True, 100000, 99000, 45), "tedori: 食料支援の世帯の数字が文章と違う")
+ya = tedori["rent"]; ap = {r["name"]: r["apart"] for r in ya["rows"]}
+check((len(ap), min(ap.values()) > ya["now"], max(ap, key=ap.get), round(ap["東京23区"] / 1e4, 1), round(ya["now"] / 1e4, 1), round((rent["left"] + ya["now"] - ap["東京23区"]) / -1e4, 1)) == (13, True, "東京23区", 7.9, 4.3, 7.8) and ya["now"] <= rent["home"], "tedori: 募集中の家賃の数字が文章と違う")
+check(ya["now65"] == next(r for r in load("rent.json") if r["id"] == "national_private")["rent"] and all(r["live"] in (None, {a["name"]: a["private_small"] for a in area}.get(r["name"])) for r in ya["rows"]), "tedori: 年金のページの家賃と合わない")
 homes = {(h["who"], h["kind"]): h for h in tedori["homes"]}
 check((round(homes["働く一人暮らし", "loan"]["loan"] / 1e4, 1), round(homes["働いていない一人暮らし", "loan"]["loan"] / 1e4, 1), low["loan"], round((tg("work1", 0)["home"]) / 1e4, 1)) == (6.4, 3.8, 504, 3.5), "tedori: ローンか住まいの費用が文章と違う")
 pref = tedori["pref"]

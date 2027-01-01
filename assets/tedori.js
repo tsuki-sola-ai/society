@@ -5,7 +5,7 @@ const tedori = (root, d) => {
   const man = (v) => (v < 0 ? '−' : '') + (Math.abs(v) / 1e4).toFixed(1), hh = (v) => '約' + (v / 1e4).toFixed(v < 1e6 ? 1 : 0).replace('.0', '') + '万';
   const ITEMS = [['food', '食費'], ['util', '電気、ガス、水道'], ['edu', '教育費'], ['med', '医療費'], ['move', '交通と通信'], ['other', 'そのほか(服、日用品、付き合いなど)']];
   // 住まいの行は、住まい方で変える。借りている人のローンのように、払う人がほとんどいない額を1行で出さない
-  const live = (p) => p.kind === 'loan' ? [['家の修理や保険など', p.home], ['住まいのローン返済', p.loan]] : [[{ rent: '家賃など', own: '家の修理や保険など', mix: '住まい(家賃、修理、ローン返済をならした額)' }[p.kind], p.home + p.loan]];
+  const live = (p) => p.kind === 'loan' ? [['家の修理や保険など', p.home], ['住まいのローン返済', p.loan]] : [[{ rent: '家賃など(いま住んでいる人の平均)', own: '家の修理や保険など', mix: '住まい(家賃、修理、ローン返済をならした額)' }[p.kind], p.home + p.loan]];
   const bars = at('t-left');
   if (bars) {
     // 1行ずつ開け閉めでき、すぐ下にその家庭の家計簿が出る。いくつでも同時に開けて比べられる
@@ -78,5 +78,11 @@ const tedori = (root, d) => {
     tb.append(head, body); w.append(el('h3', t.name), tb); return w;
   }));
   if (d.shien) table('t-shien', ['', ...d.shien.groups.map((g) => g.name)], [['食費', 'food'], ['住まい', 'home'], ['電気、ガス、水道', 'util'], ['通信', 'tel'], ['4つの合計', 'total']].map(([l, k]) => [l, ...d.shien.groups.map((g) => yen(g[k]))]));
+  if (d.rent) {
+    // 家計簿の家賃を、募集中の家賃に置きかえると、毎月の不足がどう変わるか
+    const base = d.books.find((b) => b.id === 'n-rent'), short = (v) => signed(base.left + d.rent.now - v);
+    table('t-rent', ['', '募集中の家賃', '毎月の不足'], d.rent.rows.map((r) => [r.name, yen(r.apart), short(r.apart)]));
+    table('k-rent', ['', '募集中: アパート', '募集中: マンション', 'いま住む人'], d.rent.rows.map((r) => [r.name, yen(r.apart), yen(r.mansion), r.live ? yen(r.live) : 'なし']));
+  }
   table('k-elderly', ['', '手取り', '支出', '差'], d.elderly.map(([n, a, b]) => [n, yen(a), yen(b), signed(a - b)]));
 };

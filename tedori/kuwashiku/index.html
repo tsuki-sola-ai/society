@@ -6,7 +6,7 @@
 <title>手元に残るお金: くわしい数字</title>
 <meta name="description" content="住まいと年収ごとの残る額、47都道府県の数字、調査の食い違い、制度と実例の弱点、分からなかったこと、出どころ。">
 <link rel="stylesheet" href="../../assets/base.css">
-<link rel="stylesheet" href="../../assets/tedori.css?v=7">
+<link rel="stylesheet" href="../../assets/tedori.css?v=8">
 </head>
 <body>
 <main>
@@ -32,6 +32,12 @@
     <p>家賃やローンは、払う人と払わない人の差が大きい費用です。全員の平均では、だれも払っていないような額になります。たとえば、年収が低い、働いていない一人暮らしのローン返済は平均で月504円ですが、実際にローンがある人の返済は月約3.8万円です(働いていない一人暮らし、答えたのは約50世帯)。</p>
     <div class="scroll"><table id="k-homes"></table></div>
     <p class="muted">1か月、1世帯当たり。2024年10月と11月、すべての年収の平均です。「住まい」は、家賃、修理、保険、ローン返済の合計です。ローンを返済中ではない行にも、ローン返済の平均がわずかに入っています(5円から4,248円)。統計の「支出」(消費支出)にローン返済は入らないので、ここで足しました。公営住宅は、都道府県や市区町村の住宅です。2人以上の世帯の「民間の賃貸」と「公営住宅」は、統計で「住まいのローンなし」に分けられた世帯です。</p>
+  </section>
+
+  <section id="yachin">
+    <h2>家賃: 募集中の額と、いま住んでいる人の額</h2>
+    <div class="scroll"><table id="k-rent"></table></div>
+    <p class="muted">「募集中」は、アットホームの2026年11月の平均で、30㎡以下、管理費なども入った額です。「いま住む人」は、総務省の住宅・土地統計調査(2023年10月)で、民間の賃貸のうち6畳から12畳未満の部屋の平均です。年齢は問いません。時期、広さの区切り、管理費の扱いが違うので、差の額そのものには意味がありません。東京都の23区の外は、同じ区切りの数字がありません。</p>
   </section>
 
   <section id="nenshu">
@@ -77,6 +83,21 @@
       </tbody>
     </table></div>
     <p class="muted">手取りを世帯の人数で調整し、真ん中の人の半分に届かない人の割合です。調べた世帯が違うため、数字が合いません。どちらでも、大人1人で子どもを育てる世帯は4割を超えます。</p>
+  </section>
+
+  <section id="chigai">
+    <h2>ほかのページと数字が違う所</h2>
+    <p>このサイトのほかのページと見比べました。結論が食い違う所はありませんでした。数字が違うのは次の5つです。調べた人や時期が違いますが、差がどこから出たのかを、1つずつは分けられません。</p>
+    <div class="scroll"><table class="data stack">
+      <thead><tr><th>何の数字か</th><th>このページ</th><th>ほかのページ</th><th>違い</th></tr></thead>
+      <tbody>
+        <tr><td>民間の賃貸の家賃</td><td data-l="このページ">月43,491円</td><td data-l="ほかのページ">月50,847円(<a href="../../nenkin/kuwashiku/">年金</a>)</td><td data-l="違い">このページは、働いていない一人暮らしで、65歳以上は約6割(2024年、約420世帯)。年金のページは65歳以上だけ(2023年、別の調査)。どちらも、いま住んでいる人の額。</td></tr>
+        <tr><td>高齢の一人暮らしの過不足</td><td data-l="このページ">65歳から74歳は月約3.0万円の不足、75歳以上は月約7千円残る</td><td data-l="ほかのページ">65歳以上で月29,980円の不足(<a href="../../nenkin/kuwashiku/">年金</a>)</td><td data-l="違い">このページは2024年の10月と11月。年金のページは、2025年の1年を通した家計調査。</td></tr>
+        <tr><td>子どもの貧困率</td><td data-l="このページ">8.3%</td><td data-l="ほかのページ">11.0%(<a href="../../seiken/">政権</a>)</td><td data-l="違い">総務省の調査と、厚生労働省の調査。</td></tr>
+        <tr><td>大人1人の世帯の貧困率</td><td data-l="このページ">48.9%</td><td data-l="ほかのページ">44.7%(<a href="../../seiken/">政権</a>)</td><td data-l="違い">総務省の調査と、厚生労働省の調査。</td></tr>
+        <tr><td>物価を引いた賃金</td><td data-l="このページ">2026年10月は0.7%増</td><td data-l="ほかのページ">2025年まで4年続けて減(<a href="../../seiken/seiseki/">政権の成績</a>)</td><td data-l="違い">時期の違い。</td></tr>
+      </tbody>
+    </table></div>
   </section>
 
   <section id="chiiki">
@@ -131,6 +152,8 @@
       <li>厚生労働省「国民生活基礎調査」(2025年)<a href="https://www.mhlw.go.jp/toukei/saikin/hw/k-tyosa/k-tyosa25/dl/14.pdf">結果の概況</a></li>
       <li>総務省「家計調査」(2025年)<a href="https://www.stat.go.jp/data/kakei/2025np/pdf/summary.pdf">結果の概要</a>、<a href="https://www.stat.go.jp/data/kakei/sokuhou/tsuki/pdf/fies_gaikyo2025.pdf">一人暮らしの食費</a></li>
       <li>日本もったいない食品センター<a href="https://prtimes.com/main/html/rd/p/000000004.000136563.html">食料支援に申し込んだ世帯の家計(2026年12月29日の発表)</a></li>
+      <li>アットホーム「賃貸マンション・アパートの募集家賃動向」<a href="https://www.athome.co.jp/corporate/news/data/market/chintai-yachin-202611/">2026年11月分(2026年12月18日の発表)</a></li>
+      <li>総務省「住宅・土地統計調査」(2023年)<a href="https://www.e-stat.go.jp/dbview?sid=0004021478">一人暮らし向けの広さの部屋の家賃</a>、<a href="https://www.e-stat.go.jp/dbview?sid=0004021824">65歳以上の一人暮らしの家賃</a></li>
       <li>厚生労働省「毎月勤労統計調査」<a href="https://www.mhlw.go.jp/toukei/itiran/roudou/monthly/r08/2610r/2610r.html">2026年10月分の確報</a></li>
       <li>国土交通省<a href="https://www.mlit.go.jp/policy/shingikai/content/001979872.pdf">都道府県別の経済的豊かさ(国土審議会の資料、15ページ)</a>、<a href="https://www.mlit.go.jp/policy/shingikai/content/001845892.xlsx">2019年の同じ資料の元データ</a></li>
       <li>制度: <a href="https://www.mhlw.go.jp/content/12500000/001757626.pdf">年金生活者支援給付金</a>、<a href="https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/0a870592-1814-4b21-bf56-16f06080c594/0f69b7f8/20260424_policies_hitori-oya_112.pdf">児童扶養手当</a>、<a href="https://www.gov-online.go.jp/article/202607/entry-11412.html">法定養育費</a>、<a href="https://www.moj.go.jp/content/001388754.pdf">養育費を受け取っている割合</a>、<a href="https://www.cas.go.jp/jp/seisaku/kokuminkaigi/contents/20260915/01_siryou1.pdf">就業者負担軽減支援金の大綱</a>、<a href="https://www.mhlw.go.jp/content/001521637.pdf">住居確保給付金の件数</a>、<a href="https://www.mext.go.jp/content/202604010-mxt_shuukyo03-100002595_1.pdf">高校の授業料の支援</a>、<a href="https://www.mext.go.jp/a_menu/koutou/hutankeigen/index.htm">大学の授業料の支援</a></li>
@@ -142,7 +165,7 @@
   <footer><a href="../">まとめのページへ戻る</a> ・ <a href="../../kanri/">データの管理状況</a><span data-views="page" hidden> ・ 閲覧 <b></b>回</span></footer>
 </main>
 <script src="../../assets/views.js"></script>
-<script src="../../assets/tedori.js?v=7"></script>
+<script src="../../assets/tedori.js?v=8"></script>
 <script>
 fetch('../../data/tedori.json').then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); }).then((d) => tedori(document, d))
   .catch((e) => { console.error(e); document.getElementById('k-groups').textContent = 'データを読み込めませんでした。'; });

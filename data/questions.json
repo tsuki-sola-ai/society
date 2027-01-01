@@ -389,6 +389,17 @@
         "file": "data/tedori.json",
         "as_of": "2024年3月から2026年12月",
         "source_id": "shokuryo_shien"
+      },
+      {
+        "name": "賃貸マンション・アパートの募集家賃動向",
+        "publisher": "アットホーム",
+        "url": "https://www.athome.co.jp/corporate/news/data/market/chintai-yachin-202611/",
+        "frequency": "毎月(半年に1回読む)",
+        "method": "手動",
+        "data": "大都市など13の地域の、30㎡以下の部屋の募集家賃の平均",
+        "file": "data/tedori.json",
+        "as_of": "2026年11月",
+        "source_id": "athome_yachin"
       }
     ]
   },
