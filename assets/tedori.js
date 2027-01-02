@@ -66,7 +66,7 @@ const tedori = (root, d) => {
     const t = at(id); if (!t) return;
     const tr = el('tr'), thead = el('thead'), body = el('tbody');
     head.forEach((h, n) => tr.append(el('th', h, n ? 'num wrap' : '')));
-    rows.forEach((r) => { const x = el('tr'); r.forEach((c, n) => { const td = el('td', c, n ? 'num' + (/^−/.test(c) && /円$/.test(c) && t.dataset.sign ? ' minus' : '') : ''); td.dataset.l = head[n]; x.append(td); }); body.append(x); });
+    rows.forEach((r) => { const x = el('tr'); r.forEach((c, n) => { const td = el('td', c, n ? 'num' + (/^−/.test(c) && /円$/.test(c) && t.dataset.sign ? ' minus' : '') : ''); td.dataset.l = head[n]; if (/^答えた世帯/.test(head[n])) td.classList.add('free'); x.append(td); }); body.append(x); });
     // 列が多い表は、狭い画面では1行ずつ縦に並べる
     thead.append(tr); t.classList.add('data'); if (head.length > 5) t.classList.add('stack'); t.replaceChildren(thead, body);
   };

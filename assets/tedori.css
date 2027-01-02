@@ -67,6 +67,7 @@ td.free{white-space:normal}
 td.minus{color:var(--c0);font-weight:700}
 th.wrap{white-space:normal;min-width:6.5em}
 .data td:first-child{min-width:7.5em}
+@media (min-width:601px){#k-homes th,#k-homes td{padding:10px 6px}}
 @media (max-width:600px){
 .data{font-size:13px}
 .data th,.data td{padding:9px 5px}
