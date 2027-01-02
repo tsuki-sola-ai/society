@@ -49,9 +49,11 @@ const tedori = (root, d) => {
       const thead = el('thead'), hr = el('tr'), body = el('tbody');
       ['', ...KEYS.map(([, l]) => l)].forEach((h, n) => hr.append(el('th', h, n ? 'num wrap' : '')));
       const line = (r, cls) => { const tr = el('tr', null, cls); tr.append(el('td', r.name), ...KEYS.map(([k]) => el('td', r[k] + '位', 'num' + (k === key ? ' on' : '')))); body.append(tr); };
-      line(d.pref.find((r) => r.name === '東京都'), 'mean');
+      const show = (n) => open || n < 5 || n >= rows.length - 5;
+      // 見えている行に東京都がないときだけ、いちばん上に東京都を足す
+      if (!show(rows.findIndex((r) => r.name === '東京都'))) line(rows.find((r) => r.name === '東京都'), 'mean');
       rows.forEach((r, n) => {
-        if (open || n < 5 || n >= rows.length - 5) line(r);
+        if (show(n)) line(r, r.name === '東京都' ? 'mean' : null);
         else if (n === 5) { const tr = el('tr'), td = el('td', '間の' + (rows.length - 10) + '都道府県は、下のボタンで出ます', 'muted'); td.colSpan = 4; tr.append(td); body.append(tr); }
       });
       thead.append(hr); pref.replaceChildren(thead, body); all.textContent = open ? '上と下の5つだけにする' : '47都道府県を全部見る';
@@ -64,19 +66,20 @@ const tedori = (root, d) => {
     const t = at(id); if (!t) return;
     const tr = el('tr'), thead = el('thead'), body = el('tbody');
     head.forEach((h, n) => tr.append(el('th', h, n ? 'num wrap' : '')));
-    rows.forEach((r) => { const x = el('tr'); r.forEach((c, n) => x.append(el('td', c, n ? 'num' + (/^−/.test(c) && /円$/.test(c) && t.dataset.sign ? ' minus' : '') : ''))); body.append(x); });
-    thead.append(tr); t.classList.add('data'); t.replaceChildren(thead, body);
+    rows.forEach((r) => { const x = el('tr'); r.forEach((c, n) => { const td = el('td', c, n ? 'num' + (/^−/.test(c) && /円$/.test(c) && t.dataset.sign ? ' minus' : '') : ''); td.dataset.l = head[n]; x.append(td); }); body.append(x); });
+    // 列が多い表は、狭い画面では1行ずつ縦に並べる
+    thead.append(tr); t.classList.add('data'); if (head.length > 5) t.classList.add('stack'); t.replaceChildren(thead, body);
   };
   table('t-old', ['', '収入(税などを引く前)', '生活費', '差'], d.old_homes.slice(0, 3).map((r) => [r.name, yen(r.income), yen(r.spend), signed(r.left)]));
   table('k-old', ['', '収入(税などを引く前)', '生活費', '差', '世帯の数', '答えた世帯(収入、支出)'], d.old_homes.map((r) => [r.name, yen(r.income), yen(r.spend), signed(r.left), hh(r.hh), both(r)]));
   table('k-ages', ['', '手取り', '生活費とローン', '差', '世帯の数', '答えた世帯(収入、支出)'], d.ages.map((r) => [r.name, yen(r.net), yen(r.spend), signed(r.net - r.spend), hh(r.hh), both(r)]));
   table('k-homes', ['', '残る額', '手取り', '住まい', 'うちローン返済', 'ほかの支出', '世帯の数', '答えた世帯(収入、支出)'], d.homes.map((h) => [h.who + '、' + h.live, signed(h.left), yen(h.net), yen(h.home + h.loan), h.kind === 'loan' ? yen(h.loan) : 'なし', yen(h.spend - h.home), hh(h.hh), both(h)]));
-  table('k-pref', ['', '手取り', '支出', 'ローン返済', '残る額'], [d.japan, ...[...d.pref].sort((a, b) => b.left - a.left)].map((r, n) => [(n ? n + '位 ' : '') + r.name, yen(r.net), yen(r.spend), yen(r.loan), signed(r.left)]));
+  table('k-pref', ['', '残る額', '手取り', '支出', 'ローン返済'], [d.japan, ...[...d.pref].sort((a, b) => b.left - a.left)].map((r, n) => [(n ? n + '位 ' : '') + r.name, signed(r.left), yen(r.net), yen(r.spend), yen(r.loan)]));
   const box = at('k-groups');
   if (box) box.replaceChildren(...d.types.map((t) => {
     const w = el('div', null, 'scroll'), tb = el('table', null, 'data'), body = el('tbody'), head = el('thead'), hr = el('tr');
     ['年収', t.loan ? '残る額' : '残る額(ローンを払う前)', '世帯の数', '答えた世帯(収入、支出)'].forEach((h, n) => hr.append(el('th', h, n ? 'num wrap' : ''))); head.append(hr);
-    t.groups.forEach((g) => { const tr = el('tr'); tr.append(el('td', g.band), el('td', signed(g.left), 'num' + (g.left < 0 ? ' minus' : '')), el('td', hh(g.hh), 'num'), el('td', both(g), 'num')); body.append(tr); });
+    t.groups.forEach((g) => { const tr = el('tr'); tr.append(el('td', g.band), el('td', signed(g.left), 'num' + (g.left < 0 ? ' minus' : '')), el('td', hh(g.hh), 'num'), el('td', both(g), 'num free')); body.append(tr); });
     tb.append(head, body); w.append(el('h3', t.name), tb); return w;
   }));
   if (d.shien) table('t-shien', ['', ...d.shien.groups.map((g) => g.name)], [['食費', 'food'], ['住まい', 'home'], ['電気、ガス、水道', 'util'], ['通信', 'tel'], ['4つの合計', 'total']].map(([l, k]) => [l, ...d.shien.groups.map((g) => yen(g[k]))]));

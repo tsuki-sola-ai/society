@@ -63,6 +63,7 @@ ul.do{margin:0;padding-left:1.3em;display:flex;flex-direction:column;gap:10px}
 .sign b,.trip b{font-size:13px;margin-right:6px}
 .num{text-align:right;font-variant-numeric:tabular-nums}
 td.num{white-space:nowrap}
+td.free{white-space:normal}
 td.minus{color:var(--c0);font-weight:700}
 th.wrap{white-space:normal;min-width:6.5em}
 .data td:first-child{min-width:7.5em}
